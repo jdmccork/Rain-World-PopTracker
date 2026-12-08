@@ -192,10 +192,10 @@
         ]
     },
     {
-        "name": "Fixed Warp Access",
+        "name": "Fixed Warp Access Torrential Railways",
         "children":[
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Daemon",
                 "access_rules": ["^$check_warp|Warp-Daemon-Torrential_Railways|Daemon"],
                 "sections":[
                     {
@@ -213,7 +213,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Aether_Ridge",
                 "access_rules": ["^$check_warp|Warp-Aether_Ridge-Torrential_Railways|Aether_Ridge"],
                 "sections":[
                     {
@@ -231,7 +231,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Pillar_Grove",
                 "access_rules": ["^$check_warp|Warp-Pillar_Grove-Torrential_Railways|Pillar_Grove"],
                 "sections":[
                     {

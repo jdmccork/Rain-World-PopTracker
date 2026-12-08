@@ -237,10 +237,10 @@
         ]
     },
     {
-        "name": "Fixed Warp Access",
+        "name": "Fixed Warp Access Signal Spires",
         "children":[
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Daemon",
                 "access_rules": ["^$check_warp|Warp-Signal_Spires-Daemon|Daemon"],
                 "sections":[
                     {
@@ -258,7 +258,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Verdant_Waterways",
                 "access_rules": ["^$check_warp|Warp-Signal_Spires-Verdant_Waterways|Verdant_Waterways"],
                 "sections":[
                     {
@@ -276,7 +276,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Shattered_Terrace",
                 "access_rules": ["^$check_warp|Warp-Shattered_Terrace-Signal_Spires|Shattered_Terrace"],
                 "sections":[
                     {

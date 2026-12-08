@@ -228,10 +228,10 @@
         ]
     },
     {
-        "name": "Fixed Warp Access",
+        "name": "Fixed Warp Access Pillar Grove",
         "children":[
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Shrouded_Stacks",
                 "access_rules": ["^$check_warp|Warp-Pillar_Grove-Shrouded_Stacks|Shrouded_Stacks"],
                 "sections":[
                     {
@@ -249,7 +249,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Daemon",
                 "access_rules": ["^$check_warp|Warp-Pillar_Grove-Daemon|Daemon"],
                 "sections":[
                     {
@@ -267,7 +267,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Coral_Caves",
                 "access_rules": ["^$check_warp|Warp-Pillar_Grove-Coral_Caves|Coral_Caves"],
                 "sections":[
                     {
@@ -285,7 +285,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Torrential_Railways",
                 "access_rules": ["^$check_warp|Warp-Pillar_Grove-Torrential_Railways|Torrential_Railways"],
                 "sections":[
                     {

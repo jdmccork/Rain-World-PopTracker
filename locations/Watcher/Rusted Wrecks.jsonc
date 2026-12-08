@@ -278,10 +278,10 @@
         ]
     },
     {
-        "name": "Fixed Warp Access",
+        "name": "Fixed Warp Access Rusted Wrecks",
         "children":[
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Daemon",
                 "access_rules": ["^$check_warp|Warp-Rusted_Wrecks-Daemon|Daemon"],
                 "sections":[
                     {
@@ -299,7 +299,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Sunbaked_Alley",
                 "access_rules": ["^$check_warp|Warp-Rusted_Wrecks-Sunbaked_Alley|Sunbaked_Alley"],
                 "sections":[
                     {
@@ -317,7 +317,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Desolate_Tract",
                 "access_rules": ["^$check_warp|Warp-Rusted_Wrecks-Desolate_Tract|Desolate_Tract"],
                 "sections":[
                     {
@@ -335,7 +335,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Coral_Caves",
                 "access_rules": ["^$check_warp|Warp-Coral_Caves-Rusted_Wrecks|Coral_Caves"],
                 "sections":[
                     {

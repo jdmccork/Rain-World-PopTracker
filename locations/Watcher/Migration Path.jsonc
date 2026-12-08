@@ -228,10 +228,10 @@
         ]
     },
     {
-        "name": "Fixed Warp Access",
+        "name": "Fixed Warp Access Migration Path",
         "children":[
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Daemon",
                 "access_rules": ["^$check_warp|Warp-Migration_Path-Daemon|Daemon"],
                 "sections":[
                     {
@@ -249,7 +249,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Badlands",
                 "access_rules": ["^$check_warp|Warp-Badlands-Migration_Path|Badlands"],
                 "sections":[
                     {
@@ -267,7 +267,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Aether_Ridge",
                 "access_rules": ["^$check_warp|Warp-Aether_Ridge-Migration_Path|Aether_Ridge"],
                 "sections":[
                     {
@@ -285,7 +285,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Cold_Storage",
                 "access_rules": ["^$check_warp|Warp-Cold_Storage-Migration_Path|Cold_Storage"],
                 "sections":[
                     {

@@ -175,10 +175,10 @@
         ]
     },
     {
-        "name": "Fixed Warp Access",
+        "name": "Fixed Warp Access SunBaked Alley",
         "children":[
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Aether_Ridge",
                 "access_rules": ["^$check_warp|Warp-Aether_Ridge-Sunbaked_Alley|Aether_Ridge"],
                 "sections":[
                     {
@@ -196,7 +196,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Rusted_Wrecks",
                 "access_rules": ["^$check_warp|Warp-Rusted_Wrecks-Sunbaked_Alley|Rusted_Wrecks"],
                 "sections":[
                     {
@@ -214,7 +214,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Daemon",
                 "access_rules": ["^$check_warp|Warp-Daemon-Sunbaked_Alley|Daemon"],
                 "sections":[
                     {

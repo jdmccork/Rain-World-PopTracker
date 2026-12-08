@@ -252,10 +252,10 @@
         ]
     },
     {
-        "name": "Fixed Warp Access",
+        "name": "Fixed Warp Access Verdent Waterways",
         "children":[
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Turbulent_Pump",
                 "access_rules": ["^$check_warp|Warp-Turbulent_Pump-Verdant_Waterways|Turbulent_Pump"],
                 "sections":[
                     {
@@ -273,7 +273,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Daemon",
                 "access_rules": ["^$check_warp|Warp-Daemon-Verdant_Waterways|Daemon"],
                 "sections":[
                     {
@@ -291,7 +291,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Signal_Spires",
                 "access_rules": ["^$check_warp|Warp-Signal_Spires-Verdant_Waterways|Signal_Spires"],
                 "sections":[
                     {
@@ -309,7 +309,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Fetid_Glen",
                 "access_rules": ["^$check_warp|Warp-Fetid_Glen-Verdant_Waterways|Fetid_Glen"],
                 "sections":[
                     {

@@ -295,10 +295,10 @@
         ]
     },
     {
-        "name": "Fixed Warp Access",
+        "name": "Fixed Warp Access Fetid Glen",
         "children":[
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Salination",
                 "access_rules": ["^$check_warp|Warp-Salination-Fetid_Glen|Salination"],
                 "sections":[
                     {
@@ -316,7 +316,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Fractured_Gateways",
                 "access_rules": ["^$check_warp|Warp-Fetid_Glen-Fractured_Gateways|Fractured_Gateways"],
                 "sections":[
                     {
@@ -334,7 +334,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Daemon",
                 "access_rules": ["^$check_warp|Warp-Fetid_Glen-Daemon|Daemon"],
                 "sections":[
                     {
@@ -352,7 +352,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Shattered_Terrace",
                 "access_rules": ["^$check_warp|Warp-Shattered_Terrace-Fetid_Glen|Shattered_Terrace"],
                 "sections":[
                     {

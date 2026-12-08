@@ -269,10 +269,10 @@
         ]
     },
     {
-        "name": "Fixed Warp Access",
+        "name": "Fixed Warp Access Heat Ducts",
         "children":[
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Torrid_Desert",
                 "access_rules": ["^$check_warp|Warp-Heat_Ducts-Torrid_Desert|Torrid_Desert"],
                 "sections":[
                     {
@@ -290,7 +290,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Salination",
                 "access_rules": ["^$check_warp|Warp-Salination-Heat_Ducts|Salination"],
                 "sections":[
                     {
@@ -308,7 +308,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Daemon",
                 "access_rules": ["^$check_warp|Warp-Heat_Ducts-Daemon|Daemon"],
                 "sections":[
                     {
@@ -326,7 +326,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Stormy_Coast",
                 "access_rules": ["^$check_warp|Warp-Heat_Ducts-Stormy_Coast|Stormy_Coast"],
                 "sections":[
                     {

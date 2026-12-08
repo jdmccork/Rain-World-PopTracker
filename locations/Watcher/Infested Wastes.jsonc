@@ -99,10 +99,10 @@
         ]
     },
     {
-        "name": "Fixed Warp Access",
+        "name": "Fixed Warp Access Infested Wastes",
         "children":[
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Outer_Rim 1",
                 "access_rules": ["^$check_warp|ripple2|Outer_Rim"],
                 "sections":[
                     {
@@ -120,7 +120,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Outer_Rim 2",
                 "access_rules": ["^$check_warp|ripple2|Outer_Rim"],
                 "sections":[
                     {

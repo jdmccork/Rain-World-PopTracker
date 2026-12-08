@@ -184,10 +184,10 @@
         ]
     },
     {
-        "name": "Fixed Warp Access",
+        "name": "Fixed Warp Access Stormy Coast",
         "children":[
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Daemon",
                 "access_rules": ["^$check_warp|Warp-Daemon-Stormy_Coast|Daemon"],
                 "sections":[
                     {
@@ -205,7 +205,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Cold_Storage",
                 "access_rules": ["^$check_warp|Warp-Cold_Storage-Stormy_Coast|Cold_Storage"],
                 "sections":[
                     {
@@ -223,7 +223,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Signal_Spires",
                 "access_rules": ["^$check_warp|Warp-Signal_Spires-Stormy_Coast|Signal_Spires"],
                 "sections":[
                     {
@@ -241,7 +241,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Spinning Top Warp Status",
                 "access_rules": ["Warp-Heat_Ducts-Stormy_Coast, [Heat_Ducts-access]"],
                 "visibility_rules": ["spinning_top_keys"],
                 "sections":[

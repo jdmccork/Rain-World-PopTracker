@@ -220,10 +220,10 @@
         ]
     },
     {
-        "name": "Fixed Warp Access",
+        "name": "Fixed Warp Access Shattered Terrace",
         "children":[
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Ancient_Urban",
                 "access_rules": ["^$check_warp|Warp-Shattered_Terrace-Ancient_Urban|Ancient_Urban"],
                 "sections":[
                     {
@@ -241,7 +241,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Spinning Top Warp Status Signal_Spires",
                 "access_rules": ["Warp-Shattered_Terrace-Signal_Spires, [Signal_Spires-access]"],
                 "visibility_rules": ["spinning_top_keys"],
                 "sections":[
@@ -261,7 +261,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Spinning Top Warp Status Fetid_Glen",
                 "access_rules": ["Warp-Shattered_Terrace-Fetid_Glen, [Fetid_Glen-access]"],
                 "visibility_rules": ["spinning_top_keys"],
                 "sections":[
@@ -281,7 +281,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Spinning Top Warp Status Salination",
                 "access_rules": ["Warp-Shattered_Terrace-Salination, [Salination-access]"],
                 "visibility_rules": ["spinning_top_keys"],
                 "sections":[

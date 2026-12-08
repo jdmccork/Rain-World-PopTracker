@@ -269,10 +269,10 @@
         ]
     },
     {
-        "name": "Fixed Warp Access",
+        "name": "Fixed Warp Access Torrid Desert",
         "children":[
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Daemon",
                 "access_rules": ["^$check_warp|Warp-Daemon-Torrid_Desert|Daemon"],
                 "sections":[
                     {
@@ -290,7 +290,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status The_Surface",
                 "access_rules": ["^$check_warp|Warp-The_Surface-Torrid_Desert|The_Surface"],
                 "sections":[
                     {
@@ -308,7 +308,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Heat_Ducts",
                 "access_rules": ["^$check_warp|Warp-Heat_Ducts-Torrid_Desert|Heat_Ducts"],
                 "sections":[
                     {
@@ -326,7 +326,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Badlands",
                 "access_rules": ["^$check_warp|Warp-Badlands-Torrid_Desert|Badlands"],
                 "sections":[
                     {
@@ -344,7 +344,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Spinning Top Warp Status",
                 "access_rules": ["Warp-Aether_Ridge-Torrid_Desert, [Aether_Ridge-access]"],
                 "visibility_rules": ["spinning_top_keys"],
                 "sections":[

@@ -430,10 +430,10 @@
         ]
     },
     {
-        "name": "Fixed Warp Access",
+        "name": "Fixed Warp Access Aether Ridge",
         "children":[
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Shrouded_Stacks",
                 "access_rules": ["^$check_warp|Warp-Aether_Ridge-Shrouded_Stacks|Shrouded_Stacks"],
                 "sections":[
                     {
@@ -451,7 +451,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Sunbaked_Alley",
                 "access_rules": ["^$check_warp|Warp-Aether_Ridge-Sunbaked_Alley|Sunbaked_Alley"],
                 "sections":[
                     {
@@ -469,7 +469,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Daemon",
                 "access_rules": ["^$check_warp|Warp-Aether_Ridge-Daemon|Daemon"],
                 "sections":[
                     {
@@ -487,7 +487,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Migration_Path_West",
                 "access_rules": ["^$check_warp|Warp-Aether_Ridge-Migration_Path|Migration_Path_West"],
                 "sections":[
                     {
@@ -505,7 +505,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Torrential_Railways",
                 "access_rules": ["^$check_warp|Warp-Aether_Ridge-Torrential_Railways|Torrential_Railways"],
                 "sections":[
                     {
@@ -523,7 +523,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Coral_Caves",
                 "access_rules": ["^$check_warp|Warp-Aether_Ridge-Coral_Caves|Coral_Caves"],
                 "sections":[
                     {

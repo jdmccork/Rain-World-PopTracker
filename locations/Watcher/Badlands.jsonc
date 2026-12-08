@@ -252,10 +252,10 @@
         ]
     },
     {
-        "name": "Fixed Warp Access",
+        "name": "Fixed Warp Access Badlands",
         "children":[
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Migration_Path_East",
                 "access_rules": ["^$check_warp|Warp-Badlands-Migration_Path|Migration_Path_East"],
                 "sections":[
                     {
@@ -273,7 +273,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Daemon",
                 "access_rules": ["^$check_warp|Warp-Badlands-Daemon|Daemon"],
                 "sections":[
                     {
@@ -291,7 +291,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Fractured_Gateways",
                 "access_rules": ["^$check_warp|Warp-Badlands-Fractured_Gateways|Fractured_Gateways"],
                 "sections":[
                     {

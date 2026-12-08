@@ -237,10 +237,10 @@
         ]
     },
     {
-        "name": "Fixed Warp Access",
+        "name": "Fixed Warp Access Turbulent Pump",
         "children":[
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Daemon",
                 "access_rules": ["^$check_warp|Warp-Turbulent_Pump-Daemon|Daemon"],
                 "sections":[
                     {
@@ -258,7 +258,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Verdant_Waterways",
                 "access_rules": ["^$check_warp|Warp-Turbulent_Pump-Verdant_Waterways|Verdant_Waterways"],
                 "sections":[
                     {
@@ -276,7 +276,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Heat_Ducts",
                 "access_rules": ["^$check_warp|Warp-Heat_Ducts-Turbulent_Pump|Heat_Ducts"],
                 "sections":[
                     {
@@ -294,7 +294,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Spinning Top Warp Status",
                 "access_rules": ["Warp-Aether_Ridge-Turbulent_Pump, [Aether_Ridge-access]"],
                 "visibility_rules": ["spinning_top_keys"],
                 "sections":[

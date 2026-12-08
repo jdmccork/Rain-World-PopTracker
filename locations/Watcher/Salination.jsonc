@@ -321,10 +321,10 @@
         ]
     },
     {
-        "name": "Fixed Warp Access",
+        "name": "Fixed Warp Access Salination",
         "children":[
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Daemon",
                 "access_rules": ["^$check_warp|Warp-Salination-Daemon|Daemon"],
                 "sections":[
                     {
@@ -342,7 +342,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Fetid_Glen",
                 "access_rules": ["^$check_warp|Warp-Salination-Fetid_Glen|Fetid_Glen"],
                 "sections":[
                     {
@@ -360,7 +360,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Heat_Ducts",
                 "access_rules": ["^$check_warp|Warp-Salination-Heat_Ducts|Heat_Ducts"],
                 "sections":[
                     {
@@ -378,7 +378,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Shattered_Terrace",
                 "access_rules": ["^$check_warp|Warp-Shattered_Terrace-Salination|Shattered_Terrace"],
                 "sections":[
                     {

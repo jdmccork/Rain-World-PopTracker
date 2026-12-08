@@ -334,7 +334,7 @@
         "name": "Fixed Warp",
         "children":[
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Torrid_Desert",
                 "access_rules": ["^$check_warp|Warp-The_Surface-Torrid_Desert|Torrid_Desert"],
                 "sections":[
                     {
@@ -352,7 +352,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status The_Surface",
                 "access_rules": ["^$check_warp|Warp-The_Surface-Daemon|The_Surface"],
                 "sections":[
                     {
@@ -370,7 +370,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Shrouded_Stacks",
                 "access_rules": ["^$check_warp|Warp-The_Surface-Shrouded_Stacks|Shrouded_Stacks"],
                 "sections":[
                     {
@@ -388,7 +388,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Cold_Storage",
                 "access_rules": ["^$check_warp|Warp-Cold_Storage-The_Surface|Cold_Storage"],
                 "sections":[
                     {
@@ -406,7 +406,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Desolate_Tract",
                 "access_rules": ["^$check_warp|Warp-The_Surface-Desolate_Tract|Desolate_Tract"],
                 "sections":[
                     {

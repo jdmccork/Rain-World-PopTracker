@@ -270,10 +270,10 @@
         ]
     },
     {
-        "name": "Fixed Warp Access",
+        "name": "Fixed Warp Access Desolate Tract",
         "children":[
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Daemon",
                 "access_rules": ["^$check_warp|Warp-Daemon-Desolate_Tract|Daemon"],
                 "sections":[
                     {
@@ -291,7 +291,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Rusted_Wrecks",
                 "access_rules": ["^$check_warp|Warp-Rusted_Wrecks-Desolate_Tract|Rusted_Wrecks"],
                 "sections":[
                     {
@@ -309,7 +309,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status The_Surface",
                 "access_rules": ["^$check_warp|Warp-The_Surface-Desolate_Tract|The_Surface"],
                 "sections":[
                     {

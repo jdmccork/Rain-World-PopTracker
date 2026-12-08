@@ -346,10 +346,10 @@
         ]
     },
     {
-        "name": "Fixed Warp Access",
+        "name": "Fixed Warp Access Cold Storage",
         "children":[
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status The_Surface",
                 "access_rules": ["^$check_warp|Warp-Cold_Storage-The_Surface|The_Surface"],
                 "sections":[
                     {
@@ -367,7 +367,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Daemon",
                 "access_rules": ["^$check_warp|Warp-Cold_Storage-Daemon|Daemon"],
                 "sections":[
                     {
@@ -385,7 +385,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Stormy_Coast",
                 "access_rules": ["^$check_warp|Warp-Cold_Storage-Stormy_Coast|Stormy_Coast"],
                 "sections":[
                     {
@@ -403,7 +403,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Migration_Path_East",
                 "access_rules": ["^$check_warp|Warp-Cold_Storage-Migration_Path|Migration_Path_East"],
                 "sections":[
                     {
@@ -421,7 +421,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Unfortunate_Evolution",
                 "access_rules": ["^$check_warp|Warp-Cold_Storage-Unfortunate_Evolution|Unfortunate_Evolution"],
                 "sections":[
                     {
@@ -439,7 +439,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Shrouded_Stacks",
                 "access_rules": ["^$check_warp|Warp-Cold_Storage-Shrouded_Stacks|Shrouded_Stacks"],
                 "sections":[
                     {

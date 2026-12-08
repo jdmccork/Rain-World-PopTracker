@@ -280,10 +280,10 @@
         ]
     },
     {
-        "name": "Fixed Warp Access",
+        "name": "Fixed Warp Access Shrouded Stacks",
         "children":[
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Pillar_Grove",
                 "access_rules": ["^$check_warp|Warp-Pillar_Grove-Shrouded_Stacks|Pillar_Grove"],
                 "sections":[
                     {
@@ -301,7 +301,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Daemon",
                 "access_rules": ["^$check_warp|Warp-Daemon-Shrouded_Stacks|Daemon"],
                 "sections":[
                     {
@@ -319,7 +319,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status The_Surface",
                 "access_rules": ["^$check_warp|Warp-The_Surface-Shrouded_Stacks|The_Surface"],
                 "sections":[
                     {
@@ -337,7 +337,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Aether_Ridge",
                 "access_rules": ["^$check_warp|Warp-Aether_Ridge-Shrouded_Stacks|Aether_Ridge"],
                 "sections":[
                     {
@@ -355,7 +355,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status",
+                "name": "Fixed Warp Status Cold_Storage",
                 "access_rules": ["^$check_warp|Warp-Cold_Storage-Shrouded_Stacks|Cold_Storage"],
                 "sections":[
                     {
