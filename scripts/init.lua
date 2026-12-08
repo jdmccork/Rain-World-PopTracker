@@ -88,18 +88,25 @@ end
 --Static mappings used in logic defaults
 ScriptHost:LoadScript("scripts/autotracking/map_switching.lua")
 
---Objects
+--Regions
 ScriptHost:LoadScript("scripts/logic/classes/Gate.lua")
 ScriptHost:LoadScript("scripts/logic/classes/OneWay.lua")
 ScriptHost:LoadScript("scripts/logic/classes/TwoWay.lua")
 ScriptHost:LoadScript("scripts/logic/classes/SubRegion.lua")
 
-ScriptHost:LoadScript("scripts/logic/Region/General.lua")
+ScriptHost:LoadScript("scripts/logic/Populate/Regions.lua")
+
 
 ScriptHost:LoadScript("scripts/logic/classes/SpinningTopWarp.lua")
 ScriptHost:LoadScript("scripts/logic/classes/FixedWarp.lua")
 ScriptHost:LoadScript("scripts/logic/classes/DaemonWarp.lua")
-ScriptHost:LoadScript("scripts/logic/Region/Watcher.lua")
+ScriptHost:LoadScript("scripts/logic/Populate/Regions_Watcher.lua")
+
+-- Entities
+ScriptHost:LoadScript("scripts/logic/classes/Holdable.lua")
+
+ScriptHost:LoadScript("scripts/logic/Populate/Entities.lua")
+ScriptHost:LoadScript("scripts/logic/Populate/Entities_Watcher.lua")
 
 -- Logic
 ScriptHost:LoadScript("scripts/logic/logic.lua")

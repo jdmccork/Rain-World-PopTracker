@@ -148,14 +148,30 @@ function has_access(region)
 end
 
 function monkaccess()
-    local fruit = getFruitAccess()
-
     local counter = 0
-    for _, _ in pairs(fruit) do
-        counter = counter + 1
+    local counter_ool = 0
+
+    for region, access in pairs(get_region_accessiblity()) do
+        if (access == 1  and not is_ool) or access >=2 then
+            local objects = get_objects(CAMPAIGN_NAMES[Tracker:FindObjectForCode("scug").CurrentStage], region, Tracker:FindObjectForCode("MSC").Active)
+            for _, object in pairs(objects) do
+                if object.type == "vegetarian" then
+                    if access >= 2 then
+                        counter = counter + 1
+                        counter_ool = counter_ool + 1
+                    else
+                        counter_ool = counter_ool + 1
+                    end
+                end
+            end
+        end
     end
 
-    return counter >= tonumber(Tracker:FindObjectForCode("monk_difficulty").AcquiredCount)
+    if counter >= tonumber(Tracker:FindObjectForCode("monk_difficulty").AcquiredCount) then
+        return AccessibilityLevel.Normal
+    elseif counter_ool >= tonumber(Tracker:FindObjectForCode("monk_difficulty").AcquiredCount) then
+        return AccessibilityLevel.SequenceBreak
+    end
 end
 
 function hunteraccess()
@@ -170,167 +186,28 @@ function hunteraccess()
 end
 
 function getFood(food)
-    local fruit = getFruitAccess()
     local meat = getMeatAccess()
+    local is_ool = false
 
-    --Specifically for mushroom, the only edible food quest item that doesn't give pips
-    if food == "mushroom" then
-        return math.max(
-            Tracker:FindObjectForCode("Outskirts_Center").CurrentStage,
-            Tracker:FindObjectForCode("Farm_Arrays").CurrentStage,
-            Tracker:FindObjectForCode("Outer_Expanse").CurrentStage,
-            Tracker:FindObjectForCode("Drainage_System").CurrentStage,
-            Tracker:FindObjectForCode("Garbage_Wastes").CurrentStage,
-            Tracker:FindObjectForCode("Shaded_Citadel_Dark").CurrentStage,
-            Tracker:FindObjectForCode("Subterranean").CurrentStage,
-            Tracker:FindObjectForCode("Chimney_Canopy").CurrentStage,
-            Tracker:FindObjectForCode("The_Exterior").CurrentStage,
-            Tracker:FindObjectForCode("Industrial_Complex").CurrentStage,
-            Tracker:FindObjectForCode("Sky_Islands").CurrentStage,
-            Tracker:FindObjectForCode("Pipeyard").CurrentStage
-        ) > 1
-    end
-    return fruit[food] or meat[food]
-end
-
-function getFruitAccess()
-    local food = {}
-    if has_access("Outskirts") then
-        if Tracker:FindObjectForCode("notspearmaster").Active then
-            food["bluefruit"] = true
-        end
-        if Tracker:FindObjectForCode("monk").Active or Tracker:FindObjectForCode("survivor").Active or Tracker:FindObjectForCode("MSC").Active then
-            food["popcorn"] = true
-        end
-    end
-    if has_access("Industrial_Complex") then
-        if Tracker:FindObjectForCode("notspearmaster").Active then
-            food["bluefruit"] = true
-            food["bubblefruit"] = true
-        end
-        food["popcorn"] = true
-    end
-    if has_access("Chimney_Canopy") then
-        if Tracker:FindObjectForCode("notspearmaster").Active then
-            food["bluefruit"] = true
-        end
-    end
-    if has_access("Farm_Arrays") then
-        food["popcorn"] = true
-        if Tracker:FindObjectForCode("notspearmaster").Active then
-            food["bluefruit"] = true
-            if Tracker:FindObjectForCode("MSC").Active then
-                food["gooieduck"] = true
+    for region, access in pairs(get_region_accessiblity()) do
+        if (access == 1  and not is_ool) or access >=2 then
+            local objects = get_objects(CAMPAIGN_NAMES[Tracker:FindObjectForCode("scug").CurrentStage], region, Tracker:FindObjectForCode("MSC").Active)
+            for _, object in pairs(objects) do
+                if object.name == food then
+                    if access >= 2 then
+                        return AccessibilityLevel.Normal
+                    else
+                        is_ool = true
+                    end
+                end
             end
         end
     end
-    if has_access("Subterranean") then
-        food["popcorn"] = true
-        if Tracker:FindObjectForCode("notspearmaster").Active then
-            food["bluefruit"] = true
-            food["bubblefruit"] = true
-            if Tracker:FindObjectForCode("MSC").Active then
-                food["gooieduck"] = true
-            end
-        end
-    end
-    if has_access("Outer_Expanse") then
-        food["bluefruit"] = true
-        food["gooieduck"] = true
-    end
-    if has_access("Drainage_System") then
-        if Tracker:FindObjectForCode("notspearmaster").Active then
-            food["bluefruit"] = true
-            food["bubblefruit"] = true
-            if Tracker:FindObjectForCode("MSC").Active then
-                food["lilypuck"] = true
-            end
-        end
-    end
-    if has_access("Garbage_Wastes") then
-        if Tracker:FindObjectForCode("notspearmaster").Active then
-            food["bluefruit"] = true
-            food["bubblefruit"] = true
-        end
-        food["popcorn"] = true
-    end
-    if has_access("Shaded_Citadel_Dark") then
-        if Tracker:FindObjectForCode("notspearmaster").Active then
-            food["bluefruit"] = true
-            food["slimemold"] = true
-            if Tracker:FindObjectForCode("saint").Active then
-                food["popcorn"] = true
-            else
-                food["bubblefruit"] = true
-            end
-            if Tracker:FindObjectForCode("MSC").Active and (Tracker:FindObjectForCode("monk").Active or Tracker:FindObjectForCode("survivor").Active or Tracker:FindObjectForCode("riv").Active) then
-                food["lilypuck"] = true
-            end
-        end
-    end
-    if has_access("The_Exterior") then
-        if Tracker:FindObjectForCode("notspearmaster").Active then
-            food["bluefruit"] = true
-            food["slimemold"] = true
-        end
-    end
-    if has_access("Five_Pebbles") then
-        food["neuronfly"] = true
-        food["popcorn"] = true
-    end
-    if has_access("Pipeyard") then
-        if Tracker:FindObjectForCode("notspearmaster").Active then
-            food["bluefruit"] = true
-            food["bubblefruit"] = true
-            food["lilypuck"] = true
-        end
-        food["popcorn"] = true
-    end
-    if has_access("Sky_Islands") then
-        if Tracker:FindObjectForCode("notspearmaster").Active then
-            food["bluefruit"] = true
-            if Tracker:FindObjectForCode("MSC").Active and not Tracker:FindObjectForCode("saint").Active then
-                food["dandelionpeach"] = true
-            end
-        end
-        food["popcorn"] = true
-    end
-    if has_access("Shoreline") then
-        if not Tracker:FindObjectForCode("hunter").Active then
-            food["neuronfly"] = true
-        end
-        if Tracker:FindObjectForCode("notspearmaster").Active then
-            food["bluefruit"] = true
-            food["bubblefruit"] = true
-            if Tracker:FindObjectForCode("MSC").Active and not Tracker:FindObjectForCode("arti").Active then
-                food["glowweed"] = true
-            end
-        end
-        if Tracker:FindObjectForCode("saint").Active then
-            food["slimemold"] = true
-        end
-        food["popcorn"] = true
-    end
-    if has_access("Metropolis") then
-        food["bluefruit"] = true
-        food["popcorn"] = true
-        food["neuronfly"] = true
-    end
-    if has_access("Submerged_Superstructure") then
-        food["bluefruit"] = true
-        food["bubblefruit"] = true
-        food["glowweed"] = true
-    end
-    if has_access("Looks_to_the_Moon") then
-        food["neuronfly"] = true
-    end
-    if has_access("Rubicon") then
-        food["bluefruit"] = true
-        food["popcorn"] = true
-        food["dandelionpeach"] = true
+    if is_ool then
+        return AccessibilityLevel.SequenceBreak
     end
 
-    return food
+    return meat[food]
 end
 
 --- To be implemented for use with dragon slayer.
@@ -1075,6 +952,14 @@ function bfs_search(graph, starting_node)
         end
         visited[region.name] = region_access
     until Queue.isempty(queue)
+
+    return visited
+end
+
+local region_accessiblity = {}
+
+function get_region_accessiblity()
+    return region_accessiblity
 end
 
 function update_region_logic()
@@ -1094,7 +979,7 @@ function update_region_logic()
     
     for _, region in ipairs(stating_regions) do
         region:set_spawn()
-        bfs_search(logic_regions, region.name)
+        region_accessiblity = bfs_search(logic_regions, region.name)
     end
 end
  

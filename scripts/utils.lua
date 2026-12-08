@@ -119,3 +119,20 @@ function check_code_access(required_codes, optional_codes)
         return 0
     end
 end
+
+function contains(table, input)
+    for i, value in pairs(table) do
+        if value == input then
+            return true
+        end
+    end
+    return false
+end
+
+-- Concat tables. Impletmented from https://stackoverflow.com/questions/1410862/concatenation-of-tables-in-lua
+function TableConcat(t1,t2)
+    for i=1,#t2 do
+        t1[#t1+1] = t2[i]
+    end
+    return t1
+end
