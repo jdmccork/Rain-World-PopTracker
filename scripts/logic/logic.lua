@@ -441,7 +441,7 @@ function getMeatAccess(allCreatures)
                 meat["spitterspider"] = true
                 meat["salamander"] = true
                 meat["cyanlizard"] = true
-                meat["splitterspider"] = true
+                meat["motherspider"] = true
                 meat["mirosbird"] = true
                 meat["redcentipede"] = true
             end
@@ -835,7 +835,7 @@ function getMeatAccess(allCreatures)
         meat["poleplant"] = true
         meat["spider"] = true
         meat["spitterspider"] = true
-        meat["splitterspider"] = true
+        meat["motherspider"] = true
         meat["dropwig"] = true
         meat["lanternmouse"] = true
         meat["inspector"] = true

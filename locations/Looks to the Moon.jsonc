@@ -34,9 +34,9 @@
                         "chest_opened_img": "images/gathered/Pearl.png"
                     },
                     {
-                        "name": "Splitter Spider Token",
-                        "chest_unopened_img": "images/icons/Splitter Spider.png",
-                        "chest_opened_img": "images/gathered/Splitter Spider.png"
+                        "name": "Mother Spider Token",
+                        "chest_unopened_img": "images/icons/Mother Spider.png",
+                        "chest_opened_img": "images/gathered/Mother Spider.png"
                     },
                     {
                         "name": "Chatlog DM0",
@@ -248,11 +248,11 @@
                 ]
             },
             {
-                "name": "Splitter Spider Token",
+                "name": "Mother Spider Token",
                 "sections": [
                     {
                         "name": "Arena Token",
-                        "ref": "Moon/Looks to the Moon/Splitter Spider Token"
+                        "ref": "Moon/Looks to the Moon/Mother Spider Token"
                     }
                 ],
                 "map_locations": [

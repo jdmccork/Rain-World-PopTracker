@@ -252,9 +252,9 @@
                         "visibility_rules": ["foodquest_expanded,crunch"]
                     },
                     {
-                        "name": "Splitter Spider",
+                        "name": "Mother Spider",
                         "access_rules": [
-                            "^$getFood|splitterspider"
+                            "^$getFood|motherspider"
                         ],
                         "visibility_rules": ["foodquest_expanded,crunch"]
                     },
