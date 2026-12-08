@@ -1444,5 +1444,11 @@
     "location_border_thickness": 4,
     "location_shape": "diamond",
     "img": "images/maps/Watcher/Verdant_Waterways.png"
-  }
+  },
+  {
+    "name": "Summary_watcher",
+    "location_size": 25,
+    "location_border_thickness": 4,
+    "img": "images/maps/Summary_watcher.png"
+  },
 ]

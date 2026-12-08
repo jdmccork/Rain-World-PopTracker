@@ -9,265 +9,266 @@
                     {
                         "name": "Slime Mold",
                         "access_rules": [
-                            " ^$getFood|slimemold"
+                            "^$getFood|slimemold"
                         ],
                         "visibility_rules": ["notspearmaster"]
                     },
                     {
                         "name": "Blue Fruit",
                         "access_rules": [
-                            " ^$getFood|bluefruit"
+                            "^$getFood|bluefruit"
                         ],
                         "visibility_rules": ["notspearmaster"]
                     },
                     {
                         "name": "Batfly",
                         "access_rules": [
-                            " ^$getFood|batfly"
+                            "^$getFood|batfly"
                         ],
                         "visibility_rules": ["notsaint"]
                     },
                     {
                         "name": "Mushroom",
                         "access_rules": [
-                            " ^$getFood|mushroom"
+                            "^$getFood|mushroom"
                         ]
                     },
                     {
                         "name": "Black Lizard",
                         "access_rules": [
-                            " ^$getFood|blacklizard"
+                            "^$getFood|blacklizard"
                         ],
                         "visibility_rules": ["crunch"]
                     },
                     {
                         "name": "Bubble Fruit",
                         "access_rules": [
-                            " ^$getFood|bubblefruit"
+                            "^$getFood|bubblefruit"
                         ],
                         "visibility_rules": ["notspearmaster"]
                     },
                     {
                         "name": "Jellyfish",
                         "access_rules": [
-                            " ^$getFood|jellyfish"
+                            "^$getFood|jellyfish"
                         ],
                         "visibility_rules": ["notsaint,notspearmaster"]
                     },
                     {
                         "name": "Jetfish",
                         "access_rules": [
-                            " ^$getFood|jetfish"
+                            "^$getFood|jetfish"
                         ],
                         "visibility_rules": ["crunch"]
                     },
                     {
                         "name": "Glow Weed",
                         "access_rules": [
-                            " ^$getFood|glowweed"
+                            "^$getFood|glowweed"
                         ],
                         "visibility_rules": ["notspearmaster,notarti"]
                     },
                     {
                         "name": "Eel Lizard or Salamander",
                         "access_rules": [
-                            " ^$getFood|eellizard"
+                            "^$getFood|eellizard"
                         ],
                         "visibility_rules": ["crunch"]
                     },
                     {
                         "name": "Snail",
                         "access_rules": [
-                            " ^$getFood|snail"
+                            "^$getFood|snail"
                         ],
                         "visibility_rules": ["crunch"]
                     },
                     {
                         "name": "Hazer",
                         "access_rules": [
-                            " ^$getFood|hazer"
+                            "^$getFood|hazer"
                         ],
                         "visibility_rules": ["notsaint"]
                     },
                     {
                         "name": "Eggbug",
                         "access_rules": [
-                            " ^$getFood|eggbug"
+                            "^$getFood|eggbug"
                         ],
                         "visibility_rules": ["crunch"]
                     },
                     {
                         "name": "Lilypuck",
                         "access_rules": [
-                            " ^$getFood|lilypuck"
+                            "^$getFood|lilypuck"
                         ],
                         "visibility_rules": ["notspearmaster"]
                     },
                     {
                         "name": "Yellow Lizard",
                         "access_rules": [
-                            " ^$getFood|yellowlizard"
+                            "^$getFood|yellowlizard"
                         ],
                         "visibility_rules": ["crunch"]
                     },
                     {
                         "name": "Grapple Worm",
                         "access_rules": [
-                            " ^$getFood|grappleworm"
+                            "^$getFood|grappleworm"
                         ],
                         "visibility_rules": ["crunch"]
                     },
                     {
                         "name": "Neuron Fly",
                         "access_rules": [
-                            " ^$getFood|neuronfly"
-                        ]
+                            "^$getFood|neuronfly"
+                        ],
+                        "visibility_rules": ["notwatcher"]
                     },
                     {
                         "name": "Centiwing",
                         "access_rules": [
-                            " ^$getFood|centiwing"
+                            "^$getFood|centiwing"
                         ],
                         "visibility_rules": ["notsaint"]
                     },
                     {
                         "name": "Dandelion Peach",
                         "access_rules": [
-                            " ^$getFood|dandelionpeach"
+                            "^$getFood|dandelionpeach"
                         ],
                         "visibility_rules": ["notspearmaster"]
                     },
                     {
                         "name": "Cyan Lizard",
                         "access_rules": [
-                            " ^$getFood|cyanlizard"
+                            "^$getFood|cyanlizard"
                         ],
                         "visibility_rules": ["crunch"]
                     },
                     {
                         "name": "Gooieduck",
                         "access_rules": [
-                            " ^$getFood|gooieduck"
+                            "^$getFood|gooieduck"
                         ],
                         "visibility_rules": ["notspearmaster"]
                     },
                     {
                         "name": "Aquapede or Red Centipede",
                         "access_rules": [
-                            " ^$getFood|aquapede",
-                            " ^$getFood|redcentipede"
+                            "^$getFood|aquapede",
+                            "^$getFood|redcentipede"
                         ],
                         "visibility_rules": ["extreme_threats,notsaint"]
                     },
                     {
                         "name": "Popcorn Plant",
                         "access_rules": [
-                            " ^$getFood|popcorn"
+                            "^$getFood|popcorn"
                         ],
                         "visibility_rules": ["foodquest_expanded"]
                     },
                     {
                         "name": "Centipede",
                         "access_rules": [
-                            " ^$getFood|centipede"
+                            "^$getFood|centipede"
                         ],
                         "visibility_rules": ["foodquest_expanded,notsaint"]
                     },
                     {
                         "name": "Vulture Grub",
                         "access_rules": [
-                            " ^$getFood|vulturegrub"
+                            "^$getFood|vulturegrub"
                         ],
                         "visibility_rules": ["foodquest_expanded,notsaint"]
                     },
                     {
                         "name": "Noodlefly",
                         "access_rules": [
-                            " ^$getFood|noodlefly"
+                            "^$getFood|noodlefly"
                         ],
                         "visibility_rules": ["foodquest_expanded,notsaint"]
                     },
                     {
                         "name": "Green Lizard",
                         "access_rules": [
-                            " ^$getFood|greenlizard"
+                            "^$getFood|greenlizard"
                         ],
                         "visibility_rules": ["foodquest_expanded,crunch"]
                     },
                     {
                         "name": "Blue Lizard",
                         "access_rules": [
-                            " ^$getFood|bluelizard"
+                            "^$getFood|bluelizard"
                         ],
                         "visibility_rules": ["foodquest_expanded,crunch"]
                     },
                     {
                         "name": "Pink Lizard",
                         "access_rules": [
-                            " ^$getFood|pinklizard"
+                            "^$getFood|pinklizard"
                         ],
                         "visibility_rules": ["foodquest_expanded,crunch"]
                     },
                     {
                         "name": "White Lizard",
                         "access_rules": [
-                            " ^$getFood|whitelizard"
+                            "^$getFood|whitelizard"
                         ],
                         "visibility_rules": ["foodquest_expanded,crunch"]
                     },
                     {
                         "name": "Red Lizard",
                         "access_rules": [
-                            " ^$getFood|redlizard"
+                            "^$getFood|redlizard"
                         ],
                         "visibility_rules": ["foodquest_expanded,crunch,extreme_threats"]
                     },
                     {
                         "name": "Caramel Lizard",
                         "access_rules": [
-                            " ^$getFood|caramellizard"
+                            "^$getFood|caramellizard"
                         ],
                         "visibility_rules": ["foodquest_expanded,crunch"]
                     },
                     {
                         "name": "Train Lizard",
                         "access_rules": [
-                            " ^$getFood|trainlizard"
+                            "^$getFood|trainlizard"
                         ],
                         "visibility_rules": ["foodquest_expanded,inv"]
                     },
                     {
                         "name": "Spider",
                         "access_rules": [
-                            " ^$getFood|spider"
+                            "^$getFood|spider"
                         ],
                         "visibility_rules": ["foodquest_expanded,crunch"]
                     },
                     {
                         "name": "Spitter Spider",
                         "access_rules": [
-                            " ^$getFood|spitterspider"
+                            "^$getFood|spitterspider"
                         ],
                         "visibility_rules": ["foodquest_expanded,crunch"]
                     },
                     {
                         "name": "Splitter Spider",
                         "access_rules": [
-                            " ^$getFood|splitterspider"
+                            "^$getFood|splitterspider"
                         ],
                         "visibility_rules": ["foodquest_expanded,crunch"]
                     },
                     {
                         "name": "Vulture",
                         "access_rules": [
-                            " ^$getFood|vulture"
+                            "^$getFood|vulture"
                         ],
                         "visibility_rules": ["foodquest_expanded,crunch,notinv"]
                     },
                     {
                         "name": "King Vulture",
                         "access_rules": [
-                            " ^$getFood|kingvulture"
+                            "^$getFood|kingvulture"
                         ],
                         "visibility_rules": [
                             "foodquest_expanded,hunter,extreme_threats",
@@ -279,143 +280,136 @@
                     {
                         "name": "Miros Vulture",
                         "access_rules": [
-                            " ^$getFood|mirosvulture"
+                            "^$getFood|mirosvulture"
                         ],
                         "visibility_rules": ["foodquest_expanded,arti,extreme_threats", "foodquest_expanded,spearmaster,extreme_threats"]
                     },
                     {
                         "name": "Lantern Mouse",
                         "access_rules": [
-                            " ^$getFood|lanternmouse"
+                            "^$getFood|lanternmouse"
                         ],
                         "visibility_rules": ["foodquest_expanded,crunch"]
                     },
                     {
                         "name": "Squidcada",
                         "access_rules": [
-                            " ^$getFood|squidcada"
+                            "^$getFood|squidcada"
                         ],
                         "visibility_rules": ["foodquest_expanded,crunch"]
                     },
                     {
                         "name": "Yeek",
                         "access_rules": [
-                            " ^$getFood|yeek"
+                            "^$getFood|yeek"
                         ],
                         "visibility_rules": ["foodquest_expanded,gourmand"]
                     },
                     {
                         "name": "Dropwig",
                         "access_rules": [
-                            " ^$getFood|dropwig"
+                            "^$getFood|dropwig"
                         ],
                         "visibility_rules": ["foodquest_expanded,crunch"]
                     },
                     {
                         "name": "Miros Bird",
                         "access_rules": [
-                            " ^$getFood|mirosbird"
+                            "^$getFood|mirosbird"
                         ],
                         "visibility_rules": ["foodquest_expanded,crunch,extreme_threats"]
                     },
                     {
                         "name": "Scavenger",
                         "access_rules": [
-                            " ^$getFood|scavenger"
+                            "^$getFood|scavenger"
                         ],
                         "visibility_rules": ["foodquest_expanded,crunch"]
                     },
                     {
                         "name": "Rot",
                         "access_rules": [
-                            " ^$getFood|rotcyst"
+                            "^$getFood|rotcyst"
                         ],
                         "visibility_rules": ["foodquest_expanded,crunch,extreme_threats"]
                     },
                     {
                         "name": "Pole Plant",
                         "access_rules": [
-                            " ^$getFood|poleplant"
+                            "^$getFood|poleplant"
                         ],
                         "visibility_rules": ["foodquest_expanded,spearmaster"]
                     },
                     {
                         "name": "Monster Kelp",
                         "access_rules": [
-                            " ^$getFood|monsterkelp"
+                            "^$getFood|monsterkelp"
                         ],
                         "visibility_rules": ["foodquest_expanded,spearmaster"]
                     },
                     {
                         "name": "Leviathan",
                         "access_rules": [
-                            " ^$getFood|leviathan"
+                            "^$getFood|leviathan"
                         ],
                         "visibility_rules": ["foodquest_expanded,spearmaster"]
                     },
                     {
                         "name": "Inspector",
                         "access_rules": [
-                            " ^$getFood|inspector"
+                            "^$getFood|inspector"
                         ],
                         "visibility_rules": ["foodquest_expanded,spearmaster"]
                     },
                     // Logic not implemented. Will always appear as out of logic
                     {
-                        "name": "Fire Egg",
-                        "access_rules": [
-                            " ^$getFood|fireegg"
-                        ],
-                        "visibility_rules": ["false"]
-                    },
-                    {
                         "name": "Frog",
                         "access_rules": [
-                            " ^$getFood|frog"
+                            "^$getFood|frog"
                         ],
-                        "visibility_rules": ["false"]
+                        "visibility_rules": ["foodquest_expanded,watcher"]
                     },
                     {
                         "name": "Tardigrade",
                         "access_rules": [
-                            " ^$getFood|tardigrade"
+                            "^$getFood|tardigrade"
                         ],
-                        "visibility_rules": ["false"]
+                        "visibility_rules": ["foodquest_expanded,watcher"]
                     },
                     {
                         "name": "Sand Grub",
                         "access_rules": [
-                            " ^$getFood|sandgrub"
+                            "^$getFood|sandgrub"
                         ],
-                        "visibility_rules": ["false"]
+                        "visibility_rules": ["foodquest_expanded,watcher"]
                     },
                     {
                         "name": "Rat",
                         "access_rules": [
-                            " ^$getFood|rat"
+                            "^$getFood|rat"
                         ],
-                        "visibility_rules": ["false"]
+                        "visibility_rules": ["foodquest_expanded,watcher"]
                     },
                     {
                         "name": "Fire Sprite Larva",
                         "access_rules": [
-                            " ^$getFood|firespritelarva"
+                            "^$getFood|firespritelarva"
                         ],
-                        "visibility_rules": ["false"]
+                        "visibility_rules": ["foodquest_expanded,watcher"]
                     },
                     {
                         "name": "Pomegranate",
                         "access_rules": [
-                            " ^$getFood|pomegranate"
+                            "^$getFood|pomegranate"
                         ],
-                        "visibility_rules": ["false"]
+                        "visibility_rules": ["foodquest_expanded,watcher"]
                     },
                     {
                         "name": "Barnacle",
                         "access_rules": [
-                            " ^$getFood|barnacle"
+                            "^$getFood|barnacle"
                         ],
-                        "visibility_rules": ["false"]
+                        "visibility_rules": ["foodquest_expanded,watcher"]
                     }
                 ],
                 "map_locations": [
@@ -467,6 +461,13 @@
                         "map": "Summary_spearmaster",
                         "x": 64,
                         "y": 95
+                    },
+                    {
+                        "size": 24,
+                        "shape": "rect",
+                        "map": "Summary_watcher",
+                        "x": 2392,
+                        "y": 124
                     }
                 ]
             },

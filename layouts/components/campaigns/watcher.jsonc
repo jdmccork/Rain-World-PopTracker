@@ -1062,7 +1062,7 @@
     "summary": {
         "type": "map",
         "maps": [
-            "Summary_vanilla"
+            "Summary_watcher"
         ]
     },
     "Item-grid": {

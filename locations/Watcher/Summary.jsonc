@@ -1,0 +1,1916 @@
+[
+    {
+        "name": "Aether Ridge - Summary",
+        "sections": [
+            {
+                "name": "Arena Token - BigMoth",
+                "ref": "Aether Ridge/Arena Token/Arena Token - BigMoth/BigMoth"
+            },
+            {
+                "name": "Fixed Warp - WARF_A06",
+                "ref": "Aether Ridge/Fixed Warp/Fixed Warp - WARF_A06/WARF_A06"
+            },
+            {
+                "name": "Fixed Warp - WARF_B11",
+                "ref": "Aether Ridge/Fixed Warp/Fixed Warp - WARF_B11/WARF_B11"
+            },
+            {
+                "name": "Fixed Warp - WARF_B14",
+                "ref": "Aether Ridge/Fixed Warp/Fixed Warp - WARF_B14/WARF_B14"
+            },
+            {
+                "name": "Fixed Warp - WARF_B33",
+                "ref": "Aether Ridge/Fixed Warp/Fixed Warp - WARF_B33/WARF_B33"
+            },
+            {
+                "name": "Fixed Warp - WARF_D06",
+                "ref": "Aether Ridge/Fixed Warp/Fixed Warp - WARF_D06/WARF_D06"
+            },
+            {
+                "name": "Fixed Warp - WARF_D15",
+                "ref": "Aether Ridge/Fixed Warp/Fixed Warp - WARF_D15/WARF_D15"
+            },
+            {
+                "name": "Fixed Warp - WARF_D30",
+                "ref": "Aether Ridge/Fixed Warp/Fixed Warp - WARF_D30/WARF_D30"
+            },
+            {
+                "name": "Karma Flower - WARF_A09",
+                "ref": "Aether Ridge/Karma Flower/Karma Flower - WARF_A09/WARF_A09"
+            },
+            {
+                "name": "Karma Flower - WARF_B28",
+                "ref": "Aether Ridge/Karma Flower/Karma Flower - WARF_B28/WARF_B28"
+            },
+            {
+                "name": "Karma Flower - WARF_C06",
+                "ref": "Aether Ridge/Karma Flower/Karma Flower - WARF_C06/WARF_C06"
+            },
+            {
+                "name": "Karma Flower - WARF_C07",
+                "ref": "Aether Ridge/Karma Flower/Karma Flower - WARF_C07/WARF_C07"
+            },
+            {
+                "name": "Karma Flower - WARF_G03",
+                "ref": "Aether Ridge/Karma Flower/Karma Flower - WARF_G03/WARF_G03"
+            },
+            {
+                "name": "Level Token - WARF",
+                "ref": "Aether Ridge/Level Token/Level Token - WARF/WARF"
+            },
+            {
+                "name": "Shelter - WARF_S01",
+                "ref": "Aether Ridge/Shelter/Shelter - WARF_S01/WARF_S01"
+            },
+            {
+                "name": "Shelter - WARF_S02",
+                "ref": "Aether Ridge/Shelter/Shelter - WARF_S02/WARF_S02"
+            },
+            {
+                "name": "Shelter - WARF_S03",
+                "ref": "Aether Ridge/Shelter/Shelter - WARF_S03/WARF_S03"
+            },
+            {
+                "name": "Shelter - WARF_S04",
+                "ref": "Aether Ridge/Shelter/Shelter - WARF_S04/WARF_S04"
+            },
+            {
+                "name": "Shelter - WARF_S06",
+                "ref": "Aether Ridge/Shelter/Shelter - WARF_S06/WARF_S06"
+            },
+            {
+                "name": "Shelter - WARF_S08",
+                "ref": "Aether Ridge/Shelter/Shelter - WARF_S08/WARF_S08"
+            },
+            {
+                "name": "Shelter - WARF_S14",
+                "ref": "Aether Ridge/Shelter/Shelter - WARF_S14/WARF_S14"
+            },
+            {
+                "name": "Shelter - WARF_S18",
+                "ref": "Aether Ridge/Shelter/Shelter - WARF_S18/WARF_S18"
+            },
+            {
+                "name": "Shelter - WARF_S32",
+                "ref": "Aether Ridge/Shelter/Shelter - WARF_S32/WARF_S32"
+            },
+            {
+                "name": "Spinning Top - Aether Ridge",
+                "ref": "Aether Ridge/Spinning Top/Spinning Top - Aether Ridge/Aether Ridge"
+            }
+        ],
+        "map_locations": [
+            {
+                "map": "Summary_watcher",
+                "x": 1443,
+                "y": 124,
+                "size": 24,
+                "shape": "rect",
+                "orientation": "north"
+            }
+        ]
+    },
+    {
+        "name": "Ancient Urban - Summary",
+        "sections": [
+            {
+                "name": "Arena Token - Rat",
+                "ref": "Ancient Urban/Arena Token/Arena Token - Rat/Rat"
+            },
+            {
+                "name": "Arena Token - SmallMoth",
+                "ref": "Ancient Urban/Arena Token/Arena Token - SmallMoth/SmallMoth"
+            },
+            {
+                "name": "Karma Flower - WAUA_E02B",
+                "ref": "Ancient Urban/Karma Flower/Karma Flower - WAUA_E02B/WAUA_E02B"
+            },
+            {
+                "name": "Level Token - WAUA",
+                "ref": "Ancient Urban/Level Token/Level Token - WAUA/WAUA"
+            },
+            {
+                "name": "Pearl - TEXT_AUDIO_TALKSHOW",
+                "ref": "Ancient Urban/Pearl/Pearl - TEXT_AUDIO_TALKSHOW/TEXT_AUDIO_TALKSHOW"
+            },
+            {
+                "name": "Pearl - WAUA",
+                "ref": "Ancient Urban/Pearl/Pearl - WAUA/WAUA"
+            },
+            {
+                "name": "Shelter - WAUA_S01B",
+                "ref": "Ancient Urban/Shelter/Shelter - WAUA_S01B/WAUA_S01B"
+            },
+            {
+                "name": "Shelter - WAUA_S02B",
+                "ref": "Ancient Urban/Shelter/Shelter - WAUA_S02B/WAUA_S02B"
+            },
+            {
+                "name": "Spinning Top - Ancient Urban",
+                "ref": "Ancient Urban/Spinning Top/Spinning Top - Ancient Urban/Ancient Urban"
+            }
+        ],
+        "map_locations": [
+            {
+                "map": "Summary_watcher",
+                "x": 1760,
+                "y": 975,
+                "size": 24,
+                "shape": "rect",
+                "orientation": "north"
+            }
+        ]
+    },
+    {
+        "name": "Badlands - Summary",
+        "sections": [
+            {
+                "name": "Arena Token - BigSandGrub",
+                "ref": "Badlands/Arena Token/Arena Token - BigSandGrub/BigSandGrub"
+            },
+            {
+                "name": "Arena Token - IndigoLizard",
+                "ref": "Badlands/Arena Token/Arena Token - IndigoLizard/IndigoLizard"
+            },
+            {
+                "name": "Fixed Warp - WBLA_B08",
+                "ref": "Badlands/Fixed Warp/Fixed Warp - WBLA_B08/WBLA_B08"
+            },
+            {
+                "name": "Fixed Warp - WBLA_D03",
+                "ref": "Badlands/Fixed Warp/Fixed Warp - WBLA_D03/WBLA_D03"
+            },
+            {
+                "name": "Fixed Warp - WBLA_J01",
+                "ref": "Badlands/Fixed Warp/Fixed Warp - WBLA_J01/WBLA_J01"
+            },
+            {
+                "name": "Karma Flower - WBLA_A06",
+                "ref": "Badlands/Karma Flower/Karma Flower - WBLA_A06/WBLA_A06"
+            },
+            {
+                "name": "Karma Flower - WBLA_C01",
+                "ref": "Badlands/Karma Flower/Karma Flower - WBLA_C01/WBLA_C01"
+            },
+            {
+                "name": "Level Token - WBLA",
+                "ref": "Badlands/Level Token/Level Token - WBLA/WBLA"
+            },
+            {
+                "name": "Pearl - AUDIO_VOICEWIND1",
+                "ref": "Badlands/Pearl/Pearl - AUDIO_VOICEWIND1/AUDIO_VOICEWIND1"
+            },
+            {
+                "name": "Shelter - WBLA_S01",
+                "ref": "Badlands/Shelter/Shelter - WBLA_S01/WBLA_S01"
+            },
+            {
+                "name": "Shelter - WBLA_S02",
+                "ref": "Badlands/Shelter/Shelter - WBLA_S02/WBLA_S02"
+            },
+            {
+                "name": "Shelter - WBLA_S03",
+                "ref": "Badlands/Shelter/Shelter - WBLA_S03/WBLA_S03"
+            },
+            {
+                "name": "Spinning Top - Badlands",
+                "ref": "Badlands/Spinning Top/Spinning Top - Badlands/Badlands"
+            }
+        ],
+        "map_locations": [
+            {
+                "map": "Summary_watcher",
+                "x": 1445,
+                "y": 980,
+                "size": 24,
+                "shape": "rect",
+                "orientation": "north"
+            }
+        ]
+    },
+    {
+        "name": "Cold Storage - Summary",
+        "sections": [
+            {
+                "name": "Arena Token - ProtoLizard",
+                "ref": "Cold Storage/Arena Token/Arena Token - ProtoLizard/ProtoLizard"
+            },
+            {
+                "name": "Fixed Warp - WARD_B41",
+                "ref": "Cold Storage/Fixed Warp/Fixed Warp - WARD_B41/WARD_B41"
+            },
+            {
+                "name": "Fixed Warp - WARD_E01",
+                "ref": "Cold Storage/Fixed Warp/Fixed Warp - WARD_E01/WARD_E01"
+            },
+            {
+                "name": "Fixed Warp - WARD_E09",
+                "ref": "Cold Storage/Fixed Warp/Fixed Warp - WARD_E09/WARD_E09"
+            },
+            {
+                "name": "Fixed Warp - WARD_E12",
+                "ref": "Cold Storage/Fixed Warp/Fixed Warp - WARD_E12/WARD_E12"
+            },
+            {
+                "name": "Fixed Warp - WARD_E33",
+                "ref": "Cold Storage/Fixed Warp/Fixed Warp - WARD_E33/WARD_E33"
+            },
+            {
+                "name": "Fixed Warp - WARD_R10",
+                "ref": "Cold Storage/Fixed Warp/Fixed Warp - WARD_R10/WARD_R10"
+            },
+            {
+                "name": "Karma Flower - WARD_E01",
+                "ref": "Cold Storage/Karma Flower/Karma Flower - WARD_E01/WARD_E01"
+            },
+            {
+                "name": "Karma Flower - WARD_E15",
+                "ref": "Cold Storage/Karma Flower/Karma Flower - WARD_E15/WARD_E15"
+            },
+            {
+                "name": "Karma Flower - WARD_E20",
+                "ref": "Cold Storage/Karma Flower/Karma Flower - WARD_E20/WARD_E20"
+            },
+            {
+                "name": "Karma Flower - WARD_R16",
+                "ref": "Cold Storage/Karma Flower/Karma Flower - WARD_R16/WARD_R16"
+            },
+            {
+                "name": "Karma Flower - WARD_R20",
+                "ref": "Cold Storage/Karma Flower/Karma Flower - WARD_R20/WARD_R20"
+            },
+            {
+                "name": "Level Token - WARD",
+                "ref": "Cold Storage/Level Token/Level Token - WARD/WARD"
+            },
+            {
+                "name": "Pearl - TEXT_STARDUST",
+                "ref": "Cold Storage/Pearl/Pearl - TEXT_STARDUST/TEXT_STARDUST"
+            },
+            {
+                "name": "Shelter - WARD_S07",
+                "ref": "Cold Storage/Shelter/Shelter - WARD_S07/WARD_S07"
+            },
+            {
+                "name": "Shelter - WARD_S09",
+                "ref": "Cold Storage/Shelter/Shelter - WARD_S09/WARD_S09"
+            },
+            {
+                "name": "Shelter - WARD_S13",
+                "ref": "Cold Storage/Shelter/Shelter - WARD_S13/WARD_S13"
+            },
+            {
+                "name": "Shelter - WARD_S19",
+                "ref": "Cold Storage/Shelter/Shelter - WARD_S19/WARD_S19"
+            },
+            {
+                "name": "Shelter - WARD_S23",
+                "ref": "Cold Storage/Shelter/Shelter - WARD_S23/WARD_S23"
+            }
+        ],
+        "map_locations": [
+            {
+                "map": "Summary_watcher",
+                "x": 1120,
+                "y": 769,
+                "size": 24,
+                "shape": "rect",
+                "orientation": "north"
+            }
+        ]
+    },
+    {
+        "name": "Coral Caves - Summary",
+        "sections": [
+            {
+                "name": "Arena Token - Tardigrade",
+                "ref": "Coral Caves/Arena Token/Arena Token - Tardigrade/Tardigrade"
+            },
+            {
+                "name": "Fixed Warp - WRFA_A21",
+                "ref": "Coral Caves/Fixed Warp/Fixed Warp - WRFA_A21/WRFA_A21"
+            },
+            {
+                "name": "Fixed Warp - WRFA_B09",
+                "ref": "Coral Caves/Fixed Warp/Fixed Warp - WRFA_B09/WRFA_B09"
+            },
+            {
+                "name": "Fixed Warp - WRFA_D08",
+                "ref": "Coral Caves/Fixed Warp/Fixed Warp - WRFA_D08/WRFA_D08"
+            },
+            {
+                "name": "Fixed Warp - WRFA_F01",
+                "ref": "Coral Caves/Fixed Warp/Fixed Warp - WRFA_F01/WRFA_F01"
+            },
+            {
+                "name": "Karma Flower - WRFA_A05",
+                "ref": "Coral Caves/Karma Flower/Karma Flower - WRFA_A05/WRFA_A05"
+            },
+            {
+                "name": "Karma Flower - WRFA_A07",
+                "ref": "Coral Caves/Karma Flower/Karma Flower - WRFA_A07/WRFA_A07"
+            },
+            {
+                "name": "Karma Flower - WRFA_F05",
+                "ref": "Coral Caves/Karma Flower/Karma Flower - WRFA_F05/WRFA_F05"
+            },
+            {
+                "name": "Karma Flower - WRFA_SK04",
+                "ref": "Coral Caves/Karma Flower/Karma Flower - WRFA_SK04/WRFA_SK04"
+            },
+            {
+                "name": "Level Token - WRFA",
+                "ref": "Coral Caves/Level Token/Level Token - WRFA/WRFA"
+            },
+            {
+                "name": "Shelter - WRFA_S01",
+                "ref": "Coral Caves/Shelter/Shelter - WRFA_S01/WRFA_S01"
+            },
+            {
+                "name": "Shelter - WRFA_S02",
+                "ref": "Coral Caves/Shelter/Shelter - WRFA_S02/WRFA_S02"
+            },
+            {
+                "name": "Shelter - WRFA_S07",
+                "ref": "Coral Caves/Shelter/Shelter - WRFA_S07/WRFA_S07"
+            },
+            {
+                "name": "Shelter - WRFA_S08",
+                "ref": "Coral Caves/Shelter/Shelter - WRFA_S08/WRFA_S08"
+            }
+        ],
+        "map_locations": [
+            {
+                "map": "Summary_watcher",
+                "x": 465,
+                "y": 332,
+                "size": 24,
+                "shape": "rect",
+                "orientation": "north"
+            }
+        ]
+    },
+    {
+        "name": "Corrupted Factories - Summary",
+        "sections": [
+            {
+                "name": "Fixed Warp - WHIR_A06",
+                "ref": "Corrupted Factories/Fixed Warp/Fixed Warp - WHIR_A06/WHIR_A06"
+            },
+            {
+                "name": "Fixed Warp - WHIR_A22",
+                "ref": "Corrupted Factories/Fixed Warp/Fixed Warp - WHIR_A22/WHIR_A22"
+            },
+            {
+                "name": "Fixed Warp - WHIR_B13",
+                "ref": "Corrupted Factories/Fixed Warp/Fixed Warp - WHIR_B13/WHIR_B13"
+            },
+            {
+                "name": "Karma Flower - WHIR_A27",
+                "ref": "Corrupted Factories/Karma Flower/Karma Flower - WHIR_A27/WHIR_A27"
+            },
+            {
+                "name": "Shelter - WHIR_S01",
+                "ref": "Corrupted Factories/Shelter/Shelter - WHIR_S01/WHIR_S01"
+            },
+            {
+                "name": "Shelter - WHIR_S02",
+                "ref": "Corrupted Factories/Shelter/Shelter - WHIR_S02/WHIR_S02"
+            },
+            {
+                "name": "Shelter - WHIR_S03",
+                "ref": "Corrupted Factories/Shelter/Shelter - WHIR_S03/WHIR_S03"
+            },
+            {
+                "name": "Shelter - WHIR_S04",
+                "ref": "Corrupted Factories/Shelter/Shelter - WHIR_S04/WHIR_S04"
+            },
+            {
+                "name": "Shelter - WHIR_S05",
+                "ref": "Corrupted Factories/Shelter/Shelter - WHIR_S05/WHIR_S05"
+            }
+        ],
+        "map_locations": [
+            {
+                "map": "Summary_watcher",
+                "x": 1755,
+                "y": 338,
+                "size": 24,
+                "shape": "rect",
+                "orientation": "north"
+            }
+        ]
+    },
+    {
+        "name": "Crumbling Fringes - Summary",
+        "sections": [
+            {
+                "name": "Fixed Warp - WSUR_B09",
+                "ref": "Crumbling Fringes/Fixed Warp/Fixed Warp - WSUR_B09/WSUR_B09"
+            },
+            {
+                "name": "Shelter - WSUR_S04",
+                "ref": "Crumbling Fringes/Shelter/Shelter - WSUR_S04/WSUR_S04"
+            },
+            {
+                "name": "Shelter - WSUR_S06",
+                "ref": "Crumbling Fringes/Shelter/Shelter - WSUR_S06/WSUR_S06"
+            }
+        ],
+        "map_locations": [
+            {
+                "map": "Summary_watcher",
+                "x": 1762,
+                "y": 124,
+                "size": 24,
+                "shape": "rect",
+                "orientation": "north"
+            }
+        ]
+    },
+    {
+        "name": "Daemon - Summary",
+        "sections": [
+            {
+                "name": "Fixed Warp - WRSA_C01",
+                "ref": "Daemon/Fixed Warp/Fixed Warp - WRSA_C01/WRSA_C01"
+            },
+            {
+                "name": "Fixed Warp - WRSA_D01",
+                "ref": "Daemon/Fixed Warp/Fixed Warp - WRSA_D01/WRSA_D01"
+            },
+            {
+                "name": "Karma Flower - WRSA_J01",
+                "ref": "Daemon/Karma Flower/Karma Flower - WRSA_J01/WRSA_J01"
+            },
+            {
+                "name": "Karma Flower - WRSA_L01",
+                "ref": "Daemon/Karma Flower/Karma Flower - WRSA_L01/WRSA_L01"
+            }
+        ],
+        "map_locations": [
+            {
+                "map": "Summary_watcher",
+                "x": 1768,
+                "y": 1196,
+                "size": 24,
+                "shape": "rect",
+                "orientation": "north"
+            }
+        ]
+    },
+    {
+        "name": "Decaying Tunnels - Summary",
+        "sections": [
+            {
+                "name": "Fixed Warp - WDSR_A25",
+                "ref": "Decaying Tunnels/Fixed Warp/Fixed Warp - WDSR_A25/WDSR_A25"
+            },
+            {
+                "name": "Shelter - WDSR_S04",
+                "ref": "Decaying Tunnels/Shelter/Shelter - WDSR_S04/WDSR_S04"
+            }
+        ],
+        "map_locations": [
+            {
+                "map": "Summary_watcher",
+                "x": 2090,
+                "y": 119,
+                "size": 24,
+                "shape": "rect",
+                "orientation": "north"
+            }
+        ]
+    },
+    {
+        "name": "Desolate Tract - Summary",
+        "sections": [
+            {
+                "name": "Arena Token - Loach",
+                "ref": "Desolate Tract/Arena Token/Arena Token - Loach/Loach"
+            },
+            {
+                "name": "Fixed Warp - WTDB_A03",
+                "ref": "Desolate Tract/Fixed Warp/Fixed Warp - WTDB_A03/WTDB_A03"
+            },
+            {
+                "name": "Fixed Warp - WTDB_A04",
+                "ref": "Desolate Tract/Fixed Warp/Fixed Warp - WTDB_A04/WTDB_A04"
+            },
+            {
+                "name": "Fixed Warp - WTDB_A19",
+                "ref": "Desolate Tract/Fixed Warp/Fixed Warp - WTDB_A19/WTDB_A19"
+            },
+            {
+                "name": "Fixed Warp - WTDB_A26",
+                "ref": "Desolate Tract/Fixed Warp/Fixed Warp - WTDB_A26/WTDB_A26"
+            },
+            {
+                "name": "Karma Flower - WTDB_A12",
+                "ref": "Desolate Tract/Karma Flower/Karma Flower - WTDB_A12/WTDB_A12"
+            },
+            {
+                "name": "Karma Flower - WTDB_A40",
+                "ref": "Desolate Tract/Karma Flower/Karma Flower - WTDB_A40/WTDB_A40"
+            },
+            {
+                "name": "Level Token - WTDB",
+                "ref": "Desolate Tract/Level Token/Level Token - WTDB/WTDB"
+            },
+            {
+                "name": "Pearl - AUDIO_JAM3",
+                "ref": "Desolate Tract/Pearl/Pearl - AUDIO_JAM3/AUDIO_JAM3"
+            },
+            {
+                "name": "Shelter - WTDB_S01",
+                "ref": "Desolate Tract/Shelter/Shelter - WTDB_S01/WTDB_S01"
+            },
+            {
+                "name": "Shelter - WTDB_S02",
+                "ref": "Desolate Tract/Shelter/Shelter - WTDB_S02/WTDB_S02"
+            },
+            {
+                "name": "Shelter - WTDB_S03",
+                "ref": "Desolate Tract/Shelter/Shelter - WTDB_S03/WTDB_S03"
+            },
+            {
+                "name": "Shelter - WTDB_S04",
+                "ref": "Desolate Tract/Shelter/Shelter - WTDB_S04/WTDB_S04"
+            },
+            {
+                "name": "Spinning Top - Desolate Tract",
+                "ref": "Desolate Tract/Spinning Top/Spinning Top - Desolate Tract/Desolate Tract"
+            }
+        ],
+        "map_locations": [
+            {
+                "map": "Summary_watcher",
+                "x": 468,
+                "y": 564,
+                "size": 24,
+                "shape": "rect",
+                "orientation": "north"
+            }
+        ]
+    },
+    {
+        "name": "Fetid Glen - Summary",
+        "sections": [
+            {
+                "name": "Arena Token - BasiliskLizard",
+                "ref": "Fetid Glen/Arena Token/Arena Token - BasiliskLizard/BasiliskLizard"
+            },
+            {
+                "name": "Arena Token - GraffitiBomb",
+                "ref": "Fetid Glen/Arena Token/Arena Token - GraffitiBomb/GraffitiBomb"
+            },
+            {
+                "name": "Fixed Warp - WARC_B07",
+                "ref": "Fetid Glen/Fixed Warp/Fixed Warp - WARC_B07/WARC_B07"
+            },
+            {
+                "name": "Fixed Warp - WARC_B12",
+                "ref": "Fetid Glen/Fixed Warp/Fixed Warp - WARC_B12/WARC_B12"
+            },
+            {
+                "name": "Fixed Warp - WARC_E11",
+                "ref": "Fetid Glen/Fixed Warp/Fixed Warp - WARC_E11/WARC_E11"
+            },
+            {
+                "name": "Fixed Warp - WARC_F01",
+                "ref": "Fetid Glen/Fixed Warp/Fixed Warp - WARC_F01/WARC_F01"
+            },
+            {
+                "name": "Level Token - WARC",
+                "ref": "Fetid Glen/Level Token/Level Token - WARC/WARC"
+            },
+            {
+                "name": "Pearl - TEXT_CONTEMPT",
+                "ref": "Fetid Glen/Pearl/Pearl - TEXT_CONTEMPT/TEXT_CONTEMPT"
+            },
+            {
+                "name": "Shelter - WARC_S01",
+                "ref": "Fetid Glen/Shelter/Shelter - WARC_S01/WARC_S01"
+            },
+            {
+                "name": "Shelter - WARC_S02",
+                "ref": "Fetid Glen/Shelter/Shelter - WARC_S02/WARC_S02"
+            },
+            {
+                "name": "Shelter - WARC_S03",
+                "ref": "Fetid Glen/Shelter/Shelter - WARC_S03/WARC_S03"
+            },
+            {
+                "name": "Shelter - WARC_S04",
+                "ref": "Fetid Glen/Shelter/Shelter - WARC_S04/WARC_S04"
+            },
+            {
+                "name": "Shelter - WARC_S05",
+                "ref": "Fetid Glen/Shelter/Shelter - WARC_S05/WARC_S05"
+            },
+            {
+                "name": "Shelter - WARC_S06",
+                "ref": "Fetid Glen/Shelter/Shelter - WARC_S06/WARC_S06"
+            },
+            {
+                "name": "Shelter - WARC_S07",
+                "ref": "Fetid Glen/Shelter/Shelter - WARC_S07/WARC_S07"
+            },
+            {
+                "name": "Spinning Top - Fetid Glen",
+                "ref": "Fetid Glen/Spinning Top/Spinning Top - Fetid Glen/Fetid Glen"
+            }
+        ],
+        "map_locations": [
+            {
+                "map": "Summary_watcher",
+                "x": 2407,
+                "y": 972,
+                "size": 24,
+                "shape": "rect",
+                "orientation": "north"
+            },
+            {
+                "map": "Summary_watcher",
+                "x": 798,
+                "y": 1196,
+                "size": 24,
+                "shape": "rect",
+                "orientation": "north"
+            }
+        ]
+    },
+    {
+        "name": "Fractured Gateways - Summary",
+        "sections": [
+            {
+                "name": "Arena Token - AltSkyWhale",
+                "ref": "Fractured Gateways/Arena Token/Arena Token - AltSkyWhale/AltSkyWhale"
+            },
+            {
+                "name": "Fixed Warp - WVWB_A04",
+                "ref": "Fractured Gateways/Fixed Warp/Fixed Warp - WVWB_A04/WVWB_A04"
+            },
+            {
+                "name": "Fixed Warp - WVWB_B02",
+                "ref": "Fractured Gateways/Fixed Warp/Fixed Warp - WVWB_B02/WVWB_B02"
+            },
+            {
+                "name": "Fixed Warp - WVWB_E01",
+                "ref": "Fractured Gateways/Fixed Warp/Fixed Warp - WVWB_E01/WVWB_E01"
+            },
+            {
+                "name": "Karma Flower - WVWB_B04",
+                "ref": "Fractured Gateways/Karma Flower/Karma Flower - WVWB_B04/WVWB_B04"
+            },
+            {
+                "name": "Karma Flower - WVWB_D01",
+                "ref": "Fractured Gateways/Karma Flower/Karma Flower - WVWB_D01/WVWB_D01"
+            },
+            {
+                "name": "Level Token - WVWB",
+                "ref": "Fractured Gateways/Level Token/Level Token - WVWB/WVWB"
+            },
+            {
+                "name": "Shelter - WVWB_S01",
+                "ref": "Fractured Gateways/Shelter/Shelter - WVWB_S01/WVWB_S01"
+            },
+            {
+                "name": "Shelter - WVWB_S02",
+                "ref": "Fractured Gateways/Shelter/Shelter - WVWB_S02/WVWB_S02"
+            },
+            {
+                "name": "Spinning Top - Fractured Gateways",
+                "ref": "Fractured Gateways/Spinning Top/Spinning Top - Fractured Gateways/Fractured Gateways"
+            }
+        ],
+        "map_locations": [
+            {
+                "map": "Summary_watcher",
+                "x": 793,
+                "y": 980,
+                "size": 24,
+                "shape": "rect",
+                "orientation": "north"
+            }
+        ]
+    },
+    {
+        "name": "Heat Ducts - Summary",
+        "sections": [
+            {
+                "name": "Arena Token - BoxWorm",
+                "ref": "Heat Ducts/Arena Token/Arena Token - BoxWorm/BoxWorm"
+            },
+            {
+                "name": "Fixed Warp - WARE_G15",
+                "ref": "Heat Ducts/Fixed Warp/Fixed Warp - WARE_G15/WARE_G15"
+            },
+            {
+                "name": "Fixed Warp - WARE_H16",
+                "ref": "Heat Ducts/Fixed Warp/Fixed Warp - WARE_H16/WARE_H16"
+            },
+            {
+                "name": "Fixed Warp - WARE_H21",
+                "ref": "Heat Ducts/Fixed Warp/Fixed Warp - WARE_H21/WARE_H21"
+            },
+            {
+                "name": "Fixed Warp - WARE_I14",
+                "ref": "Heat Ducts/Fixed Warp/Fixed Warp - WARE_I14/WARE_I14"
+            },
+            {
+                "name": "Karma Flower - WARE_H19",
+                "ref": "Heat Ducts/Karma Flower/Karma Flower - WARE_H19/WARE_H19"
+            },
+            {
+                "name": "Level Token - WARE",
+                "ref": "Heat Ducts/Level Token/Level Token - WARE/WARE"
+            },
+            {
+                "name": "Pearl - AUDIO_VOICEWIND2",
+                "ref": "Heat Ducts/Pearl/Pearl - AUDIO_VOICEWIND2/AUDIO_VOICEWIND2"
+            },
+            {
+                "name": "Shelter - WARE_S05",
+                "ref": "Heat Ducts/Shelter/Shelter - WARE_S05/WARE_S05"
+            },
+            {
+                "name": "Shelter - WARE_S12",
+                "ref": "Heat Ducts/Shelter/Shelter - WARE_S12/WARE_S12"
+            },
+            {
+                "name": "Shelter - WARE_S25",
+                "ref": "Heat Ducts/Shelter/Shelter - WARE_S25/WARE_S25"
+            },
+            {
+                "name": "Shelter - WARE_S28",
+                "ref": "Heat Ducts/Shelter/Shelter - WARE_S28/WARE_S28"
+            },
+            {
+                "name": "Shelter - WARE_S30",
+                "ref": "Heat Ducts/Shelter/Shelter - WARE_S30/WARE_S30"
+            },
+            {
+                "name": "Spinning Top - Heat Ducts",
+                "ref": "Heat Ducts/Spinning Top/Spinning Top - Heat Ducts/Heat Ducts"
+            }
+        ],
+        "map_locations": [
+            {
+                "map": "Summary_watcher",
+                "x": 468,
+                "y": 988,
+                "size": 24,
+                "shape": "rect",
+                "orientation": "north"
+            }
+        ]
+    },
+    {
+        "name": "Infested Wastes - Summary",
+        "sections": [
+            {
+                "name": "Fixed Warp - WGWR_C09",
+                "ref": "Infested Wastes/Fixed Warp/Fixed Warp - WGWR_C09/WGWR_C09"
+            },
+            {
+                "name": "Fixed Warp - WGWR_DISPOSAL",
+                "ref": "Infested Wastes/Fixed Warp/Fixed Warp - WGWR_DISPOSAL/WGWR_DISPOSAL"
+            },
+            {
+                "name": "Shelter - WGWR_S01",
+                "ref": "Infested Wastes/Shelter/Shelter - WGWR_S01/WGWR_S01"
+            },
+            {
+                "name": "Shelter - WGWR_S06",
+                "ref": "Infested Wastes/Shelter/Shelter - WGWR_S06/WGWR_S06"
+            },
+            {
+                "name": "Shelter - WGWR_S08",
+                "ref": "Infested Wastes/Shelter/Shelter - WGWR_S08/WGWR_S08"
+            }
+        ],
+        "map_locations": [
+            {
+                "map": "Summary_watcher",
+                "x": 2093,
+                "y": 338,
+                "size": 24,
+                "shape": "rect",
+                "orientation": "north"
+            }
+        ]
+    },
+    {
+        "name": "Migration Path - Summary",
+        "sections": [
+            {
+                "name": "Fixed Warp - WMPA_A09",
+                "ref": "Migration Path/Fixed Warp/Fixed Warp - WMPA_A09/WMPA_A09"
+            },
+            {
+                "name": "Fixed Warp - WMPA_C06",
+                "ref": "Migration Path/Fixed Warp/Fixed Warp - WMPA_C06/WMPA_C06"
+            },
+            {
+                "name": "Fixed Warp - WMPA_C07",
+                "ref": "Migration Path/Fixed Warp/Fixed Warp - WMPA_C07/WMPA_C07"
+            },
+            {
+                "name": "Fixed Warp - WMPA_D09",
+                "ref": "Migration Path/Fixed Warp/Fixed Warp - WMPA_D09/WMPA_D09"
+            },
+            {
+                "name": "Karma Flower - WMPA_D07",
+                "ref": "Migration Path/Karma Flower/Karma Flower - WMPA_D07/WMPA_D07"
+            },
+            {
+                "name": "Level Token - WMPA",
+                "ref": "Migration Path/Level Token/Level Token - WMPA/WMPA"
+            },
+            {
+                "name": "Pearl - TEXT_NOTIONOFSELF",
+                "ref": "Migration Path/Pearl/Pearl - TEXT_NOTIONOFSELF/TEXT_NOTIONOFSELF"
+            },
+            {
+                "name": "Shelter - WMPA_S01",
+                "ref": "Migration Path/Shelter/Shelter - WMPA_S01/WMPA_S01"
+            },
+            {
+                "name": "Shelter - WMPA_S02",
+                "ref": "Migration Path/Shelter/Shelter - WMPA_S02/WMPA_S02"
+            },
+            {
+                "name": "Shelter - WMPA_S03",
+                "ref": "Migration Path/Shelter/Shelter - WMPA_S03/WMPA_S03"
+            },
+            {
+                "name": "Shelter - WMPA_S04",
+                "ref": "Migration Path/Shelter/Shelter - WMPA_S04/WMPA_S04"
+            },
+            {
+                "name": "Shelter - WMPA_S05",
+                "ref": "Migration Path/Shelter/Shelter - WMPA_S05/WMPA_S05"
+            }
+        ],
+        "map_locations": [
+            {
+                "map": "Summary_watcher",
+                "x": 1453,
+                "y": 764,
+                "size": 24,
+                "shape": "rect",
+                "orientation": "north"
+            }
+        ]
+    },
+    {
+        "name": "Outer Rim - Summary",
+        "sections": [
+            {
+                "name": "Arena Token - Watcher",
+                "ref": "Outer Rim/Arena Token/Arena Token - Watcher/Watcher"
+            },
+            {
+                "name": "Meet Elder Ripple Spawn",
+                "ref": "Outer Rim/Elder Ripple Spawn/Meet Elder Ripple Spawn/Meet Elder Ripple"
+            },
+            {
+                "name": "Fixed Warp - WORA_EGG04",
+                "ref": "Outer Rim/Fixed Warp/Fixed Warp - WORA_EGG04/WORA_EGG04"
+            },
+            {
+                "name": "Fixed Warp - WORA_STARCATCHER03",
+                "ref": "Outer Rim/Fixed Warp/Fixed Warp - WORA_STARCATCHER03/WORA_STARCATCHER03"
+            },
+            {
+                "name": "Karma Flower - WORA_AI",
+                "ref": "Outer Rim/Karma Flower/Karma Flower - WORA_AI/WORA_AI"
+            },
+            {
+                "name": "Karma Flower - WORA_THRONE05",
+                "ref": "Outer Rim/Karma Flower/Karma Flower - WORA_THRONE05/WORA_THRONE05"
+            },
+            {
+                "name": "Karma Flower - WORA_THRONE07",
+                "ref": "Outer Rim/Karma Flower/Karma Flower - WORA_THRONE07/WORA_THRONE07"
+            },
+            {
+                "name": "Karma Flower - WORA_THRONE09",
+                "ref": "Outer Rim/Karma Flower/Karma Flower - WORA_THRONE09/WORA_THRONE09"
+            },
+            {
+                "name": "Karma Flower - WORA_THRONE10",
+                "ref": "Outer Rim/Karma Flower/Karma Flower - WORA_THRONE10/WORA_THRONE10"
+            },
+            {
+                "name": "Pearl - WORA",
+                "ref": "Outer Rim/Pearl/Pearl - WORA/WORA"
+            },
+            {
+                "name": "Prince Encounter #1",
+                "ref": "Outer Rim/Prince/Prince Encounters/Encounter #1"
+            },
+            {
+                "name": "Prince Encounters #2",
+                "ref": "Outer Rim/Prince/Prince Encounters/Encounter #2"
+            },
+            {
+                "name": "Prince Encounters #3",
+                "ref": "Outer Rim/Prince/Prince Encounters/Encounter #3"
+            },
+            {
+                "name": "Prince Encounters #4",
+                "ref": "Outer Rim/Prince/Prince Encounters/Encounter #4"
+            },
+            {
+                "name": "Shelter - WORA_S01",
+                "ref": "Outer Rim/Shelter/Shelter - WORA_S01/WORA_S01"
+            },
+            {
+                "name": "Shelter - WORA_S02",
+                "ref": "Outer Rim/Shelter/Shelter - WORA_S02/WORA_S02"
+            },
+            {
+                "name": "Shelter - WORA_S03",
+                "ref": "Outer Rim/Shelter/Shelter - WORA_S03/WORA_S03"
+            },
+            {
+                "name": "Shelter - WORA_S04",
+                "ref": "Outer Rim/Shelter/Shelter - WORA_S04/WORA_S04"
+            },
+            {
+                "name": "Shelter - WORA_S05",
+                "ref": "Outer Rim/Shelter/Shelter - WORA_S05/WORA_S05"
+            },
+            {
+                "name": "Shelter - WORA_THRONES01",
+                "ref": "Outer Rim/Shelter/Shelter - WORA_THRONES01/WORA_THRONES01"
+            }
+        ],
+        "map_locations": [
+            {
+                "map": "Summary_watcher",
+                "x": 1440,
+                "y": 1201,
+                "size": 24,
+                "shape": "rect",
+                "orientation": "north"
+            }
+        ]
+    },
+    {
+        "name": "Pillar Grove - Summary",
+        "sections": [
+            {
+                "name": "Arena Token - Frog",
+                "ref": "Pillar Grove/Arena Token/Arena Token - Frog/Frog"
+            },
+            {
+                "name": "Fixed Warp - WPGA_A02",
+                "ref": "Pillar Grove/Fixed Warp/Fixed Warp - WPGA_A02/WPGA_A02"
+            },
+            {
+                "name": "Fixed Warp - WPGA_B08",
+                "ref": "Pillar Grove/Fixed Warp/Fixed Warp - WPGA_B08/WPGA_B08"
+            },
+            {
+                "name": "Fixed Warp - WPGA_B10",
+                "ref": "Pillar Grove/Fixed Warp/Fixed Warp - WPGA_B10/WPGA_B10"
+            },
+            {
+                "name": "Fixed Warp - WPGA_E01",
+                "ref": "Pillar Grove/Fixed Warp/Fixed Warp - WPGA_E01/WPGA_E01"
+            },
+            {
+                "name": "Karma Flower - WPGA_A16",
+                "ref": "Pillar Grove/Karma Flower/Karma Flower - WPGA_A16/WPGA_A16"
+            },
+            {
+                "name": "Karma Flower - WPGA_B12",
+                "ref": "Pillar Grove/Karma Flower/Karma Flower - WPGA_B12/WPGA_B12"
+            },
+            {
+                "name": "Level Token - WPGA",
+                "ref": "Pillar Grove/Level Token/Level Token - WPGA/WPGA"
+            },
+            {
+                "name": "Shelter - WPGA_S01",
+                "ref": "Pillar Grove/Shelter/Shelter - WPGA_S01/WPGA_S01"
+            },
+            {
+                "name": "Shelter - WPGA_S02",
+                "ref": "Pillar Grove/Shelter/Shelter - WPGA_S02/WPGA_S02"
+            },
+            {
+                "name": "Shelter - WPGA_S03",
+                "ref": "Pillar Grove/Shelter/Shelter - WPGA_S03/WPGA_S03"
+            },
+            {
+                "name": "Shelter - WPGA_S04",
+                "ref": "Pillar Grove/Shelter/Shelter - WPGA_S04/WPGA_S04"
+            }
+        ],
+        "map_locations": [
+            {
+                "map": "Summary_watcher",
+                "x": 795,
+                "y": 340,
+                "size": 24,
+                "shape": "rect",
+                "orientation": "north"
+            }
+        ]
+    },
+    {
+        "name": "Rusted Wrecks - Summary",
+        "sections": [
+            {
+                "name": "Arena Token - PeachLizard",
+                "ref": "Rusted Wrecks/Arena Token/Arena Token - PeachLizard/PeachLizard"
+            },
+            {
+                "name": "Fixed Warp - WRRA_A07",
+                "ref": "Rusted Wrecks/Fixed Warp/Fixed Warp - WRRA_A07/WRRA_A07"
+            },
+            {
+                "name": "Fixed Warp - WRRA_A26",
+                "ref": "Rusted Wrecks/Fixed Warp/Fixed Warp - WRRA_A26/WRRA_A26"
+            },
+            {
+                "name": "Fixed Warp - WRRA_B01",
+                "ref": "Rusted Wrecks/Fixed Warp/Fixed Warp - WRRA_B01/WRRA_B01"
+            },
+            {
+                "name": "Fixed Warp - WRRA_L01",
+                "ref": "Rusted Wrecks/Fixed Warp/Fixed Warp - WRRA_L01/WRRA_L01"
+            },
+            {
+                "name": "Karma Flower - WRRA_A19",
+                "ref": "Rusted Wrecks/Karma Flower/Karma Flower - WRRA_A19/WRRA_A19"
+            },
+            {
+                "name": "Karma Flower - WRRA_B07",
+                "ref": "Rusted Wrecks/Karma Flower/Karma Flower - WRRA_B07/WRRA_B07"
+            },
+            {
+                "name": "Karma Flower - WRRA_L01",
+                "ref": "Rusted Wrecks/Karma Flower/Karma Flower - WRRA_L01/WRRA_L01"
+            },
+            {
+                "name": "Level Token - WRRA",
+                "ref": "Rusted Wrecks/Level Token/Level Token - WRRA/WRRA"
+            },
+            {
+                "name": "Shelter - WRRA_S01",
+                "ref": "Rusted Wrecks/Shelter/Shelter - WRRA_S01/WRRA_S01"
+            },
+            {
+                "name": "Shelter - WRRA_S02",
+                "ref": "Rusted Wrecks/Shelter/Shelter - WRRA_S02/WRRA_S02"
+            },
+            {
+                "name": "Shelter - WRRA_S03",
+                "ref": "Rusted Wrecks/Shelter/Shelter - WRRA_S03/WRRA_S03"
+            },
+            {
+                "name": "Shelter - WRRA_S04",
+                "ref": "Rusted Wrecks/Shelter/Shelter - WRRA_S04/WRRA_S04"
+            },
+            {
+                "name": "Shelter - WRRA_S05",
+                "ref": "Rusted Wrecks/Shelter/Shelter - WRRA_S05/WRRA_S05"
+            },
+            {
+                "name": "Shelter - WRRA_S06",
+                "ref": "Rusted Wrecks/Shelter/Shelter - WRRA_S06/WRRA_S06"
+            }
+        ],
+        "map_locations": [
+            {
+                "map": "Summary_watcher",
+                "x": 143,
+                "y": 335,
+                "size": 24,
+                "shape": "rect",
+                "orientation": "north"
+            }
+        ]
+    },
+    {
+        "name": "Salination - Summary",
+        "sections": [
+            {
+                "name": "Arena Token - Angler",
+                "ref": "Salination/Arena Token/Arena Token - Angler/Angler"
+            },
+            {
+                "name": "Fixed Warp - WARB_F01",
+                "ref": "Salination/Fixed Warp/Fixed Warp - WARB_F01/WARB_F01"
+            },
+            {
+                "name": "Fixed Warp - WARB_F18",
+                "ref": "Salination/Fixed Warp/Fixed Warp - WARB_F18/WARB_F18"
+            },
+            {
+                "name": "Fixed Warp - WARB_J01",
+                "ref": "Salination/Fixed Warp/Fixed Warp - WARB_J01/WARB_J01"
+            },
+            {
+                "name": "Fixed Warp - WARB_J08",
+                "ref": "Salination/Fixed Warp/Fixed Warp - WARB_J08/WARB_J08"
+            },
+            {
+                "name": "Karma Flower - WARB_F01",
+                "ref": "Salination/Karma Flower/Karma Flower - WARB_F01/WARB_F01"
+            },
+            {
+                "name": "Karma Flower - WARB_F26",
+                "ref": "Salination/Karma Flower/Karma Flower - WARB_F26/WARB_F26"
+            },
+            {
+                "name": "Karma Flower - WARB_H13",
+                "ref": "Salination/Karma Flower/Karma Flower - WARB_H13/WARB_H13"
+            },
+            {
+                "name": "Karma Flower - WARB_J07",
+                "ref": "Salination/Karma Flower/Karma Flower - WARB_J07/WARB_J07"
+            },
+            {
+                "name": "Level Token - WARB",
+                "ref": "Salination/Level Token/Level Token - WARB/WARB"
+            },
+            {
+                "name": "Pearl - TEXT_SECRET",
+                "ref": "Salination/Pearl/Pearl - TEXT_SECRET/TEXT_SECRET"
+            },
+            {
+                "name": "Shelter - WARB_S11",
+                "ref": "Salination/Shelter/Shelter - WARB_S11/WARB_S11"
+            },
+            {
+                "name": "Shelter - WARB_S15",
+                "ref": "Salination/Shelter/Shelter - WARB_S15/WARB_S15"
+            },
+            {
+                "name": "Shelter - WARB_S17",
+                "ref": "Salination/Shelter/Shelter - WARB_S17/WARB_S17"
+            },
+            {
+                "name": "Shelter - WARB_S29",
+                "ref": "Salination/Shelter/Shelter - WARB_S29/WARB_S29"
+            },
+            {
+                "name": "Shelter - WARB_S31",
+                "ref": "Salination/Shelter/Shelter - WARB_S31/WARB_S31"
+            },
+            {
+                "name": "Spinning Top - Salination",
+                "ref": "Salination/Spinning Top/Spinning Top - Salination/Salination"
+            }
+        ],
+        "map_locations": [
+            {
+                "map": "Summary_watcher",
+                "x": 2407,
+                "y": 1196,
+                "size": 24,
+                "shape": "rect",
+                "orientation": "north"
+            },
+            {
+                "map": "Summary_watcher",
+                "x": 468,
+                "y": 1196,
+                "size": 24,
+                "shape": "rect",
+                "orientation": "north"
+            }
+        ]
+    },
+    {
+        "name": "Shattered Terrace - Summary",
+        "sections": [
+            {
+                "name": "Arena Token - Boomerang",
+                "ref": "Shattered Terrace/Arena Token/Arena Token - Boomerang/Boomerang"
+            },
+            {
+                "name": "Arena Token - ScavengerTemplar",
+                "ref": "Shattered Terrace/Arena Token/Arena Token - ScavengerTemplar/ScavengerTemplar"
+            },
+            {
+                "name": "Fixed Warp - WARA_P09",
+                "ref": "Shattered Terrace/Fixed Warp/Fixed Warp - WARA_P09/WARA_P09"
+            },
+            {
+                "name": "Karma Flower - WARA_P03",
+                "ref": "Shattered Terrace/Karma Flower/Karma Flower - WARA_P03/WARA_P03"
+            },
+            {
+                "name": "Karma Flower - WARA_P11",
+                "ref": "Shattered Terrace/Karma Flower/Karma Flower - WARA_P11/WARA_P11"
+            },
+            {
+                "name": "Karma Flower - WARA_P16",
+                "ref": "Shattered Terrace/Karma Flower/Karma Flower - WARA_P16/WARA_P16"
+            },
+            {
+                "name": "Level Token - WARA",
+                "ref": "Shattered Terrace/Level Token/Level Token - WARA/WARA"
+            },
+            {
+                "name": "Shelter - WARA_S22",
+                "ref": "Shattered Terrace/Shelter/Shelter - WARA_S22/WARA_S22"
+            },
+            {
+                "name": "Shelter - WARA_S23",
+                "ref": "Shattered Terrace/Shelter/Shelter - WARA_S23/WARA_S23"
+            },
+            {
+                "name": "Shelter - WARA_S24",
+                "ref": "Shattered Terrace/Shelter/Shelter - WARA_S24/WARA_S24"
+            },
+            {
+                "name": "Spinning Top - Shattered Terrace",
+                "ref": "Shattered Terrace/Spinning Top/Spinning Top - Shattered Terrace/Shattered Terrace"
+            }
+        ],
+        "map_locations": [
+            {
+                "map": "Summary_watcher",
+                "x": 2085,
+                "y": 1193,
+                "size": 24,
+                "shape": "rect",
+                "orientation": "north"
+            }
+        ]
+    },
+    {
+        "name": "Shrouded Stacks - Summary",
+        "sections": [
+            {
+                "name": "Arena Token - MothGrub",
+                "ref": "Shrouded Stacks/Arena Token/Arena Token - MothGrub/MothGrub"
+            },
+            {
+                "name": "Fixed Warp - WSKD_B01",
+                "ref": "Shrouded Stacks/Fixed Warp/Fixed Warp - WSKD_B01/WSKD_B01"
+            },
+            {
+                "name": "Fixed Warp - WSKD_B12",
+                "ref": "Shrouded Stacks/Fixed Warp/Fixed Warp - WSKD_B12/WSKD_B12"
+            },
+            {
+                "name": "Fixed Warp - WSKD_B34",
+                "ref": "Shrouded Stacks/Fixed Warp/Fixed Warp - WSKD_B34/WSKD_B34"
+            },
+            {
+                "name": "Fixed Warp - WSKD_B38",
+                "ref": "Shrouded Stacks/Fixed Warp/Fixed Warp - WSKD_B38/WSKD_B38"
+            },
+            {
+                "name": "Fixed Warp - WSKD_B42",
+                "ref": "Shrouded Stacks/Fixed Warp/Fixed Warp - WSKD_B42/WSKD_B42"
+            },
+            {
+                "name": "Karma Flower - WSKD_B27",
+                "ref": "Shrouded Stacks/Karma Flower/Karma Flower - WSKD_B27/WSKD_B27"
+            },
+            {
+                "name": "Karma Flower - WSKD_B35",
+                "ref": "Shrouded Stacks/Karma Flower/Karma Flower - WSKD_B35/WSKD_B35"
+            },
+            {
+                "name": "Karma Flower - WSKD_B40",
+                "ref": "Shrouded Stacks/Karma Flower/Karma Flower - WSKD_B40/WSKD_B40"
+            },
+            {
+                "name": "Level Token - WSKD",
+                "ref": "Shrouded Stacks/Level Token/Level Token - WSKD/WSKD"
+            },
+            {
+                "name": "Pearl - AUDIO_JAM2",
+                "ref": "Shrouded Stacks/Pearl/Pearl - AUDIO_JAM2/AUDIO_JAM2"
+            },
+            {
+                "name": "Shelter - WSKD_S03",
+                "ref": "Shrouded Stacks/Shelter/Shelter - WSKD_S03/WSKD_S03"
+            },
+            {
+                "name": "Shelter - WSKD_S04",
+                "ref": "Shrouded Stacks/Shelter/Shelter - WSKD_S04/WSKD_S04"
+            },
+            {
+                "name": "Shelter - WSKD_S05",
+                "ref": "Shrouded Stacks/Shelter/Shelter - WSKD_S05/WSKD_S05"
+            }
+        ],
+        "map_locations": [
+            {
+                "map": "Summary_watcher",
+                "x": 1120,
+                "y": 551,
+                "size": 24,
+                "shape": "rect",
+                "orientation": "north"
+            }
+        ]
+    },
+    {
+        "name": "Signal Spires - Summary",
+        "sections": [
+            {
+                "name": "Arena Token - SkyWhale",
+                "ref": "Signal Spires/Arena Token/Arena Token - SkyWhale/SkyWhale"
+            },
+            {
+                "name": "Fixed Warp - WPTA_C05",
+                "ref": "Signal Spires/Fixed Warp/Fixed Warp - WPTA_C05/WPTA_C05"
+            },
+            {
+                "name": "Fixed Warp - WPTA_C07",
+                "ref": "Signal Spires/Fixed Warp/Fixed Warp - WPTA_C07/WPTA_C07"
+            },
+            {
+                "name": "Fixed Warp - WPTA_F03",
+                "ref": "Signal Spires/Fixed Warp/Fixed Warp - WPTA_F03/WPTA_F03"
+            },
+            {
+                "name": "Karma Flower - WPTA_B10",
+                "ref": "Signal Spires/Karma Flower/Karma Flower - WPTA_B10/WPTA_B10"
+            },
+            {
+                "name": "Karma Flower - WPTA_D04",
+                "ref": "Signal Spires/Karma Flower/Karma Flower - WPTA_D04/WPTA_D04"
+            },
+            {
+                "name": "Level Token - WPTA",
+                "ref": "Signal Spires/Level Token/Level Token - WPTA/WPTA"
+            },
+            {
+                "name": "Pearl - DRONE",
+                "ref": "Signal Spires/Pearl/Pearl - DRONE/DRONE"
+            },
+            {
+                "name": "Shelter - WPTA_S01",
+                "ref": "Signal Spires/Shelter/Shelter - WPTA_S01/WPTA_S01"
+            },
+            {
+                "name": "Shelter - WPTA_S02",
+                "ref": "Signal Spires/Shelter/Shelter - WPTA_S02/WPTA_S02"
+            },
+            {
+                "name": "Shelter - WPTA_S03",
+                "ref": "Signal Spires/Shelter/Shelter - WPTA_S03/WPTA_S03"
+            },
+            {
+                "name": "Spinning Top - Signal Spires",
+                "ref": "Signal Spires/Spinning Top/Spinning Top - Signal Spires/Signal Spires"
+            }
+        ],
+        "map_locations": [
+            {
+                "map": "Summary_watcher",
+                "x": 2090,
+                "y": 993,
+                "size": 24,
+                "shape": "rect",
+                "orientation": "north"
+            }
+        ]
+    },
+    {
+        "name": "Stormy Coast - Summary",
+        "sections": [
+            {
+                "name": "Fixed Warp - WSKC_A10",
+                "ref": "Stormy Coast/Fixed Warp/Fixed Warp - WSKC_A10/WSKC_A10"
+            },
+            {
+                "name": "Fixed Warp - WSKC_A23",
+                "ref": "Stormy Coast/Fixed Warp/Fixed Warp - WSKC_A23/WSKC_A23"
+            },
+            {
+                "name": "Fixed Warp - WSKC_A25",
+                "ref": "Stormy Coast/Fixed Warp/Fixed Warp - WSKC_A25/WSKC_A25"
+            },
+            {
+                "name": "Karma Flower - WSKC_A27",
+                "ref": "Stormy Coast/Karma Flower/Karma Flower - WSKC_A27/WSKC_A27"
+            },
+            {
+                "name": "Level Token - WSKC",
+                "ref": "Stormy Coast/Level Token/Level Token - WSKC/WSKC"
+            },
+            {
+                "name": "Pearl - ABSTRACT",
+                "ref": "Stormy Coast/Pearl/Pearl - ABSTRACT/ABSTRACT"
+            },
+            {
+                "name": "Shelter - WSKC_S01",
+                "ref": "Stormy Coast/Shelter/Shelter - WSKC_S01/WSKC_S01"
+            },
+            {
+                "name": "Shelter - WSKC_S02",
+                "ref": "Stormy Coast/Shelter/Shelter - WSKC_S02/WSKC_S02"
+            },
+            {
+                "name": "Spinning Top - Stormy Coast",
+                "ref": "Stormy Coast/Spinning Top/Spinning Top - Stormy Coast/Stormy Coast"
+            }
+        ],
+        "map_locations": [
+            {
+                "map": "Summary_watcher",
+                "x": 2085,
+                "y": 764,
+                "size": 24,
+                "shape": "rect",
+                "orientation": "north"
+            },
+            {
+                "map": "Summary_watcher",
+                "x": 763,
+                "y": 770,
+                "size": 24,
+                "shape": "rect",
+                "orientation": "north"
+            }
+        ]
+    },
+    {
+        "name": "Sunbaked Alley - Summary",
+        "sections": [
+            {
+                "name": "Fixed Warp - WSKB_C07",
+                "ref": "Sunbaked Alley/Fixed Warp/Fixed Warp - WSKB_C07/WSKB_C07"
+            },
+            {
+                "name": "Fixed Warp - WSKB_C18",
+                "ref": "Sunbaked Alley/Fixed Warp/Fixed Warp - WSKB_C18/WSKB_C18"
+            },
+            {
+                "name": "Fixed Warp - WSKB_N01",
+                "ref": "Sunbaked Alley/Fixed Warp/Fixed Warp - WSKB_N01/WSKB_N01"
+            },
+            {
+                "name": "Karma Flower - WSKB_C12",
+                "ref": "Sunbaked Alley/Karma Flower/Karma Flower - WSKB_C12/WSKB_C12"
+            },
+            {
+                "name": "Karma Flower - WSKB_C15",
+                "ref": "Sunbaked Alley/Karma Flower/Karma Flower - WSKB_C15/WSKB_C15"
+            },
+            {
+                "name": "Karma Flower - WSKB_N06",
+                "ref": "Sunbaked Alley/Karma Flower/Karma Flower - WSKB_N06/WSKB_N06"
+            },
+            {
+                "name": "Level Token - WSKB",
+                "ref": "Sunbaked Alley/Level Token/Level Token - WSKB/WSKB"
+            },
+            {
+                "name": "Shelter - WSKB_S06",
+                "ref": "Sunbaked Alley/Shelter/Shelter - WSKB_S06/WSKB_S06"
+            },
+            {
+                "name": "Shelter - WSKB_S0N",
+                "ref": "Sunbaked Alley/Shelter/Shelter - WSKB_S0N/WSKB_S0N"
+            }
+        ],
+        "map_locations": [
+            {
+                "map": "Summary_watcher",
+                "x": 478,
+                "y": 117,
+                "size": 24,
+                "shape": "rect",
+                "orientation": "north"
+            }
+        ]
+    },
+    {
+        "name": "The Surface - Summary",
+        "sections": [
+            {
+                "name": "Arena Token - BlizzardLizard",
+                "ref": "The Surface/Arena Token/Arena Token - BlizzardLizard/BlizzardLizard"
+            },
+            {
+                "name": "Fixed Warp - WARG_A06_FUTURE",
+                "ref": "The Surface/Fixed Warp/Fixed Warp - WARG_A06_FUTURE/WARG_A06_FUTURE"
+            },
+            {
+                "name": "Fixed Warp - WARG_B31",
+                "ref": "The Surface/Fixed Warp/Fixed Warp - WARG_B31/WARG_B31"
+            },
+            {
+                "name": "Fixed Warp - WARG_D06_FUTURE",
+                "ref": "The Surface/Fixed Warp/Fixed Warp - WARG_D06_FUTURE/WARG_D06_FUTURE"
+            },
+            {
+                "name": "Fixed Warp - WARG_H20",
+                "ref": "The Surface/Fixed Warp/Fixed Warp - WARG_H20/WARG_H20"
+            },
+            {
+                "name": "Fixed Warp - WARG_W11",
+                "ref": "The Surface/Fixed Warp/Fixed Warp - WARG_W11/WARG_W11"
+            },
+            {
+                "name": "Karma Flower - WARG_G05",
+                "ref": "The Surface/Karma Flower/Karma Flower - WARG_G05/WARG_G05"
+            },
+            {
+                "name": "Karma Flower - WARG_G14",
+                "ref": "The Surface/Karma Flower/Karma Flower - WARG_G14/WARG_G14"
+            },
+            {
+                "name": "Karma Flower - WARG_G21",
+                "ref": "The Surface/Karma Flower/Karma Flower - WARG_G21/WARG_G21"
+            },
+            {
+                "name": "Karma Flower - WARG_G30",
+                "ref": "The Surface/Karma Flower/Karma Flower - WARG_G30/WARG_G30"
+            },
+            {
+                "name": "Level Token - WARG",
+                "ref": "The Surface/Level Token/Level Token - WARG/WARG"
+            },
+            {
+                "name": "Pearl - AUDIO_GROOVE",
+                "ref": "The Surface/Pearl/Pearl - AUDIO_GROOVE/AUDIO_GROOVE"
+            },
+            {
+                "name": "Shelter - WARG_S10",
+                "ref": "The Surface/Shelter/Shelter - WARG_S10/WARG_S10"
+            },
+            {
+                "name": "Shelter - WARG_S16",
+                "ref": "The Surface/Shelter/Shelter - WARG_S16/WARG_S16"
+            },
+            {
+                "name": "Shelter - WARG_S20",
+                "ref": "The Surface/Shelter/Shelter - WARG_S20/WARG_S20"
+            },
+            {
+                "name": "Shelter - WARG_S21",
+                "ref": "The Surface/Shelter/Shelter - WARG_S21/WARG_S21"
+            },
+            {
+                "name": "Shelter - WARG_S26",
+                "ref": "The Surface/Shelter/Shelter - WARG_S26/WARG_S26"
+            },
+            {
+                "name": "Shelter - WARG_S27",
+                "ref": "The Surface/Shelter/Shelter - WARG_S27/WARG_S27"
+            }
+        ],
+        "map_locations": [
+            {
+                "map": "Summary_watcher",
+                "x": 790,
+                "y": 551,
+                "size": 24,
+                "shape": "rect",
+                "orientation": "north"
+            }
+        ]
+    },
+    {
+        "name": "Torrential Railways - Summary",
+        "sections": [
+            {
+                "name": "Fixed Warp - WSKA_D07",
+                "ref": "Torrential Railways/Fixed Warp/Fixed Warp - WSKA_D07/WSKA_D07"
+            },
+            {
+                "name": "Fixed Warp - WSKA_D13",
+                "ref": "Torrential Railways/Fixed Warp/Fixed Warp - WSKA_D13/WSKA_D13"
+            },
+            {
+                "name": "Fixed Warp - WSKA_N04",
+                "ref": "Torrential Railways/Fixed Warp/Fixed Warp - WSKA_N04/WSKA_N04"
+            },
+            {
+                "name": "Karma Flower - WSKA_D10",
+                "ref": "Torrential Railways/Karma Flower/Karma Flower - WSKA_D10/WSKA_D10"
+            },
+            {
+                "name": "Karma Flower - WSKA_D18",
+                "ref": "Torrential Railways/Karma Flower/Karma Flower - WSKA_D18/WSKA_D18"
+            },
+            {
+                "name": "Level Token - WSKA",
+                "ref": "Torrential Railways/Level Token/Level Token - WSKA/WSKA"
+            },
+            {
+                "name": "Shelter - WSKA_S07",
+                "ref": "Torrential Railways/Shelter/Shelter - WSKA_S07/WSKA_S07"
+            },
+            {
+                "name": "Shelter - WSKA_S08",
+                "ref": "Torrential Railways/Shelter/Shelter - WSKA_S08/WSKA_S08"
+            },
+            {
+                "name": "Shelter - WSKA_S09",
+                "ref": "Torrential Railways/Shelter/Shelter - WSKA_S09/WSKA_S09"
+            },
+            {
+                "name": "Shelter - WSKA_S0N",
+                "ref": "Torrential Railways/Shelter/Shelter - WSKA_S0N/WSKA_S0N"
+            }
+        ],
+        "map_locations": [
+            {
+                "map": "Summary_watcher",
+                "x": 1128,
+                "y": 338,
+                "size": 24,
+                "shape": "rect",
+                "orientation": "north"
+            }
+        ]
+    },
+    {
+        "name": "Torrid Desert - Summary",
+        "sections": [
+            {
+                "name": "Arena Token - DrillCrab",
+                "ref": "Torrid Desert/Arena Token/Arena Token - DrillCrab/DrillCrab"
+            },
+            {
+                "name": "Fixed Warp - WTDA_A13",
+                "ref": "Torrid Desert/Fixed Warp/Fixed Warp - WTDA_A13/WTDA_A13"
+            },
+            {
+                "name": "Fixed Warp - WTDA_B16",
+                "ref": "Torrid Desert/Fixed Warp/Fixed Warp - WTDA_B16/WTDA_B16"
+            },
+            {
+                "name": "Fixed Warp - WTDA_Z07",
+                "ref": "Torrid Desert/Fixed Warp/Fixed Warp - WTDA_Z07/WTDA_Z07"
+            },
+            {
+                "name": "Fixed Warp - WTDA_Z14",
+                "ref": "Torrid Desert/Fixed Warp/Fixed Warp - WTDA_Z14/WTDA_Z14"
+            },
+            {
+                "name": "Karma Flower - WTDA_B02",
+                "ref": "Torrid Desert/Karma Flower/Karma Flower - WTDA_B02/WTDA_B02"
+            },
+            {
+                "name": "Karma Flower - WTDA_B10",
+                "ref": "Torrid Desert/Karma Flower/Karma Flower - WTDA_B10/WTDA_B10"
+            },
+            {
+                "name": "Karma Flower - WTDA_Z16",
+                "ref": "Torrid Desert/Karma Flower/Karma Flower - WTDA_Z16/WTDA_Z16"
+            },
+            {
+                "name": "Level Token - WTDA",
+                "ref": "Torrid Desert/Level Token/Level Token - WTDA/WTDA"
+            },
+            {
+                "name": "Pearl - AUDIO_JAM1",
+                "ref": "Torrid Desert/Pearl/Pearl - AUDIO_JAM1/AUDIO_JAM1"
+            },
+            {
+                "name": "Shelter - WTDA_S02",
+                "ref": "Torrid Desert/Shelter/Shelter - WTDA_S02/WTDA_S02"
+            },
+            {
+                "name": "Shelter - WTDA_S03",
+                "ref": "Torrid Desert/Shelter/Shelter - WTDA_S03/WTDA_S03"
+            },
+            {
+                "name": "Shelter - WTDA_S04",
+                "ref": "Torrid Desert/Shelter/Shelter - WTDA_S04/WTDA_S04"
+            },
+            {
+                "name": "Spinning Top - Torrid Desert",
+                "ref": "Torrid Desert/Spinning Top/Spinning Top - Torrid Desert/Torrid Desert"
+            }
+        ],
+        "map_locations": [
+            {
+                "map": "Summary_watcher",
+                "x": 1710,
+                "y": 767,
+                "size": 24,
+                "shape": "rect",
+                "orientation": "north"
+            },
+            {
+                "map": "Summary_watcher",
+                "x": 468,
+                "y": 770,
+                "size": 24,
+                "shape": "rect",
+                "orientation": "north"
+            }
+        ]
+    },
+    {
+        "name": "Turbulent Pump - Summary",
+        "sections": [
+            {
+                "name": "Arena Token - Barnacle",
+                "ref": "Turbulent Pump/Arena Token/Arena Token - Barnacle/Barnacle"
+            },
+            {
+                "name": "Fixed Warp - WRFB_A22",
+                "ref": "Turbulent Pump/Fixed Warp/Fixed Warp - WRFB_A22/WRFB_A22"
+            },
+            {
+                "name": "Fixed Warp - WRFB_B12",
+                "ref": "Turbulent Pump/Fixed Warp/Fixed Warp - WRFB_B12/WRFB_B12"
+            },
+            {
+                "name": "Fixed Warp - WRFB_C07",
+                "ref": "Turbulent Pump/Fixed Warp/Fixed Warp - WRFB_C07/WRFB_C07"
+            },
+            {
+                "name": "Karma Flower - WRFB_B11",
+                "ref": "Turbulent Pump/Karma Flower/Karma Flower - WRFB_B11/WRFB_B11"
+            },
+            {
+                "name": "Karma Flower - WRFB_D10",
+                "ref": "Turbulent Pump/Karma Flower/Karma Flower - WRFB_D10/WRFB_D10"
+            },
+            {
+                "name": "Level Token - WRFB",
+                "ref": "Turbulent Pump/Level Token/Level Token - WRFB/WRFB"
+            },
+            {
+                "name": "Pearl - AUDIO_JAM4",
+                "ref": "Turbulent Pump/Pearl/Pearl - AUDIO_JAM4/AUDIO_JAM4"
+            },
+            {
+                "name": "Shelter - WRFB_S03",
+                "ref": "Turbulent Pump/Shelter/Shelter - WRFB_S03/WRFB_S03"
+            },
+            {
+                "name": "Shelter - WRFB_S04",
+                "ref": "Turbulent Pump/Shelter/Shelter - WRFB_S04/WRFB_S04"
+            },
+            {
+                "name": "Shelter - WRFB_S06",
+                "ref": "Turbulent Pump/Shelter/Shelter - WRFB_S06/WRFB_S06"
+            },
+            {
+                "name": "Spinning Top - Turbulent Pump",
+                "ref": "Turbulent Pump/Spinning Top/Spinning Top - Turbulent Pump/Turbulent Pump"
+            }
+        ],
+        "map_locations": [
+            {
+                "map": "Summary_watcher",
+                "x": 145,
+                "y": 772,
+                "size": 24,
+                "shape": "rect",
+                "orientation": "north"
+            }
+        ]
+    },
+    {
+        "name": "Unfortunate Evolution - Summary",
+        "sections": [
+            {
+                "name": "Fixed Warp - WSSR_LAB6",
+                "ref": "Unfortunate Evolution/Fixed Warp/Fixed Warp - WSSR_LAB6/WSSR_LAB6"
+            },
+            {
+                "name": "Shelter - WSSR_S03",
+                "ref": "Unfortunate Evolution/Shelter/Shelter - WSSR_S03/WSSR_S03"
+            }
+        ],
+        "map_locations": [
+            {
+                "map": "Summary_watcher",
+                "x": 1120,
+                "y": 1193,
+                "size": 24,
+                "shape": "rect",
+                "orientation": "north"
+            }
+        ]
+    },
+    {
+        "name": "Verdant Waterways - Summary",
+        "sections": [
+            {
+                "name": "Arena Token - Pomegranate",
+                "ref": "Verdant Waterways/Arena Token/Arena Token - Pomegranate/Pomegranate"
+            },
+            {
+                "name": "Fixed Warp - WVWA_A09",
+                "ref": "Verdant Waterways/Fixed Warp/Fixed Warp - WVWA_A09/WVWA_A09"
+            },
+            {
+                "name": "Fixed Warp - WVWA_E01",
+                "ref": "Verdant Waterways/Fixed Warp/Fixed Warp - WVWA_E01/WVWA_E01"
+            },
+            {
+                "name": "Fixed Warp - WVWA_F03",
+                "ref": "Verdant Waterways/Fixed Warp/Fixed Warp - WVWA_F03/WVWA_F03"
+            },
+            {
+                "name": "Fixed Warp - WVWA_H01",
+                "ref": "Verdant Waterways/Fixed Warp/Fixed Warp - WVWA_H01/WVWA_H01"
+            },
+            {
+                "name": "Karma Flower - WVWA_A06",
+                "ref": "Verdant Waterways/Karma Flower/Karma Flower - WVWA_A06/WVWA_A06"
+            },
+            {
+                "name": "Karma Flower - WVWA_B02",
+                "ref": "Verdant Waterways/Karma Flower/Karma Flower - WVWA_B02/WVWA_B02"
+            },
+            {
+                "name": "Level Token - WVWA",
+                "ref": "Verdant Waterways/Level Token/Level Token - WVWA/WVWA"
+            },
+            {
+                "name": "Pearl - TEXT_KITESDAY",
+                "ref": "Verdant Waterways/Pearl/Pearl - TEXT_KITESDAY/TEXT_KITESDAY"
+            },
+            {
+                "name": "Shelter - WVWA_S01",
+                "ref": "Verdant Waterways/Shelter/Shelter - WVWA_S01/WVWA_S01"
+            },
+            {
+                "name": "Shelter - WVWA_S02",
+                "ref": "Verdant Waterways/Shelter/Shelter - WVWA_S02/WVWA_S02"
+            },
+            {
+                "name": "Shelter - WVWA_S03",
+                "ref": "Verdant Waterways/Shelter/Shelter - WVWA_S03/WVWA_S03"
+            },
+            {
+                "name": "Spinning Top - Verdant Waterways",
+                "ref": "Verdant Waterways/Spinning Top/Spinning Top - Verdant Waterways/Verdant Waterways"
+            }
+        ],
+        "map_locations": [
+            {
+                "map": "Summary_watcher",
+                "x": 148,
+                "y": 551,
+                "size": 24,
+                "shape": "rect",
+                "orientation": "north"
+            },
+            {
+                "map": "Summary_watcher",
+                "x": 2400,
+                "y": 770,
+                "size": 24,
+                "shape": "rect",
+                "orientation": "north"
+            }
+        ]
+    }
+]

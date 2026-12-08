@@ -53,6 +53,7 @@ if not IS_ITEMS_ONLY then -- <--- use variant info to optimize loading
     Tracker:AddLocations("locations/Undergrowth.jsonc")
     Tracker:AddLocations("locations/Waterfront Facility.jsonc")
 
+    Tracker:AddLocations("locations/watcher/Summary.jsonc")
     Tracker:AddLocations("locations/watcher/Shattered Terrace.jsonc")
     Tracker:AddLocations("locations/watcher/Salination.jsonc")
     Tracker:AddLocations("locations/watcher/Fetid Glen.jsonc")

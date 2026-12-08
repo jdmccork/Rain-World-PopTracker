@@ -128,21 +128,22 @@ SLUGCAT_RESET_CODES = {
     "notsaint", 
     "notriv", 
     "notinv",
-    "crunch"
+    "crunch",
+    "notwatcher"
 }
 
 SLUGCAT_CODES = 
 {
-    ["monk"] = {"nothunter", "notarti", "notspearmaster", "notsaint", "notriv", "notinv"},
-    ["survivor"] = {"nothunter", "notarti", "notspearmaster", "notsaint", "notriv", "notinv"},
-    ["hunter"] = {"notarti", "crunch", "notspearmaster", "notsaint", "notriv", "notinv"},
-    ["gourmand"] = {"nothunter",  "notarti", "crunch", "notspearmaster", "notsaint", "notriv", "MSC", "notinv"},
-    ["arti"] = {"nothunter", "crunch", "notspearmaster", "notsaint", "notriv", "MSC", "notinv"},
-    ["riv"] = {"nothunter",  "notarti", "notspearmaster", "notsaint", "MSC", "notinv"},
-    ["spearmaster"] = {"nothunter",  "notarti", "crunch", "notsaint", "notriv", "MSC", "notinv"},
-    ["saint"] = {"nothunter",  "notarti", "notspearmaster", "notriv", "MSC", "notinv"},
-    ["inv"] = {"nothunter",  "notarti", "crunch", "notspearmaster", "notsaint", "notriv", "MSC"},
-    ["watcher"] = {"nothunter",  "notarti", "crunch", "notspearmaster", "notsaint", "notriv", "Watcher_DLC"}
+    ["monk"] = {"nothunter", "notarti", "notspearmaster", "notsaint", "notriv", "notinv", "notwatcher"},
+    ["survivor"] = {"nothunter", "notarti", "notspearmaster", "notsaint", "notriv", "notinv", "notwatcher"},
+    ["hunter"] = {"notarti", "crunch", "notspearmaster", "notsaint", "notriv", "notinv", "notwatcher"},
+    ["gourmand"] = {"nothunter",  "notarti", "crunch", "notspearmaster", "notsaint", "notriv", "MSC", "notinv", "notwatcher"},
+    ["arti"] = {"nothunter", "crunch", "notspearmaster", "notsaint", "notriv", "MSC", "notinv", "notwatcher"},
+    ["riv"] = {"nothunter",  "notarti", "notspearmaster", "notsaint", "MSC", "notinv", "notwatcher"},
+    ["spearmaster"] = {"nothunter",  "notarti", "crunch", "notsaint", "notriv", "MSC", "notinv", "notwatcher"},
+    ["saint"] = {"nothunter",  "notarti", "notspearmaster", "notriv", "MSC", "notinv", "notwatcher"},
+    ["inv"] = {"nothunter",  "notarti", "crunch", "notspearmaster", "notsaint", "notriv", "MSC", "notwatcher"},
+    ["watcher"] = {"nothunter",  "notarti", "notspearmaster", "notsaint", "notriv", "Watcher_DLC"}
 }
 
 SAINT_TABLE =
