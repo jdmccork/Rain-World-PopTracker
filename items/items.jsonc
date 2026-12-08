@@ -1,6 +1,16 @@
 [
   //more info: https://github.com/black-sliver/PopTracker/blob/master/doc/PACKS.md#items
   {
+    "name": "False_item",
+    "type": "toggle",
+    "codes": "false"
+  },
+  {
+    "name": "True_item",
+    "type": "toggle",
+    "codes": "true"
+  },
+  {
     "name": "AutoTab",
     "type": "toggle",
     "img": "images/items/Settings/autotab.png",

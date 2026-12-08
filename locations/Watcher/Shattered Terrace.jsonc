@@ -44,6 +44,7 @@
                 "children":[
                     {
                         "name": "Level Token - WARA",
+                        "access_rules": ["[Shattered_Terrace_East-access],Shattered_Terrace_East-ool"],
                         "sections":[
                             {
                                 "name": "WARA",
@@ -67,6 +68,7 @@
                 "children":[
                     {
                         "name": "Shelter - WARA_S22",
+                        "access_rules": ["[Shattered_Terrace_East-access],Shattered_Terrace_East-ool"],
                         "sections":[
                             {
                                 "name": "WARA_S22",
@@ -101,6 +103,7 @@
                     },
                     {
                         "name": "Shelter - WARA_S24",
+                        "access_rules": ["[Shattered_Terrace_East-access],Shattered_Terrace_East-ool"],
                         "sections":[
                             {
                                 "name": "WARA_S24",
@@ -123,6 +126,7 @@
                 "children":[
                     {
                         "name": "Fixed Warp - WARA_P09",
+                        "access_rules": ["[Shattered_Terrace_East-access],Shattered_Terrace_East-ool"],
                         "sections":[
                             {
                                 "name": "WARA_P09"
@@ -143,6 +147,7 @@
                 "children":[
                     {
                         "name": "Spinning Top - Shattered Terrace",
+                        "access_rules": ["[Shattered_Terrace_East-access],Shattered_Terrace_East-ool"],
                         "sections":[
                             {
                                 "name": "Shattered Terrace",
@@ -183,6 +188,7 @@
                     },
                     {
                         "name": "Karma Flower - WARA_P11",
+                        "access_rules": ["[Shattered_Terrace_East-access],Shattered_Terrace_East-ool"],
                         "sections":[
                             {
                                 "name": "WARA_P11",
@@ -200,6 +206,7 @@
                     },
                     {
                         "name": "Karma Flower - WARA_P16",
+                        "access_rules": ["[Shattered_Terrace_East-access],Shattered_Terrace_East-ool"],
                         "sections":[
                             {
                                 "name": "WARA_P16",

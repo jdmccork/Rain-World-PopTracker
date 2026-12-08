@@ -239,7 +239,7 @@
         "codes": "Warp-Aether_Ridge-Torrential_Railways,region_logic,warp"
     },
     {
-        "name": "Fixed Warp between Aether Ridge and Torrid Desert",
+        "name": "Spinning Top Warp between Aether Ridge and Torrid Desert",
         "type": "toggle",
         "img": "images/items/Warps/WARF.png",
         "img_mods": "overlay|images/items/Warps/WTDA_bottom.png",
@@ -253,7 +253,7 @@
         "codes": "Warp-Badlands-Daemon,region_logic,warp"
     },
     {
-        "name": "Fixed Warp between Badlands and Fractured Gateways",
+        "name": "Spinning Top Warp between Badlands and Fractured Gateways",
         "type": "toggle",
         "img": "images/items/Warps/WBLA.png",
         "img_mods": "overlay|images/items/Warps/WVWB_bottom.png",
@@ -267,7 +267,7 @@
         "codes": "Warp-Badlands-Migration_Path,region_logic,warp"
     },
     {
-        "name": "Fixed Warp between Badlands and Torrid Desert",
+        "name": "Spinning Top Warp between Badlands and Torrid Desert",
         "type": "toggle",
         "img": "images/items/Warps/WBLA.png",
         "img_mods": "overlay|images/items/Warps/WTDA_bottom.png",
@@ -281,7 +281,7 @@
         "codes": "Warp-Cold_Storage-Daemon,region_logic,warp"
     },
     {
-        "name": "Fixed Warp between Cold Storage and Fractured Gateways",
+        "name": "Spinning Top Warp between Cold Storage and Fractured Gateways",
         "type": "toggle",
         "img": "images/items/Warps/WARD.png",
         "img_mods": "overlay|images/items/Warps/WVWB_bottom.png",
@@ -407,7 +407,7 @@
         "codes": "Warp-Fetid_Glen-Fractured_Gateways,region_logic,warp"
     },
     {
-        "name": "Fixed Warp between Fetid Glen and Verdant Waterways",
+        "name": "Spinning Top Warp between Fetid Glen and Verdant Waterways",
         "type": "toggle",
         "img": "images/items/Warps/WARC.png",
         "img_mods": "overlay|images/items/Warps/WVWA_bottom.png",
@@ -421,7 +421,7 @@
         "codes": "Warp-Heat_Ducts-Daemon,region_logic,warp"
     },
     {
-        "name": "Fixed Warp between Heat Ducts and Stormy Coast",
+        "name": "Spinning Top Warp between Heat Ducts and Stormy Coast",
         "type": "toggle",
         "img": "images/items/Warps/WARE.png",
         "img_mods": "overlay|images/items/Warps/WSKC_bottom.png",
@@ -435,7 +435,7 @@
         "codes": "Warp-Heat_Ducts-Torrid_Desert,region_logic,warp"
     },
     {
-        "name": "Fixed Warp between Heat Ducts and Turbulent Pump",
+        "name": "Spinning Top Warp between Heat Ducts and Turbulent Pump",
         "type": "toggle",
         "img": "images/items/Warps/WARE.png",
         "img_mods": "overlay|images/items/Warps/WRFB_bottom.png",
@@ -526,28 +526,28 @@
         "codes": "Warp-Salination-Heat_Ducts,region_logic,warp"
     },
     {
-        "name": "Fixed Warp between Shattered Terrace and Ancient Urban",
+        "name": "Spinning Top Warp between Shattered Terrace and Ancient Urban",
         "type": "toggle",
         "img": "images/items/Warps/WARA.png",
         "img_mods": "overlay|images/items/Warps/WAUA_bottom.png",
         "codes": "Warp-Shattered_Terrace-Ancient_Urban,region_logic,warp"
     },
     {
-        "name": "Fixed Warp between Shattered Terrace and Fetid Glen",
+        "name": "Spinning Top Warp between Shattered Terrace and Fetid Glen",
         "type": "toggle",
         "img": "images/items/Warps/WARA.png",
         "img_mods": "overlay|images/items/Warps/WARC_bottom.png",
         "codes": "Warp-Shattered_Terrace-Fetid_Glen,region_logic,warp"
     },
     {
-        "name": "Fixed Warp between Shattered Terrace and Salination",
+        "name": "Spinning Top Warp between Shattered Terrace and Salination",
         "type": "toggle",
         "img": "images/items/Warps/WARA.png",
         "img_mods": "overlay|images/items/Warps/WARB_bottom.png",
         "codes": "Warp-Shattered_Terrace-Salination,region_logic,warp"
     },
     {
-        "name": "Fixed Warp between Shattered Terrace and Signal Spires",
+        "name": "Spinning Top Warp between Shattered Terrace and Signal Spires",
         "type": "toggle",
         "img": "images/items/Warps/WARA.png",
         "img_mods": "overlay|images/items/Warps/WPTA_bottom.png",
@@ -561,7 +561,7 @@
         "codes": "Warp-Signal_Spires-Daemon,region_logic,warp"
     },
     {
-        "name": "Fixed Warp between Signal Spires and Stormy Coast",
+        "name": "Spinning Top Warp between Signal Spires and Stormy Coast",
         "type": "toggle",
         "img": "images/items/Warps/WPTA.png",
         "img_mods": "overlay|images/items/Warps/WSKC_bottom.png",
@@ -610,7 +610,7 @@
         "codes": "Warp-Turbulent_Pump-Daemon,region_logic,warp"
     },
     {
-        "name": "Fixed Warp between Turbulent Pump and Desolate Tract",
+        "name": "Spinning Top Warp between Turbulent Pump and Desolate Tract",
         "type": "toggle",
         "img": "images/items/Warps/WRFB.png",
         "img_mods": "overlay|images/items/Warps/WTDB_bottom.png",

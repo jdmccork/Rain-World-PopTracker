@@ -40,7 +40,7 @@
             },
             {
               "type": "group",
-              "header": "Gates",
+              "header": "Gates/Warps",
               "dock": "left",
               "content": {
                 "type": "layout",

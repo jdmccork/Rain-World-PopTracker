@@ -1,6 +1,10 @@
 local all_objects = {}
 
 function get_objects(scug, region, msc)
+    if scug == "watcher" then
+        return get_objects_watcher(region)
+    end
+    
     if next(all_objects) == nil then
         all_objects = TableConcat(create_objects(), all_objects)
     end
