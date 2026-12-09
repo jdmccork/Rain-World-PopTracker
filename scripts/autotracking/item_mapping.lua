@@ -144,7 +144,19 @@ DUMMYITEMS = {
     [149] = {"Outer_Rim_Ripple7", "progressive"},
     [150] = {"Outer_Rim_Ripple9", "progressive"},
     [151] = {"Daemon", "progressive"},
-    [152] = {"Ripplespace", "progressive"}
+    [152] = {"Ripplespace", "progressive"},
+    [153] = {"subsanity", "progressive"},
+    [154] = {"aquatic-perk", "toggle"},
+    [155] = {"aquatic-perk-option", "toggle"},
+    [156] = {"jump-perk", "toggle"},
+    [157] = {"jump-perk-option", "toggle"},
+    [158] = {"difficulty_submerged", "progressive"},
+    [159] = {"echo_difficulty", "consumable"},
+    [160] = {"chieftain_difficulty", "consumable"},
+    [161] = {"outlaw_difficulty", "consumable"},
+    [162] = {"hunter_difficulty", "consumable"},
+    [163] = {"monk_difficulty", "consumable"},
+    [164] = {"nomad_difficulty", "consumable"}
 }
 
 ITEM_MAPPING = {
