@@ -1,14 +1,16 @@
 [
     {
         "name": "Aether Ridge",
-        "access_rules": ["[Aether_Ridge-access],Aether_Ridge-ool"],
-        "children":[
+        "access_rules": [
+            "[Aether_Ridge-access],Aether_Ridge-ool"
+        ],
+        "children": [
             {
                 "name": "Arena Token",
-                "children":[
+                "children": [
                     {
                         "name": "Arena Token - BigMoth",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "BigMoth"
                             }
@@ -17,7 +19,10 @@
                             {
                                 "map": "Watcher_Aether_Ridge",
                                 "x": 1503,
-                                "y": 250
+                                "y": 250,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -25,10 +30,10 @@
             },
             {
                 "name": "Level Token",
-                "children":[
+                "children": [
                     {
                         "name": "Level Token - WARF",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARF",
                                 "chest_unopened_img": "images/icons/Level Token.png",
@@ -39,7 +44,10 @@
                             {
                                 "map": "Watcher_Aether_Ridge",
                                 "x": 235,
-                                "y": 833
+                                "y": 833,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -48,10 +56,10 @@
             {
                 "name": "Shelter",
                 "visibility_rules": "sheltersanity",
-                "children":[
+                "children": [
                     {
                         "name": "Shelter - WARF_S01",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARF_S01",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -62,13 +70,16 @@
                             {
                                 "map": "Watcher_Aether_Ridge",
                                 "x": 1613,
-                                "y": 145
+                                "y": 145,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WARF_S02",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARF_S02",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -79,13 +90,16 @@
                             {
                                 "map": "Watcher_Aether_Ridge",
                                 "x": 1175,
-                                "y": 364
+                                "y": 364,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WARF_S03",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARF_S03",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -96,13 +110,16 @@
                             {
                                 "map": "Watcher_Aether_Ridge",
                                 "x": 320,
-                                "y": 447
+                                "y": 447,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WARF_S14",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARF_S14",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -113,13 +130,16 @@
                             {
                                 "map": "Watcher_Aether_Ridge",
                                 "x": 482,
-                                "y": 374
+                                "y": 374,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WARF_S04",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARF_S04",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -130,13 +150,16 @@
                             {
                                 "map": "Watcher_Aether_Ridge",
                                 "x": 1021,
-                                "y": 627
+                                "y": 627,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WARF_S06",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARF_S06",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -147,13 +170,16 @@
                             {
                                 "map": "Watcher_Aether_Ridge",
                                 "x": 844,
-                                "y": 855
+                                "y": 855,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WARF_S08",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARF_S08",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -164,13 +190,16 @@
                             {
                                 "map": "Watcher_Aether_Ridge",
                                 "x": 549,
-                                "y": 175
+                                "y": 175,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WARF_S18",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARF_S18",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -181,13 +210,16 @@
                             {
                                 "map": "Watcher_Aether_Ridge",
                                 "x": 314,
-                                "y": 681
+                                "y": 681,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WARF_S32",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARF_S32",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -198,7 +230,10 @@
                             {
                                 "map": "Watcher_Aether_Ridge",
                                 "x": 609,
-                                "y": 543
+                                "y": 543,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -206,10 +241,10 @@
             },
             {
                 "name": "Fixed Warp",
-                "children":[
+                "children": [
                     {
                         "name": "Fixed Warp - WARF_D06",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARF_D06"
                             }
@@ -218,13 +253,16 @@
                             {
                                 "map": "Watcher_Aether_Ridge",
                                 "x": 879,
-                                "y": 791
+                                "y": 791,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WARF_B14",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARF_B14"
                             }
@@ -233,13 +271,16 @@
                             {
                                 "map": "Watcher_Aether_Ridge",
                                 "x": 258,
-                                "y": 482
+                                "y": 482,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WARF_D15",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARF_D15"
                             }
@@ -248,13 +289,16 @@
                             {
                                 "map": "Watcher_Aether_Ridge",
                                 "x": 586,
-                                "y": 593
+                                "y": 593,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WARF_D30",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARF_D30"
                             }
@@ -263,13 +307,16 @@
                             {
                                 "map": "Watcher_Aether_Ridge",
                                 "x": 1158,
-                                "y": 526
+                                "y": 526,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WARF_A06",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARF_A06"
                             }
@@ -278,13 +325,16 @@
                             {
                                 "map": "Watcher_Aether_Ridge",
                                 "x": 1585,
-                                "y": 81
+                                "y": 81,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WARF_B11",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARF_B11"
                             }
@@ -293,13 +343,16 @@
                             {
                                 "map": "Watcher_Aether_Ridge",
                                 "x": 519,
-                                "y": 245
+                                "y": 245,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WARF_B33",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARF_B33"
                             }
@@ -308,7 +361,10 @@
                             {
                                 "map": "Watcher_Aether_Ridge",
                                 "x": 54,
-                                "y": 732
+                                "y": 732,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -316,21 +372,24 @@
             },
             {
                 "name": "Spinning Top",
-                "children":[
+                "children": [
                     {
                         "name": "Spinning Top - Aether Ridge",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "Aether Ridge",
-                                "chest_opened_img": "images/gathered/Spinning Top.png",
-                                "chest_unopened_img": "images/icons/Spinning Top.png"
+                                "chest_unopened_img": "images/icons/Spinning Top.png",
+                                "chest_opened_img": "images/gathered/Spinning Top.png"
                             }
                         ],
                         "map_locations": [
                             {
                                 "map": "Watcher_Aether_Ridge",
                                 "x": 42,
-                                "y": 694
+                                "y": 694,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -339,10 +398,10 @@
             {
                 "name": "Karma Flower",
                 "visibility_rules": "flowerchecks",
-                "children":[
+                "children": [
                     {
                         "name": "Karma Flower - WARF_A09",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARF_A09",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
@@ -353,13 +412,16 @@
                             {
                                 "map": "Watcher_Aether_Ridge",
                                 "x": 1637,
-                                "y": 209
+                                "y": 209,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Karma Flower - WARF_B28",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARF_B28",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
@@ -370,13 +432,16 @@
                             {
                                 "map": "Watcher_Aether_Ridge",
                                 "x": 553,
-                                "y": 213
+                                "y": 213,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Karma Flower - WARF_C07",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARF_C07",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
@@ -387,13 +452,16 @@
                             {
                                 "map": "Watcher_Aether_Ridge",
                                 "x": 357,
-                                "y": 437
+                                "y": 437,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Karma Flower - WARF_C06",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARF_C06",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
@@ -404,13 +472,16 @@
                             {
                                 "map": "Watcher_Aether_Ridge",
                                 "x": 672,
-                                "y": 511
+                                "y": 511,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Karma Flower - WARF_G03",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARF_G03",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
@@ -421,140 +492,12 @@
                             {
                                 "map": "Watcher_Aether_Ridge",
                                 "x": 290,
-                                "y": 778
+                                "y": 778,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "name": "Fixed Warp Access Aether Ridge",
-        "children":[
-            {
-                "name": "Fixed Warp Status Shrouded_Stacks",
-                "access_rules": ["^$check_warp|Warp-Aether_Ridge-Shrouded_Stacks|Shrouded_Stacks"],
-                "sections":[
-                    {
-                        "name": "To Shrouded Stacks"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Aether_Ridge",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 855,
-                        "y": 791
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Sunbaked_Alley",
-                "access_rules": ["^$check_warp|Warp-Aether_Ridge-Sunbaked_Alley|Sunbaked_Alley"],
-                "sections":[
-                    {
-                        "name": "To Sunbaked Alley"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Aether_Ridge",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 234,
-                        "y": 482
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Daemon",
-                "access_rules": ["^$check_warp|Warp-Aether_Ridge-Daemon|Daemon"],
-                "sections":[
-                    {
-                        "name": "To Daemon"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Aether_Ridge",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 562,
-                        "y": 593
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Migration_Path_West",
-                "access_rules": ["^$check_warp|Warp-Aether_Ridge-Migration_Path|Migration_Path_West"],
-                "sections":[
-                    {
-                        "name": "To Migration Path (West side)"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Aether_Ridge",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 1134,
-                        "y": 526
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Torrential_Railways",
-                "access_rules": ["^$check_warp|Warp-Aether_Ridge-Torrential_Railways|Torrential_Railways"],
-                "sections":[
-                    {
-                        "name": "To Torrential Railways"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Aether_Ridge",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 1561,
-                        "y": 81
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Coral_Caves",
-                "access_rules": ["^$check_warp|Warp-Aether_Ridge-Coral_Caves|Coral_Caves"],
-                "sections":[
-                    {
-                        "name": "To Coral Caves"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Aether_Ridge",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 495,
-                        "y": 245
-                    }
-                ]
-            },
-            {
-                "name": "Spinning Top Warp Status",
-                "access_rules": ["^$check_warp|Warp-Aether_Ridge-Torrid_Desert|Torrid_Desert"],
-                "sections":[
-                    {
-                        "name": "To Torrid Desert"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Aether_Ridge",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 30,
-                        "y": 732
                     }
                 ]
             }

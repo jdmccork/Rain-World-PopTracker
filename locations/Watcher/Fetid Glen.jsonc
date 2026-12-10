@@ -1,14 +1,16 @@
 [
     {
         "name": "Fetid Glen",
-        "access_rules": ["[Fetid_Glen-access],Fetid_Glen-ool"],
-        "children":[
+        "access_rules": [
+            "[Fetid_Glen-access],Fetid_Glen-ool"
+        ],
+        "children": [
             {
                 "name": "Arena Token",
-                "children":[
+                "children": [
                     {
                         "name": "Arena Token - GraffitiBomb",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "GraffitiBomb"
                             }
@@ -17,13 +19,16 @@
                             {
                                 "map": "Watcher_Fetid_Glen",
                                 "x": 1612,
-                                "y": 429
+                                "y": 429,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Arena Token - BasiliskLizard",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "BasiliskLizard"
                             }
@@ -32,7 +37,10 @@
                             {
                                 "map": "Watcher_Fetid_Glen",
                                 "x": 867,
-                                "y": 193
+                                "y": 193,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -40,10 +48,10 @@
             },
             {
                 "name": "Pearl",
-                "children":[
+                "children": [
                     {
                         "name": "Pearl - TEXT_CONTEMPT",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "TEXT_CONTEMPT"
                             }
@@ -52,7 +60,10 @@
                             {
                                 "map": "Watcher_Fetid_Glen",
                                 "x": 635,
-                                "y": 221
+                                "y": 221,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -60,10 +71,10 @@
             },
             {
                 "name": "Level Token",
-                "children":[
+                "children": [
                     {
                         "name": "Level Token - WARC",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARC",
                                 "chest_unopened_img": "images/icons/Level Token.png",
@@ -74,7 +85,10 @@
                             {
                                 "map": "Watcher_Fetid_Glen",
                                 "x": 715,
-                                "y": 511
+                                "y": 511,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -83,10 +97,10 @@
             {
                 "name": "Shelter",
                 "visibility_rules": "sheltersanity",
-                "children":[
+                "children": [
                     {
                         "name": "Shelter - WARC_S01",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARC_S01",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -97,13 +111,16 @@
                             {
                                 "map": "Watcher_Fetid_Glen",
                                 "x": 1531,
-                                "y": 345
+                                "y": 345,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WARC_S02",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARC_S02",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -114,13 +131,16 @@
                             {
                                 "map": "Watcher_Fetid_Glen",
                                 "x": 988,
-                                "y": 500
+                                "y": 500,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WARC_S03",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARC_S03",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -131,13 +151,16 @@
                             {
                                 "map": "Watcher_Fetid_Glen",
                                 "x": 497,
-                                "y": 397
+                                "y": 397,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WARC_S04",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARC_S04",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -148,13 +171,16 @@
                             {
                                 "map": "Watcher_Fetid_Glen",
                                 "x": 718,
-                                "y": 181
+                                "y": 181,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WARC_S05",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARC_S05",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -165,13 +191,16 @@
                             {
                                 "map": "Watcher_Fetid_Glen",
                                 "x": 1277,
-                                "y": 189
+                                "y": 189,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WARC_S06",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARC_S06",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -182,13 +211,16 @@
                             {
                                 "map": "Watcher_Fetid_Glen",
                                 "x": 214,
-                                "y": 65
+                                "y": 65,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WARC_S07",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARC_S07",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -199,7 +231,10 @@
                             {
                                 "map": "Watcher_Fetid_Glen",
                                 "x": 1008,
-                                "y": 631
+                                "y": 631,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -207,10 +242,10 @@
             },
             {
                 "name": "Fixed Warp",
-                "children":[
+                "children": [
                     {
                         "name": "Fixed Warp - WARC_B12",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARC_B12"
                             }
@@ -219,13 +254,16 @@
                             {
                                 "map": "Watcher_Fetid_Glen",
                                 "x": 1861,
-                                "y": 366
+                                "y": 366,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WARC_E11",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARC_E11"
                             }
@@ -234,13 +272,16 @@
                             {
                                 "map": "Watcher_Fetid_Glen",
                                 "x": 1166,
-                                "y": 600
+                                "y": 600,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WARC_B07",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARC_B07"
                             }
@@ -249,13 +290,16 @@
                             {
                                 "map": "Watcher_Fetid_Glen",
                                 "x": 1208,
-                                "y": 419
+                                "y": 419,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WARC_F01",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARC_F01"
                             }
@@ -264,7 +308,10 @@
                             {
                                 "map": "Watcher_Fetid_Glen",
                                 "x": 76,
-                                "y": 104
+                                "y": 104,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -272,119 +319,26 @@
             },
             {
                 "name": "Spinning Top",
-                "children":[
+                "children": [
                     {
                         "name": "Spinning Top - Fetid Glen",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "Fetid Glen",
-                                "chest_opened_img": "images/gathered/Spinning Top.png",
-                                "chest_unopened_img": "images/icons/Spinning Top.png"
+                                "chest_unopened_img": "images/icons/Spinning Top.png",
+                                "chest_opened_img": "images/gathered/Spinning Top.png"
                             }
                         ],
                         "map_locations": [
                             {
                                 "map": "Watcher_Fetid_Glen",
                                 "x": 129,
-                                "y": 148
+                                "y": 148,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "name": "Fixed Warp Access Fetid Glen",
-        "children":[
-            {
-                "name": "Fixed Warp Status Salination",
-                "access_rules": ["^$check_warp|Warp-Salination-Fetid_Glen|Salination"],
-                "sections":[
-                    {
-                        "name": "To Salination"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Fetid_Glen",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 1841,
-                        "y": 366
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Fractured_Gateways",
-                "access_rules": ["^$check_warp|Warp-Fetid_Glen-Fractured_Gateways|Fractured_Gateways"],
-                "sections":[
-                    {
-                        "name": "To Fractured Gateways"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Fetid_Glen",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 1146,
-                        "y": 600
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Daemon",
-                "access_rules": ["^$check_warp|Warp-Fetid_Glen-Daemon|Daemon"],
-                "sections":[
-                    {
-                        "name": "To Daemon"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Fetid_Glen",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 1188,
-                        "y": 419
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Shattered_Terrace",
-                "access_rules": ["^$check_warp|Warp-Shattered_Terrace-Fetid_Glen|Shattered_Terrace"],
-                "sections":[
-                    {
-                        "name": "To Shattered Terrace (West)"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Fetid_Glen",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 96,
-                        "y": 104
-                    }
-                ]
-            },
-            {
-                "name": "Spinning Top Warp Status",
-                "access_rules": ["Warp-Fetid_Glen-Verdant_Waterways, Verdant_Waterways-access"],
-                "sections":[
-                    {
-                        "name": "From Verdant Waterways"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Fetid_Glen",
-                        "shape": "trapezoid",
-                        "orientation": "south",
-                        "size": 10,
-                        "x": 1321,
-                        "y": 216
                     }
                 ]
             }

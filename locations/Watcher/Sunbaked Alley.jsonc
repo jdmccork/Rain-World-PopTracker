@@ -1,14 +1,16 @@
 [
     {
         "name": "Sunbaked Alley",
-        "access_rules": ["[Sunbaked_Alley-access],Sunbaked_Alley-ool"],
-        "children":[
+        "access_rules": [
+            "[Sunbaked_Alley-access],Sunbaked_Alley-ool"
+        ],
+        "children": [
             {
                 "name": "Level Token",
-                "children":[
+                "children": [
                     {
                         "name": "Level Token - WSKB",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WSKB",
                                 "chest_unopened_img": "images/icons/Level Token.png",
@@ -19,7 +21,10 @@
                             {
                                 "map": "Watcher_Sunbaked_Alley",
                                 "x": 1001,
-                                "y": 171
+                                "y": 171,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -28,10 +33,10 @@
             {
                 "name": "Shelter",
                 "visibility_rules": "sheltersanity",
-                "children":[
+                "children": [
                     {
                         "name": "Shelter - WSKB_S06",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WSKB_S06",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -42,13 +47,16 @@
                             {
                                 "map": "Watcher_Sunbaked_Alley",
                                 "x": 482,
-                                "y": 203
+                                "y": 203,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WSKB_S0N",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WSKB_S0N",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -59,7 +67,10 @@
                             {
                                 "map": "Watcher_Sunbaked_Alley",
                                 "x": 971,
-                                "y": 228
+                                "y": 228,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -67,10 +78,10 @@
             },
             {
                 "name": "Fixed Warp",
-                "children":[
+                "children": [
                     {
                         "name": "Fixed Warp - WSKB_C18",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WSKB_C18"
                             }
@@ -79,13 +90,16 @@
                             {
                                 "map": "Watcher_Sunbaked_Alley",
                                 "x": 1014,
-                                "y": 251
+                                "y": 251,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WSKB_C07",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WSKB_C07"
                             }
@@ -94,13 +108,16 @@
                             {
                                 "map": "Watcher_Sunbaked_Alley",
                                 "x": 249,
-                                "y": 75
+                                "y": 75,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WSKB_N01",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WSKB_N01"
                             }
@@ -109,7 +126,10 @@
                             {
                                 "map": "Watcher_Sunbaked_Alley",
                                 "x": 584,
-                                "y": 228
+                                "y": 228,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -118,10 +138,10 @@
             {
                 "name": "Karma Flower",
                 "visibility_rules": "flowerchecks",
-                "children":[
+                "children": [
                     {
                         "name": "Karma Flower - WSKB_C12",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WSKB_C12",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
@@ -132,13 +152,16 @@
                             {
                                 "map": "Watcher_Sunbaked_Alley",
                                 "x": 276,
-                                "y": 262
+                                "y": 262,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Karma Flower - WSKB_C15",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WSKB_C15",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
@@ -149,13 +172,16 @@
                             {
                                 "map": "Watcher_Sunbaked_Alley",
                                 "x": 48,
-                                "y": 230
+                                "y": 230,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Karma Flower - WSKB_N06",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WSKB_N06",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
@@ -166,68 +192,12 @@
                             {
                                 "map": "Watcher_Sunbaked_Alley",
                                 "x": 611,
-                                "y": 142
+                                "y": 142,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "name": "Fixed Warp Access SunBaked Alley",
-        "children":[
-            {
-                "name": "Fixed Warp Status Aether_Ridge",
-                "access_rules": ["^$check_warp|Warp-Aether_Ridge-Sunbaked_Alley|Aether_Ridge"],
-                "sections":[
-                    {
-                        "name": "To Aether Ridge"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Sunbaked_Alley",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 994,
-                        "y": 251
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Rusted_Wrecks",
-                "access_rules": ["^$check_warp|Warp-Rusted_Wrecks-Sunbaked_Alley|Rusted_Wrecks"],
-                "sections":[
-                    {
-                        "name": "To Rusted Wrecks"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Sunbaked_Alley",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 229,
-                        "y": 75
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Daemon",
-                "access_rules": ["^$check_warp|Warp-Daemon-Sunbaked_Alley|Daemon"],
-                "sections":[
-                    {
-                        "name": "To Daemon"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Sunbaked_Alley",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 564,
-                        "y": 228
                     }
                 ]
             }

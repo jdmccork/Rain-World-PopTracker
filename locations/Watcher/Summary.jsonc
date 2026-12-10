@@ -1472,7 +1472,7 @@
             },
             {
                 "map": "Summary_watcher",
-                "x": 763,
+                "x": 795,
                 "y": 770,
                 "size": 24,
                 "shape": "rect",
@@ -1736,7 +1736,7 @@
         "map_locations": [
             {
                 "map": "Summary_watcher",
-                "x": 1710,
+                "x": 1765,
                 "y": 767,
                 "size": 24,
                 "shape": "rect",

@@ -1,14 +1,16 @@
 [
     {
         "name": "Torrential Railways",
-        "access_rules": ["[Torrential_Railways-access],Torrential_Railways-ool"],
-        "children":[
+        "access_rules": [
+            "[Torrential_Railways-access],Torrential_Railways-ool"
+        ],
+        "children": [
             {
                 "name": "Level Token",
-                "children":[
+                "children": [
                     {
                         "name": "Level Token - WSKA",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WSKA",
                                 "chest_unopened_img": "images/icons/Level Token.png",
@@ -19,7 +21,10 @@
                             {
                                 "map": "Watcher_Torrential_Railways",
                                 "x": 894,
-                                "y": 329
+                                "y": 329,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -28,10 +33,10 @@
             {
                 "name": "Shelter",
                 "visibility_rules": "sheltersanity",
-                "children":[
+                "children": [
                     {
                         "name": "Shelter - WSKA_S07",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WSKA_S07",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -42,13 +47,16 @@
                             {
                                 "map": "Watcher_Torrential_Railways",
                                 "x": 908,
-                                "y": 315
+                                "y": 315,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WSKA_S08",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WSKA_S08",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -59,13 +67,16 @@
                             {
                                 "map": "Watcher_Torrential_Railways",
                                 "x": 966,
-                                "y": 99
+                                "y": 99,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WSKA_S09",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WSKA_S09",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -76,13 +87,16 @@
                             {
                                 "map": "Watcher_Torrential_Railways",
                                 "x": 305,
-                                "y": 239
+                                "y": 239,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WSKA_S0N",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WSKA_S0N",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -93,7 +107,10 @@
                             {
                                 "map": "Watcher_Torrential_Railways",
                                 "x": 1534,
-                                "y": 227
+                                "y": 227,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -101,10 +118,10 @@
             },
             {
                 "name": "Fixed Warp",
-                "children":[
+                "children": [
                     {
                         "name": "Fixed Warp - WSKA_D07",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WSKA_D07"
                             }
@@ -113,13 +130,16 @@
                             {
                                 "map": "Watcher_Torrential_Railways",
                                 "x": 1033,
-                                "y": 143
+                                "y": 143,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WSKA_D13",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WSKA_D13"
                             }
@@ -128,13 +148,16 @@
                             {
                                 "map": "Watcher_Torrential_Railways",
                                 "x": 789,
-                                "y": 93
+                                "y": 93,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WSKA_N04",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WSKA_N04"
                             }
@@ -143,7 +166,10 @@
                             {
                                 "map": "Watcher_Torrential_Railways",
                                 "x": 1574,
-                                "y": 247
+                                "y": 247,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -152,10 +178,10 @@
             {
                 "name": "Karma Flower",
                 "visibility_rules": "flowerchecks",
-                "children":[
+                "children": [
                     {
                         "name": "Karma Flower - WSKA_D10",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WSKA_D10",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
@@ -166,13 +192,16 @@
                             {
                                 "map": "Watcher_Torrential_Railways",
                                 "x": 968,
-                                "y": 76
+                                "y": 76,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Karma Flower - WSKA_D18",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WSKA_D18",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
@@ -183,68 +212,12 @@
                             {
                                 "map": "Watcher_Torrential_Railways",
                                 "x": 552,
-                                "y": 54
+                                "y": 54,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "name": "Fixed Warp Access Torrential Railways",
-        "children":[
-            {
-                "name": "Fixed Warp Status Daemon",
-                "access_rules": ["^$check_warp|Warp-Daemon-Torrential_Railways|Daemon"],
-                "sections":[
-                    {
-                        "name": "To Daemon"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Torrential_Railways",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 1053,
-                        "y": 143
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Aether_Ridge",
-                "access_rules": ["^$check_warp|Warp-Aether_Ridge-Torrential_Railways|Aether_Ridge"],
-                "sections":[
-                    {
-                        "name": "To Aether Ridge"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Torrential_Railways",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 769,
-                        "y": 93
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Pillar_Grove",
-                "access_rules": ["^$check_warp|Warp-Pillar_Grove-Torrential_Railways|Pillar_Grove"],
-                "sections":[
-                    {
-                        "name": "To Pillar Grove"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Torrential_Railways",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 1594,
-                        "y": 247
                     }
                 ]
             }

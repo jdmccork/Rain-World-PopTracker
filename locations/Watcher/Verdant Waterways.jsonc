@@ -1,14 +1,16 @@
 [
     {
         "name": "Verdant Waterways",
-        "access_rules": ["[Verdant_Waterways-access],Verdant_Waterways-ool"],
-        "children":[
+        "access_rules": [
+            "[Verdant_Waterways-access],Verdant_Waterways-ool"
+        ],
+        "children": [
             {
                 "name": "Level Token",
-                "children":[
+                "children": [
                     {
                         "name": "Level Token - WVWA",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WVWA",
                                 "chest_unopened_img": "images/icons/Level Token.png",
@@ -19,7 +21,10 @@
                             {
                                 "map": "Watcher_Verdant_Waterways",
                                 "x": 50,
-                                "y": 357
+                                "y": 357,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -27,10 +32,10 @@
             },
             {
                 "name": "Pearl",
-                "children":[
+                "children": [
                     {
                         "name": "Pearl - TEXT_KITESDAY",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "TEXT_KITESDAY"
                             }
@@ -39,7 +44,10 @@
                             {
                                 "map": "Watcher_Verdant_Waterways",
                                 "x": 371,
-                                "y": 337
+                                "y": 337,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -47,10 +55,10 @@
             },
             {
                 "name": "Arena Token",
-                "children":[
+                "children": [
                     {
                         "name": "Arena Token - Pomegranate",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "Pomegranate"
                             }
@@ -59,7 +67,10 @@
                             {
                                 "map": "Watcher_Verdant_Waterways",
                                 "x": 727,
-                                "y": 133
+                                "y": 133,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -68,10 +79,10 @@
             {
                 "name": "Shelter",
                 "visibility_rules": "sheltersanity",
-                "children":[
+                "children": [
                     {
                         "name": "Shelter - WVWA_S01",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WVWA_S01",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -82,13 +93,16 @@
                             {
                                 "map": "Watcher_Verdant_Waterways",
                                 "x": 138,
-                                "y": 533
+                                "y": 533,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WVWA_S02",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WVWA_S02",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -99,13 +113,16 @@
                             {
                                 "map": "Watcher_Verdant_Waterways",
                                 "x": 936,
-                                "y": 512
+                                "y": 512,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WVWA_S03",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WVWA_S03",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -116,7 +133,10 @@
                             {
                                 "map": "Watcher_Verdant_Waterways",
                                 "x": 795,
-                                "y": 180
+                                "y": 180,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -124,10 +144,10 @@
             },
             {
                 "name": "Fixed Warp",
-                "children":[
+                "children": [
                     {
                         "name": "Fixed Warp - WVWA_E01",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WVWA_E01"
                             }
@@ -136,13 +156,16 @@
                             {
                                 "map": "Watcher_Verdant_Waterways",
                                 "x": 1363,
-                                "y": 522
+                                "y": 522,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WVWA_A09",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WVWA_A09"
                             }
@@ -151,13 +174,16 @@
                             {
                                 "map": "Watcher_Verdant_Waterways",
                                 "x": 496,
-                                "y": 286
+                                "y": 286,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WVWA_H01",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WVWA_H01"
                             }
@@ -166,13 +192,16 @@
                             {
                                 "map": "Watcher_Verdant_Waterways",
                                 "x": 109,
-                                "y": 287
+                                "y": 287,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WVWA_F03",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WVWA_F03"
                             }
@@ -181,7 +210,10 @@
                             {
                                 "map": "Watcher_Verdant_Waterways",
                                 "x": 133,
-                                "y": 75
+                                "y": 75,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -189,21 +221,24 @@
             },
             {
                 "name": "Spinning Top",
-                "children":[
+                "children": [
                     {
                         "name": "Spinning Top - Verdant Waterways",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "Verdant Waterways",
-                                "chest_opened_img": "images/gathered/Spinning Top.png",
-                                "chest_unopened_img": "images/icons/Spinning Top.png"
+                                "chest_unopened_img": "images/icons/Spinning Top.png",
+                                "chest_opened_img": "images/gathered/Spinning Top.png"
                             }
                         ],
                         "map_locations": [
                             {
                                 "map": "Watcher_Verdant_Waterways",
                                 "x": 163,
-                                "y": 46
+                                "y": 46,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -212,10 +247,10 @@
             {
                 "name": "Karma Flower",
                 "visibility_rules": "flowerchecks",
-                "children":[
+                "children": [
                     {
                         "name": "Karma Flower - WVWA_B02",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WVWA_B02",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
@@ -226,13 +261,16 @@
                             {
                                 "map": "Watcher_Verdant_Waterways",
                                 "x": 719,
-                                "y": 282
+                                "y": 282,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Karma Flower - WVWA_A06",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WVWA_A06",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
@@ -243,86 +281,12 @@
                             {
                                 "map": "Watcher_Verdant_Waterways",
                                 "x": 65,
-                                "y": 417
+                                "y": 417,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "name": "Fixed Warp Access Verdent Waterways",
-        "children":[
-            {
-                "name": "Fixed Warp Status Turbulent_Pump",
-                "access_rules": ["^$check_warp|Warp-Turbulent_Pump-Verdant_Waterways|Turbulent_Pump"],
-                "sections":[
-                    {
-                        "name": "To Turbulant Pump"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Verdant_Waterways",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 1343,
-                        "y": 522
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Daemon",
-                "access_rules": ["^$check_warp|Warp-Daemon-Verdant_Waterways|Daemon"],
-                "sections":[
-                    {
-                        "name": "To Daemon"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Verdant_Waterways",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 476,
-                        "y": 286
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Signal_Spires",
-                "access_rules": ["^$check_warp|Warp-Signal_Spires-Verdant_Waterways|Signal_Spires"],
-                "sections":[
-                    {
-                        "name": "To Signal Spires"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Verdant_Waterways",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 129,
-                        "y": 287
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Fetid_Glen",
-                "access_rules": ["^$check_warp|Warp-Fetid_Glen-Verdant_Waterways|Fetid_Glen"],
-                "sections":[
-                    {
-                        "name": "To Fetid Glen"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Verdant_Waterways",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 153,
-                        "y": 75
                     }
                 ]
             }

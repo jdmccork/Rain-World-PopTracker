@@ -84,6 +84,8 @@ if not IS_ITEMS_ONLY then -- <--- use variant info to optimize loading
     Tracker:AddLocations("locations/watcher/Unfortunate Evolution.jsonc")
     Tracker:AddLocations("locations/watcher/Crumbling Fringes.jsonc")
     Tracker:AddLocations("locations/watcher/Daemon.jsonc")
+
+    Tracker:AddLocations("locations/watcher/Warps.jsonc")
 end
 
 --Static mappings used in logic defaults

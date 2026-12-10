@@ -1,14 +1,16 @@
 [
     {
         "name": "Daemon",
-        "access_rules": ["[Daemon-access],Daemon-ool"],
-        "children":[
+        "access_rules": [
+            "[Daemon-access],Daemon-ool"
+        ],
+        "children": [
             {
                 "name": "Fixed Warp",
-                "children":[
+                "children": [
                     {
                         "name": "Fixed Warp - WRSA_C01",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WRSA_C01"
                             }
@@ -17,13 +19,16 @@
                             {
                                 "map": "Watcher_Daemon",
                                 "x": 643,
-                                "y": 160
+                                "y": 160,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WRSA_D01",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WRSA_D01"
                             }
@@ -32,7 +37,10 @@
                             {
                                 "map": "Watcher_Daemon",
                                 "x": 281,
-                                "y": 91
+                                "y": 91,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -41,10 +49,10 @@
             {
                 "name": "Karma Flower",
                 "visibility_rules": "flowerchecks",
-                "children":[
+                "children": [
                     {
                         "name": "Karma Flower - WRSA_L01",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WRSA_L01",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
@@ -55,13 +63,16 @@
                             {
                                 "map": "Watcher_Daemon",
                                 "x": 499,
-                                "y": 118
+                                "y": 118,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Karma Flower - WRSA_J01",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WRSA_J01",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
@@ -72,7 +83,10 @@
                             {
                                 "map": "Watcher_Daemon",
                                 "x": 759,
-                                "y": 39
+                                "y": 39,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }

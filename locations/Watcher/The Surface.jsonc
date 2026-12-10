@@ -1,14 +1,16 @@
 [
     {
         "name": "The Surface",
-        "access_rules": ["[The_Surface-access],The_Surface-ool"],
-        "children":[
+        "access_rules": [
+            "[The_Surface-access],The_Surface-ool"
+        ],
+        "children": [
             {
                 "name": "Arena Token",
-                "children":[
+                "children": [
                     {
                         "name": "Arena Token - BlizzardLizard",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "BlizzardLizard"
                             }
@@ -17,7 +19,10 @@
                             {
                                 "map": "Watcher_The_Surface",
                                 "x": 682,
-                                "y": 533
+                                "y": 533,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -25,11 +30,14 @@
             },
             {
                 "name": "Pearl",
-                "children":[
+                "children": [
                     {
                         "name": "Pearl - AUDIO_GROOVE",
-                        "access_rules": ["jump-perk", "ripple4"],
-                        "sections":[
+                        "access_rules": [
+                            "jump-perk",
+                            "ripple4"
+                        ],
+                        "sections": [
                             {
                                 "name": "AUDIO_GROOVE"
                             }
@@ -38,7 +46,10 @@
                             {
                                 "map": "Watcher_The_Surface",
                                 "x": 606,
-                                "y": 839
+                                "y": 839,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -46,10 +57,10 @@
             },
             {
                 "name": "Level Token",
-                "children":[
+                "children": [
                     {
                         "name": "Level Token - WARG",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARG",
                                 "chest_unopened_img": "images/icons/Level Token.png",
@@ -60,7 +71,10 @@
                             {
                                 "map": "Watcher_The_Surface",
                                 "x": 1135,
-                                "y": 513
+                                "y": 513,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -69,10 +83,10 @@
             {
                 "name": "Shelter",
                 "visibility_rules": "sheltersanity",
-                "children":[
+                "children": [
                     {
                         "name": "Shelter - WARG_S10",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARG_S10",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -83,13 +97,16 @@
                             {
                                 "map": "Watcher_The_Surface",
                                 "x": 755,
-                                "y": 549
+                                "y": 549,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WARG_S16",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARG_S16",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -100,13 +117,16 @@
                             {
                                 "map": "Watcher_The_Surface",
                                 "x": 982,
-                                "y": 675
+                                "y": 675,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WARG_S20",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARG_S20",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -117,13 +137,16 @@
                             {
                                 "map": "Watcher_The_Surface",
                                 "x": 503,
-                                "y": 775
+                                "y": 775,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WARG_S21",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARG_S21",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -134,13 +157,16 @@
                             {
                                 "map": "Watcher_The_Surface",
                                 "x": 89,
-                                "y": 773
+                                "y": 773,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WARG_S26",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARG_S26",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -151,13 +177,16 @@
                             {
                                 "map": "Watcher_The_Surface",
                                 "x": 1410,
-                                "y": 553
+                                "y": 553,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WARG_S27",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARG_S27",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -168,7 +197,10 @@
                             {
                                 "map": "Watcher_The_Surface",
                                 "x": 952,
-                                "y": 461
+                                "y": 461,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -176,10 +208,10 @@
             },
             {
                 "name": "Fixed Warp",
-                "children":[
+                "children": [
                     {
                         "name": "Fixed Warp - WARG_B31",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARG_B31"
                             }
@@ -188,13 +220,16 @@
                             {
                                 "map": "Watcher_The_Surface",
                                 "x": 1197,
-                                "y": 520
+                                "y": 520,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WARG_H20",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARG_H20"
                             }
@@ -203,13 +238,16 @@
                             {
                                 "map": "Watcher_The_Surface",
                                 "x": 948,
-                                "y": 626
+                                "y": 626,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WARG_W11",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARG_W11"
                             }
@@ -218,13 +256,16 @@
                             {
                                 "map": "Watcher_The_Surface",
                                 "x": 138,
-                                "y": 699
+                                "y": 699,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WARG_A06_FUTURE",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARG_A06_FUTURE"
                             }
@@ -233,13 +274,16 @@
                             {
                                 "map": "Watcher_The_Surface",
                                 "x": 1713,
-                                "y": 78
+                                "y": 78,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WARG_D06_FUTURE",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARG_D06_FUTURE"
                             }
@@ -248,7 +292,10 @@
                             {
                                 "map": "Watcher_The_Surface",
                                 "x": 863,
-                                "y": 449
+                                "y": 449,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -257,10 +304,10 @@
             {
                 "name": "Karma Flower",
                 "visibility_rules": "flowerchecks",
-                "children":[
+                "children": [
                     {
                         "name": "Karma Flower - WARG_G05",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARG_G05",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
@@ -271,13 +318,16 @@
                             {
                                 "map": "Watcher_The_Surface",
                                 "x": 732,
-                                "y": 533
+                                "y": 533,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Karma Flower - WARG_G14",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARG_G14",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
@@ -288,13 +338,16 @@
                             {
                                 "map": "Watcher_The_Surface",
                                 "x": 759,
-                                "y": 634
+                                "y": 634,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Karma Flower - WARG_G21",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARG_G21",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
@@ -305,13 +358,16 @@
                             {
                                 "map": "Watcher_The_Surface",
                                 "x": 1136,
-                                "y": 689
+                                "y": 689,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Karma Flower - WARG_G30",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARG_G30",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
@@ -322,7 +378,10 @@
                             {
                                 "map": "Watcher_The_Surface",
                                 "x": 248,
-                                "y": 765
+                                "y": 765,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -332,11 +391,13 @@
     },
     {
         "name": "Fixed Warp",
-        "children":[
+        "children": [
             {
                 "name": "Fixed Warp Status Torrid_Desert",
-                "access_rules": ["^$check_warp|Warp-The_Surface-Torrid_Desert|Torrid_Desert"],
-                "sections":[
+                "access_rules": [
+                    "^$check_warp|Warp-The_Surface-Torrid_Desert|Torrid_Desert"
+                ],
+                "sections": [
                     {
                         "name": "To Torrid Desert"
                     }
@@ -344,17 +405,28 @@
                 "map_locations": [
                     {
                         "map": "Watcher_The_Surface",
-                        "shape": "trapezoid",
-                        "size": 10,
                         "x": 1217,
-                        "y": 520
+                        "y": 520,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "Summary_watcher",
+                        "x": 528,
+                        "y": 706,
+                        "size": 22,
+                        "shape": "concave_kite",
+                        "orientation": "west"
                     }
                 ]
             },
             {
-                "name": "Fixed Warp Status The_Surface",
-                "access_rules": ["^$check_warp|Warp-The_Surface-Daemon|The_Surface"],
-                "sections":[
+                "name": "Fixed Warp Status Daemon",
+                "access_rules": [
+                    "^$check_warp|Warp-The_Surface-Daemon|The_Surface"
+                ],
+                "sections": [
                     {
                         "name": "To Daemon"
                     }
@@ -362,17 +434,20 @@
                 "map_locations": [
                     {
                         "map": "Watcher_The_Surface",
-                        "shape": "trapezoid",
-                        "size": 10,
                         "x": 928,
-                        "y": 626
+                        "y": 626,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
             {
                 "name": "Fixed Warp Status Shrouded_Stacks",
-                "access_rules": ["^$check_warp|Warp-The_Surface-Shrouded_Stacks|Shrouded_Stacks"],
-                "sections":[
+                "access_rules": [
+                    "^$check_warp|Warp-The_Surface-Shrouded_Stacks|Shrouded_Stacks"
+                ],
+                "sections": [
                     {
                         "name": "To Shrouded Stacks"
                     }
@@ -380,17 +455,28 @@
                 "map_locations": [
                     {
                         "map": "Watcher_The_Surface",
-                        "shape": "trapezoid",
-                        "size": 10,
                         "x": 118,
-                        "y": 699
+                        "y": 699,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "Summary_watcher",
+                        "x": 1050,
+                        "y": 523,
+                        "size": 22,
+                        "shape": "concave_kite",
+                        "orientation": "east"
                     }
                 ]
             },
             {
                 "name": "Fixed Warp Status Cold_Storage",
-                "access_rules": ["^$check_warp|Warp-Cold_Storage-The_Surface|Cold_Storage"],
-                "sections":[
+                "access_rules": [
+                    "^$check_warp|Warp-Cold_Storage-The_Surface|Cold_Storage"
+                ],
+                "sections": [
                     {
                         "name": "To Cold Storage"
                     }
@@ -398,17 +484,28 @@
                 "map_locations": [
                     {
                         "map": "Watcher_The_Surface",
-                        "shape": "trapezoid",
-                        "size": 10,
                         "x": 843,
-                        "y": 449
+                        "y": 449,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "Summary_watcher",
+                        "x": 1059,
+                        "y": 711,
+                        "size": 22,
+                        "shape": "concave_kite",
+                        "orientation": "east"
                     }
                 ]
             },
             {
                 "name": "Fixed Warp Status Desolate_Tract",
-                "access_rules": ["^$check_warp|Warp-The_Surface-Desolate_Tract|Desolate_Tract"],
-                "sections":[
+                "access_rules": [
+                    "^$check_warp|Warp-The_Surface-Desolate_Tract|Desolate_Tract"
+                ],
+                "sections": [
                     {
                         "name": "To Desolate Tract"
                     }
@@ -416,10 +513,19 @@
                 "map_locations": [
                     {
                         "map": "Watcher_The_Surface",
-                        "shape": "trapezoid",
-                        "size": 10,
                         "x": 1693,
-                        "y": 78
+                        "y": 78,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "Summary_watcher",
+                        "x": 528,
+                        "y": 525,
+                        "size": 22,
+                        "shape": "concave_kite",
+                        "orientation": "west"
                     }
                 ]
             }

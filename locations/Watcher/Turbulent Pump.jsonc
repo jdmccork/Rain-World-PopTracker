@@ -1,14 +1,16 @@
 [
     {
         "name": "Turbulent Pump",
-        "access_rules": ["[Turbulent_Pump-access],Turbulent_Pump-ool"],
-        "children":[
+        "access_rules": [
+            "[Turbulent_Pump-access],Turbulent_Pump-ool"
+        ],
+        "children": [
             {
                 "name": "Pearl",
-                "children":[
+                "children": [
                     {
                         "name": "Pearl - AUDIO_JAM4",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "AUDIO_JAM4"
                             }
@@ -17,7 +19,10 @@
                             {
                                 "map": "Watcher_Turbulent_Pump",
                                 "x": 467,
-                                "y": 201
+                                "y": 201,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -25,10 +30,10 @@
             },
             {
                 "name": "Arena Token",
-                "children":[
+                "children": [
                     {
                         "name": "Arena Token - Barnacle",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "Barnacle"
                             }
@@ -37,7 +42,10 @@
                             {
                                 "map": "Watcher_Turbulent_Pump",
                                 "x": 358,
-                                "y": 373
+                                "y": 373,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -45,10 +53,10 @@
             },
             {
                 "name": "Level Token",
-                "children":[
+                "children": [
                     {
                         "name": "Level Token - WRFB",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WRFB",
                                 "chest_unopened_img": "images/icons/Level Token.png",
@@ -59,7 +67,10 @@
                             {
                                 "map": "Watcher_Turbulent_Pump",
                                 "x": 658,
-                                "y": 130
+                                "y": 130,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -68,10 +79,10 @@
             {
                 "name": "Shelter",
                 "visibility_rules": "sheltersanity",
-                "children":[
+                "children": [
                     {
                         "name": "Shelter - WRFB_S03",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WRFB_S03",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -82,13 +93,16 @@
                             {
                                 "map": "Watcher_Turbulent_Pump",
                                 "x": 778,
-                                "y": 196
+                                "y": 196,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WRFB_S04",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WRFB_S04",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -99,13 +113,16 @@
                             {
                                 "map": "Watcher_Turbulent_Pump",
                                 "x": 170,
-                                "y": 143
+                                "y": 143,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WRFB_S06",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WRFB_S06",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -116,7 +133,10 @@
                             {
                                 "map": "Watcher_Turbulent_Pump",
                                 "x": 264,
-                                "y": 378
+                                "y": 378,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -124,10 +144,10 @@
             },
             {
                 "name": "Fixed Warp",
-                "children":[
+                "children": [
                     {
                         "name": "Fixed Warp - WRFB_C07",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WRFB_C07"
                             }
@@ -136,13 +156,16 @@
                             {
                                 "map": "Watcher_Turbulent_Pump",
                                 "x": 318,
-                                "y": 109
+                                "y": 109,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WRFB_B12",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WRFB_B12"
                             }
@@ -151,13 +174,16 @@
                             {
                                 "map": "Watcher_Turbulent_Pump",
                                 "x": 1037,
-                                "y": 347
+                                "y": 347,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WRFB_A22",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WRFB_A22"
                             }
@@ -166,7 +192,10 @@
                             {
                                 "map": "Watcher_Turbulent_Pump",
                                 "x": 117,
-                                "y": 185
+                                "y": 185,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -174,21 +203,24 @@
             },
             {
                 "name": "Spinning Top",
-                "children":[
+                "children": [
                     {
                         "name": "Spinning Top - Turbulent Pump",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "Turbulent Pump",
-                                "chest_opened_img": "images/gathered/Spinning Top.png",
-                                "chest_unopened_img": "images/icons/Spinning Top.png"
+                                "chest_unopened_img": "images/icons/Spinning Top.png",
+                                "chest_opened_img": "images/gathered/Spinning Top.png"
                             }
                         ],
                         "map_locations": [
                             {
                                 "map": "Watcher_Turbulent_Pump",
                                 "x": 137,
-                                "y": 159
+                                "y": 159,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -197,10 +229,10 @@
             {
                 "name": "Karma Flower",
                 "visibility_rules": "flowerchecks",
-                "children":[
+                "children": [
                     {
                         "name": "Karma Flower - WRFB_B11",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WRFB_B11",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
@@ -211,13 +243,16 @@
                             {
                                 "map": "Watcher_Turbulent_Pump",
                                 "x": 836,
-                                "y": 188
+                                "y": 188,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Karma Flower - WRFB_D10",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WRFB_D10",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
@@ -228,88 +263,12 @@
                             {
                                 "map": "Watcher_Turbulent_Pump",
                                 "x": 643,
-                                "y": 50
+                                "y": 50,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "name": "Fixed Warp Access Turbulent Pump",
-        "children":[
-            {
-                "name": "Fixed Warp Status Daemon",
-                "access_rules": ["^$check_warp|Warp-Turbulent_Pump-Daemon|Daemon"],
-                "sections":[
-                    {
-                        "name": "To Daemon"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Turbulent_Pump",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 298,
-                        "y": 109
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Verdant_Waterways",
-                "access_rules": ["^$check_warp|Warp-Turbulent_Pump-Verdant_Waterways|Verdant_Waterways"],
-                "sections":[
-                    {
-                        "name": "To Verdant Waterways"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Turbulent_Pump",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 1017,
-                        "y": 347
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Heat_Ducts",
-                "access_rules": ["^$check_warp|Warp-Heat_Ducts-Turbulent_Pump|Heat_Ducts"],
-                "sections":[
-                    {
-                        "name": "To Heat Ducts"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Turbulent_Pump",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 137,
-                        "y": 185
-                    }
-                ]
-            },
-            {
-                "name": "Spinning Top Warp Status",
-                "access_rules": ["Warp-Aether_Ridge-Turbulent_Pump, [Aether_Ridge-access]"],
-                "visibility_rules": ["spinning_top_keys"],
-                "sections":[
-                    {
-                        "name": "From Aether Ridge"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Turbulent_Pump",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "orientation": "south",
-                        "x": 715,
-                        "y": 126
                     }
                 ]
             }

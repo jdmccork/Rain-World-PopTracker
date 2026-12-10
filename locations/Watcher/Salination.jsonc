@@ -1,14 +1,16 @@
 [
     {
         "name": "Salination",
-        "access_rules": ["[Salination-access],Salination-ool"],
-        "children":[
+        "access_rules": [
+            "[Salination-access],Salination-ool"
+        ],
+        "children": [
             {
                 "name": "Pearl",
-                "children":[
+                "children": [
                     {
                         "name": "Pearl - TEXT_SECRET",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "TEXT_SECRET"
                             }
@@ -17,7 +19,10 @@
                             {
                                 "map": "Watcher_Salination",
                                 "x": 270,
-                                "y": 419
+                                "y": 419,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -25,10 +30,10 @@
             },
             {
                 "name": "Level Token",
-                "children":[
+                "children": [
                     {
                         "name": "Level Token - WARB",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARB",
                                 "chest_unopened_img": "images/icons/Level Token.png",
@@ -39,7 +44,10 @@
                             {
                                 "map": "Watcher_Salination",
                                 "x": 354,
-                                "y": 267
+                                "y": 267,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -47,11 +55,14 @@
             },
             {
                 "name": "Arena Token",
-                "children":[
+                "children": [
                     {
                         "name": "Arena Token - Angler",
-                        "access_rules": ["jump-perk", "ripple4"],
-                        "sections":[
+                        "access_rules": [
+                            "jump-perk",
+                            "ripple4"
+                        ],
+                        "sections": [
                             {
                                 "name": "Angler"
                             }
@@ -60,7 +71,10 @@
                             {
                                 "map": "Watcher_Salination",
                                 "x": 611,
-                                "y": 252
+                                "y": 252,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -69,10 +83,10 @@
             {
                 "name": "Shelter",
                 "visibility_rules": "sheltersanity",
-                "children":[
+                "children": [
                     {
                         "name": "Shelter - WARB_S11",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARB_S11",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -83,13 +97,16 @@
                             {
                                 "map": "Watcher_Salination",
                                 "x": 218,
-                                "y": 112
+                                "y": 112,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WARB_S15",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARB_S15",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -100,13 +117,16 @@
                             {
                                 "map": "Watcher_Salination",
                                 "x": 104,
-                                "y": 398
+                                "y": 398,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WARB_S17",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARB_S17",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -117,13 +137,16 @@
                             {
                                 "map": "Watcher_Salination",
                                 "x": 546,
-                                "y": 144
+                                "y": 144,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WARB_S29",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARB_S29",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -134,13 +157,16 @@
                             {
                                 "map": "Watcher_Salination",
                                 "x": 796,
-                                "y": 298
+                                "y": 298,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WARB_S31",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARB_S31",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -151,7 +177,10 @@
                             {
                                 "map": "Watcher_Salination",
                                 "x": 446,
-                                "y": 307
+                                "y": 307,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -159,10 +188,10 @@
             },
             {
                 "name": "Fixed Warp",
-                "children":[
+                "children": [
                     {
                         "name": "Fixed Warp - WARB_J08",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARB_J08"
                             }
@@ -171,13 +200,16 @@
                             {
                                 "map": "Watcher_Salination",
                                 "x": 710,
-                                "y": 416
+                                "y": 416,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WARB_F18",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARB_F18"
                             }
@@ -186,13 +218,16 @@
                             {
                                 "map": "Watcher_Salination",
                                 "x": 110,
-                                "y": 150
+                                "y": 150,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WARB_F01",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARB_F01"
                             }
@@ -201,13 +236,16 @@
                             {
                                 "map": "Watcher_Salination",
                                 "x": 239,
-                                "y": 72
+                                "y": 72,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WARB_J01",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARB_J01"
                             }
@@ -216,7 +254,10 @@
                             {
                                 "map": "Watcher_Salination",
                                 "x": 678,
-                                "y": 290
+                                "y": 290,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -224,21 +265,24 @@
             },
             {
                 "name": "Spinning Top",
-                "children":[
+                "children": [
                     {
                         "name": "Spinning Top - Salination",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "Salination",
-                                "chest_opened_img": "images/gathered/Spinning Top.png",
-                                "chest_unopened_img": "images/icons/Spinning Top.png"
+                                "chest_unopened_img": "images/icons/Spinning Top.png",
+                                "chest_opened_img": "images/gathered/Spinning Top.png"
                             }
                         ],
                         "map_locations": [
                             {
                                 "map": "Watcher_Salination",
                                 "x": 665,
-                                "y": 230
+                                "y": 230,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -247,10 +291,10 @@
             {
                 "name": "Karma Flower",
                 "visibility_rules": "flowerchecks",
-                "children":[
+                "children": [
                     {
                         "name": "Karma Flower - WARB_F01",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARB_F01",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
@@ -261,13 +305,16 @@
                             {
                                 "map": "Watcher_Salination",
                                 "x": 260,
-                                "y": 85
+                                "y": 85,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Karma Flower - WARB_F26",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARB_F26",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
@@ -278,13 +325,16 @@
                             {
                                 "map": "Watcher_Salination",
                                 "x": 54,
-                                "y": 328
+                                "y": 328,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Karma Flower - WARB_H13",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARB_H13",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
@@ -295,13 +345,16 @@
                             {
                                 "map": "Watcher_Salination",
                                 "x": 207,
-                                "y": 159
+                                "y": 159,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Karma Flower - WARB_J07",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARB_J07",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
@@ -312,86 +365,12 @@
                             {
                                 "map": "Watcher_Salination",
                                 "x": 659,
-                                "y": 463
+                                "y": 463,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "name": "Fixed Warp Access Salination",
-        "children":[
-            {
-                "name": "Fixed Warp Status Daemon",
-                "access_rules": ["^$check_warp|Warp-Salination-Daemon|Daemon"],
-                "sections":[
-                    {
-                        "name": "To Daemon"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Salination",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 730,
-                        "y": 416
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Fetid_Glen",
-                "access_rules": ["^$check_warp|Warp-Salination-Fetid_Glen|Fetid_Glen"],
-                "sections":[
-                    {
-                        "name": "To Fetid Glen"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Salination",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 90,
-                        "y": 150
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Heat_Ducts",
-                "access_rules": ["^$check_warp|Warp-Salination-Heat_Ducts|Heat_Ducts"],
-                "sections":[
-                    {
-                        "name": "To Heat Ducts"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Salination",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 219,
-                        "y": 72
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Shattered_Terrace",
-                "access_rules": ["^$check_warp|Warp-Shattered_Terrace-Salination|Shattered_Terrace"],
-                "sections":[
-                    {
-                        "name": "To Shattered_Terrace"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Salination",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 658,
-                        "y": 290
                     }
                 ]
             }

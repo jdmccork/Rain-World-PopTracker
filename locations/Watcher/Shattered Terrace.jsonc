@@ -1,14 +1,16 @@
 [
     {
         "name": "Shattered Terrace",
-        "access_rules": ["[Shattered_Terrace-access],Shattered_Terrace-ool"],
-        "children":[
+        "access_rules": [
+            "[Shattered_Terrace-access],Shattered_Terrace-ool"
+        ],
+        "children": [
             {
                 "name": "Arena Token",
-                "children":[
+                "children": [
                     {
                         "name": "Arena Token - Boomerang",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "Boomerang"
                             }
@@ -17,14 +19,20 @@
                             {
                                 "map": "Watcher_Shattered_Terrace",
                                 "x": 328,
-                                "y": 367
+                                "y": 367,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Arena Token - ScavengerTemplar",
-                        "access_rules": ["jump-perk", "ripple4"],
-                        "sections":[
+                        "access_rules": [
+                            "jump-perk",
+                            "ripple4"
+                        ],
+                        "sections": [
                             {
                                 "name": "ScavengerTemplar"
                             }
@@ -33,7 +41,10 @@
                             {
                                 "map": "Watcher_Shattered_Terrace",
                                 "x": 830,
-                                "y": 150
+                                "y": 150,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -41,11 +52,13 @@
             },
             {
                 "name": "Level Token",
-                "children":[
+                "children": [
                     {
                         "name": "Level Token - WARA",
-                        "access_rules": ["[Shattered_Terrace_East-access],Shattered_Terrace_East-ool"],
-                        "sections":[
+                        "access_rules": [
+                            "[Shattered_Terrace_East-access],Shattered_Terrace_East-ool"
+                        ],
+                        "sections": [
                             {
                                 "name": "WARA",
                                 "chest_unopened_img": "images/icons/Level Token.png",
@@ -56,7 +69,10 @@
                             {
                                 "map": "Watcher_Shattered_Terrace",
                                 "x": 991,
-                                "y": 132
+                                "y": 132,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -65,11 +81,13 @@
             {
                 "name": "Shelter",
                 "visibility_rules": "sheltersanity",
-                "children":[
+                "children": [
                     {
                         "name": "Shelter - WARA_S22",
-                        "access_rules": ["[Shattered_Terrace_East-access],Shattered_Terrace_East-ool"],
-                        "sections":[
+                        "access_rules": [
+                            "[Shattered_Terrace_East-access],Shattered_Terrace_East-ool"
+                        ],
+                        "sections": [
                             {
                                 "name": "WARA_S22",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -80,13 +98,16 @@
                             {
                                 "map": "Watcher_Shattered_Terrace",
                                 "x": 734,
-                                "y": 287
+                                "y": 287,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WARA_S23",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARA_S23",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -97,14 +118,19 @@
                             {
                                 "map": "Watcher_Shattered_Terrace",
                                 "x": 273,
-                                "y": 401
+                                "y": 401,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WARA_S24",
-                        "access_rules": ["[Shattered_Terrace_East-access],Shattered_Terrace_East-ool"],
-                        "sections":[
+                        "access_rules": [
+                            "[Shattered_Terrace_East-access],Shattered_Terrace_East-ool"
+                        ],
+                        "sections": [
                             {
                                 "name": "WARA_S24",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -115,7 +141,10 @@
                             {
                                 "map": "Watcher_Shattered_Terrace",
                                 "x": 1102,
-                                "y": 201
+                                "y": 201,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -123,11 +152,13 @@
             },
             {
                 "name": "Fixed Warp",
-                "children":[
+                "children": [
                     {
                         "name": "Fixed Warp - WARA_P09",
-                        "access_rules": ["[Shattered_Terrace_East-access],Shattered_Terrace_East-ool"],
-                        "sections":[
+                        "access_rules": [
+                            "[Shattered_Terrace_East-access],Shattered_Terrace_East-ool"
+                        ],
+                        "sections": [
                             {
                                 "name": "WARA_P09"
                             }
@@ -136,7 +167,10 @@
                             {
                                 "map": "Watcher_Shattered_Terrace",
                                 "x": 674,
-                                "y": 264
+                                "y": 264,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -144,22 +178,27 @@
             },
             {
                 "name": "Spinning Top",
-                "children":[
+                "children": [
                     {
                         "name": "Spinning Top - Shattered Terrace",
-                        "access_rules": ["[Shattered_Terrace_East-access],Shattered_Terrace_East-ool"],
-                        "sections":[
+                        "access_rules": [
+                            "[Shattered_Terrace_East-access],Shattered_Terrace_East-ool"
+                        ],
+                        "sections": [
                             {
                                 "name": "Shattered Terrace",
-                                "chest_opened_img": "images/gathered/Spinning Top.png",
-                                "chest_unopened_img": "images/icons/Spinning Top.png"
+                                "chest_unopened_img": "images/icons/Spinning Top.png",
+                                "chest_opened_img": "images/gathered/Spinning Top.png"
                             }
                         ],
                         "map_locations": [
                             {
                                 "map": "Watcher_Shattered_Terrace",
                                 "x": 620,
-                                "y": 193
+                                "y": 193,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -168,10 +207,10 @@
             {
                 "name": "Karma Flower",
                 "visibility_rules": "flowerchecks",
-                "children":[
+                "children": [
                     {
                         "name": "Karma Flower - WARA_P03",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WARA_P03",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
@@ -182,14 +221,19 @@
                             {
                                 "map": "Watcher_Shattered_Terrace",
                                 "x": 241,
-                                "y": 357
+                                "y": 357,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Karma Flower - WARA_P11",
-                        "access_rules": ["[Shattered_Terrace_East-access],Shattered_Terrace_East-ool"],
-                        "sections":[
+                        "access_rules": [
+                            "[Shattered_Terrace_East-access],Shattered_Terrace_East-ool"
+                        ],
+                        "sections": [
                             {
                                 "name": "WARA_P11",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
@@ -200,14 +244,19 @@
                             {
                                 "map": "Watcher_Shattered_Terrace",
                                 "x": 578,
-                                "y": 243
+                                "y": 243,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Karma Flower - WARA_P16",
-                        "access_rules": ["[Shattered_Terrace_East-access],Shattered_Terrace_East-ool"],
-                        "sections":[
+                        "access_rules": [
+                            "[Shattered_Terrace_East-access],Shattered_Terrace_East-ool"
+                        ],
+                        "sections": [
                             {
                                 "name": "WARA_P16",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
@@ -218,92 +267,12 @@
                             {
                                 "map": "Watcher_Shattered_Terrace",
                                 "x": 1124,
-                                "y": 176
+                                "y": 176,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "name": "Fixed Warp Access Shattered Terrace",
-        "children":[
-            {
-                "name": "Fixed Warp Status Ancient_Urban",
-                "access_rules": ["^$check_warp|Warp-Shattered_Terrace-Ancient_Urban|Ancient_Urban"],
-                "sections":[
-                    {
-                        "name": "To Ancient Urban"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Shattered_Terrace",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 654,
-                        "y": 264
-                    }
-                ]
-            },
-            {
-                "name": "Spinning Top Warp Status Signal_Spires",
-                "access_rules": ["Warp-Shattered_Terrace-Signal_Spires, [Signal_Spires-access]"],
-                "visibility_rules": ["spinning_top_keys"],
-                "sections":[
-                    {
-                        "name": "From Signal Spires"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Shattered_Terrace",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "orientation": "south",
-                        "x": 234,
-                        "y": 260
-                    }
-                ]
-            },
-            {
-                "name": "Spinning Top Warp Status Fetid_Glen",
-                "access_rules": ["Warp-Shattered_Terrace-Fetid_Glen, [Fetid_Glen-access]"],
-                "visibility_rules": ["spinning_top_keys"],
-                "sections":[
-                    {
-                        "name": "From Fetid Glen"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Shattered_Terrace",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "orientation": "south",
-                        "x": 103,
-                        "y": 374
-                    }
-                ]
-            },
-            {
-                "name": "Spinning Top Warp Status Salination",
-                "access_rules": ["Warp-Shattered_Terrace-Salination, [Salination-access]"],
-                "visibility_rules": ["spinning_top_keys"],
-                "sections":[
-                    {
-                        "name": "From Salination"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Shattered_Terrace",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "orientation": "south",
-                        "x": 340,
-                        "y": 377
                     }
                 ]
             }

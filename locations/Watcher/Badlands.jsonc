@@ -1,14 +1,16 @@
 [
     {
         "name": "Badlands",
-        "access_rules": ["[Badlands-access],Badlands-ool"],
-        "children":[
+        "access_rules": [
+            "[Badlands-access],Badlands-ool"
+        ],
+        "children": [
             {
                 "name": "Arena Token",
-                "children":[
+                "children": [
                     {
                         "name": "Arena Token - BigSandGrub",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "BigSandGrub"
                             }
@@ -17,13 +19,16 @@
                             {
                                 "map": "Watcher_Badlands",
                                 "x": 1381,
-                                "y": 255
+                                "y": 255,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Arena Token - IndigoLizard",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "IndigoLizard"
                             }
@@ -32,7 +37,10 @@
                             {
                                 "map": "Watcher_Badlands",
                                 "x": 449,
-                                "y": 216
+                                "y": 216,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -40,10 +48,10 @@
             },
             {
                 "name": "Level Token",
-                "children":[
+                "children": [
                     {
                         "name": "Level Token - WBLA",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WBLA",
                                 "chest_unopened_img": "images/icons/Level Token.png",
@@ -54,7 +62,10 @@
                             {
                                 "map": "Watcher_Badlands",
                                 "x": 2407,
-                                "y": 175
+                                "y": 175,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -62,10 +73,10 @@
             },
             {
                 "name": "Pearl",
-                "children":[
+                "children": [
                     {
                         "name": "Pearl - AUDIO_VOICEWIND1",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "AUDIO_VOICEWIND1"
                             }
@@ -74,7 +85,10 @@
                             {
                                 "map": "Watcher_Badlands",
                                 "x": 1004,
-                                "y": 187
+                                "y": 187,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -83,10 +97,10 @@
             {
                 "name": "Shelter",
                 "visibility_rules": "sheltersanity",
-                "children":[
+                "children": [
                     {
                         "name": "Shelter - WBLA_S01",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WBLA_S01",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -97,13 +111,16 @@
                             {
                                 "map": "Watcher_Badlands",
                                 "x": 969,
-                                "y": 279
+                                "y": 279,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WBLA_S02",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WBLA_S02",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -114,13 +131,16 @@
                             {
                                 "map": "Watcher_Badlands",
                                 "x": 1356,
-                                "y": 192
+                                "y": 192,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WBLA_S03",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WBLA_S03",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -131,7 +151,10 @@
                             {
                                 "map": "Watcher_Badlands",
                                 "x": 206,
-                                "y": 190
+                                "y": 190,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -139,10 +162,10 @@
             },
             {
                 "name": "Fixed Warp",
-                "children":[
+                "children": [
                     {
                         "name": "Fixed Warp - WBLA_B08",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WBLA_B08"
                             }
@@ -151,13 +174,16 @@
                             {
                                 "map": "Watcher_Badlands",
                                 "x": 1859,
-                                "y": 275
+                                "y": 275,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WBLA_J01",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WBLA_J01"
                             }
@@ -166,13 +192,16 @@
                             {
                                 "map": "Watcher_Badlands",
                                 "x": 1989,
-                                "y": 125
+                                "y": 125,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WBLA_D03",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WBLA_D03"
                             }
@@ -181,7 +210,10 @@
                             {
                                 "map": "Watcher_Badlands",
                                 "x": 103,
-                                "y": 310
+                                "y": 310,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -189,21 +221,24 @@
             },
             {
                 "name": "Spinning Top",
-                "children":[
+                "children": [
                     {
                         "name": "Spinning Top - Badlands",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "Badlands",
-                                "chest_opened_img": "images/gathered/Spinning Top.png",
-                                "chest_unopened_img": "images/icons/Spinning Top.png"
+                                "chest_unopened_img": "images/icons/Spinning Top.png",
+                                "chest_opened_img": "images/gathered/Spinning Top.png"
                             }
                         ],
                         "map_locations": [
                             {
                                 "map": "Watcher_Badlands",
                                 "x": 77,
-                                "y": 328
+                                "y": 328,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -212,10 +247,10 @@
             {
                 "name": "Karma Flower",
                 "visibility_rules": "flowerchecks",
-                "children":[
+                "children": [
                     {
                         "name": "Karma Flower - WBLA_A06",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WBLA_A06",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
@@ -226,13 +261,16 @@
                             {
                                 "map": "Watcher_Badlands",
                                 "x": 2052,
-                                "y": 147
+                                "y": 147,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Karma Flower - WBLA_C01",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WBLA_C01",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
@@ -243,88 +281,12 @@
                             {
                                 "map": "Watcher_Badlands",
                                 "x": 1005,
-                                "y": 82
+                                "y": 82,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "name": "Fixed Warp Access Badlands",
-        "children":[
-            {
-                "name": "Fixed Warp Status Migration_Path_East",
-                "access_rules": ["^$check_warp|Warp-Badlands-Migration_Path|Migration_Path_East"],
-                "sections":[
-                    {
-                        "name": "To Migration Path (East)"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Badlands",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 1839,
-                        "y": 275
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Daemon",
-                "access_rules": ["^$check_warp|Warp-Badlands-Daemon|Daemon"],
-                "sections":[
-                    {
-                        "name": "To Daemon"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Badlands",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 1969,
-                        "y": 125
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Fractured_Gateways",
-                "access_rules": ["^$check_warp|Warp-Badlands-Fractured_Gateways|Fractured_Gateways"],
-                "sections":[
-                    {
-                        "name": "To Fractured Gateways"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Badlands",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 83,
-                        "y": 310
-                    }
-                ]
-            },
-            {
-                "name": "Spinning Top Warp Status",
-                "access_rules": ["Warp-Badlands-Torrid_Desert, Torrid_Desert-access"],
-                "visibility_rules": ["spinning_top_keys"],
-                "sections":[
-                    {
-                        "name": "From Torrid Desert"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Badlands",
-                        "shape": "trapezoid",
-                        "orientation": "south",
-                        "size": 10,
-                        "x": 1005,
-                        "y": 62
                     }
                 ]
             }

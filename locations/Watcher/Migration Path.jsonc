@@ -1,14 +1,16 @@
 [
     {
         "name": "Migration Path",
-        "access_rules": ["[Migration_Path-access],Migration_Path-ool"],
-        "children":[
+        "access_rules": [
+            "[Migration_Path-access],Migration_Path-ool"
+        ],
+        "children": [
             {
                 "name": "Level Token",
-                "children":[
+                "children": [
                     {
                         "name": "Level Token - WMPA",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WMPA",
                                 "chest_unopened_img": "images/icons/Level Token.png",
@@ -19,7 +21,10 @@
                             {
                                 "map": "Watcher_Migration_Path",
                                 "x": 787,
-                                "y": 127
+                                "y": 127,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -27,11 +32,14 @@
             },
             {
                 "name": "Pearl",
-                "children":[
+                "children": [
                     {
                         "name": "Pearl - TEXT_NOTIONOFSELF",
-                        "access_rules": ["jump-perk", "ripple4"],
-                        "sections":[
+                        "access_rules": [
+                            "jump-perk",
+                            "ripple4"
+                        ],
+                        "sections": [
                             {
                                 "name": "TEXT_NOTIONOFSELF"
                             }
@@ -40,7 +48,10 @@
                             {
                                 "map": "Watcher_Migration_Path",
                                 "x": 1704,
-                                "y": 422
+                                "y": 422,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -49,10 +60,10 @@
             {
                 "name": "Shelter",
                 "visibility_rules": "sheltersanity",
-                "children":[
+                "children": [
                     {
                         "name": "Shelter - WMPA_S01",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WMPA_S01",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -63,13 +74,16 @@
                             {
                                 "map": "Watcher_Migration_Path",
                                 "x": 360,
-                                "y": 108
+                                "y": 108,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WMPA_S02",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WMPA_S02",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -80,13 +94,16 @@
                             {
                                 "map": "Watcher_Migration_Path",
                                 "x": 784,
-                                "y": 189
+                                "y": 189,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WMPA_S03",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WMPA_S03",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -97,13 +114,16 @@
                             {
                                 "map": "Watcher_Migration_Path",
                                 "x": 1296,
-                                "y": 346
+                                "y": 346,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WMPA_S04",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WMPA_S04",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -114,13 +134,16 @@
                             {
                                 "map": "Watcher_Migration_Path",
                                 "x": 1947,
-                                "y": 379
+                                "y": 379,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WMPA_S05",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WMPA_S05",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -131,7 +154,10 @@
                             {
                                 "map": "Watcher_Migration_Path",
                                 "x": 747,
-                                "y": 387
+                                "y": 387,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -139,10 +165,10 @@
             },
             {
                 "name": "Fixed Warp",
-                "children":[
+                "children": [
                     {
                         "name": "Fixed Warp - WMPA_C06",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WMPA_C06"
                             }
@@ -151,13 +177,16 @@
                             {
                                 "map": "Watcher_Migration_Path",
                                 "x": 1726,
-                                "y": 473
+                                "y": 473,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WMPA_D09",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WMPA_D09"
                             }
@@ -166,13 +195,16 @@
                             {
                                 "map": "Watcher_Migration_Path",
                                 "x": 609,
-                                "y": 521
+                                "y": 521,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WMPA_A09",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WMPA_A09"
                             }
@@ -181,13 +213,16 @@
                             {
                                 "map": "Watcher_Migration_Path",
                                 "x": 97,
-                                "y": 77
+                                "y": 77,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WMPA_C07",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WMPA_C07"
                             }
@@ -196,7 +231,10 @@
                             {
                                 "map": "Watcher_Migration_Path",
                                 "x": 2001,
-                                "y": 349
+                                "y": 349,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -205,10 +243,10 @@
             {
                 "name": "Karma Flower",
                 "visibility_rules": "flowerchecks",
-                "children":[
+                "children": [
                     {
                         "name": "Karma Flower - WMPA_D07",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WMPA_D07",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
@@ -219,86 +257,12 @@
                             {
                                 "map": "Watcher_Migration_Path",
                                 "x": 778,
-                                "y": 559
+                                "y": 559,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "name": "Fixed Warp Access Migration Path",
-        "children":[
-            {
-                "name": "Fixed Warp Status Daemon",
-                "access_rules": ["^$check_warp|Warp-Migration_Path-Daemon|Daemon"],
-                "sections":[
-                    {
-                        "name": "To Daemon"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Migration_Path",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 1706,
-                        "y": 473
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Badlands",
-                "access_rules": ["^$check_warp|Warp-Badlands-Migration_Path|Badlands"],
-                "sections":[
-                    {
-                        "name": "To Badlands"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Migration_Path",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 609,
-                        "y": 501
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Aether_Ridge",
-                "access_rules": ["^$check_warp|Warp-Aether_Ridge-Migration_Path|Aether_Ridge"],
-                "sections":[
-                    {
-                        "name": "To Aether Ridge"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Migration_Path",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 117,
-                        "y": 77
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Cold_Storage",
-                "access_rules": ["^$check_warp|Warp-Cold_Storage-Migration_Path|Cold_Storage"],
-                "sections":[
-                    {
-                        "name": "To Cold Storage"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Migration_Path",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 2001,
-                        "y": 329
                     }
                 ]
             }

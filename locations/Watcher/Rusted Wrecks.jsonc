@@ -1,14 +1,16 @@
 [
     {
         "name": "Rusted Wrecks",
-        "access_rules": ["[Rusted_Wrecks-access],Rusted_Wrecks-ool"],
-        "children":[
+        "access_rules": [
+            "[Rusted_Wrecks-access],Rusted_Wrecks-ool"
+        ],
+        "children": [
             {
                 "name": "Level Token",
-                "children":[
+                "children": [
                     {
                         "name": "Level Token - WRRA",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WRRA",
                                 "chest_unopened_img": "images/icons/Level Token.png",
@@ -19,7 +21,10 @@
                             {
                                 "map": "Watcher_Rusted_Wrecks",
                                 "x": 2142,
-                                "y": 353
+                                "y": 353,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -27,10 +32,10 @@
             },
             {
                 "name": "Arena Token",
-                "children":[
+                "children": [
                     {
                         "name": "Arena Token - PeachLizard",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "PeachLizard"
                             }
@@ -39,7 +44,10 @@
                             {
                                 "map": "Watcher_Rusted_Wrecks",
                                 "x": 189,
-                                "y": 309
+                                "y": 309,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -48,10 +56,10 @@
             {
                 "name": "Shelter",
                 "visibility_rules": "sheltersanity",
-                "children":[
+                "children": [
                     {
                         "name": "Shelter - WRRA_S02",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WRRA_S02",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -62,13 +70,16 @@
                             {
                                 "map": "Watcher_Rusted_Wrecks",
                                 "x": 1816,
-                                "y": 398
+                                "y": 398,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WRRA_S01",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WRRA_S01",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -79,13 +90,16 @@
                             {
                                 "map": "Watcher_Rusted_Wrecks",
                                 "x": 2095,
-                                "y": 359
+                                "y": 359,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WRRA_S03",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WRRA_S03",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -96,13 +110,16 @@
                             {
                                 "map": "Watcher_Rusted_Wrecks",
                                 "x": 1279,
-                                "y": 440
+                                "y": 440,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WRRA_S05",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WRRA_S05",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -113,13 +130,16 @@
                             {
                                 "map": "Watcher_Rusted_Wrecks",
                                 "x": 459,
-                                "y": 458
+                                "y": 458,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WRRA_S04",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WRRA_S04",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -130,13 +150,16 @@
                             {
                                 "map": "Watcher_Rusted_Wrecks",
                                 "x": 540,
-                                "y": 494
+                                "y": 494,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WRRA_S06",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WRRA_S06",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -147,7 +170,10 @@
                             {
                                 "map": "Watcher_Rusted_Wrecks",
                                 "x": 143,
-                                "y": 137
+                                "y": 137,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -155,10 +181,10 @@
             },
             {
                 "name": "Fixed Warp",
-                "children":[
+                "children": [
                     {
                         "name": "Fixed Warp - WRRA_L01",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WRRA_L01"
                             }
@@ -167,13 +193,16 @@
                             {
                                 "map": "Watcher_Rusted_Wrecks",
                                 "x": 166,
-                                "y": 354
+                                "y": 354,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WRRA_A07",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WRRA_A07"
                             }
@@ -182,13 +211,16 @@
                             {
                                 "map": "Watcher_Rusted_Wrecks",
                                 "x": 1305,
-                                "y": 378
+                                "y": 378,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WRRA_A26",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WRRA_A26"
                             }
@@ -197,13 +229,16 @@
                             {
                                 "map": "Watcher_Rusted_Wrecks",
                                 "x": 235,
-                                "y": 196
+                                "y": 196,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WRRA_B01",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WRRA_B01"
                             }
@@ -212,7 +247,10 @@
                             {
                                 "map": "Watcher_Rusted_Wrecks",
                                 "x": 1745,
-                                "y": 492
+                                "y": 492,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -221,10 +259,10 @@
             {
                 "name": "Karma Flower",
                 "visibility_rules": "flowerchecks",
-                "children":[
+                "children": [
                     {
                         "name": "Karma Flower - WRRA_B07",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WRRA_B07",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
@@ -235,13 +273,16 @@
                             {
                                 "map": "Watcher_Rusted_Wrecks",
                                 "x": 2156,
-                                "y": 408
+                                "y": 408,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Karma Flower - WRRA_A19",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WRRA_A19",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
@@ -252,13 +293,16 @@
                             {
                                 "map": "Watcher_Rusted_Wrecks",
                                 "x": 588,
-                                "y": 466
+                                "y": 466,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Karma Flower - WRRA_L01",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WRRA_L01",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
@@ -269,86 +313,12 @@
                             {
                                 "map": "Watcher_Rusted_Wrecks",
                                 "x": 196,
-                                "y": 344
+                                "y": 344,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "name": "Fixed Warp Access Rusted Wrecks",
-        "children":[
-            {
-                "name": "Fixed Warp Status Daemon",
-                "access_rules": ["^$check_warp|Warp-Rusted_Wrecks-Daemon|Daemon"],
-                "sections":[
-                    {
-                        "name": "To Daemon"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Rusted_Wrecks",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 146,
-                        "y": 354
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Sunbaked_Alley",
-                "access_rules": ["^$check_warp|Warp-Rusted_Wrecks-Sunbaked_Alley|Sunbaked_Alley"],
-                "sections":[
-                    {
-                        "name": "To Sunbaked Alley"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Rusted_Wrecks",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 1325,
-                        "y": 378
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Desolate_Tract",
-                "access_rules": ["^$check_warp|Warp-Rusted_Wrecks-Desolate_Tract|Desolate_Tract"],
-                "sections":[
-                    {
-                        "name": "To Desolate Tract"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Rusted_Wrecks",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 255,
-                        "y": 196
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Coral_Caves",
-                "access_rules": ["^$check_warp|Warp-Coral_Caves-Rusted_Wrecks|Coral_Caves"],
-                "sections":[
-                    {
-                        "name": "To Coral Caves"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Rusted_Wrecks",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 1725,
-                        "y": 492
                     }
                 ]
             }

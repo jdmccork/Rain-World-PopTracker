@@ -1,14 +1,16 @@
 [
     {
         "name": "Signal Spires",
-        "access_rules": ["[Signal_Spires-access],Signal_Spires-ool"],
-        "children":[
+        "access_rules": [
+            "[Signal_Spires-access],Signal_Spires-ool"
+        ],
+        "children": [
             {
                 "name": "Level Token",
-                "children":[
+                "children": [
                     {
                         "name": "Level Token - WPTA",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WPTA",
                                 "chest_unopened_img": "images/icons/Level Token.png",
@@ -19,7 +21,10 @@
                             {
                                 "map": "Watcher_Signal_Spires",
                                 "x": 414,
-                                "y": 286
+                                "y": 286,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -27,10 +32,10 @@
             },
             {
                 "name": "Pearl",
-                "children":[
+                "children": [
                     {
                         "name": "Pearl - DRONE",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "DRONE"
                             }
@@ -39,7 +44,10 @@
                             {
                                 "map": "Watcher_Signal_Spires",
                                 "x": 470,
-                                "y": 912
+                                "y": 912,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -47,10 +55,10 @@
             },
             {
                 "name": "Arena Token",
-                "children":[
+                "children": [
                     {
                         "name": "Arena Token - SkyWhale",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "SkyWhale"
                             }
@@ -59,7 +67,10 @@
                             {
                                 "map": "Watcher_Signal_Spires",
                                 "x": 357,
-                                "y": 653
+                                "y": 653,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -68,10 +79,10 @@
             {
                 "name": "Shelter",
                 "visibility_rules": "sheltersanity",
-                "children":[
+                "children": [
                     {
                         "name": "Shelter - WPTA_S01",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WPTA_S01",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -82,13 +93,16 @@
                             {
                                 "map": "Watcher_Signal_Spires",
                                 "x": 84,
-                                "y": 859
+                                "y": 859,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WPTA_S02",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WPTA_S02",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -99,13 +113,16 @@
                             {
                                 "map": "Watcher_Signal_Spires",
                                 "x": 543,
-                                "y": 914
+                                "y": 914,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WPTA_S03",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WPTA_S03",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -116,7 +133,10 @@
                             {
                                 "map": "Watcher_Signal_Spires",
                                 "x": 435,
-                                "y": 460
+                                "y": 460,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -124,10 +144,10 @@
             },
             {
                 "name": "Fixed Warp",
-                "children":[
+                "children": [
                     {
                         "name": "Fixed Warp - WPTA_C05",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WPTA_C05"
                             }
@@ -136,13 +156,16 @@
                             {
                                 "map": "Watcher_Signal_Spires",
                                 "x": 383,
-                                "y": 782
+                                "y": 782,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WPTA_C07",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WPTA_C07"
                             }
@@ -151,13 +174,16 @@
                             {
                                 "map": "Watcher_Signal_Spires",
                                 "x": 678,
-                                "y": 1010
+                                "y": 1010,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WPTA_F03",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WPTA_F03"
                             }
@@ -166,7 +192,10 @@
                             {
                                 "map": "Watcher_Signal_Spires",
                                 "x": 399,
-                                "y": 71
+                                "y": 71,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -174,21 +203,24 @@
             },
             {
                 "name": "Spinning Top",
-                "children":[
+                "children": [
                     {
                         "name": "Spinning Top - Signal Spires",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "Signal Spires",
-                                "chest_opened_img": "images/gathered/Spinning Top.png",
-                                "chest_unopened_img": "images/icons/Spinning Top.png"
+                                "chest_unopened_img": "images/icons/Spinning Top.png",
+                                "chest_opened_img": "images/gathered/Spinning Top.png"
                             }
                         ],
                         "map_locations": [
                             {
                                 "map": "Watcher_Signal_Spires",
                                 "x": 437,
-                                "y": 67
+                                "y": 67,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -197,10 +229,10 @@
             {
                 "name": "Karma Flower",
                 "visibility_rules": "flowerchecks",
-                "children":[
-                     {
+                "children": [
+                    {
                         "name": "Karma Flower - WPTA_B10",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WPTA_B10",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
@@ -211,13 +243,16 @@
                             {
                                 "map": "Watcher_Signal_Spires",
                                 "x": 50,
-                                "y": 972
+                                "y": 972,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Karma Flower - WPTA_D04",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WPTA_D04",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
@@ -228,68 +263,12 @@
                             {
                                 "map": "Watcher_Signal_Spires",
                                 "x": 112,
-                                "y": 491
+                                "y": 491,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "name": "Fixed Warp Access Signal Spires",
-        "children":[
-            {
-                "name": "Fixed Warp Status Daemon",
-                "access_rules": ["^$check_warp|Warp-Signal_Spires-Daemon|Daemon"],
-                "sections":[
-                    {
-                        "name": "To Daemon"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Signal_Spires",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 403,
-                        "y": 782
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Verdant_Waterways",
-                "access_rules": ["^$check_warp|Warp-Signal_Spires-Verdant_Waterways|Verdant_Waterways"],
-                "sections":[
-                    {
-                        "name": "To Verdant Waterways"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Signal_Spires",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 698,
-                        "y": 1010
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Shattered_Terrace",
-                "access_rules": ["^$check_warp|Warp-Shattered_Terrace-Signal_Spires|Shattered_Terrace"],
-                "sections":[
-                    {
-                        "name": "To Shattered Terrace"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Signal_Spires",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 379,
-                        "y": 71
                     }
                 ]
             }

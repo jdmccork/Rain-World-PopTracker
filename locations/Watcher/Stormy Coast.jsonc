@@ -1,14 +1,16 @@
 [
     {
         "name": "Stormy Coast",
-        "access_rules": ["[Stormy_Coast-access],Stormy_Coast-ool"],
-        "children":[
+        "access_rules": [
+            "[Stormy_Coast-access],Stormy_Coast-ool"
+        ],
+        "children": [
             {
                 "name": "Level Token",
-                "children":[
+                "children": [
                     {
                         "name": "Level Token - WSKC",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WSKC",
                                 "chest_unopened_img": "images/icons/Level Token.png",
@@ -19,7 +21,10 @@
                             {
                                 "map": "Watcher_Stormy_Coast",
                                 "x": 469,
-                                "y": 296
+                                "y": 296,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -27,11 +32,14 @@
             },
             {
                 "name": "Pearl",
-                "children":[
+                "children": [
                     {
                         "name": "Pearl - ABSTRACT",
-                        "access_rules": ["jump-perk", "ripple4"],
-                        "sections":[
+                        "access_rules": [
+                            "jump-perk",
+                            "ripple4"
+                        ],
+                        "sections": [
                             {
                                 "name": "ABSTRACT"
                             }
@@ -40,7 +48,10 @@
                             {
                                 "map": "Watcher_Stormy_Coast",
                                 "x": 1128,
-                                "y": 208
+                                "y": 208,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -49,10 +60,10 @@
             {
                 "name": "Shelter",
                 "visibility_rules": "sheltersanity",
-                "children":[
+                "children": [
                     {
                         "name": "Shelter - WSKC_S01",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WSKC_S01",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -63,13 +74,16 @@
                             {
                                 "map": "Watcher_Stormy_Coast",
                                 "x": 1135,
-                                "y": 177
+                                "y": 177,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WSKC_S02",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WSKC_S02",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -80,7 +94,10 @@
                             {
                                 "map": "Watcher_Stormy_Coast",
                                 "x": 367,
-                                "y": 309
+                                "y": 309,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -88,10 +105,10 @@
             },
             {
                 "name": "Fixed Warp",
-                "children":[
+                "children": [
                     {
                         "name": "Fixed Warp - WSKC_A25",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WSKC_A25"
                             }
@@ -100,13 +117,16 @@
                             {
                                 "map": "Watcher_Stormy_Coast",
                                 "x": 75,
-                                "y": 255
+                                "y": 255,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WSKC_A10",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WSKC_A10"
                             }
@@ -115,13 +135,16 @@
                             {
                                 "map": "Watcher_Stormy_Coast",
                                 "x": 748,
-                                "y": 300
+                                "y": 300,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WSKC_A23",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WSKC_A23"
                             }
@@ -130,7 +153,10 @@
                             {
                                 "map": "Watcher_Stormy_Coast",
                                 "x": 315,
-                                "y": 97
+                                "y": 97,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -138,21 +164,24 @@
             },
             {
                 "name": "Spinning Top",
-                "children":[
+                "children": [
                     {
                         "name": "Spinning Top - Stormy Coast",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "Stormy Coast",
-                                "chest_opened_img": "images/gathered/Spinning Top.png",
-                                "chest_unopened_img": "images/icons/Spinning Top.png"
+                                "chest_unopened_img": "images/icons/Spinning Top.png",
+                                "chest_opened_img": "images/gathered/Spinning Top.png"
                             }
                         ],
                         "map_locations": [
                             {
                                 "map": "Watcher_Stormy_Coast",
                                 "x": 304,
-                                "y": 46
+                                "y": 46,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -161,10 +190,10 @@
             {
                 "name": "Karma Flower",
                 "visibility_rules": "flowerchecks",
-                "children":[
+                "children": [
                     {
                         "name": "Karma Flower - WSKC_A27",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WSKC_A27",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
@@ -175,88 +204,12 @@
                             {
                                 "map": "Watcher_Stormy_Coast",
                                 "x": 1132,
-                                "y": 282
+                                "y": 282,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "name": "Fixed Warp Access Stormy Coast",
-        "children":[
-            {
-                "name": "Fixed Warp Status Daemon",
-                "access_rules": ["^$check_warp|Warp-Daemon-Stormy_Coast|Daemon"],
-                "sections":[
-                    {
-                        "name": "To Daemon"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Stormy_Coast",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 95,
-                        "y": 255
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Cold_Storage",
-                "access_rules": ["^$check_warp|Warp-Cold_Storage-Stormy_Coast|Cold_Storage"],
-                "sections":[
-                    {
-                        "name": "To Cold Storage"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Stormy_Coast",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 728,
-                        "y": 300
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Signal_Spires",
-                "access_rules": ["^$check_warp|Warp-Signal_Spires-Stormy_Coast|Signal_Spires"],
-                "sections":[
-                    {
-                        "name": "To Signal Spires"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Stormy_Coast",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 295,
-                        "y": 97
-                    }
-                ]
-            },
-            {
-                "name": "Spinning Top Warp Status",
-                "access_rules": ["Warp-Heat_Ducts-Stormy_Coast, [Heat_Ducts-access]"],
-                "visibility_rules": ["spinning_top_keys"],
-                "sections":[
-                    {
-                        "name": "From Heat Ducts"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Stormy_Coast",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "orientation": "south",
-                        "x": 1065,
-                        "y": 202
                     }
                 ]
             }

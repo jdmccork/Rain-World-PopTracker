@@ -1,14 +1,16 @@
 [
     {
         "name": "Torrid Desert",
-        "access_rules": ["[Torrid_Desert-access],Torrid_Desert-ool"],
-        "children":[
+        "access_rules": [
+            "[Torrid_Desert-access],Torrid_Desert-ool"
+        ],
+        "children": [
             {
                 "name": "Level Token",
-                "children":[
+                "children": [
                     {
                         "name": "Level Token - WTDA",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WTDA",
                                 "chest_unopened_img": "images/icons/Level Token.png",
@@ -19,7 +21,10 @@
                             {
                                 "map": "Watcher_Torrid_Desert",
                                 "x": 1117,
-                                "y": 252
+                                "y": 252,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -27,10 +32,10 @@
             },
             {
                 "name": "Pearl",
-                "children":[
+                "children": [
                     {
                         "name": "Pearl - AUDIO_JAM1",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "AUDIO_JAM1"
                             }
@@ -39,7 +44,10 @@
                             {
                                 "map": "Watcher_Torrid_Desert",
                                 "x": 360,
-                                "y": 364
+                                "y": 364,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -47,10 +55,10 @@
             },
             {
                 "name": "Arena Token",
-                "children":[
+                "children": [
                     {
                         "name": "Arena Token - DrillCrab",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "DrillCrab"
                             }
@@ -59,7 +67,10 @@
                             {
                                 "map": "Watcher_Torrid_Desert",
                                 "x": 251,
-                                "y": 482
+                                "y": 482,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -68,10 +79,10 @@
             {
                 "name": "Shelter",
                 "visibility_rules": "sheltersanity",
-                "children":[
+                "children": [
                     {
                         "name": "Shelter - WTDA_S02",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WTDA_S02",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -82,13 +93,16 @@
                             {
                                 "map": "Watcher_Torrid_Desert",
                                 "x": 1635,
-                                "y": 83
+                                "y": 83,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WTDA_S03",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WTDA_S03",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -99,13 +113,16 @@
                             {
                                 "map": "Watcher_Torrid_Desert",
                                 "x": 1070,
-                                "y": 394
+                                "y": 394,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WTDA_S04",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WTDA_S04",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -116,7 +133,10 @@
                             {
                                 "map": "Watcher_Torrid_Desert",
                                 "x": 500,
-                                "y": 551
+                                "y": 551,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -124,10 +144,10 @@
             },
             {
                 "name": "Fixed Warp",
-                "children":[
+                "children": [
                     {
                         "name": "Fixed Warp - WTDA_Z07",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WTDA_Z07"
                             }
@@ -136,13 +156,16 @@
                             {
                                 "map": "Watcher_Torrid_Desert",
                                 "x": 511,
-                                "y": 468
+                                "y": 468,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WTDA_A13",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WTDA_A13"
                             }
@@ -151,13 +174,16 @@
                             {
                                 "map": "Watcher_Torrid_Desert",
                                 "x": 1621,
-                                "y": 222
+                                "y": 222,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WTDA_B16",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WTDA_B16"
                             }
@@ -166,13 +192,16 @@
                             {
                                 "map": "Watcher_Torrid_Desert",
                                 "x": 552,
-                                "y": 222
+                                "y": 222,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WTDA_Z14",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WTDA_Z14"
                             }
@@ -181,7 +210,10 @@
                             {
                                 "map": "Watcher_Torrid_Desert",
                                 "x": 99,
-                                "y": 400
+                                "y": 400,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -189,21 +221,24 @@
             },
             {
                 "name": "Spinning Top",
-                "children":[
+                "children": [
                     {
                         "name": "Spinning Top - Torrid Desert",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "Torrid Desert",
-                                "chest_opened_img": "images/gathered/Spinning Top.png",
-                                "chest_unopened_img": "images/icons/Spinning Top.png"
+                                "chest_unopened_img": "images/icons/Spinning Top.png",
+                                "chest_opened_img": "images/gathered/Spinning Top.png"
                             }
                         ],
                         "map_locations": [
                             {
                                 "map": "Watcher_Torrid_Desert",
                                 "x": 44,
-                                "y": 388
+                                "y": 388,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -212,10 +247,10 @@
             {
                 "name": "Karma Flower",
                 "visibility_rules": "flowerchecks",
-                "children":[
+                "children": [
                     {
                         "name": "Karma Flower - WTDA_B02",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WTDA_B02",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
@@ -226,13 +261,16 @@
                             {
                                 "map": "Watcher_Torrid_Desert",
                                 "x": 1685,
-                                "y": 230
+                                "y": 230,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Karma Flower - WTDA_B10",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WTDA_B10",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
@@ -243,13 +281,16 @@
                             {
                                 "map": "Watcher_Torrid_Desert",
                                 "x": 1041,
-                                "y": 267
+                                "y": 267,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Karma Flower - WTDA_Z16",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WTDA_Z16",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
@@ -260,106 +301,12 @@
                             {
                                 "map": "Watcher_Torrid_Desert",
                                 "x": 456,
-                                "y": 427
+                                "y": 427,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "name": "Fixed Warp Access Torrid Desert",
-        "children":[
-            {
-                "name": "Fixed Warp Status Daemon",
-                "access_rules": ["^$check_warp|Warp-Daemon-Torrid_Desert|Daemon"],
-                "sections":[
-                    {
-                        "name": "To Daemon"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Torrid_Desert",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 491,
-                        "y": 468
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status The_Surface",
-                "access_rules": ["^$check_warp|Warp-The_Surface-Torrid_Desert|The_Surface"],
-                "sections":[
-                    {
-                        "name": "To The Surface"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Torrid_Desert",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 1641,
-                        "y": 222
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Heat_Ducts",
-                "access_rules": ["^$check_warp|Warp-Heat_Ducts-Torrid_Desert|Heat_Ducts"],
-                "sections":[
-                    {
-                        "name": "To Heat Ducts"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Torrid_Desert",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 532,
-                        "y": 222
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Badlands",
-                "access_rules": ["^$check_warp|Warp-Badlands-Torrid_Desert|Badlands"],
-                "sections":[
-                    {
-                        "name": "To Badlands"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Torrid_Desert",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 79,
-                        "y": 400
-                    }
-                ]
-            },
-            {
-                "name": "Spinning Top Warp Status",
-                "access_rules": ["Warp-Aether_Ridge-Torrid_Desert, [Aether_Ridge-access]"],
-                "visibility_rules": ["spinning_top_keys"],
-                "sections":[
-                    {
-                        "name": "From Aether Ridge"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Torrid_Desert",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "orientation": "south",
-                        "x": 1174,
-                        "y": 347
                     }
                 ]
             }

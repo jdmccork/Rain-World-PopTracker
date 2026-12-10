@@ -1,15 +1,19 @@
 [
     {
         "name": "Coral Caves",
-        "access_rules": ["[Coral_Caves-access],Coral_Caves-ool"],
-        "children":[
+        "access_rules": [
+            "[Coral_Caves-access],Coral_Caves-ool"
+        ],
+        "children": [
             {
                 "name": "Level Token",
-                "children":[
+                "children": [
                     {
                         "name": "Level Token - WRFA",
-                        "access_rules": ["[Coral_Caves_East-access],Coral_Caves_East-ool"],
-                        "sections":[
+                        "access_rules": [
+                            "[Coral_Caves_East-access],Coral_Caves_East-ool"
+                        ],
+                        "sections": [
                             {
                                 "name": "WRFA",
                                 "chest_unopened_img": "images/icons/Level Token.png",
@@ -20,7 +24,10 @@
                             {
                                 "map": "Watcher_Coral_Caves",
                                 "x": 243,
-                                "y": 176
+                                "y": 176,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -28,11 +35,13 @@
             },
             {
                 "name": "Arena Token",
-                "children":[
+                "children": [
                     {
                         "name": "Arena Token - Tardigrade",
-                        "access_rules": ["[Coral_Caves_East-access],Coral_Caves_East-ool"],
-                        "sections":[
+                        "access_rules": [
+                            "[Coral_Caves_East-access],Coral_Caves_East-ool"
+                        ],
+                        "sections": [
                             {
                                 "name": "Tardigrade"
                             }
@@ -41,7 +50,10 @@
                             {
                                 "map": "Watcher_Coral_Caves",
                                 "x": 809,
-                                "y": 370
+                                "y": 370,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -50,11 +62,13 @@
             {
                 "name": "Shelter",
                 "visibility_rules": "sheltersanity",
-                "children":[
+                "children": [
                     {
                         "name": "Shelter - WRFA_S01",
-                        "access_rules": ["[Coral_Caves_East-access],Coral_Caves_East-ool"],
-                        "sections":[
+                        "access_rules": [
+                            "[Coral_Caves_East-access],Coral_Caves_East-ool"
+                        ],
+                        "sections": [
                             {
                                 "name": "WRFA_S01",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -65,14 +79,19 @@
                             {
                                 "map": "Watcher_Coral_Caves",
                                 "x": 551,
-                                "y": 241
+                                "y": 241,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WRFA_S02",
-                        "access_rules": ["[Coral_Caves_East-access],Coral_Caves_East-ool"],
-                        "sections":[
+                        "access_rules": [
+                            "[Coral_Caves_East-access],Coral_Caves_East-ool"
+                        ],
+                        "sections": [
                             {
                                 "name": "WRFA_S02",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -83,14 +102,19 @@
                             {
                                 "map": "Watcher_Coral_Caves",
                                 "x": 1142,
-                                "y": 401
+                                "y": 401,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WRFA_S08",
-                        "access_rules": ["[Coral_Caves_West-access],Coral_Caves_West-ool"],
-                        "sections":[
+                        "access_rules": [
+                            "[Coral_Caves_West-access],Coral_Caves_West-ool"
+                        ],
+                        "sections": [
                             {
                                 "name": "WRFA_S08",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -101,14 +125,19 @@
                             {
                                 "map": "Watcher_Coral_Caves",
                                 "x": 74,
-                                "y": 154
+                                "y": 154,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Shelter - WRFA_S07",
-                        "access_rules": ["[Coral_Caves_East-access],Coral_Caves_East-ool"],
-                        "sections":[
+                        "access_rules": [
+                            "[Coral_Caves_East-access],Coral_Caves_East-ool"
+                        ],
+                        "sections": [
                             {
                                 "name": "WRFA_S07",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -119,7 +148,10 @@
                             {
                                 "map": "Watcher_Coral_Caves",
                                 "x": 804,
-                                "y": 527
+                                "y": 527,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -127,11 +159,13 @@
             },
             {
                 "name": "Fixed Warp",
-                "children":[
+                "children": [
                     {
                         "name": "Fixed Warp - WRFA_F01",
-                        "access_rules": ["[Coral_Caves_East-access],Coral_Caves_East-ool"],
-                        "sections":[
+                        "access_rules": [
+                            "[Coral_Caves_East-access],Coral_Caves_East-ool"
+                        ],
+                        "sections": [
                             {
                                 "name": "WRFA_F01"
                             }
@@ -140,14 +174,19 @@
                             {
                                 "map": "Watcher_Coral_Caves",
                                 "x": 574,
-                                "y": 313
+                                "y": 313,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WRFA_B09",
-                        "access_rules": ["[Coral_Caves_East-access],Coral_Caves_East-ool"],
-                        "sections":[
+                        "access_rules": [
+                            "[Coral_Caves_East-access],Coral_Caves_East-ool"
+                        ],
+                        "sections": [
                             {
                                 "name": "WRFA_B09"
                             }
@@ -156,14 +195,19 @@
                             {
                                 "map": "Watcher_Coral_Caves",
                                 "x": 1058,
-                                "y": 435
+                                "y": 435,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WRFA_A21",
-                        "access_rules": ["[Coral_Caves_West-access],Coral_Caves_West-ool"],
-                        "sections":[
+                        "access_rules": [
+                            "[Coral_Caves_West-access],Coral_Caves_West-ool"
+                        ],
+                        "sections": [
                             {
                                 "name": "WRFA_A21"
                             }
@@ -172,14 +216,19 @@
                             {
                                 "map": "Watcher_Coral_Caves",
                                 "x": 47,
-                                "y": 62
+                                "y": 62,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Fixed Warp - WRFA_D08",
-                        "access_rules": ["[Coral_Caves_East-access],Coral_Caves_East-ool"],
-                        "sections":[
+                        "access_rules": [
+                            "[Coral_Caves_East-access],Coral_Caves_East-ool"
+                        ],
+                        "sections": [
                             {
                                 "name": "WRFA_D08"
                             }
@@ -188,7 +237,10 @@
                             {
                                 "map": "Watcher_Coral_Caves",
                                 "x": 982,
-                                "y": 673
+                                "y": 673,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
@@ -196,12 +248,14 @@
             },
             {
                 "name": "Karma Flower",
+                "access_rules": [
+                    "[Coral_Caves_East-access],Coral_Caves_East-ool"
+                ],
                 "visibility_rules": "flowerchecks",
-                "access_rules": ["[Coral_Caves_East-access],Coral_Caves_East-ool"],
-                "children":[
+                "children": [
                     {
                         "name": "Karma Flower - WRFA_A05",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WRFA_A05",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
@@ -212,13 +266,16 @@
                             {
                                 "map": "Watcher_Coral_Caves",
                                 "x": 1066,
-                                "y": 376
+                                "y": 376,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Karma Flower - WRFA_A07",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WRFA_A07",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
@@ -229,13 +286,16 @@
                             {
                                 "map": "Watcher_Coral_Caves",
                                 "x": 1119,
-                                "y": 189
+                                "y": 189,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Karma Flower - WRFA_F05",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WRFA_F05",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
@@ -246,13 +306,16 @@
                             {
                                 "map": "Watcher_Coral_Caves",
                                 "x": 316,
-                                "y": 137
+                                "y": 137,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     },
                     {
                         "name": "Karma Flower - WRFA_SK04",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WRFA_SK04",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
@@ -263,109 +326,15 @@
                             {
                                 "map": "Watcher_Coral_Caves",
                                 "x": 1361,
-                                "y": 236
+                                "y": 236,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
                             }
                         ]
                     }
                 ]
             }
-        ]
-    },
-    {
-        "name": "Fixed Warp Access Coral Caves",
-        "children":[
-            {
-                "name": "Fixed Warp Status Aether_Ridge",
-                "access_rules": ["^$check_warp|Warp-Aether_Ridge-Coral_Caves|Aether_Ridge"],
-                "sections":[
-                    {
-                        "name": "To Aether Ridge"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Coral_Caves",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 554,
-                        "y": 313
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Shrouded_Stacks",
-                "access_rules": ["^$check_warp|Warp-Cold_Storage-Shrouded_Stacks|Shrouded_Stacks"],
-                "sections":[
-                    {
-                        "name": "WRFA_B09"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Coral_Caves",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 1038,
-                        "y": 435
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Pillar_Grove",
-                "access_rules": ["^$check_warp|Warp-Pillar_Grove-Coral_Caves|Pillar_Grove"],
-                "sections":[
-                    {
-                        "name": "To Pillar Grove"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Coral_Caves",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 27,
-                        "y": 62
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Rusted_Wrecks",
-                "access_rules": ["^$check_warp|Warp-Coral_Caves-Rusted_Wrecks|Rusted_Wrecks"],
-                "sections":[
-                    {
-                        "name": "To Rusted Wrecks"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Coral_Caves",
-                        "shape": "trapezoid",
-                        "size": 10,
-                        "x": 962,
-                        "y": 673
-                    }
-                ]
-            }
-            // Prolouge chapters do not currently exist
-            // {
-            //     "name": "Spinning Top Warp Status",
-            //     "access_rules": ["Warp-Coral_Caves-Farm_Arrays", "Farm_Arrays-access,[false]"],
-            //     "visibility_rules": ["spinning_top_keys"],
-            //     "sections":[
-            //         {
-            //             "name": "From Farm Arrays"
-            //         }
-            //     ],
-            //     "map_locations": [
-            //         {
-            //             "map": "Watcher_Coral_Caves",
-            //             "shape": "trapezoid",
-            //             "size": 10,
-            //             "x": 1361,
-            //             "y": 236
-            //         }
-            //     ]
-            // }
         ]
     }
 ]
