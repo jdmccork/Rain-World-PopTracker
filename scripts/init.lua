@@ -90,6 +90,7 @@ end
 
 --Static mappings used in logic defaults
 ScriptHost:LoadScript("scripts/autotracking/map_switching.lua")
+ScriptHost:LoadScript("scripts/autotracking/food_table.lua")
 
 --Regions
 ScriptHost:LoadScript("scripts/logic/classes/Gate.lua")
@@ -106,10 +107,10 @@ ScriptHost:LoadScript("scripts/logic/classes/DaemonWarp.lua")
 ScriptHost:LoadScript("scripts/logic/Populate/Regions_Watcher.lua")
 
 -- Entities
-ScriptHost:LoadScript("scripts/logic/classes/Holdable.lua")
+ScriptHost:LoadScript("scripts/logic/classes/Placeable.lua")
+ScriptHost:LoadScript("scripts/logic/classes/Creature.lua")
 
 ScriptHost:LoadScript("scripts/logic/Populate/Entities.lua")
-ScriptHost:LoadScript("scripts/logic/Populate/Entities_Watcher.lua")
 
 -- Logic
 ScriptHost:LoadScript("scripts/logic/logic.lua")

@@ -148,53 +148,104 @@ function has_access(region)
 end
 
 function monkaccess()
-    local counter = 0
-    local counter_ool = 0
+    local in_logic = {}
+    local scug = CAMPAIGN_NAMES[Tracker:FindObjectForCode("scug").CurrentStage]
 
+    if contains({"spearmaster", "arti", "hunter"}, scug) then
+        for region, access in pairs(get_region_accessiblity()) do
+            if access >= 2 and contains({"Farm_Arrays", "Sky_Islands", "Super_Structure", "Looks_to_the_Moon"}, region) then
+                return AccessibilityLevel.Normal
+            end
+        end
+        return AccessibilityLevel.SequenceBreak
+    end
+    
     for region, access in pairs(get_region_accessiblity()) do
         if (access == 1  and not is_ool) or access >=2 then
-            local objects = get_objects(CAMPAIGN_NAMES[Tracker:FindObjectForCode("scug").CurrentStage], region, Tracker:FindObjectForCode("MSC").Active)
+            local objects = get_objects(scug, region, Tracker:FindObjectForCode("MSC").Active)
             for _, object in pairs(objects) do
-                if object.type == "vegetarian" then
+                if contains(MONK_FOODS, object.name) and object:isEdible(scug) and (not object.isExtremeThreat or Tracker:FindObjectForCode("extreme_threats").Active) then
+                    print(object.name)
                     if access >= 2 then
-                        counter = counter + 1
-                        counter_ool = counter_ool + 1
+                        in_logic[object.name] = true
                     else
-                        counter_ool = counter_ool + 1
+                        in_logic[object.name] = false
                     end
                 end
             end
         end
     end
 
-    if counter >= tonumber(Tracker:FindObjectForCode("monk_difficulty").AcquiredCount) then
+    local counter = 0
+    local oolcounter = 0
+    for _, state in pairs(in_logic) do
+        if state then
+            counter = counter + 1
+        else
+            oolcounter = oolcounter + 1
+        end
+    end
+
+    if counter >= tonumber(Tracker:FindObjectForCode("hunter_difficulty").AcquiredCount) then
         return AccessibilityLevel.Normal
-    elseif counter_ool >= tonumber(Tracker:FindObjectForCode("monk_difficulty").AcquiredCount) then
+    elseif counter + oolcounter >= tonumber(Tracker:FindObjectForCode("hunter_difficulty").AcquiredCount) then
         return AccessibilityLevel.SequenceBreak
     end
+
+    return AccessibilityLevel.SequenceBreak
 end
 
 function hunteraccess()
-    local meat = getMeatAccess()
-
-    local counter = 0
-    for _, _ in pairs(meat) do
-        counter = counter + 1
-    end
-
-    return counter >= tonumber(Tracker:FindObjectForCode("hunter_difficulty").AcquiredCount)
-end
-
-function getFood(food)
-    local meat = getMeatAccess()
-    local is_ool = false
+    local in_logic = {}
+    local scug = CAMPAIGN_NAMES[Tracker:FindObjectForCode("scug").CurrentStage]
 
     for region, access in pairs(get_region_accessiblity()) do
         if (access == 1  and not is_ool) or access >=2 then
-            local objects = get_objects(CAMPAIGN_NAMES[Tracker:FindObjectForCode("scug").CurrentStage], region, Tracker:FindObjectForCode("MSC").Active)
+            local objects = get_objects(scug, region, Tracker:FindObjectForCode("MSC").Active)
             for _, object in pairs(objects) do
-                if object.name == food then
+                if contains(HUNTER_FOODS, object.name) and object:isEdible(scug) and (not object.isExtremeThreat or Tracker:FindObjectForCode("extreme_threats").Active) then
                     if access >= 2 then
+                        in_logic[object.name] = true
+                    else
+                        in_logic[object.name] = false
+                    end
+                end
+            end
+        end
+    end
+    
+    local counter = 0
+    local oolcounter = 0
+    for _, state in pairs(in_logic) do
+        if state then
+            counter = counter + 1
+        else
+            oolcounter = oolcounter + 1
+        end
+    end
+
+    if counter >= tonumber(Tracker:FindObjectForCode("hunter_difficulty").AcquiredCount) then
+        return AccessibilityLevel.Normal
+    elseif counter + oolcounter >= tonumber(Tracker:FindObjectForCode("hunter_difficulty").AcquiredCount) then
+        return AccessibilityLevel.SequenceBreak
+    end
+
+    return AccessibilityLevel.SequenceBreak
+end
+
+function hasFood(food)
+    return contains(FOOD_TABLE[food], CAMPAIGN_NAMES[Tracker:FindObjectForCode("scug").CurrentStage])
+end
+
+function getFood(food)
+    local is_ool = false
+    local scug = CAMPAIGN_NAMES[Tracker:FindObjectForCode("scug").CurrentStage]
+    for region, access in pairs(get_region_accessiblity()) do
+        if (access == 1  and not is_ool) or access >=2 then
+            local objects = get_objects(scug, region, Tracker:FindObjectForCode("MSC").Active)
+            for _, object in pairs(objects) do
+                if object.name == food and object:isEdible(scug) then
+                    if access >= 2 and contains(object.scug, scug) and (not object.isExtremeThreat or Tracker:FindObjectForCode("extreme_threats").Active) then
                         return AccessibilityLevel.Normal
                     else
                         is_ool = true
@@ -207,641 +258,46 @@ function getFood(food)
         return AccessibilityLevel.SequenceBreak
     end
 
-    return meat[food]
+    return AccessibilityLevel.None
 end
 
 --- To be implemented for use with dragon slayer.
 function getDragonAccess()
-    local creatures = getMeatAccess(true)
-    local count = 0
-    for creature, i in pairs(creatures) do
-        if string.find(creature, "lizard") ~= nil then
-            count = count + 1
-        end
-        if count >= 5 then
-            return true
-        end
-    end
-    return false
-end
-    
-function getMeatAccess(allCreatures)
-    local meat = {}
-    if has_access("Outskirts") then
-        meat["batfly"] = true
-        meat["noodlefly"] = true
-        meat["centipede"] = true
-        if Tracker:FindObjectForCode("MSC").Active == false then
-            if Tracker:FindObjectForCode("monk").Active or Tracker:FindObjectForCode("hunter").Active then
-                meat["hazer"] = true
-            end
-            if Tracker:FindObjectForCode("hunter").Active then
-                meat["bluelizard"] = true
-                meat["whitelizard"] = true
-                meat["vulture"] = true
-                meat["kingvulture"] = true
-                meat["dropwig"] = true
-            end
-        elseif Tracker:FindObjectForCode("MSC").Active then
-            if Tracker:FindObjectForCode("monk").Active then
-                meat["hazer"] = true
-            end
-            if Tracker:FindObjectForCode("crunch").Active or allCreatures then
-                meat["greenlizard"] = true
-                meat["pinklizard"] = true
-                meat["redlizard"] = true
-                meat["squidcada"] = true
-                meat["kingvulture"] = true --TODO: Move this to Extreme Threats
-                meat["dropwig"] = true
-                meat["scavenger"] = true
-            end
-            if Tracker:FindObjectForCode("hunter").Active or Tracker:FindObjectForCode("arti").Active or Tracker:FindObjectForCode("spearmaster").Active then
-                meat["bluelizard"] = true
-                meat["whitelizard"] = true
-                meat["vulture"] = true
-                meat["hazer"] = true
-            end
-            if Tracker:FindObjectForCode("spearmaster").Active then
-                meat["monsterkelp"] = true
-            end
-        end
-    end
-    if has_access("Industrial_Complex") then
-        meat["batfly"] = true
-        meat["centipede"] = true
-        meat["hazer"] = true
-        meat["vulturegrub"] = true
-        if Tracker:FindObjectForCode("MSC").Active == false then 
-            if Tracker:FindObjectForCode("monk").Active or Tracker:FindObjectForCode("hunter").Active then
-                meat["eggbugegg"] = true
-            end
-            if Tracker:FindObjectForCode("hunter").Active then
-                meat["scavenger"] = true
-                meat["greenlizard"] = true
-                meat["pinklizard"] = true
-                meat["bluelizard"] = true
-                meat["whitelizard"] = true
-                meat["cyanlizard"] = true
-                meat["dropwig"] = true
-                meat["eggbug"] = true
-                meat["vulture"] = true
-                meat["kingvulture"] = true
-            end
-        elseif Tracker:FindObjectForCode("MSC").Active then
-            if Tracker:FindObjectForCode("monk").Active or Tracker:FindObjectForCode("hunter").Active or Tracker:FindObjectForCode("arti").Active or Tracker:FindObjectForCode("riv").Active then
-                meat["eggbugegg"] = true
-            end
-            if Tracker:FindObjectForCode("crunch").Active or allCreatures then
-                meat["scavenger"] = true
-                meat["whitelizard"] = true
-                meat["vulture"] = true
-                meat["greenlizard"] = true
-                meat["pinklizard"] = true
-                meat["redlizard"] = true
-                meat["bluelizard"] = true
-                meat["cyanlizard"] = true
-                meat["kingvulture"] = true
-            end
-            if Tracker:FindObjectForCode("hunter").Active or Tracker:FindObjectForCode("gourmand").Active then
-                meat["caramellizard"] = true
-            end
-            if Tracker:FindObjectForCode("hunter").Active or Tracker:FindObjectForCode("arti").Active or Tracker:FindObjectForCode("spearmaster").Active then
-                meat["dropwig"] = true
-                meat["eggbug"] = true
-            end
-            if Tracker:FindObjectForCode("gourmand").Active then
-                meat["snail"] = true
-            end
-            if Tracker:FindObjectForCode("spearmaster").Active then
-                meat["poleplant"] = true
-            end
-        end
-        if Tracker:FindObjectForCode("inv").Active then
-            meat["trainlizard"] = true
-        end
-    end
-    if has_access("Chimney_Canopy") then
-        meat["vulturegrub"] = true
-        meat["batfly"] = true
-        if Tracker:FindObjectForCode("MSC").Active == false then
-            if Tracker:FindObjectForCode("monk").Active or Tracker:FindObjectForCode("hunter").Active then
-                meat["eggbugegg"] = true
-            end
-            if Tracker:FindObjectForCode("hunter").Active then
-                meat["scavenger"] = true
-                meat["pinklizard"] = true
-                meat["bluelizard"] = true
-                meat["whitelizard"] = true
-                meat["vulture"] = true
-                meat["grappleworm"] = true
-                meat["cyanlizard"] = true
-                meat["kingvulture"] = true
-                meat["dropwig"] = true
-                meat["spider"] = true
-                meat["spitterspider"] = true
-                meat["noodlefly"] = true
-                meat["eggbug"] = true
-            end
-        elseif Tracker:FindObjectForCode("MSC").Active then
-            if Tracker:FindObjectForCode("monk").Active or Tracker:FindObjectForCode("hunter").Active or Tracker:FindObjectForCode("arti").Active or Tracker:FindObjectForCode("riv").Active then
-                meat["eggbugegg"] = true
-            end
-            if Tracker:FindObjectForCode("crunch").Active or allCreatures then
-                meat["scavenger"] = true
-                meat["whitelizard"] = true
-                meat["vulture"] = true
-                meat["pinklizard"] = true
-                meat["bluelizard"] = true
-                meat["grappleworm"] = true
-                meat["kingvulture"] = true
-                meat["dropwig"] = true
-                meat["eellizard"] = true
-            end
-            if Tracker:FindObjectForCode("hunter").Active or Tracker:FindObjectForCode("gourmand").Active then
-                meat["caramellizard"] = true
-            end
-            if Tracker:FindObjectForCode("hunter").Active or Tracker:FindObjectForCode("arti").Active or Tracker:FindObjectForCode("spearmaster").Active then
-                meat["spider"] =  true
-                meat["elitescav"] = true
-                meat["noodlefly"] = true
-                meat["cyanlizard"] = true
-            end
-            if Tracker:FindObjectForCode("arti").Active or Tracker:FindObjectForCode("spearmaster").Active then
-                meat["spitterspider"] = true
-            end
-            if Tracker:FindObjectForCode("spearmaster").Active then
-                meat["poleplant"] = true
-            end
-        end
-    end
-    if has_access("Farm_Arrays") then
-        meat["centipede"] = true
-        meat["vulturegrub"] = true
-        meat["noodlefly"] = true
-        meat["batfly"] = true
-        meat["hazer"] = true
-        if Tracker:FindObjectForCode("notspearmaster").Active then
-            meat["eggbugegg"] = true
-        end
-        if Tracker:FindObjectForCode("crunch").Active or allCreatures then
-            meat["scavenger"] = true
-            meat["caramellizard"] = true
-            meat["vulture"] = true
-            meat["kingvulture"] = true
-            meat["bluelizard"] = true
-            meat["greenlizard"] = true
-            meat["squidcada"] = true
-            meat["eggbug"] = true
-        end
-        if Tracker:FindObjectForCode("gourmand").Active then
-            meat["yellowlizard"] = true
-            meat["redlizard"] = true
-        end
-        if Tracker:FindObjectForCode("hunter").Active or Tracker:FindObjectForCode("arti").Active or Tracker:FindObjectForCode("spearmaster").Active then
-            meat["spider"] = true
-            meat["spitterspider"] = true
-        end
-        if Tracker:FindObjectForCode("arti").Active or Tracker:FindObjectForCode("spearmaster").Active then
-            meat["centiwing"] = true
-        end
-        if Tracker:FindObjectForCode("spearmaster").Active then
-            meat["poleplant"] = true
-        end
-    end
-    if has_access("Subterranean") then
-        meat["centipede"] = true
-        meat["batfly"] = true
-        if Tracker:FindObjectForCode("MSC").Active == false then
-            if Tracker:FindObjectForCode("hunter").Active then
-                meat["blacklizard"] = true
-                meat["scavenger"] = true
-                meat["spider"] = true
-                meat["salamander"] = true
-                meat["bluelizard"] = true
-                meat["greenlizard"] = true
-                meat["dropwig"] = true
-                meat["spitterspider"] = true
-                meat["cyanlizard"] = true
-                meat["jetfish"] = true
-                meat["eggbug"] = true
-                meat["eggbugegg"] = true
-            end
-        elseif Tracker:FindObjectForCode("MSC").Active then
-            if Tracker:FindObjectForCode("survivor").Active or Tracker:FindObjectForCode("crunch").Active then
-                meat["noodlefly"] = true
-            end
-            if Tracker:FindObjectForCode("crunch").Active or allCreatures then
-                meat["blacklizard"] = true
-                meat["jetfish"] = true
-                meat["scavenger"] = true
-                meat["spider"] = true
-                meat["caramellizard"] = true
-                meat["bluelizard"] = true
-                meat["dropwig"] = true
-                meat["spitterspider"] = true
-                meat["salamander"] = true
-                meat["cyanlizard"] = true
-                meat["motherspider"] = true
-                meat["mirosbird"] = true
-                meat["redcentipede"] = true
-            end
-            if Tracker:FindObjectForCode("hunter").Active or Tracker:FindObjectForCode("arti").Active or Tracker:FindObjectForCode("spearmaster").Active then
-                meat["eggbug"] = true
-            end
-            if Tracker:FindObjectForCode("hunter").Active or Tracker:FindObjectForCode("arti").Active then
-                meat["eggbugegg"] = true
-            end
-            if Tracker:FindObjectForCode("spearmaster").Active then
-                meat["poleplant"] = true
-                meat["redcentipede"] = true
-            end
-        end
-    end
-    if has_access("Outer_Expanse") then
-        meat["centipede"] = true
-        meat["batfly"] = true
-        if Tracker:FindObjectForCode("gourmand").Active then
-            meat["bluelizard"] = true
-            meat["caramellizard"] = true
-            meat["dropwig"] = true
-            meat["scavenger"] = true
-            meat["yeek"] = true
-            meat["whitelizard"] = true
-            meat["vulture"] = true
-        end
-    end
-    if has_access("Drainage_System") then
-        meat["hazer"] = true
-        meat["batfly"] = true
-        if Tracker:FindObjectForCode("MSC").Active == false then
-            if Tracker:FindObjectForCode("hunter").Active then
-                meat["snail"] = true
-                meat["scavenger"] = true
-                meat["salamander"] = true
-                meat["greenlizard"] = true
-                meat["centipede"] = true
-                meat["dropwig"] = true
-                meat["cyanlizard"] = true
-            end
-        elseif Tracker:FindObjectForCode("MSC").Active then
-            if Tracker:FindObjectForCode("crunch").Active or allCreatures then
-                meat["snail"] = true
-                meat["scavenger"] = true
-                meat["salamander"] = true
-                meat["greenlizard"] = true
-                if Tracker:FindObjectForCode("gourmand").Active then
-                    meat["pinklizard"] = true
-                end
-                if Tracker:FindObjectForCode("hunter").Active or Tracker:FindObjectForCode("arti").Active or Tracker:FindObjectForCode("spearmaster").Active then
-                    meat["centipede"] = true
-                    meat["dropwig"] = true
-                    meat["cyanlizard"] = true
-                    if Tracker:FindObjectForCode("spearmaster").Active then
-                        meat["poleplant"] = true
+    local lizards = {"bluelizard", "pinklizard", "greenlizard", "yellowlizard", "blacklizard", "whitelizard", "redlizard", "cyanlizard", "strawberrylizard", "caramellizard"}
+    local in_logic = {}
+
+    for region, access in pairs(get_region_accessiblity()) do
+        if (access == 1  and not is_ool) or access >=2 then
+            local objects = get_objects(CAMPAIGN_NAMES[Tracker:FindObjectForCode("scug").CurrentStage], region, Tracker:FindObjectForCode("MSC").Active)
+            for _, object in pairs(objects) do
+                if contains(lizards, object.name) then
+                    if access >= 2 and contains(object.scug, CAMPAIGN_NAMES[Tracker:FindObjectForCode("scug").CurrentStage]) and (not object.isExtremeThreat or Tracker:FindObjectForCode("extreme_threats").Active) then
+                        in_logic[object.name] = true
+                    else
+                        in_logic[object.name] = false
                     end
                 end
             end
-        end
-    end
-    if has_access("Garbage_Wastes") then
-        meat["centipede"] = true
-        meat["batfly"] = true
-        meat["vulturegrub"] = true
-        meat["hazer"] = true
-        if Tracker:FindObjectForCode("MSC").Active == false then
-            if Tracker:FindObjectForCode("hunter").Active then
-                meat["scavenger"] = true
-                meat["snail"] = true
-                meat["squidcada"] = true
-                meat["vulture"] = true
-                meat["greenlizard"] = true
-                meat["pinklizard"] = true
-                meat["cyanlizard"] = true
-                meat["dropwig"] = true
-                meat["rotcyst"] = true
-                meat["kingvulture"] = true
-                meat["eggbugegg"] = true
-                meat["eggbug"] = true
-            end
-        elseif Tracker:FindObjectForCode("MSC").Active then
-            if Tracker:FindObjectForCode("crunch").Active or allCreatures then
-                meat["scavenger"] = true
-                meat["vulture"] = true
-                meat["snail"] = true
-                meat["squidcada"] = true
-                meat["greenlizard"] = true
-                if Tracker:FindObjectForCode("hunter").Active or Tracker:FindObjectForCode("gourmand").Active then
-                    meat["pinklizard"] = true
-                    meat["rotcyst"] = true
-                    meat["caramellizard"] = true
-                    meat["redcentipede"] = true
-                    if Tracker:FindObjectForCode("gourmand").Active then
-                        meat["whitelizard"] = true
-                    end
-                end
-                if Tracker:FindObjectForCode("hunter").Active or Tracker:FindObjectForCode("arti").Active or Tracker:FindObjectForCode("spearmaster").Active then
-                    if Tracker:FindObjectForCode("notspearmaster").Active then
-                        meat["eggbugegg"] = true
-                    end
-                    meat["eggbug"] = true
-                    meat["cyanlizard"] = true
-                    meat["rotcyst"] = true
-                    meat["dropwig"] = true
-                    meat["kingvulture"] = true
-                    if Tracker:FindObjectForCode("arti").Active or Tracker:FindObjectForCode("spearmaster").Active then
-                        meat["bluelizard"] = true
-                        meat["redlizard"] = true
-                        meat["spider"] = true
-                        meat["spitterspider"] = true
-                        if Tracker:FindObjectForCode("spearmaster").Active then
-                            meat["poleplant"] = true
-                            meat["rotcyst"] = true
-                            meat["elitescav"] = true
-                        elseif Tracker:FindObjectForCode("arti").Active then
-                            meat["redcentipede"] = true
-                        end
-                    end
-                end
-            end
-        end
-    end
-    if has_access("Shaded_Citadel_Dark") then
-        meat["batfly"] = true
-        if Tracker:FindObjectForCode("MSC").Active == false then
-            if Tracker:FindObjectForCode("hunter").Active then
-                meat["scavenger"] = true
-                meat["blacklizard"] = true
-                meat["lanternmouse"] = true
-                meat["spider"] = true
-                meat["dropwig"] = true
-                meat["spitterspider"] = true
-                meat["eggbug"] = true
-                meat["eggbugegg"] = true
-                meat["centipede"] = true
-            end
-        elseif Tracker:FindObjectForCode("MSC").Active then
-            if Tracker:FindObjectForCode("notspearmaster").Active then
-                meat["eggbugegg"] = true
-            end
-            if Tracker:FindObjectForCode("crunch").Active or allCreatures then
-                meat["scavenger"] = true
-                meat["blacklizard"] = true
-                meat["eggbug"] = true
-                meat["lanternmouse"] = true
-                meat["spider"] = true
-                meat["centipede"] = true
-                meat["mirosbird"] = true
-                if Tracker:FindObjectForCode("hunter").Active or Tracker:FindObjectForCode("arti").Active or Tracker:FindObjectForCode("spearmaster").Active then
-                    meat["spitterspider"] = true
-                    meat["dropwig"] = true
-                    if Tracker:FindObjectForCode("spearmaster").Active then
-                        meat["monsterkelp"] = true
-                        meat["mirosvulture"] = true
-                    end
-                    if Tracker:FindObjectForCode("arti").Active then
-                        meat["mirosvulture"] = true
-                    end
-                elseif Tracker:FindObjectForCode("gourmand").Active then
-                    meat["pinklizard"] = true
-                end
-            end
-        end
-    end
-    if has_access("The_Exterior") then
-        meat["batfly"] = true
-        if Tracker:FindObjectForCode("MSC").Active == false then
-            if Tracker:FindObjectForCode("hunter").Active then
-                meat["grappleworm"] = true
-                meat["whitelizard"] = true
-                meat["yellowlizard"] = true
-                meat["rotcyst"] = true
-                meat["bluelizard"] = true
-                meat["cyanlizard"] = true
-                meat["spitterspider"] = true
-                meat["dropwig"] = true
-                meat["kingvulture"] = true
-            end
-        elseif Tracker:FindObjectForCode("MSC").Active then
-            if Tracker:FindObjectForCode("crunch").Active or allCreatures then
-                meat["grappleworm"] = true
-                meat["whitelizard"] = true
-                meat["yellowlizard"] = true
-                meat["bluelizard"] = true
-                meat["dropwig"] = true
-                if Tracker:FindObjectForCode("gourmand").Active or Tracker:FindObjectForCode("hunter").Active or Tracker:FindObjectForCode("arti").Active then
-                    meat["rotcyst"] = true
-                end
-                if Tracker:FindObjectForCode("hunter").Active or Tracker:FindObjectForCode("arti").Active or Tracker:FindObjectForCode("spearmaster").Active then
-                    meat["cyanlizard"] = true
-                    meat["spider"] = true
-                    meat["spitterspider"] = true
-                    meat["kingvulture"] = true
-                    if Tracker:FindObjectForCode("arti").Active or Tracker:FindObjectForCode("spearmaster").Active then
-                        meat["scavenger"] = true
-                        meat["mirosvulture"] = true
-                        if Tracker:FindObjectForCode("spearmaster").Active then
-                            meat["poleplant"] = true
-                            meat["vulture"] = true
-                        end
-                    end
-                end
-            end
-        end
-    end
-    if has_access("Five_Pebbles") then
-        if Tracker:FindObjectForCode("crunch").Active or allCreatures then
-            if Tracker:FindObjectForCode("spearmaster").Active then
-                meat["inspector"] = true
-            else
-                meat["rotcyst"] = true
-            end
-        end
-    end
-    if has_access("Pipeyard") then
-        meat["batfly"] = true
-        meat["centipede"] = true
-        if Tracker:FindObjectForCode("notriv").Active then
-            if Tracker:FindObjectForCode("notspearmaster").Active then
-                meat["eggbugegg"] = true
-            end
-            if Tracker:FindObjectForCode("crunch").Active or allCreatures then
-                meat["vulture"] = true
-                meat["scavenger"] = true
-                meat["blacklizard"] = true
-                meat["cyanlizard"] = true
-                meat["salamander"] = true
-                meat["dropwig"] = true
-                meat["eggbug"] = true
-                meat["jetfish"] = true
-                meat["squidcada"] = true
-                meat["snail"] = true
-                if Tracker:FindObjectForCode("gourmand").Active then
-                    meat["pinklizard"] = true
-                    meat["bluelizard"] = true
-                    meat["eellizard"] = true
-                else
-                    meat["kingvulture"] = true
-                    if Tracker:FindObjectForCode("spearmaster").Active then
-                        meat["monsterkelp"] = true
-                        meat["poleplant"] = true
-                        meat["redcentipede"] = true
-                    end
-                end
-            end
-        end
-    end
-    if has_access("Sky_Islands") then
-        if Tracker:FindObjectForCode("notriv").Active then
-            meat["noodlefly"] = true
-        end
-        meat["batfly"] = true
-        meat["centiwing"] = true
-        if Tracker:FindObjectForCode("notspearmaster").Active then
-            meat["eggbugegg"] = true
-        end
-        if Tracker:FindObjectForCode("MSC").Active == false then
-            if Tracker:FindObjectForCode("hunter").Active then
-                meat["squidcada"] = true
-                meat["scavenger"] = true
-                meat["yellowlizard"] = true
-                meat["eggbug"] = true
-                meat["vulture"] = true
-                meat["bluelizard"] = true
-                meat["whitelizard"] = true
-                meat["pinklizard"] = true
-                meat["cyanlizard"] = true
-                meat["dropwig"] = true
-                meat["kingvulture"] = true
-            end
-        elseif Tracker:FindObjectForCode("MSC").Active then
-            if Tracker:FindObjectForCode("crunch").Active or allCreatures then
-                meat["squidcada"] = true
-                meat["scavenger"] = true
-                meat["yellowlizard"] = true
-                meat["vulture"] = true
-                meat["whitelizard"] = true
-                meat["pinklizard"] = true
-                meat["bluelizard"] = true
-                meat["eggbug"] = true
-                meat["cyanlizard"] = true
-                meat["kingvulture"] = true
-                if Tracker:FindObjectForCode("gourmand").Active then
-                    --intentionally blank, because the elsecase is easier to write than testing for hunter, arti, and spearmaster
-                else
-                    meat["dropwig"] = true
-                    if Tracker:FindObjectForCode("spearmaster").Active then
-                        meat["poleplant"] = true
-                    end
-                end
-            end
-        end
-    end
-    if has_access("Shoreline") and Tracker:FindObjectForCode("notarti") and Tracker:FindObjectForCode("notspearmaster") then
-        meat["jellyfish"] = true
-        meat["batfly"] = true
-        meat["hazer"] = true
-        if Tracker:FindObjectForCode("MSC").Active == false then
-            if Tracker:FindObjectForCode("hunter").Active then
-                meat["jetfish"] = true
-                meat["salamander"] = true
-                meat["snail"] = true
-                meat["vulture"] = true
-                meat["whitelizard"] = true
-                meat["kingvulture"] = true
-                meat["rotcyst"] = true
-            end
-        elseif Tracker:FindObjectForCode("MSC").Active then
-            meat["aquapede"] = true
-            if Tracker:FindObjectForCode("crunch").Active or allCreatures then
-                meat["jetfish"] = true
-                meat["snail"] = true
-                meat["salamander"] = true
-                meat["whitelizard"] = true
-                meat["kingvulture"] = true
-                if Tracker:FindObjectForCode("hunter").Active then
-                    meat["vulture"] = true
-                    meat["rotcyst"] = true
-                elseif Tracker:FindObjectForCode("gourmand").Active then
-                    meat["eellizard"] = true
-                end
-            end
-        end
-    end
-    if has_access("Shoreline") and (Tracker:FindObjectForCode("arti") or Tracker:FindObjectForCode("spearmaster")) then
-        meat["jellyfish"] = true
-        meat["hazer"] = true
-        meat["snail"] = true
-        meat["jetfish"] = true
-        meat["salamander"] = true
-        meat["squidcada"] = true
-        meat["dropwig"] = true
-        meat["bluelizard"] = true
-        meat["whitelizard"] = true
-        meat["cyanlizard"] = true
-        meat["eggbug"] = true
-        meat["vulture"] = true
-        meat["kingvulture"] = true
-        meat["scavenger"] = true
-        meat["yellowlizard"] = true
-        if Tracker:FindObjectForCode("arti").Active then
-            meat["eggbugegg"] = true
-        elseif Tracker:FindObjectForCode("spearmaster").Active then
-            meat["poleplant"] = true
-            meat["monsterkelp"] = true
-            meat["rotcyst"] = true
-            meat["leviathan"] = true
-        end
-    end
-    if has_access("Metropolis") then
-        if Tracker:FindObjectForCode("notspearmaster").Active then
-            meat["eggbugegg"] = true
-        end
-        if Tracker:FindObjectForCode("crunch").Active or allCreatures then
-            meat["cyanlizard"] = true
-            meat["whitelizard"] = true
-            meat["yellowlizard"] = true
-            meat["scavenger"] = true
-            meat["eggbug"] = true
-            if Tracker:FindObjectForCode("spearmaster").Active then
-                meat["inspector"] = true
-            elseif Tracker:FindObjectForCode("arti").Active then
-                meat["kingvulture"] = true
-                meat["elitescav"] = true
-            end
-        end
-    end
-    if has_access("Submerged_Superstructure") then
-        meat["jellyfish"] = true
-        meat["aquapede"] = true
-        meat["giantjelly"] = true
-        if Tracker:FindObjectForCode("crunch").Active or allCreatures then
-            meat["squidcada"] = true
-            meat["snail"] = true
-            meat["scavenger"] = true
-            meat["jetfish"] = true
-            meat["eellizard"] = true
-            meat["vulture"] = true
-        end
-        if Tracker:FindObjectForCode("spearmaster").Active then
-            meat["leviathan"] = true
         end
     end
     
-    if has_access("Looks_to_the_Moon") then
-        meat["bluelizard"] = true
-        meat["whitelizard"] = true
-        meat["cyanlizard"] = true
-        meat["yellowlizard"] = true
-        meat["poleplant"] = true
-        meat["spider"] = true
-        meat["spitterspider"] = true
-        meat["motherspider"] = true
-        meat["dropwig"] = true
-        meat["lanternmouse"] = true
-        meat["inspector"] = true
-        meat["mirosvulture"] = true
+    local counter = 0
+    local oolcounter = 0
+    for _, state in pairs(in_logic) do
+        if state then
+            counter = counter + 1
+        else
+            oolcounter = oolcounter + 1
+        end
     end
-    return meat
+
+    if counter >= 5 then
+        return AccessibilityLevel.Normal
+    elseif counter + oolcounter >= 5 then
+        return AccessibilityLevel.SequenceBreak
+    end
+
+    return AccessibilityLevel.None
 end
 
 function chieftainaccess()
