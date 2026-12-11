@@ -11,7 +11,7 @@ function get_objects(scug, region, msc)
     end
     local relevant_objects = {}
     for _, object in ipairs(all_objects) do
-        if (contains(object.scug, scug) or contains(object.preCycleScugs, scug) or contains(object.lineageScugs, scug)) and object.region == region and (msc or not object.requires_msc) then
+        if object.region == region and (msc or not object.requires_msc) and (contains(object.scug, scug) or contains(object.preCycleScugs, scug) or contains(object.lineageScugs, scug)) then
             table.insert(relevant_objects, object)
         end
     end
