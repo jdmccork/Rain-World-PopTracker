@@ -409,6 +409,19 @@ function bfs_search(graph, starting_node)
         visited[region.name] = region_access
     until Queue.isempty(queue)
 
+    local parent_access = {}
+    for _, region in pairs(graph) do
+        region:update_access(visited[region.name] or 0)
+        for _, parent in pairs(region.parents) do
+            parent_access[parent] = math.max(parent_access[parent] or 0, visited[region.name] or 0)
+        end
+    end
+
+    for parent_region, access in pairs(parent_access) do
+        if Tracker:FindObjectForCode(string.format("%s", parent_region)).CurrentStage ~= access then
+            Tracker:FindObjectForCode(string.format("%s", parent_region)).CurrentStage = access
+        end
+    end
     return visited
 end
 

@@ -14,6 +14,7 @@ function SubRegion:init(name, movement, parents, isdark, isperma)
     self.isperma = isperma or false
 
     self.connected_regions = {}
+    self.access = 0
 
     for _, move in pairs(movement or {}) do
         if move.region1 == name then
@@ -28,19 +29,18 @@ end
 
 -- Gets the current access level of a region. 0 = No access, 1 = Out of Logic access, 2 = Full access
 function SubRegion:get_access()
-    return Tracker:FindObjectForCode(string.format("%s", self.name)).CurrentStage
+    return self.access --Tracker:FindObjectForCode(string.format("%s", self.name)).CurrentStage
 end
 
--- Increase the amount of access a region has. Can only upgrade to in logic. Use set_spawn to increase past this point.
+-- Upgrade the interal access a region has.
 function SubRegion:upgrade_access(access)
-    access = math.min(access, 2)
-    if self:get_access() >= access then
-        return
-    end
+    self.access = math.max(access, self.access)
+end
 
-    Tracker:FindObjectForCode(string.format("%s", self.name)).CurrentStage = access
-    for _, parent in pairs(self.parents) do
-        Tracker:FindObjectForCode(string.format("%s", parent)).CurrentStage = math.max(access, Tracker:FindObjectForCode(string.format("%s", parent)).CurrentStage)
+-- Update the item which stores the access a region has.
+function SubRegion:update_access(access)
+    if Tracker:FindObjectForCode(string.format("%s", self.name)).CurrentStage ~= self:get_access() then
+        Tracker:FindObjectForCode(string.format("%s", self.name)).CurrentStage = access
     end
 end
 
@@ -49,17 +49,16 @@ function SubRegion:reset_region()
         self:set_spawn()
         return 3
     end
-    if self:get_access() ~= 3 then
-        Tracker:FindObjectForCode(string.format("%s", self.name)).CurrentStage = 0
-        for _, parent in pairs(self.parents) do
-            Tracker:FindObjectForCode(string.format("%s", parent)).CurrentStage = 0
-        end
-        return 0
+    if Tracker:FindObjectForCode(string.format("%s", self.name)).CurrentStage ~= 3 then
+        self.access = 0
+    else
+        self.access = 3
     end
-    return 3
+    return self.access
 end
 
 function SubRegion:set_spawn()
+    self.access = 3
     Tracker:FindObjectForCode(string.format("%s", self.name)).CurrentStage = 3
     for _, parent in pairs(self.parents) do
         Tracker:FindObjectForCode(string.format("%s", parent)).CurrentStage = 3
