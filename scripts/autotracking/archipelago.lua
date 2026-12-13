@@ -87,13 +87,10 @@ end
 
 -- apply everything needed from slot_data, called from onClear
 function apply_slot_data(slot_data)
-	if slot_data["checks_flowersanity"] == 1 then
-		Tracker:FindObjectForCode("flowerchecks").Active = true
-	end
-	if slot_data["checks_devtokens"] == 1 then
-		Tracker:FindObjectForCode("devchecks").Active = true
-	end
+	Tracker:FindObjectForCode("flowerchecks").Active = slot_data["checks_flowersanity"] == 1
+	Tracker:FindObjectForCode("devchecks").Active = slot_data["checks_devtokens"] == 1
 	Tracker:FindObjectForCode("gatelogic").CurrentStage = slot_data["which_gate_behavior"]
+
 	CURRENT_CAMPAIGN = CAMPAIGN_ARCHIPELAGO[slot_data["which_campaign"]]
 	
 	local vanillagame = nil
@@ -122,19 +119,13 @@ function apply_slot_data(slot_data)
 		dlcplaceholder = false
 	end
 
-	if slot_data["is_watcher_enabled"] == 1 then
-		Tracker:FindObjectForCode("Watcher_DLC").Active = true
-	end
-
+	Tracker:FindObjectForCode("Watcher_DLC").Active = slot_data["is_watcher_enabled"] == 1
 	Tracker:FindObjectForCode("passage_progress").CurrentStage = slot_data["passage_progress_without_survivor"]
+	Tracker:FindObjectForCode("sheltersanity").Active = slot_data["checks_sheltersanity"] == 1
+	Tracker:FindObjectForCode("glow-option").Active = slot_data["difficulty_glow"] == 0
 
-	if slot_data["checks_sheltersanity"] == 1 then
-		Tracker:FindObjectForCode("sheltersanity").Active = true
-	end
-	if slot_data["difficulty_glow"] == 0 then
-		Tracker:FindObjectForCode("glow-option").Active = true
-	end
 	Tracker:FindObjectForCode("scug").CurrentStage = CURRENT_CAMPAIGN
+
 	local spawn = SPAWN_TABLE[string.upper(slot_data["starting_room"])]
 	local name = SPAWN_NAMING[spawn] or 'Unknown'
 	if spawn then
@@ -197,29 +188,22 @@ function apply_slot_data(slot_data)
 		perks[perk] = true --TODO: create items for the perks and the perk settings
 	end
 	
-	if slot_data["difficulty_extreme_threats"] == 1 then
-		Tracker:FindObjectForCode("extreme_threats").Active = true
-	end
-    
 
-	Tracker:FindObjectForCode("subsanity").CurrentStage = slot_data["checks_submerged"] or 0
+	Tracker:FindObjectForCode("extreme_threats").Active = slot_data["difficulty_extreme_threats"] == 1
+    Tracker:FindObjectForCode("subsanity").CurrentStage = slot_data["checks_submerged"] or 0
 
 	if slot_data["checks_foodquest"] == 2 then
 		Tracker:FindObjectForCode("foodquest").CurrentStage = 1
 	elseif slot_data["checks_foodquest"] == 1 then
 		Tracker:FindObjectForCode("foodquest").CurrentStage = 2
+	else
+		Tracker:FindObjectForCode("foodquest").CurrentStage = 0
 	end
-	if slot_data["checks_foodquest_expanded"] == 1 then
-		Tracker:FindObjectForCode("foodquest_expanded").Active = true
-	end
+	Tracker:FindObjectForCode("foodquest_expanded").Active = slot_data["checks_foodquest_expanded"] == 1
 
 	-- Watcher Specific settings
-	if slot_data["spinning_top_keys"] == 1 then
-		Tracker:FindObjectForCode("spinning_top_keys").Active = true
-	end
-	if slot_data["daemon_keys"] == 1 then
-		Tracker:FindObjectForCode("daemon_keys").Active = true
-	end
+	Tracker:FindObjectForCode("spinning_top_keys").Active = slot_data["spinning_top_keys"] == 1
+	Tracker:FindObjectForCode("daemon_keys").Active = slot_data["daemon_keys"] == 1
 
 	Tracker:FindObjectForCode("ripplespace_requirement").AcquiredCount = slot_data["logic_ripplespace_min_req"]
 	Tracker:FindObjectForCode("rotsanity").CurrentStage = slot_data["checks_spread_rot"]
