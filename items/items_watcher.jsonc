@@ -2,14 +2,14 @@
     {
         "name": "Spinning top keys",
         "type": "toggle",
-        "codes": "spinning_top_keys,region_logic",
+        "codes": "spinning_top_keys,region_logic,keys",
         "img": "images/items/Settings/spinning_top_keys.png",
         "disabled_img": "images/items/Settings/spinning_top_keys_disabled.png"
     },
     {
         "name": "Daemon keys",
         "type": "toggle",
-        "codes": "daemon_keys,region_logic",
+        "codes": "daemon_keys,region_logic,keys",
         "img": "images/items/Settings/daemon_keys.png",
         "disabled_img": "images/items/Settings/daemon_keys_disabled.png"
     },
@@ -634,5 +634,11 @@
         "img": "images/items/Warps/WRFB.png",
         "img_mods": "overlay|images/items/Warps/WVWA_bottom.png",
         "codes": "Warp-Turbulent_Pump-Verdant_Waterways,region_logic,warp"
+    },
+    {
+        "name": "Dynamic Warps (not currently used)",
+        "type": "consumable",
+        "codes": "dynamicwarp,region_logic,warp",
+        "initial_quantity": 0
     }
 ]

@@ -190,5 +190,18 @@
                 ]
             }
         ]
+    },
+    "Passages": {
+        "type": "itemgrid",
+        "item_margin": "5, 5",
+        "h_alignment": "left",
+        "rows": [
+            [
+            "pilgrim","chieftain","nomad","dragon","friend","the_hunter","martyr"
+            ],
+            [
+            "outlaw","scholar","the_monk","mother","the_saint","the_survivor","wanderer"
+            ]
+        ]
     }
 }

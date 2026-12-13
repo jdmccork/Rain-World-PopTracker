@@ -172,5 +172,18 @@
                 ]
             }
         ]
+    },
+    "Passages": {
+        "type": "itemgrid",
+        "item_margin": "5, 5",
+        "h_alignment": "left",
+        "rows": [
+            [
+            "pilgrim","chieftain","nomad","","friend","","martyr"
+            ],
+            [
+            "","","the_monk","","the_saint","the_survivor","wanderer"
+            ]
+        ]
     }
 }
