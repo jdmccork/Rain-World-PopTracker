@@ -57,7 +57,7 @@ FOOD_TABLE = {
     ["tardigrade"] = {"watcher"},
     ["sandgrubnetwork"] = {"watcher"},
     ["rat"] = {"watcher"},
-    ["boxworm"] = {"watcher"},
+    ["firespritelarva"] = {"watcher"},
     ["pomegranate"] = {"watcher"},
     ["barnacle"] = {"watcher"}
 }
@@ -71,4 +71,4 @@ HUNTER_FOODS = {"batfly", "blacklizard", "jellyfish", "jetfish", "salamander", "
                 "caramellizard", "strawberrylizard", "trainlizard", "bigspider", "spitterspider", "motherspider",
                 "vulture", "kingvulture", "mirosvulture", "lanternmouse", "squidcada", "yeek", "dropwig", "mirosbird",
                 "scavenger", "rot", "poleplant", "monsterkelp", "leviathan", "inspector", "firebug", "frog",
-                "tardigrade", "sandgrubnetwork", "rat", "boxworm", "barnacle"}
+                "tardigrade", "sandgrubnetwork", "rat", "firespritelarva", "barnacle"}

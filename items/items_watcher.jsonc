@@ -243,7 +243,8 @@
         "type": "toggle",
         "img": "images/items/Warps/WARF.png",
         "img_mods": "overlay|images/items/Warps/WTDA_bottom.png",
-        "codes": "Warp-Aether_Ridge-Torrid_Desert,region_logic,warp"
+        "codes": "Warp-Aether_Ridge-Torrid_Desert,region_logic,warp",
+        "initial_active_state": true
     },
     {
         "name": "Fixed Warp between Badlands and Daemon",
@@ -257,7 +258,8 @@
         "type": "toggle",
         "img": "images/items/Warps/WBLA.png",
         "img_mods": "overlay|images/items/Warps/WVWB_bottom.png",
-        "codes": "Warp-Badlands-Fractured_Gateways,region_logic,warp"
+        "codes": "Warp-Badlands-Fractured_Gateways,region_logic,warp",
+        "initial_active_state": true
     },
     {
         "name": "Fixed Warp between Badlands and Migration Path",
@@ -271,7 +273,8 @@
         "type": "toggle",
         "img": "images/items/Warps/WBLA.png",
         "img_mods": "overlay|images/items/Warps/WTDA_bottom.png",
-        "codes": "Warp-Badlands-Torrid_Desert,region_logic,warp"
+        "codes": "Warp-Badlands-Torrid_Desert,region_logic,warp",
+        "initial_active_state": true
     },
     {
         "name": "Fixed Warp between Cold Storage and Daemon",
@@ -285,7 +288,8 @@
         "type": "toggle",
         "img": "images/items/Warps/WARD.png",
         "img_mods": "overlay|images/items/Warps/WVWB_bottom.png",
-        "codes": "Warp-Cold_Storage-Fractured_Gateways,region_logic,warp"
+        "codes": "Warp-Cold_Storage-Fractured_Gateways,region_logic,warp",
+        "initial_active_state": true
     },
     {
         "name": "Fixed Warp between Cold Storage and Migration Path",
@@ -411,7 +415,8 @@
         "type": "toggle",
         "img": "images/items/Warps/WARC.png",
         "img_mods": "overlay|images/items/Warps/WVWA_bottom.png",
-        "codes": "Warp-Fetid_Glen-Verdant_Waterways,region_logic,warp"
+        "codes": "Warp-Fetid_Glen-Verdant_Waterways,region_logic,warp",
+        "initial_active_state": true
     },
     {
         "name": "Fixed Warp between Heat Ducts and Daemon",
@@ -425,7 +430,8 @@
         "type": "toggle",
         "img": "images/items/Warps/WARE.png",
         "img_mods": "overlay|images/items/Warps/WSKC_bottom.png",
-        "codes": "Warp-Heat_Ducts-Stormy_Coast,region_logic,warp"
+        "codes": "Warp-Heat_Ducts-Stormy_Coast,region_logic,warp",
+        "initial_active_state": true
     },
     {
         "name": "Fixed Warp between Heat Ducts and Torrid Desert",
@@ -439,7 +445,8 @@
         "type": "toggle",
         "img": "images/items/Warps/WARE.png",
         "img_mods": "overlay|images/items/Warps/WRFB_bottom.png",
-        "codes": "Warp-Heat_Ducts-Turbulent_Pump,region_logic,warp"
+        "codes": "Warp-Heat_Ducts-Turbulent_Pump,region_logic,warp",
+        "initial_active_state": true
     },
     {
         "name": "Fixed Warp between Migration Path and Daemon",
@@ -530,7 +537,8 @@
         "type": "toggle",
         "img": "images/items/Warps/WARA.png",
         "img_mods": "overlay|images/items/Warps/WAUA_bottom.png",
-        "codes": "Warp-Shattered_Terrace-Ancient_Urban,region_logic,warp"
+        "codes": "Warp-Shattered_Terrace-Ancient_Urban,region_logic,warp",
+        "initial_active_state": true
     },
     {
         "name": "Spinning Top Warp between Shattered Terrace and Fetid Glen",
@@ -544,14 +552,16 @@
         "type": "toggle",
         "img": "images/items/Warps/WARA.png",
         "img_mods": "overlay|images/items/Warps/WARB_bottom.png",
-        "codes": "Warp-Shattered_Terrace-Salination,region_logic,warp"
+        "codes": "Warp-Shattered_Terrace-Salination,region_logic,warp",
+        "initial_active_state": true
     },
     {
         "name": "Spinning Top Warp between Shattered Terrace and Signal Spires",
         "type": "toggle",
         "img": "images/items/Warps/WARA.png",
         "img_mods": "overlay|images/items/Warps/WPTA_bottom.png",
-        "codes": "Warp-Shattered_Terrace-Signal_Spires,region_logic,warp"
+        "codes": "Warp-Shattered_Terrace-Signal_Spires,region_logic,warp",
+        "initial_active_state": true
     },
     {
         "name": "Fixed Warp between Signal Spires and Daemon",
@@ -565,7 +575,8 @@
         "type": "toggle",
         "img": "images/items/Warps/WPTA.png",
         "img_mods": "overlay|images/items/Warps/WSKC_bottom.png",
-        "codes": "Warp-Signal_Spires-Stormy_Coast,region_logic,warp"
+        "codes": "Warp-Signal_Spires-Stormy_Coast,region_logic,warp",
+        "initial_active_state": true
     },
     {
         "name": "Fixed Warp between Signal Spires and Verdant Waterways",
@@ -614,7 +625,8 @@
         "type": "toggle",
         "img": "images/items/Warps/WRFB.png",
         "img_mods": "overlay|images/items/Warps/WTDB_bottom.png",
-        "codes": "Warp-Turbulent_Pump-Desolate_Tract,region_logic,warp"
+        "codes": "Warp-Turbulent_Pump-Desolate_Tract,region_logic,warp",
+        "initial_active_state": true
     },
     {
         "name": "Fixed Warp between Turbulent Pump and Verdant Waterways",

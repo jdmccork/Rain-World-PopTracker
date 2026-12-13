@@ -4,6 +4,118 @@
         "name": "Fixed Warp Access",
         "children": [
             {
+                "name": "Fixed Warp Status Shrouded_Stacks",
+                "access_rules": [
+                    "^$check_warp|Warp-The_Surface-Shrouded_Stacks|Shrouded_Stacks"
+                ],
+                "sections": [
+                    {
+                        "name": "To Shrouded Stacks"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Watcher_The_Surface",
+                        "x": 118,
+                        "y": 699,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "Watcher_Shrouded_Stacks",
+                        "x": 687,
+                        "y": 189,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "Summary_watcher",
+                        "x": 950,
+                        "y": 525,
+                        "size": 22,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Fixed Warp Status between The Surface and Torrid Desert",
+                "access_rules": [
+                    "^$check_warp|Warp-The_Surface-Torrid_Desert|Torrid_Desert"
+                ],
+                "sections": [
+                    {
+                        "name": "To Torrid Desert"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Watcher_The_Surface",
+                        "x": 1217,
+                        "y": 520,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "Watcher_Torrid_Desert",
+                        "x": 1641,
+                        "y": 222,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "Summary_watcher",
+                        "x": 640,
+                        "y": 630,
+                        "size": 22,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Fixed Warp Status between Turbulant Pump and Verdant Waterways",
+                "access_rules": [
+                    "^$check_warp|Warp-Turbulent_Pump-Verdant_Waterways|Verdant_Waterways"
+                ],
+                "sections": [
+                    {
+                        "name": "To Verdant Waterways"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Watcher_Turbulent_Pump",
+                        "x": 1017,
+                        "y": 347,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    
+                    {
+                        "map": "Watcher_Verdant_Waterways",
+                        "x": 1343,
+                        "y": 522,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "Summary_watcher",
+                        "x": 153,
+                        "y": 670,
+                        "size": 22,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
                 "name": "Fixed Warp between Aether Ridge and Shrouded_Stacks",
                 "sections": [
                     {
@@ -38,24 +150,16 @@
                     },
                     {
                         "map": "Summary_watcher",
-                        "x": 1163,
-                        "y": 475,
+                        "x": 1263,
+                        "y": 350,
                         "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "south"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 1363,
-                        "y": 214,
-                        "size": 22,
-                        "shape": "concave_kite",
+                        "shape": "trapezoid",
                         "orientation": "north"
                     }
                 ]
             },
             {
-                "name": "Fixed Warp Status Aether Ridge to Sunbaked_Alley",
+                "name": "Fixed Warp Status between Aether Ridge and Sunbaked_Alley",
                 "sections": [
                     {
                         "name": "To Sunbaked Alley",
@@ -89,24 +193,16 @@
                     },
                     {
                         "map": "Summary_watcher",
-                        "x": 548,
-                        "y": 89,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "west"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 1338,
+                        "x": 908,
                         "y": 93,
                         "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "east"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
             {
-                "name": "Fixed Warp Status Migration_Path_West",
+                "name": "Fixed Warp Status between Aether Ridge and Migration Path",
                 "access_rules": [
                     "^$check_warp|Warp-Aether_Ridge-Migration_Path|Migration_Path_West"
                 ],
@@ -125,17 +221,25 @@
                         "orientation": "north"
                     },
                     {
+                        "map": "Watcher_Migration_Path",
+                        "x": 117,
+                        "y": 77,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
                         "map": "Summary_watcher",
-                        "x": 1445,
-                        "y": 676,
+                        "x": 1450,
+                        "y": 456,
                         "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "south"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
             {
-                "name": "Fixed Warp Status Torrential_Railways",
+                "name": "Fixed Warp Status between Aether Ridge and Torrential_Railways",
                 "access_rules": [
                     "^$check_warp|Warp-Aether_Ridge-Torrential_Railways|Torrential_Railways"
                 ],
@@ -154,17 +258,25 @@
                         "orientation": "north"
                     },
                     {
+                        "map": "Watcher_Torrential_Railways",
+                        "x": 769,
+                        "y": 93,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
                         "map": "Summary_watcher",
-                        "x": 1183,
-                        "y": 272,
+                        "x": 1273,
+                        "y": 212,
                         "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "west"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
             {
-                "name": "Fixed Warp Status Coral_Caves",
+                "name": "Fixed Warp Status between Aether Ridge and Coral_Caves",
                 "access_rules": [
                     "^$check_warp|Warp-Aether_Ridge-Coral_Caves|Coral_Caves"
                 ],
@@ -183,51 +295,25 @@
                         "orientation": "north"
                     },
                     {
-                        "map": "Summary_watcher",
-                        "x": 548,
-                        "y": 282,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "west"
-                    }
-                ]
-            },
-            {
-                "name": "Spinning Top Warp Status",
-                "access_rules": [
-                    "^$check_warp|Warp-Aether_Ridge-Torrid_Desert|Torrid_Desert"
-                ],
-                "sections": [
-                    {
-                        "name": "To Torrid Desert"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Aether_Ridge",
-                        "x": 30,
-                        "y": 732,
+                        "map": "Watcher_Coral_Caves",
+                        "x": 554,
+                        "y": 313,
                         "size": 10,
                         "shape": "trapezoid",
                         "orientation": "north"
                     },
                     {
                         "map": "Summary_watcher",
-                        "x": 1729,
-                        "y": 680,
+                        "x": 948,
+                        "y": 202,
                         "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "south"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
-            }
-        ]
-    },
-    {
-        "name": "Fixed Warp Access Badlands",
-        "children": [
+            },
             {
-                "name": "Fixed Warp Status Migration_Path_East",
+                "name": "Fixed Warp Status between Migration Path and Badlands",
                 "access_rules": [
                     "^$check_warp|Warp-Badlands-Migration_Path|Migration_Path_East"
                 ],
@@ -246,80 +332,25 @@
                         "orientation": "north"
                     },
                     {
-                        "map": "Summary_watcher",
-                        "x": 1445,
-                        "y": 862,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Fractured_Gateways",
-                "access_rules": [
-                    "^$check_warp|Warp-Badlands-Fractured_Gateways|Fractured_Gateways"
-                ],
-                "sections": [
-                    {
-                        "name": "To Fractured Gateways"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Badlands",
-                        "x": 83,
-                        "y": 310,
+                        "map": "Watcher_Migration_Path",
+                        "x": 609,
+                        "y": 501,
                         "size": 10,
                         "shape": "trapezoid",
                         "orientation": "north"
                     },
                     {
                         "map": "Summary_watcher",
-                        "x": 871,
-                        "y": 957,
+                        "x": 1448,
+                        "y": 882,
                         "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "west"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
             {
-                "name": "Spinning Top Warp Status",
-                "access_rules": [
-                    "Warp-Badlands-Torrid_Desert, Torrid_Desert-access"
-                ],
-                "sections": [
-                    {
-                        "name": "From Torrid Desert"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Badlands",
-                        "x": 1005,
-                        "y": 62,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 1702,
-                        "y": 776,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "east"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "name": "Fixed Warp Access Cold Storage",
-        "children": [
-            {
-                "name": "Fixed Warp Status The_Surface",
+                "name": "Fixed Warp Status between Cold Storage and The Surface",
                 "access_rules": [
                     "^$check_warp|Warp-Cold_Storage-The_Surface|The_Surface"
                 ],
@@ -338,17 +369,25 @@
                         "orientation": "north"
                     },
                     {
+                        "map": "Watcher_The_Surface",
+                        "x": 843,
+                        "y": 449,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
                         "map": "Summary_watcher",
-                        "x": 875,
-                        "y": 587,
+                        "x": 950,
+                        "y": 630,
                         "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "west"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
             {
-                "name": "Fixed Warp Status Stormy_Coast",
+                "name": "Fixed Warp Status between Cold Storage and Stormy_Coast",
                 "access_rules": [
                     "^$check_warp|Warp-Cold_Storage-Stormy_Coast|Stormy_Coast"
                 ],
@@ -367,17 +406,25 @@
                         "orientation": "north"
                     },
                     {
+                        "map": "Watcher_Stormy_Coast",
+                        "x": 728,
+                        "y": 300,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
                         "map": "Summary_watcher",
-                        "x": 888,
-                        "y": 739,
+                        "x": 949,
+                        "y": 743,
                         "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "west"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
             {
-                "name": "Fixed Warp Status Migration_Path_East",
+                "name": "Fixed Warp Status between Cold Storage and Migration Path",
                 "access_rules": [
                     "^$check_warp|Warp-Cold_Storage-Migration_Path|Migration_Path_East"
                 ],
@@ -396,17 +443,25 @@
                         "orientation": "north"
                     },
                     {
+                        "map": "Watcher_Migration_Path",
+                        "x": 2001,
+                        "y": 329,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
                         "map": "Summary_watcher",
-                        "x": 1374,
-                        "y": 738,
+                        "x": 1300,
+                        "y": 742,
                         "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "east"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
             {
-                "name": "Fixed Warp Status Unfortunate Evolution",
+                "name": "Fixed Warp Status between Cold Storage and Unfortunate Evolution",
                 "access_rules": [
                     "^$check_warp|Warp-Cold_Storage-Unfortunate_Evolution|Unfortunate_Evolution"
                 ],
@@ -425,17 +480,25 @@
                         "orientation": "north"
                     },
                     {
+                        "map": "Watcher_Unfortunate_Evolution",
+                        "x": 136,
+                        "y": 66,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
                         "map": "Summary_watcher",
                         "x": 1120,
-                        "y": 1098,
+                        "y": 1000,
                         "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "south"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
             {
-                "name": "Fixed Warp Status Shrouded_Stacks",
+                "name": "Fixed Warp Status between Cold Storage and Shrouded_Stacks",
                 "access_rules": [
                     "^$check_warp|Warp-Cold_Storage-Shrouded_Stacks|Shrouded_Stacks"
                 ],
@@ -454,80 +517,25 @@
                         "orientation": "north"
                     },
                     {
-                        "map": "Summary_watcher",
-                        "x": 1120,
-                        "y": 645,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Spinning Top Warp Status",
-                "access_rules": [
-                    "Warp-Cold_Storage-Fractured_Gateways, Fractured_Gateways-access"
-                ],
-                "sections": [
-                    {
-                        "name": "From Fractured Gateways"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Cold_Storage",
-                        "x": 384,
-                        "y": 714,
+                        "map": "Watcher_Shrouded_Stacks",
+                        "x": 828,
+                        "y": 799,
                         "size": 10,
                         "shape": "trapezoid",
                         "orientation": "north"
                     },
                     {
                         "map": "Summary_watcher",
-                        "x": 862,
-                        "y": 919,
+                        "x": 1123,
+                        "y": 660,
                         "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "west"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "name": "Fixed Warp Access Coral Caves",
-        "children": [
-            {
-                "name": "Fixed Warp Status Aether_Ridge",
-                "access_rules": [
-                    "^$check_warp|Warp-Aether_Ridge-Coral_Caves|Aether_Ridge"
-                ],
-                "sections": [
-                    {
-                        "name": "To Aether Ridge"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Coral_Caves",
-                        "x": 554,
-                        "y": 313,
-                        "size": 10,
                         "shape": "trapezoid",
                         "orientation": "north"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 1336,
-                        "y": 118,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "east"
                     }
                 ]
             },
             {
-                "name": "Fixed Warp Status Pillar_Grove",
+                "name": "Fixed Warp Status between Coral Caves and Pillar_Grove",
                 "access_rules": [
                     "^$check_warp|Warp-Pillar_Grove-Coral_Caves|Pillar_Grove"
                 ],
@@ -546,17 +554,25 @@
                         "orientation": "north"
                     },
                     {
+                        "map": "Watcher_Pillar_Grove",
+                        "x": 1583,
+                        "y": 140,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
                         "map": "Summary_watcher",
-                        "x": 719,
-                        "y": 307,
+                        "x": 650,
+                        "y": 310,
                         "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "east"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
             {
-                "name": "Fixed Warp Status Rusted_Wrecks",
+                "name": "Fixed Warp Status between Coral Caves and Rusted_Wrecks",
                 "access_rules": [
                     "^$check_warp|Warp-Coral_Caves-Rusted_Wrecks|Rusted_Wrecks"
                 ],
@@ -575,22 +591,25 @@
                         "orientation": "north"
                     },
                     {
+                        "map": "Watcher_Rusted_Wrecks",
+                        "x": 1725,
+                        "y": 492,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
                         "map": "Summary_watcher",
-                        "x": 217,
-                        "y": 307,
+                        "x": 300,
+                        "y": 310,
                         "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "west"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
-            }
-        ]
-    },
-    {
-        "name": "Fixed Warp Access Daemon",
-        "children": [
+            },
             {
-                "name": "Fixed Warp Status Outer Rim",
+                "name": "Fixed Warp Status between Daemon and Outer Rim",
                 "access_rules": [
                     "^$check_warp|Warp-Outer_Rim-Daemon|Outer_Rim"
                 ],
@@ -602,7 +621,7 @@
                 "map_locations": [
                     {
                         "map": "Summary_watcher",
-                        "x": 1529,
+                        "x": 1610,
                         "y": 1175,
                         "size": 22,
                         "shape": "concave_kite",
@@ -617,14 +636,9 @@
                         "orientation": "north"
                     }
                 ]
-            }
-        ]
-    },
-    {
-        "name": "Fixed Warp Access Desolate Tract",
-        "children": [
+            },
             {
-                "name": "Fixed Warp Status Rusted_Wrecks",
+                "name": "Fixed Warp Status between Desolate Tract and Rusted Wrecks",
                 "access_rules": [
                     "^$check_warp|Warp-Rusted_Wrecks-Desolate_Tract|Rusted_Wrecks"
                 ],
@@ -643,17 +657,25 @@
                         "orientation": "north"
                     },
                     {
+                        "map": "Watcher_Rusted_Wrecks",
+                        "x": 255,
+                        "y": 196,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
                         "map": "Summary_watcher",
-                        "x": 220,
-                        "y": 362,
+                        "x": 300,
+                        "y": 415,
                         "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "west"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
             {
-                "name": "Fixed Warp Status The_Surface",
+                "name": "Fixed Warp Status between Desolate Tract and The Surface",
                 "access_rules": [
                     "^$check_warp|Warp-The_Surface-Desolate_Tract|The_Surface"
                 ],
@@ -672,52 +694,25 @@
                         "orientation": "north"
                     },
                     {
-                        "map": "Summary_watcher",
-                        "x": 712,
-                        "y": 524,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "east"
-                    }
-                ]
-            },
-            {
-                "name": "Spinning Top Warp Status",
-                "access_rules": [
-                    "Warp-Turbulent_Pump-Desolate_Tract",
-                    "Turbulent_Pump-access,[false]"
-                ],
-                "sections": [
-                    {
-                        "name": "To Turbulent Pump"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Desolate_Tract",
-                        "x": 70,
-                        "y": 423,
+                        "map": "Watcher_The_Surface",
+                        "x": 1693,
+                        "y": 78,
                         "size": 10,
                         "shape": "trapezoid",
                         "orientation": "north"
                     },
                     {
                         "map": "Summary_watcher",
-                        "x": 207,
-                        "y": 702,
+                        "x": 640,
+                        "y": 525,
                         "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "west"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
-            }
-        ]
-    },
-    {
-        "name": "Fixed Warp Access Fetid Glen",
-        "children": [
+            },
             {
-                "name": "Fixed Warp Status Salination",
+                "name": "Fixed Warp Status between Fetid Glen and Salination",
                 "access_rules": [
                     "^$check_warp|Warp-Salination-Fetid_Glen|Salination"
                 ],
@@ -736,17 +731,25 @@
                         "orientation": "north"
                     },
                     {
+                        "map": "Watcher_Salination",
+                        "x": 90,
+                        "y": 150,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
                         "map": "Summary_watcher",
-                        "x": 539,
-                        "y": 1169,
+                        "x": 640,
+                        "y": 1170,
                         "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "west"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
             {
-                "name": "Fixed Warp Status Fractured_Gateways",
+                "name": "Fixed Warp Status between Fetid Glen and Fractured_Gateways",
                 "access_rules": [
                     "^$check_warp|Warp-Fetid_Glen-Fractured_Gateways|Fractured_Gateways"
                 ],
@@ -765,17 +768,25 @@
                         "orientation": "north"
                     },
                     {
+                        "map": "Watcher_Fractured_Gateways",
+                        "x": 1598,
+                        "y": 441,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
                         "map": "Summary_watcher",
-                        "x": 795,
-                        "y": 1012,
+                        "x": 800,
+                        "y": 1100,
                         "size": 22,
-                        "shape": "concave_kite",
+                        "shape": "trapezoid",
                         "orientation": "north"
                     }
                 ]
             },
             {
-                "name": "Fixed Warp Status Shattered_Terrace",
+                "name": "Fixed Warp Status between Fetid Glen and Shattered Terrace",
                 "access_rules": [
                     "^$check_warp|Warp-Shattered_Terrace-Fetid_Glen|Shattered_Terrace"
                 ],
@@ -794,127 +805,25 @@
                         "orientation": "north"
                     },
                     {
-                        "map": "Summary_watcher",
-                        "x": 2158,
-                        "y": 1134,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "west"
-                    }
-                ]
-            },
-            {
-                "name": "Spinning Top Warp Status",
-                "access_rules": [
-                    "Warp-Fetid_Glen-Verdant_Waterways, Verdant_Waterways-access"
-                ],
-                "sections": [
-                    {
-                        "name": "From Verdant Waterways"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Fetid_Glen",
-                        "x": 1321,
-                        "y": 216,
+                        "map": "Watcher_Shattered_Terrace",
+                        "x": 103,
+                        "y": 374,
                         "size": 10,
                         "shape": "trapezoid",
-                        "orientation": "north"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "name": "Fixed Warp Access Fractured Gateway",
-        "children": [
-            {
-                "name": "Fixed Warp Status Fetid_Glen",
-                "access_rules": [
-                    "^$check_warp|Warp-Fetid_Glen-Fractured_Gateways|Fetid_Glen"
-                ],
-                "sections": [
-                    {
-                        "name": "To Fetid Glen"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Fractured_Gateways",
-                        "x": 1598,
-                        "y": 441,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 795,
-                        "y": 1108,
-                        "size": 22,
-                        "shape": "concave_kite",
                         "orientation": "south"
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Cold_Storage",
-                "access_rules": [
-                    "^$check_warp|Warp-Cold_Storage-Fractured_Gateways|Cold_Storage"
-                ],
-                "sections": [
-                    {
-                        "name": "To Cold Storage"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Fractured_Gateways",
-                        "x": 161,
-                        "y": 132,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
                     },
                     {
                         "map": "Summary_watcher",
-                        "x": 1062,
-                        "y": 775,
+                        "x": 2250,
+                        "y": 1075,
                         "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "east"
-                    }
-                ]
-            },
-            {
-                "name": "Spinning Top Warp Status",
-                "access_rules": [
-                    "Warp-Badlands-Fractured_Gateways, Badlands-access"
-                ],
-                "sections": [
-                    {
-                        "name": "From Badlands"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Fractured_Gateways",
-                        "x": 869,
-                        "y": 373,
-                        "size": 10,
                         "shape": "trapezoid",
                         "orientation": "north"
                     }
                 ]
-            }
-        ]
-    },
-    {
-        "name": "Fixed Warp Access Heat Ducts",
-        "children": [
+            },
             {
-                "name": "Fixed Warp Status Torrid_Desert",
+                "name": "Fixed Warp Status between Heat Ducts and Torrid Desert",
                 "access_rules": [
                     "^$check_warp|Warp-Heat_Ducts-Torrid_Desert|Torrid_Desert"
                 ],
@@ -933,17 +842,25 @@
                         "orientation": "north"
                     },
                     {
+                        "map": "Watcher_Torrid_Desert",
+                        "x": 532,
+                        "y": 222,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
                         "map": "Summary_watcher",
-                        "x": 472,
-                        "y": 795,
+                        "x": 475,
+                        "y": 880,
                         "size": 22,
-                        "shape": "concave_kite",
+                        "shape": "trapezoid",
                         "orientation": "north"
                     }
                 ]
             },
             {
-                "name": "Fixed Warp Status Salination",
+                "name": "Fixed Warp Status between Salination and Heat Ducts",
                 "access_rules": [
                     "^$check_warp|Warp-Salination-Heat_Ducts|Salination"
                 ],
@@ -962,17 +879,25 @@
                         "orientation": "north"
                     },
                     {
+                        "map": "Watcher_Salination",
+                        "x": 219,
+                        "y": 72,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
                         "map": "Summary_watcher",
-                        "x": 469,
-                        "y": 1115,
+                        "x": 475,
+                        "y": 1100,
                         "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "south"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
             {
-                "name": "Fixed Warp Status Stormy_Coast",
+                "name": "Fixed Warp Status between Heat Ducts and Stormy_Coast",
                 "access_rules": [
                     "^$check_warp|Warp-Heat_Ducts-Stormy_Coast|Stormy_Coast"
                 ],
@@ -991,26 +916,351 @@
                         "orientation": "north"
                     },
                     {
+                        "map": "Watcher_Stormy_Coast",
+                        "x": 1065,
+                        "y": 202,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "south"
+                    },
+                    {
                         "map": "Summary_watcher",
-                        "x": 741,
-                        "y": 768,
+                        "x": 527,
+                        "y": 937,
                         "size": 22,
                         "shape": "concave_kite",
-                        "orientation": "east"
+                        "orientation": "west"
+                    },
+                    {
+                        "map": "Summary_watcher",
+                        "x": 640,
+                        "y": 855,
+                        "size": 22,
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
             {
-                "name": "Spinning Top Warp Status",
+                "name": "Fixed Warp Status between Pillar Grove and Shrouded Stacks",
                 "access_rules": [
-                    "Warp-Heat_Ducts-Turbulent_Pump, Turbulent_Pump-access"
+                    "^$check_warp|Warp-Pillar_Grove-Shrouded_Stacks|Shrouded_Stacks"
                 ],
                 "sections": [
                     {
-                        "name": "From Turbulent Pump"
+                        "name": "To Shrouded Stacks"
                     }
                 ],
                 "map_locations": [
+                    {
+                        "map": "Watcher_Pillar_Grove",
+                        "x": 28,
+                        "y": 371,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "Watcher_Shrouded_Stacks",
+                        "x": 1152,
+                        "y": 105,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "Summary_watcher",
+                        "x": 950,
+                        "y": 415,
+                        "size": 22,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Fixed Warp Status between Pillar Grove and Torrential Railways",
+                "access_rules": [
+                    "^$check_warp|Warp-Pillar_Grove-Torrential_Railways|Torrential_Railways"
+                ],
+                "sections": [
+                    {
+                        "name": "To Torrential Railways"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Watcher_Pillar_Grove",
+                        "x": 1015,
+                        "y": 64,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "Watcher_Torrential_Railways",
+                        "x": 1594,
+                        "y": 247,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "Summary_watcher",
+                        "x": 950,
+                        "y": 310,
+                        "size": 22,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Fixed Warp Status between Rusted Wrecks and Sunbaked_Alley",
+                "access_rules": [
+                    "^$check_warp|Warp-Rusted_Wrecks-Sunbaked_Alley|Sunbaked_Alley"
+                ],
+                "sections": [
+                    {
+                        "name": "To Sunbaked Alley"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Watcher_Rusted_Wrecks",
+                        "x": 1325,
+                        "y": 378,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "Watcher_Sunbaked_Alley",
+                        "x": 229,
+                        "y": 75,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "Summary_watcher",
+                        "x": 300,
+                        "y": 200,
+                        "size": 22,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Fixed Warp Status between Shattered Terrace and Salination",
+                "access_rules": [
+                    "^$check_warp|Warp-Shattered_Terrace-Salination|Shattered_Terrace"
+                ],
+                "sections": [
+                    {
+                        "name": "To Shattered_Terrace"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Watcher_Salination",
+                        "x": 658,
+                        "y": 290,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "Watcher_Shattered_Terrace",
+                        "x": 340,
+                        "y": 377,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "south"
+                    },
+                    {
+                        "map": "Summary_watcher",
+                        "x": 2250,
+                        "y": 1173,
+                        "size": 22,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Fixed Warp Status between Shattered Terrace and Ancient_Urban",
+                "access_rules": [
+                    "^$check_warp|Warp-Shattered_Terrace-Ancient_Urban|Ancient_Urban"
+                ],
+                "sections": [
+                    {
+                        "name": "To Ancient Urban"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Watcher_Shattered_Terrace",
+                        "x": 654,
+                        "y": 264,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "Watcher_Ancient_Urban",
+                        "x": 2554,
+                        "y": 300,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "Summary_watcher",
+                        "x": 1925,
+                        "y": 1055,
+                        "size": 22,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Fixed Warp Status between Signal Spires and Verdant Waterways",
+                "access_rules": [
+                    "^$check_warp|Warp-Signal_Spires-Verdant_Waterways|Verdant_Waterways"
+                ],
+                "sections": [
+                    {
+                        "name": "To Verdant Waterways"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Watcher_Signal_Spires",
+                        "x": 698,
+                        "y": 1010,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "Watcher_Verdant_Waterways",
+                        "x": 129,
+                        "y": 287,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "Summary_watcher",
+                        "x": 2250,
+                        "y": 850,
+                        "size": 22,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "Spinning Top Warp Access",
+        "children": [
+            {
+                "name": "Spinning Top Warp Status from Verdant Waterways to Fetid Glen",
+                "access_rules": [
+                    "^$check_warp|Warp-Fetid_Glen-Verdant_Waterways|Verdant_Waterways"
+                ],
+                "sections": [
+                    {
+                        "name": "To Fetid Glen"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Watcher_Verdant_Waterways",
+                        "x": 153,
+                        "y": 75,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "Watcher_Fetid_Glen",
+                        "x": 1321,
+                        "y": 216,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "south"
+                    },
+                    {
+                        "map": "Summary_watcher",
+                        "x": 2410,
+                        "y": 875,
+                        "size": 22,
+                        "shape": "trapezoid",
+                        "orientation": "south"
+                    }
+                ]
+            },
+            {
+                "name": "Spinning Top Warp Status from Desolate Tract to Turbulant Pump",
+                "access_rules": [
+                    "^$check_warp|Warp-Turbulent_Pump-Desolate_Tract|Desolate_Tract"
+                ],
+                "sections": [
+                    {
+                        "name": "From Desolate Tract"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Watcher_Turbulent_Pump",
+                        "x": 715,
+                        "y": 126,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "south"
+                    },
+                    {
+                        "map": "Watcher_Desolate_Tract",
+                        "x": 70,
+                        "y": 423,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "Summary_watcher",
+                        "x": 300,
+                        "y": 640,
+                        "size": 22,
+                        "shape": "trapezoid",
+                        "orientation": "south"
+                    }
+                ]
+            },
+            {
+                "name": "Spinning Top Warp Status from Turbulant Pump to Heat Ducts",
+                "access_rules": [
+                    "^$check_warp|Warp-Heat_Ducts-Turbulent_Pump|Turbulent_Pump"
+                ],
+                "sections": [
+                    {
+                        "name": "To Heat Ducts"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Watcher_Turbulent_Pump",
+                        "x": 137,
+                        "y": 185,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
                     {
                         "map": "Watcher_Heat_Ducts",
                         "x": 523,
@@ -1021,19 +1271,687 @@
                     },
                     {
                         "map": "Summary_watcher",
-                        "x": 200,
-                        "y": 762,
+                        "x": 300,
+                        "y": 850,
                         "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "west"
+                        "shape": "trapezoid",
+                        "orientation": "south"
+                    }
+                ]
+            },
+            {
+                "name": "Spinning Top Warp Status from Torrid Desert to Badlands",
+                "access_rules": [
+                    "^$check_warp|Warp-Badlands-Torrid_Desert|Torrid_Desert"
+                ],
+                "sections": [
+                    {
+                        "name": "To Badlands"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Watcher_Torrid_Desert",
+                        "x": 79,
+                        "y": 400,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "Watcher_Badlands",
+                        "x": 1005,
+                        "y": 62,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "south"
+                    },
+                    {
+                        "map": "Summary_watcher",
+                        "x": 1600,
+                        "y": 875,
+                        "size": 22,
+                        "shape": "trapezoid",
+                        "orientation": "south"
+                    }
+                ]
+            },
+            {
+                "name": "Spinning Top Warp Status from Aether Ridge to Torrid Desert",
+                "access_rules": [
+                    "^$check_warp|Warp-Aether_Ridge-Torrid_Desert|Aether_Ridge"
+                ],
+                "sections": [
+                    {
+                        "name": "From Aether Ridge"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Watcher_Torrid_Desert",
+                        "x": 1174,
+                        "y": 347,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "south"
+                    },
+                    {
+                        "map": "Watcher_Aether_Ridge",
+                        "x": 30,
+                        "y": 732,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "Summary_watcher",
+                        "x": 1600,
+                        "y": 400,
+                        "size": 22,
+                        "shape": "trapezoid",
+                        "orientation": "south"
+                    }
+                ]
+            },
+            {
+                "name": "Spinning Top Warp Status from Stormy Coast to Signal Spires",
+                "access_rules": [
+                    "^$check_warp|Warp-Signal_Spires-Stormy_Coast|Stormy_Coast"
+                ],
+                "sections": [
+                    {
+                        "name": "To Signal Spires"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Watcher_Stormy_Coast",
+                        "x": 295,
+                        "y": 97,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "Watcher_Signal_Spires",
+                        "x": 70,
+                        "y": 970,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "south"
+                    },
+                    {
+                        "map": "Summary_watcher",
+                        "x": 2090,
+                        "y": 890,
+                        "size": 22,
+                        "shape": "trapezoid",
+                        "orientation": "south"
+                    }
+                ]
+            },
+            {
+                "name": "Spinning Top Warp Status from Signal Spires to Shattered Terrace",
+                "access_rules": [
+                    "^$check_warp|Warp-Shattered_Terrace-Signal_Spires|Signal_Spires"
+                ],
+                "sections": [
+                    {
+                        "name": "From Signal Spires"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Watcher_Shattered_Terrace",
+                        "x": 234,
+                        "y": 260,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "south"
+                    },
+                    {
+                        "map": "Watcher_Signal_Spires",
+                        "x": 379,
+                        "y": 71,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "Summary_watcher",
+                        "x": 2090,
+                        "y": 1100,
+                        "size": 22,
+                        "shape": "trapezoid",
+                        "orientation": "south"
+                    }
+                ]
+            },
+            {
+                "name": "Spinning Top Warp Status from Badlands to Fractured Gateways",
+                "access_rules": [
+                    "^$check_warp|Warp-Badlands-Fractured_Gateways|Badlands"
+                ],
+                "sections": [
+                    {
+                        "name": "To Fractured Gateways"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Watcher_Badlands",
+                        "x": 83,
+                        "y": 310,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "Watcher_Fractured_Gateways",
+                        "x": 869,
+                        "y": 373,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "south"
+                    },
+                    {
+                        "map": "Summary_watcher",
+                        "x": 1050,
+                        "y": 960,
+                        "size": 22,
+                        "shape": "trapezoid",
+                        "orientation": "south"
+                    }
+                ]
+            },
+            {
+                "name": "Spinning Top Warp Status from Cold Storage to Fractured Gateways",
+                "access_rules": [
+                    "^$check_warp|Warp-Cold_Storage-Fractured_Gateways|Fractured_Gateways"
+                ],
+                "sections": [
+                    {
+                        "name": "From Fractured Gateways"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Watcher_Cold_Storage",
+                        "x": 384,
+                        "y": 714,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "Watcher_Fractured_Gateways",
+                        "x": 161,
+                        "y": 132,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "Summary_watcher",
+                        "x": 950,
+                        "y": 860,
+                        "size": 22,
+                        "shape": "trapezoid",
+                        "orientation": "south"
                     }
                 ]
             }
         ]
     },
     {
-        "name": "Fixed Warp Access Infested Wastes",
-        "children":[
+        "name": "Daemon Warp Access",
+        "children": [
+            {
+                "name": "Daemon Warp Status from Aether Ridge",
+                "access_rules": [
+                    "^$check_warp|Warp-Aether_Ridge-Daemon|Daemon"
+                ],
+                "sections": [
+                    {
+                        "name": "To Daemon"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Watcher_Aether_Ridge",
+                        "x": 562,
+                        "y": 593,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Daemon Warp Status from Badlands",
+                "access_rules": [
+                    "^$check_warp|Warp-Badlands-Daemon|Daemon"
+                ],
+                "sections": [
+                    {
+                        "name": "To Daemon"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Watcher_Badlands",
+                        "x": 1969,
+                        "y": 125,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Daemon Warp Status from Cold Storage",
+                "access_rules": [
+                    "^$check_warp|Warp-Cold_Storage-Daemon|Daemon"
+                ],
+                "sections": [
+                    {
+                        "name": "To Daemon"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Watcher_Cold_Storage",
+                        "x": 837,
+                        "y": 343,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Daemon Warp Status from Coral Caves",
+                "access_rules": [
+                    "^$check_warp|Warp-Coral_Caves-Daemon|Daemon"
+                ],
+                "sections": [
+                    {
+                        "name": "WRFA_B09"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Watcher_Coral_Caves",
+                        "x": 1038,
+                        "y": 435,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Daemon Warp Status from Desolate Tract",
+                "access_rules": [
+                    "^$check_warp|Warp-Daemon-Desolate_Tract|Daemon"
+                ],
+                "sections": [
+                    {
+                        "name": "To Daemon"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Watcher_Desolate_Tract",
+                        "x": 1988,
+                        "y": 50,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Daemon Warp Status from Fetid Glen",
+                "access_rules": [
+                    "^$check_warp|Warp-Fetid_Glen-Daemon|Daemon"
+                ],
+                "sections": [
+                    {
+                        "name": "To Daemon"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Watcher_Fetid_Glen",
+                        "x": 1188,
+                        "y": 419,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Daemon Warp Status from Fractured Gateways",
+                "access_rules": [
+                    "^$check_warp|Warp-Daemon-Fractured_Gateways|Daemon"
+                ],
+                "sections": [
+                    {
+                        "name": "To Daemon"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Watcher_Fractured_Gateways",
+                        "x": 758,
+                        "y": 212,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Daemon Warp Status from Heat Ducts",
+                "access_rules": [
+                    "^$check_warp|Warp-Heat_Ducts-Daemon|Daemon"
+                ],
+                "sections": [
+                    {
+                        "name": "To Daemon"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Watcher_Heat_Ducts",
+                        "x": 98,
+                        "y": 221,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Daemon Warp Status from Migration Path",
+                "access_rules": [
+                    "^$check_warp|Warp-Migration_Path-Daemon|Daemon"
+                ],
+                "sections": [
+                    {
+                        "name": "To Daemon"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Watcher_Migration_Path",
+                        "x": 1706,
+                        "y": 473,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Daemon Warp Status from Pillar Grove",
+                "access_rules": [
+                    "^$check_warp|Warp-Pillar_Grove-Daemon|Daemon"
+                ],
+                "sections": [
+                    {
+                        "name": "To Daemon"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Watcher_Pillar_Grove",
+                        "x": 1318,
+                        "y": 438,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Daemon Warp Status from Rusted Wrecks",
+                "access_rules": [
+                    "^$check_warp|Warp-Rusted_Wrecks-Daemon|Daemon"
+                ],
+                "sections": [
+                    {
+                        "name": "To Daemon"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Watcher_Rusted_Wrecks",
+                        "x": 146,
+                        "y": 354,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Daemon Warp Status from Salination",
+                "access_rules": [
+                    "^$check_warp|Warp-Salination-Daemon|Daemon"
+                ],
+                "sections": [
+                    {
+                        "name": "To Daemon"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Watcher_Salination",
+                        "x": 730,
+                        "y": 416,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Daemon Warp Status from Shrouded Stacks",
+                "access_rules": [
+                    "^$check_warp|Warp-Daemon-Shrouded_Stacks|Daemon"
+                ],
+                "sections": [
+                    {
+                        "name": "To Daemon"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Watcher_Shrouded_Stacks",
+                        "x": 504,
+                        "y": 657,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Daemon Warp Status from Signal Spires",
+                "access_rules": [
+                    "^$check_warp|Warp-Signal_Spires-Daemon|Daemon"
+                ],
+                "sections": [
+                    {
+                        "name": "To Daemon"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Watcher_Signal_Spires",
+                        "x": 403,
+                        "y": 782,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Daemon Warp Status from Stormy Coast",
+                "access_rules": [
+                    "^$check_warp|Warp-Daemon-Stormy_Coast|Daemon"
+                ],
+                "sections": [
+                    {
+                        "name": "To Daemon"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Watcher_Stormy_Coast",
+                        "x": 95,
+                        "y": 255,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Daemon Warp Status from Sunbaked Alley",
+                "access_rules": [
+                    "^$check_warp|Warp-Daemon-Sunbaked_Alley|Daemon"
+                ],
+                "sections": [
+                    {
+                        "name": "To Daemon"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Watcher_Sunbaked_Alley",
+                        "x": 564,
+                        "y": 228,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Daemon Warp Status from Torrential Railways",
+                "access_rules": [
+                    "^$check_warp|Warp-Daemon-Torrential_Railways|Daemon"
+                ],
+                "sections": [
+                    {
+                        "name": "To Daemon"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Watcher_Torrential_Railways",
+                        "x": 1053,
+                        "y": 143,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Daemon Warp Status from Torrid Desert",
+                "access_rules": [
+                    "^$check_warp|Warp-Daemon-Torrid_Desert|Daemon"
+                ],
+                "sections": [
+                    {
+                        "name": "To Daemon"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Watcher_Torrid_Desert",
+                        "x": 491,
+                        "y": 468,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Daemon Warp Status from Turbulent Pump",
+                "access_rules": [
+                    "^$check_warp|Warp-Turbulent_Pump-Daemon|Daemon"
+                ],
+                "sections": [
+                    {
+                        "name": "To Daemon"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Watcher_Turbulent_Pump",
+                        "x": 298,
+                        "y": 109,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Daemon Warp Status from Verdant Waterways",
+                "access_rules": [
+                    "^$check_warp|Warp-Daemon-Verdant_Waterways|Daemon"
+                ],
+                "sections": [
+                    {
+                        "name": "To Daemon"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Watcher_Verdant_Waterways",
+                        "x": 476,
+                        "y": 286,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Daemon Warp Status from The Surface",
+                "access_rules": [
+                    "^$check_warp|Warp-The_Surface-Daemon|The_Surface"
+                ],
+                "sections": [
+                    {
+                        "name": "To Daemon"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Watcher_The_Surface",
+                        "x": 928,
+                        "y": 626,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "Rotted Warp Access",
+        "children": [
             {
                 "name": "Fixed Warp Status Outer_Rim 1",
                 "access_rules": ["^$check_warp|ripple2|Outer_Rim"],
@@ -1067,1599 +1985,6 @@
                         "size": 10,
                         "x": 750,
                         "y": 74
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "name": "Fixed Warp Access Migration Path",
-        "children": [
-            {
-                "name": "Fixed Warp Status Badlands",
-                "access_rules": [
-                    "^$check_warp|Warp-Badlands-Migration_Path|Badlands"
-                ],
-                "sections": [
-                    {
-                        "name": "To Badlands"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Migration_Path",
-                        "x": 609,
-                        "y": 501,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 1445,
-                        "y": 892,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "south"
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Aether_Ridge",
-                "access_rules": [
-                    "^$check_warp|Warp-Aether_Ridge-Migration_Path|Aether_Ridge"
-                ],
-                "sections": [
-                    {
-                        "name": "To Aether Ridge"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Migration_Path",
-                        "x": 117,
-                        "y": 77,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 1445,
-                        "y": 266,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Cold_Storage",
-                "access_rules": [
-                    "^$check_warp|Warp-Cold_Storage-Migration_Path|Cold_Storage"
-                ],
-                "sections": [
-                    {
-                        "name": "To Cold Storage"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Migration_Path",
-                        "x": 2001,
-                        "y": 329,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 1252,
-                        "y": 742,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "west"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "name": "Fixed Warp Access Pillar Grove",
-        "children": [
-            {
-                "name": "Fixed Warp Status Shrouded_Stacks",
-                "access_rules": [
-                    "^$check_warp|Warp-Pillar_Grove-Shrouded_Stacks|Shrouded_Stacks"
-                ],
-                "sections": [
-                    {
-                        "name": "To Shrouded Stacks"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Pillar_Grove",
-                        "x": 28,
-                        "y": 371,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 1054,
-                        "y": 487,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "east"
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Coral_Caves",
-                "access_rules": [
-                    "^$check_warp|Warp-Pillar_Grove-Coral_Caves|Coral_Caves"
-                ],
-                "sections": [
-                    {
-                        "name": "To Coral Caves"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Pillar_Grove",
-                        "x": 1583,
-                        "y": 140,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 545,
-                        "y": 306,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "west"
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Torrential_Railways",
-                "access_rules": [
-                    "^$check_warp|Warp-Pillar_Grove-Torrential_Railways|Torrential_Railways"
-                ],
-                "sections": [
-                    {
-                        "name": "To Torrential Railways"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Pillar_Grove",
-                        "x": 1015,
-                        "y": 64,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 1051,
-                        "y": 306,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "east"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "name": "Fixed Warp Access Rusted Wrecks",
-        "children": [
-            {
-                "name": "Fixed Warp Status Sunbaked_Alley",
-                "access_rules": [
-                    "^$check_warp|Warp-Rusted_Wrecks-Sunbaked_Alley|Sunbaked_Alley"
-                ],
-                "sections": [
-                    {
-                        "name": "To Sunbaked Alley"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Rusted_Wrecks",
-                        "x": 1325,
-                        "y": 378,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 412,
-                        "y": 124,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "east"
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Desolate_Tract",
-                "access_rules": [
-                    "^$check_warp|Warp-Rusted_Wrecks-Desolate_Tract|Desolate_Tract"
-                ],
-                "sections": [
-                    {
-                        "name": "To Desolate Tract"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Rusted_Wrecks",
-                        "x": 255,
-                        "y": 196,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 412,
-                        "y": 493,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "east"
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Coral_Caves",
-                "access_rules": [
-                    "^$check_warp|Warp-Coral_Caves-Rusted_Wrecks|Coral_Caves"
-                ],
-                "sections": [
-                    {
-                        "name": "To Coral Caves"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Rusted_Wrecks",
-                        "x": 1725,
-                        "y": 492,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 396,
-                        "y": 306,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "east"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "name": "Fixed Warp Access Salination",
-        "children": [
-            {
-                "name": "Fixed Warp Status Fetid_Glen",
-                "access_rules": [
-                    "^$check_warp|Warp-Salination-Fetid_Glen|Fetid_Glen"
-                ],
-                "sections": [
-                    {
-                        "name": "To Fetid Glen"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Salination",
-                        "x": 90,
-                        "y": 150,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 726,
-                        "y": 1167,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "east"
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Heat_Ducts",
-                "access_rules": [
-                    "^$check_warp|Warp-Salination-Heat_Ducts|Heat_Ducts"
-                ],
-                "sections": [
-                    {
-                        "name": "To Heat Ducts"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Salination",
-                        "x": 219,
-                        "y": 72,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 471,
-                        "y": 1072,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Shattered_Terrace",
-                "access_rules": [
-                    "^$check_warp|Warp-Shattered_Terrace-Salination|Shattered_Terrace"
-                ],
-                "sections": [
-                    {
-                        "name": "To Shattered_Terrace"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Salination",
-                        "x": 658,
-                        "y": 290,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 2152,
-                        "y": 1173,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "west"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "name": "Fixed Warp Access Shattered Terrace",
-        "children": [
-            {
-                "name": "Fixed Warp Status Ancient_Urban",
-                "access_rules": [
-                    "^$check_warp|Warp-Shattered_Terrace-Ancient_Urban|Ancient_Urban"
-                ],
-                "sections": [
-                    {
-                        "name": "To Ancient Urban"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Shattered_Terrace",
-                        "x": 654,
-                        "y": 264,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 1828,
-                        "y": 982,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "west"
-                    }
-                ]
-            },
-            {
-                "name": "Spinning Top Warp Status Signal_Spires",
-                "access_rules": [
-                    "Warp-Shattered_Terrace-Signal_Spires, [Signal_Spires-access]"
-                ],
-                "sections": [
-                    {
-                        "name": "From Signal Spires"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Shattered_Terrace",
-                        "x": 234,
-                        "y": 260,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "south"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 2088,
-                        "y": 1077,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Spinning Top Warp Status Fetid_Glen",
-                "access_rules": [
-                    "Warp-Shattered_Terrace-Fetid_Glen, [Fetid_Glen-access]"
-                ],
-                "sections": [
-                    {
-                        "name": "From Fetid Glen"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Shattered_Terrace",
-                        "x": 103,
-                        "y": 374,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "south"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 2350,
-                        "y": 985,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "east"
-                    }
-                ]
-            },
-            {
-                "name": "Spinning Top Warp Status Salination",
-                "access_rules": [
-                    "Warp-Shattered_Terrace-Salination, [Salination-access]"
-                ],
-                "sections": [
-                    {
-                        "name": "From Salination"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Shattered_Terrace",
-                        "x": 340,
-                        "y": 377,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "south"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 2339,
-                        "y": 1173,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "east"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "name": "Fixed Warp Access Shrouded Stacks",
-        "children": [
-            {
-                "name": "Fixed Warp Status Pillar_Grove",
-                "access_rules": [
-                    "^$check_warp|Warp-Pillar_Grove-Shrouded_Stacks|Pillar_Grove"
-                ],
-                "sections": [
-                    {
-                        "name": "To Pillar Grove"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Shrouded_Stacks",
-                        "x": 1152,
-                        "y": 105,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 859,
-                        "y": 349,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "west"
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status The_Surface",
-                "access_rules": [
-                    "^$check_warp|Warp-The_Surface-Shrouded_Stacks|The_Surface"
-                ],
-                "sections": [
-                    {
-                        "name": "To The Surface"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Shrouded_Stacks",
-                        "x": 687,
-                        "y": 189,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 861,
-                        "y": 523,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "west"
-                    }
-                ]
-            },
-            // {
-            //     "name": "Fixed Warp Status Aether_Ridge",
-            //     "access_rules": [
-            //         "^$check_warp|Warp-Aether_Ridge-Shrouded_Stacks|Aether_Ridge"
-            //     ],
-            //     "sections": [
-            //         {
-            //             "name": "To Aether Ridge"
-            //         }
-            //     ],
-            //     "map_locations": [
-            //         {
-            //             "map": "Watcher_Shrouded_Stacks",
-            //             "x": 73,
-            //             "y": 746,
-            //             "size": 10,
-            //             "shape": "trapezoid",
-            //             "orientation": "north"
-            //         },
-            //         {
-            //             "map": "Summary_watcher",
-            //             "x": 1363,
-            //             "y": 214,
-            //             "size": 22,
-            //             "shape": "concave_kite",
-            //             "orientation": "north"
-            //         }
-            //     ]
-            // },
-            {
-                "name": "Fixed Warp Status Cold_Storage",
-                "access_rules": [
-                    "^$check_warp|Warp-Cold_Storage-Shrouded_Stacks|Cold_Storage"
-                ],
-                "sections": [
-                    {
-                        "name": "To Cold Storage"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Shrouded_Stacks",
-                        "x": 828,
-                        "y": 799,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 1120,
-                        "y": 675,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "south"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "name": "Fixed Warp Access Signal Spires",
-        "children": [
-            {
-                "name": "Fixed Warp Status Verdant_Waterways",
-                "access_rules": [
-                    "^$check_warp|Warp-Signal_Spires-Verdant_Waterways|Verdant_Waterways"
-                ],
-                "sections": [
-                    {
-                        "name": "To Verdant Waterways"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Signal_Spires",
-                        "x": 698,
-                        "y": 1010,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 2335,
-                        "y": 776,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "east"
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Shattered_Terrace",
-                "access_rules": [
-                    "^$check_warp|Warp-Shattered_Terrace-Signal_Spires|Shattered_Terrace"
-                ],
-                "sections": [
-                    {
-                        "name": "To Shattered Terrace"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Signal_Spires",
-                        "x": 379,
-                        "y": 71,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 2089,
-                        "y": 1107,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "south"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "name": "Fixed Warp Access Stormy Coast",
-        "children": [
-            {
-                "name": "Fixed Warp Status Cold_Storage",
-                "access_rules": [
-                    "^$check_warp|Warp-Cold_Storage-Stormy_Coast|Cold_Storage"
-                ],
-                "sections": [
-                    {
-                        "name": "To Cold Storage"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Stormy_Coast",
-                        "x": 728,
-                        "y": 300,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 1049,
-                        "y": 741,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "east"
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Signal_Spires",
-                "access_rules": [
-                    "^$check_warp|Warp-Signal_Spires-Stormy_Coast|Signal_Spires"
-                ],
-                "sections": [
-                    {
-                        "name": "To Signal Spires"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Stormy_Coast",
-                        "x": 295,
-                        "y": 97,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 2086,
-                        "y": 899,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "south"
-                    }
-                ]
-            },
-            {
-                "name": "Spinning Top Warp Status",
-                "access_rules": [
-                    "Warp-Heat_Ducts-Stormy_Coast, [Heat_Ducts-access]"
-                ],
-                "sections": [
-                    {
-                        "name": "From Heat Ducts"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Stormy_Coast",
-                        "x": 1065,
-                        "y": 202,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "south"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 527,
-                        "y": 937,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "west"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "name": "Fixed Warp Access SunBaked Alley",
-        "children": [
-
-            {
-                "name": "Fixed Warp Status Rusted_Wrecks",
-                "access_rules": [
-                    "^$check_warp|Warp-Rusted_Wrecks-Sunbaked_Alley|Rusted_Wrecks"
-                ],
-                "sections": [
-                    {
-                        "name": "To Rusted Wrecks"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Sunbaked_Alley",
-                        "x": 229,
-                        "y": 75,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 201,
-                        "y": 271,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "west"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "name": "Fixed Warp Access Torrential Railways",
-        "children": [
-            {
-                "name": "Fixed Warp Status Aether_Ridge",
-                "access_rules": [
-                    "^$check_warp|Warp-Aether_Ridge-Torrential_Railways|Aether_Ridge"
-                ],
-                "sections": [
-                    {
-                        "name": "To Aether Ridge"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Torrential_Railways",
-                        "x": 769,
-                        "y": 93,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 1373,
-                        "y": 142,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "east"
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Pillar_Grove",
-                "access_rules": [
-                    "^$check_warp|Warp-Pillar_Grove-Torrential_Railways|Pillar_Grove"
-                ],
-                "sections": [
-                    {
-                        "name": "To Pillar Grove"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Torrential_Railways",
-                        "x": 1594,
-                        "y": 247,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 869,
-                        "y": 309,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "west"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "name": "Fixed Warp Access Torrid Desert",
-        "children": [
-            {
-                "name": "Fixed Warp Status The_Surface",
-                "access_rules": [
-                    "^$check_warp|Warp-The_Surface-Torrid_Desert|The_Surface"
-                ],
-                "sections": [
-                    {
-                        "name": "To The Surface"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Torrid_Desert",
-                        "x": 1641,
-                        "y": 222,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 734,
-                        "y": 556,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "east"
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Heat_Ducts",
-                "access_rules": [
-                    "^$check_warp|Warp-Heat_Ducts-Torrid_Desert|Heat_Ducts"
-                ],
-                "sections": [
-                    {
-                        "name": "To Heat Ducts"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Torrid_Desert",
-                        "x": 532,
-                        "y": 222,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 470,
-                        "y": 901,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "south"
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Badlands",
-                "access_rules": [
-                    "^$check_warp|Warp-Badlands-Torrid_Desert|Badlands"
-                ],
-                "sections": [
-                    {
-                        "name": "To Badlands"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Torrid_Desert",
-                        "x": 79,
-                        "y": 400,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 1503,
-                        "y": 936,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "west"
-                    }
-                ]
-            },
-            {
-                "name": "Spinning Top Warp Status",
-                "access_rules": [
-                    "Warp-Aether_Ridge-Torrid_Desert, [Aether_Ridge-access]"
-                ],
-                "sections": [
-                    {
-                        "name": "From Aether Ridge"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Torrid_Desert",
-                        "x": 1174,
-                        "y": 347,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "south"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 1503,
-                        "y": 207,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "north"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "name": "Fixed Warp Access Turbulent Pump",
-        "children": [
-            {
-                "name": "Fixed Warp Status Verdant_Waterways",
-                "access_rules": [
-                    "^$check_warp|Warp-Turbulent_Pump-Verdant_Waterways|Verdant_Waterways"
-                ],
-                "sections": [
-                    {
-                        "name": "To Verdant Waterways"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Turbulent_Pump",
-                        "x": 1017,
-                        "y": 347,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 149,
-                        "y": 645,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Heat_Ducts",
-                "access_rules": [
-                    "^$check_warp|Warp-Heat_Ducts-Turbulent_Pump|Heat_Ducts"
-                ],
-                "sections": [
-                    {
-                        "name": "To Heat Ducts"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Turbulent_Pump",
-                        "x": 137,
-                        "y": 185,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 407,
-                        "y": 932,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "east"
-                    }
-                ]
-            },
-            {
-                "name": "Spinning Top Warp Status",
-                "access_rules": [
-                    "Warp-Aether_Ridge-Turbulent_Pump, [Aether_Ridge-access]"
-                ],
-                "sections": [
-                    {
-                        "name": "From Aether Ridge"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Turbulent_Pump",
-                        "x": 715,
-                        "y": 126,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "south"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 407,
-                        "y": 558,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "east"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "name": "Fixed Warp Access Verdent Waterways",
-        "children": [
-            {
-                "name": "Fixed Warp Status Turbulent_Pump",
-                "access_rules": [
-                    "^$check_warp|Warp-Turbulent_Pump-Verdant_Waterways|Turbulent_Pump"
-                ],
-                "sections": [
-                    {
-                        "name": "To Turbulant Pump"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Verdant_Waterways",
-                        "x": 1343,
-                        "y": 522,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 149,
-                        "y": 681,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "south"
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Signal_Spires",
-                "access_rules": [
-                    "^$check_warp|Warp-Signal_Spires-Verdant_Waterways|Signal_Spires"
-                ],
-                "sections": [
-                    {
-                        "name": "To Signal Spires"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Verdant_Waterways",
-                        "x": 129,
-                        "y": 287,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 2151,
-                        "y": 927,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "west"
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Fetid_Glen",
-                "access_rules": [
-                    "^$check_warp|Warp-Fetid_Glen-Verdant_Waterways|Fetid_Glen"
-                ],
-                "sections": [
-                    {
-                        "name": "To Fetid Glen"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Verdant_Waterways",
-                        "x": 153,
-                        "y": 75,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 2407,
-                        "y": 892,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "south"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "name": "Daemon Warp Access",
-        "children": [
-            {
-                "name": "Fixed Warp Status Daemon",
-                "access_rules": [
-                    "^$check_warp|Warp-Aether_Ridge-Daemon|Daemon"
-                ],
-                "sections": [
-                    {
-                        "name": "To Daemon"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Aether_Ridge",
-                        "x": 562,
-                        "y": 593,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Daemon",
-                "access_rules": [
-                    "^$check_warp|Warp-Badlands-Daemon|Daemon"
-                ],
-                "sections": [
-                    {
-                        "name": "To Daemon"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Badlands",
-                        "x": 1969,
-                        "y": 125,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Daemon",
-                "access_rules": [
-                    "^$check_warp|Warp-Cold_Storage-Daemon|Daemon"
-                ],
-                "sections": [
-                    {
-                        "name": "To Daemon"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Cold_Storage",
-                        "x": 837,
-                        "y": 343,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Daemon",
-                "access_rules": [
-                    "^$check_warp|Warp-Coral_Caves-Daemon|Daemon"
-                ],
-                "sections": [
-                    {
-                        "name": "WRFA_B09"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Coral_Caves",
-                        "x": 1038,
-                        "y": 435,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Daemon",
-                "access_rules": [
-                    "^$check_warp|Warp-Daemon-Desolate_Tract|Daemon"
-                ],
-                "sections": [
-                    {
-                        "name": "To Daemon"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Desolate_Tract",
-                        "x": 1988,
-                        "y": 50,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Daemon",
-                "access_rules": [
-                    "^$check_warp|Warp-Fetid_Glen-Daemon|Daemon"
-                ],
-                "sections": [
-                    {
-                        "name": "To Daemon"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Fetid_Glen",
-                        "x": 1188,
-                        "y": 419,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Daemon",
-                "access_rules": [
-                    "^$check_warp|Warp-Daemon-Fractured_Gateways|Daemon"
-                ],
-                "sections": [
-                    {
-                        "name": "To Daemon"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Fractured_Gateways",
-                        "x": 758,
-                        "y": 212,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Daemon",
-                "access_rules": [
-                    "^$check_warp|Warp-Heat_Ducts-Daemon|Daemon"
-                ],
-                "sections": [
-                    {
-                        "name": "To Daemon"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Heat_Ducts",
-                        "x": 98,
-                        "y": 221,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Daemon",
-                "access_rules": [
-                    "^$check_warp|Warp-Migration_Path-Daemon|Daemon"
-                ],
-                "sections": [
-                    {
-                        "name": "To Daemon"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Migration_Path",
-                        "x": 1706,
-                        "y": 473,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Daemon",
-                "access_rules": [
-                    "^$check_warp|Warp-Pillar_Grove-Daemon|Daemon"
-                ],
-                "sections": [
-                    {
-                        "name": "To Daemon"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Pillar_Grove",
-                        "x": 1318,
-                        "y": 438,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Daemon",
-                "access_rules": [
-                    "^$check_warp|Warp-Rusted_Wrecks-Daemon|Daemon"
-                ],
-                "sections": [
-                    {
-                        "name": "To Daemon"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Rusted_Wrecks",
-                        "x": 146,
-                        "y": 354,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Daemon",
-                "access_rules": [
-                    "^$check_warp|Warp-Salination-Daemon|Daemon"
-                ],
-                "sections": [
-                    {
-                        "name": "To Daemon"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Salination",
-                        "x": 730,
-                        "y": 416,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Daemon",
-                "access_rules": [
-                    "^$check_warp|Warp-Daemon-Shrouded_Stacks|Daemon"
-                ],
-                "sections": [
-                    {
-                        "name": "To Daemon"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Shrouded_Stacks",
-                        "x": 504,
-                        "y": 657,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Daemon",
-                "access_rules": [
-                    "^$check_warp|Warp-Signal_Spires-Daemon|Daemon"
-                ],
-                "sections": [
-                    {
-                        "name": "To Daemon"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Signal_Spires",
-                        "x": 403,
-                        "y": 782,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Daemon",
-                "access_rules": [
-                    "^$check_warp|Warp-Daemon-Stormy_Coast|Daemon"
-                ],
-                "sections": [
-                    {
-                        "name": "To Daemon"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Stormy_Coast",
-                        "x": 95,
-                        "y": 255,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Daemon",
-                "access_rules": [
-                    "^$check_warp|Warp-Daemon-Sunbaked_Alley|Daemon"
-                ],
-                "sections": [
-                    {
-                        "name": "To Daemon"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Sunbaked_Alley",
-                        "x": 564,
-                        "y": 228,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Daemon",
-                "access_rules": [
-                    "^$check_warp|Warp-Daemon-Torrential_Railways|Daemon"
-                ],
-                "sections": [
-                    {
-                        "name": "To Daemon"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Torrential_Railways",
-                        "x": 1053,
-                        "y": 143,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Daemon",
-                "access_rules": [
-                    "^$check_warp|Warp-Daemon-Torrid_Desert|Daemon"
-                ],
-                "sections": [
-                    {
-                        "name": "To Daemon"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Torrid_Desert",
-                        "x": 491,
-                        "y": 468,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Daemon",
-                "access_rules": [
-                    "^$check_warp|Warp-Turbulent_Pump-Daemon|Daemon"
-                ],
-                "sections": [
-                    {
-                        "name": "To Daemon"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Turbulent_Pump",
-                        "x": 298,
-                        "y": 109,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status Daemon",
-                "access_rules": [
-                    "^$check_warp|Warp-Daemon-Verdant_Waterways|Daemon"
-                ],
-                "sections": [
-                    {
-                        "name": "To Daemon"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Verdant_Waterways",
-                        "x": 476,
-                        "y": 286,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
                     }
                 ]
             }

@@ -1053,6 +1053,7 @@
     {
         "name": "Sunbaked_Alley",
         "type": "progressive",
+        "initial_stage_idx": 3,
         "stages": [
             {
                 "name": "Sunbaked_Alley Out Of Logic",
