@@ -13,9 +13,18 @@ local extremethreats = {
 function Creature:init(region, name, scugs, preCycleScugs, lineageScugs)
     self.name = name
     self.region = region
-    self.scug = scugs
-    self.preCycleScugs = preCycleScugs
-    self.lineageScugs = lineageScugs
+    self.scug = {}
+    for _, scug in ipairs(scugs) do
+        self.scug[scug] = true
+    end
+    self.preCycleScugs = {}
+    for _, scug in ipairs(preCycleScugs) do
+        self.preCycleScugs[scug] = true
+    end
+    self.lineageScugs = {}
+    for _, scug in ipairs(lineageScugs) do
+        self.lineageScugs[scug] = true
+    end
 
     self.isExtremeThreat = contains(extremethreats, name)
 end

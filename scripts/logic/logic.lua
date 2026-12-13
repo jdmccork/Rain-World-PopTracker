@@ -5,7 +5,7 @@ scugdebug = false
 logicdebug = false
 
 --defaults
-DEBUG_MODE = true
+DEBUG_MODE = false
 DEFAULT_SCUG = "watcher"
 SHELTER_SANITY = true
 FLOWER_SANITY = true
@@ -37,7 +37,6 @@ end
 
 --for manually adjusting dlc settings if tracker isn't connected to AP
 dlcplaceholder = Tracker:FindObjectForCode("MSC").Active
-dlcscug = false
 function dlcselect()
     if Tracker:FindObjectForCode("scug").CurrentStage > 2 then
         Tracker:FindObjectForCode("vanilla").Active = false
@@ -245,7 +244,7 @@ function getFood(food)
             local objects = get_objects(scug, region, Tracker:FindObjectForCode("MSC").Active)
             for _, object in pairs(objects) do
                 if object.name == food and object:isEdible(scug) then
-                    if access >= 2 and contains(object.scug, scug) and (not object.isExtremeThreat or Tracker:FindObjectForCode("extreme_threats").Active) then
+                    if access >= 2 and object.scug[scug] and (not object.isExtremeThreat or Tracker:FindObjectForCode("extreme_threats").Active) then
                         return AccessibilityLevel.Normal
                     else
                         is_ool = true
@@ -271,7 +270,7 @@ function getDragonAccess()
             local objects = get_objects(CAMPAIGN_NAMES[Tracker:FindObjectForCode("scug").CurrentStage], region, Tracker:FindObjectForCode("MSC").Active)
             for _, object in pairs(objects) do
                 if contains(lizards, object.name) then
-                    if access >= 2 and contains(object.scug, CAMPAIGN_NAMES[Tracker:FindObjectForCode("scug").CurrentStage]) and (not object.isExtremeThreat or Tracker:FindObjectForCode("extreme_threats").Active) then
+                    if access >= 2 and object.scug[CAMPAIGN_NAMES[Tracker:FindObjectForCode("scug").CurrentStage]] and (not object.isExtremeThreat or Tracker:FindObjectForCode("extreme_threats").Active) then
                         in_logic[object.name] = true
                     else
                         in_logic[object.name] = false
@@ -540,4 +539,7 @@ if DEBUG_MODE then
     if DEFAULT_DEV_CHECKS ~= nil then
         Tracker:FindObjectForCode("devchecks").Active = DEFAULT_DEV_CHECKS
     end
+    Tracker:FindObjectForCode("Aether_Ridge").Active = true
+    Tracker:FindObjectForCode("Aether_Ridge").CurrentStage = 3
+    update_region_logic()
 end

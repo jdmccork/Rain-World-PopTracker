@@ -3,8 +3,10 @@ Placeable = class()
 function Placeable:init(region, name, scugs)
     self.name = name
     self.region = region
-    self.scug = scugs or {"monk", "survivor", "hunter", "gourmand", "arti", "spearmaster", "saint", "inv"}
-
+    self.scug = {}
+    for _, scug in ipairs(scugs) do
+        self.scug[scug] = true
+    end
     self.preCycleScugs = {}
     self.lineageScugs = {}
 
