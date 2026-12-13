@@ -59,6 +59,9 @@ end
 
 function SubRegion:set_spawn()
     self.access = 3
+    if Tracker:FindObjectForCode(string.format("%s", self.name)).CurrentStage == 3 then
+        return
+    end
     Tracker:FindObjectForCode(string.format("%s", self.name)).CurrentStage = 3
     for _, parent in pairs(self.parents) do
         Tracker:FindObjectForCode(string.format("%s", parent)).CurrentStage = 3

@@ -164,7 +164,6 @@ function monkaccess()
             local objects = get_objects(scug, region, Tracker:FindObjectForCode("MSC").Active)
             for _, object in pairs(objects) do
                 if contains(MONK_FOODS, object.name) and object:isEdible(scug) and (not object.isExtremeThreat or Tracker:FindObjectForCode("extreme_threats").Active) then
-                    print(object.name)
                     if access >= 2 then
                         in_logic[object.name] = true
                     else
