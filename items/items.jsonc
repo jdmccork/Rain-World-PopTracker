@@ -192,17 +192,29 @@
       },
       {
         "name": "Only Aquatic",
-        "codes": "subsanity, aquatic_submerged,region_logic",
+        "codes": "subsanity,aquatic_submerged,region_logic",
         "img": "images/icons/Rivulet.png",
         "inherit_codes": false
       },
       {
         "name": "All Slugcats",
-        "codes": "subsanity, all_submerged,region_logic",
+        "codes": "subsanity,all_submerged,region_logic",
         "inherit_codes": false,
         "img": "images/icons/Bubble Weed.png"
       }
     ]
+  },
+  {
+    "name": "Agility Perk",
+    "type": "toggle",
+    "img": "images/items/perks/agility.png",
+    "codes": "agility-perk,perk"
+  },
+  {
+    "name": "Agility Perk",
+    "type": "toggle",
+    "img": "images/items/perks/agility.png",
+    "codes": "agility-perk-option,perk-option"
   },
   {
     "name": "Aquatic Perk",
@@ -217,6 +229,54 @@
     "codes": "aquatic-perk-option,perk-option,region_logic"
   },
   {
+    "name": "Back Spear Perk",
+    "type": "toggle",
+    "img": "images/items/perks/back_spear.png",
+    "codes": "back_spear-perk,perk"
+  },
+  {
+    "name": "Back Spear Perk",
+    "type": "toggle",
+    "img": "images/items/perks/back_spear.png",
+    "codes": "back_spear-perk-option,perk-option"
+  },
+  {
+    "name": "Blast Resistance Perk",
+    "type": "toggle",
+    "img": "images/items/perks/blast_resist.png",
+    "codes": "blast_resist-perk,perk"
+  },
+  {
+    "name": "Blast Resistance Perk",
+    "type": "toggle",
+    "img": "images/items/perks/blast_resist.png",
+    "codes": "blast_resist-perk-option,perk-option"
+  },
+  {
+    "name": "Crafting Perk",
+    "type": "toggle",
+    "img": "images/items/perks/crafting.png",
+    "codes": "crafting-perk,perk"
+  },
+  {
+    "name": "Crafting Perk",
+    "type": "toggle",
+    "img": "images/items/perks/crafting.png",
+    "codes": "crafting-perk-option,perk-option"
+  },
+  {
+    "name": "Duel Wielding Perk",
+    "type": "toggle",
+    "img": "images/items/perks/duel_wield.png",
+    "codes": "duel_wield-perk,perk"
+  },
+  {
+    "name": "Duel Wielding Perk",
+    "type": "toggle",
+    "img": "images/items/perks/duel_wield.png",
+    "codes": "duel_wield-perk-option,perk-option"
+  },
+  {
     "name": "Explosive Jump Perk",
     "type": "toggle",
     "img": "images/items/perks/jump.png",
@@ -227,6 +287,18 @@
     "type": "toggle",
     "img": "images/items/perks/jump.png",
     "codes": "jump-perk-option,perk-option"
+  },
+  {
+    "name": "Explosive Parry Perk",
+    "type": "toggle",
+    "img": "images/items/perks/parry.png",
+    "codes": "parry-perk,perk,region_logic"
+  },
+  {
+    "name": "Explosive Parry Perk",
+    "type": "toggle",
+    "img": "images/items/perks/parry.png",
+    "codes": "parry-perk-option,perk-option"
   },
   {
     "name": "Scug-Yellow",
@@ -777,18 +849,334 @@
       {
         "name": "Off",
         "inherit_codes": false,
-        "codes": "difficulty_submerged_off, difficulty_submerged,region_logic"
+        "codes": "difficulty_submerged_off,difficulty_submerged,region_logic"
       },
       {
         "name": "Aquatic",
         "inherit_codes": false,
-        "codes": "difficulty_submerged_aquatic, difficulty_submerged,region_logic"
+        "codes": "difficulty_submerged_aquatic,difficulty_submerged,region_logic"
       },
       {
         "name": "Longer Cycles",
         "inherit_codes": false,
-        "codes": "difficulty_submerged_cycles, difficulty_submerged,region_logic"
+        "codes": "difficulty_submerged_cycles,difficulty_submerged,region_logic"
       }
     ]
+  },
+  // Sent consumables
+  {
+    "name": "Batnip",
+    "type": "consumable",
+    "codes": "batnip",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Beehive",
+    "type": "consumable",
+    "codes": "beehive",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Blue Fruit",
+    "type": "consumable",
+    "codes": "bluefruit",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Boomerang",
+    "type": "consumable",
+    "codes": "boomerang",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Bubble Fruit",
+    "type": "consumable",
+    "codes": "bubblefruit",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Bubble Weed",
+    "type": "consumable",
+    "codes": "bubbleweed",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Cherry Bomb",
+    "type": "consumable",
+    "codes": "cherrybomb",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Dandelion Peach",
+    "type": "consumable",
+    "codes": "dandelionpeach",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Eggbug Egg",
+    "type": "consumable",
+    "codes": "eggbugegg",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Electric Spear",
+    "type": "consumable",
+    "codes": "electricspear",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Explosive Spear",
+    "type": "consumable",
+    "codes": "explosivespear",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Firebug Egg",
+    "type": "consumable",
+    "codes": "fireegg",
+    "initial_quantity": 0
+  },
+
+  {
+    "name": "Fire Sprite Larva",
+    "type": "consumable",
+    "codes": "firespritelarva",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Flashbang",
+    "type": "consumable",
+    "codes": "flashbang",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Glow Weed",
+    "type": "consumable",
+    "codes": "glowweed",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Gooieduck",
+    "type": "consumable",
+    "codes": "gooieduck",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Graffiti Bomb",
+    "type": "consumable",
+    "codes": "graffitibomb",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Grenade",
+    "type": "consumable",
+    "codes": "grenade",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Jellyfish",
+    "type": "consumable",
+    "codes": "jellyfish",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Joke Rifle",
+    "type": "consumable",
+    "codes": "jokerifle",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Karma Flower",
+    "type": "consumable",
+    "codes": "karmaflower",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Lantern",
+    "type": "consumable",
+    "codes": "lantern",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Lilypuck",
+    "type": "consumable",
+    "codes": "lilypuck",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Mushroom",
+    "type": "consumable",
+    "codes": "mushroom",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Pearl",
+    "type": "consumable",
+    "codes": "pearl",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Poison Spear",
+    "type": "consumable",
+    "codes": "poisonspear",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Rock",
+    "type": "consumable",
+    "codes": "rock",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Rot Fruit",
+    "type": "consumable",
+    "codes": "rotfruit",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Seed",
+    "type": "consumable",
+    "codes": "seed",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Singularity Bomb",
+    "type": "consumable",
+    "codes": "singularitybomb",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Slime Mold",
+    "type": "consumable",
+    "codes": "slimemold",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Spear",
+    "type": "consumable",
+    "codes": "spear",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Hell Spear",
+    "type": "consumable",
+    "codes": "hellspear",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Spore Puff",
+    "type": "consumable",
+    "codes": "sporepuff",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Vulture Mask",
+    "type": "consumable",
+    "codes": "vulturemask",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Spear Damage",
+    "type": "consumable",
+    "codes": "speardamage",
+    "initial_quantity": 0,
+    "increment": 10
+  },
+  // Traps
+  {
+    "name": "Alarm Trap",
+    "type": "consumable",
+    "codes": "trap,alarmtrap",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Blizzard Lizard Trap",
+    "type": "consumable",
+    "codes": "trap,blizzardlizardtrap",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Brother Long Legs Trap",
+    "type": "consumable",
+    "codes": "trap,brotherlonglegstrap",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Daddy Long Legs Trap",
+    "type": "consumable",
+    "codes": "trap,daddylonglegstrap",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Fog Trap",
+    "type": "consumable",
+    "codes": "trap,fogtrap",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Gravity Trap",
+    "type": "consumable",
+    "codes": "trap,gravitytrap",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Killsquad Trap",
+    "type": "consumable",
+    "codes": "trap,killsquadtrap",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Rain Trap",
+    "type": "consumable",
+    "codes": "trap,raintrap",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Red Centipede Trap",
+    "type": "consumable",
+    "codes": "trap,redcentipedetrap",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Red Lizard Trap",
+    "type": "consumable",
+    "codes": "trap,redlizardtrap",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Responsibility Trap",
+    "type": "consumable",
+    "codes": "trap,responsibilitytrap",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Ripple Spawn Trap",
+    "type": "consumable",
+    "codes": "trap,ripplespawntrap",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Spitter Spider Trap",
+    "type": "consumable",
+    "codes": "trap,spitterspidertrap",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Stun Trap",
+    "type": "consumable",
+    "codes": "trap,stuntrap",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Timer Trap",
+    "type": "consumable",
+    "codes": "trap,timertrap",
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zoomies Trap",
+    "type": "consumable",
+    "codes": "trap,zoomiestrap",
+    "initial_quantity": 0
   }
 ]

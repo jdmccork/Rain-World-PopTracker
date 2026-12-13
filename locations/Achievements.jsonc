@@ -403,9 +403,9 @@
                     {
                         "name": "Fire EggBug Egg",
                         "access_rules": [
-                            "^$getFood|firebug"
+                            "^$getFood|fireegg"
                         ],
-                        "visibility_rules": ["foodquest_expanded,$hasFood|firebug"]
+                        "visibility_rules": ["foodquest_expanded,$hasFood|fireegg"]
                     },
                     {
                         "name": "Pomegranate",
