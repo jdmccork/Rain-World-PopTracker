@@ -1197,7 +1197,7 @@
             },
             {
                 "name": "Dev Token Gourmand",
-                "access_rules": ["gourmand,[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"],
+                "access_rules": ["[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"],
                 "visibility_rules": ["gourmand"],
                 "sections": [
                     {
@@ -1214,7 +1214,7 @@
             },
             {
                 "name": "Dev Token E03",
-                "access_rules": ["inv"],
+                "access_rules": ["[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"],
                 "visibility_rules": ["inv"],
                 "sections": [
                     {

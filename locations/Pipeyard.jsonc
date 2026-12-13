@@ -84,6 +84,14 @@
                         "ref": "Pipeyard Dev Tokens/Dev Token F01/Dev Token"
                     },
                     {
+                        "name": "Dev Token Basement01",
+                        "ref": "Pipeyard Dev Tokens/Dev Token Andrew's Basement/Dev Token 02"
+                    },
+                    {
+                        "name": "Dev Token Basement02",
+                        "ref": "Pipeyard Dev Tokens/Dev Token Andrew's Basement/Dev Token 02"
+                    },
+                    {
                         "name": "Shelter S01",
                         "ref": "Pipeyard Shelters/Shelter S01/Shelter"
                     },
@@ -1000,6 +1008,24 @@
                         "map": "Inv_Pipeyard",
                         "x": 707,
                         "y": 654
+                    }
+                ]
+            },
+            {
+                "name": "Dev Token Andrew's Basement",
+                "sections": [
+                    {
+                        "name": "Dev Token 01"
+                    },
+                    {
+                        "name": "Dev Token 02"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Inv_Pipeyard",
+                        "x": 730,
+                        "y": 800
                     }
                 ]
             }

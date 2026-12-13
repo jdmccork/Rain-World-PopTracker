@@ -1629,9 +1629,19 @@
                 ],
                 "map_locations": [
                     {
+                        "map": "Vanilla_Monk_Sky_Islands",
+                        "x": 930,
+                        "y": 225
+                    },
+                    {
                         "map": "MSC_Monk_Sky_Islands",
                         "x": 971,
                         "y": 350
+                    },
+                    {
+                        "map": "Vanilla_Survivor_Sky_Islands",
+                        "x": 930,
+                        "y": 225
                     },
                     {
                         "map": "MSC_Survivor_Sky_Islands",

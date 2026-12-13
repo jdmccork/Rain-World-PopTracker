@@ -149,6 +149,10 @@
                         "ref": "Garbage Dev Tokens/Dev Token GW_A11_PAST/Dev Token"
                     },
                     {
+                        "name": "Dev Token GW_B01_PAST",
+                        "ref": "Garbage Dev Tokens/Dev Token GW_B01_PAST/Dev Token"
+                    },
+                    {
                         "name": "Dev Token C03",
                         "ref": "Garbage Dev Tokens/Dev Token C03/Dev Token"
                     },
@@ -1178,6 +1182,27 @@
                         "map": "Arti_Garbage",
                         "x": 942,
                         "y": 290
+                    }
+                ]
+            },
+            {
+                "name": "Dev Token GW_B01_PAST",
+                "sections": [
+                    {
+                        "name": "Dev Token"
+                    }
+                ],
+                "visibility_rules": ["spearmaster", "arti"],
+                "map_locations": [
+                    {
+                        "map": "Spear_Garbage",
+                        "x": 175,
+                        "y": 335
+                    },
+                    {
+                        "map": "Arti_Garbage",
+                        "x": 175,
+                        "y": 335
                     }
                 ]
             },

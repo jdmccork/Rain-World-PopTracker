@@ -231,6 +231,13 @@
                         "visibility_rules": ["foodquest_expanded,$hasFood|caramellizard"]
                     },
                     {
+                        "name": "Strawberry Lizard",
+                        "access_rules": [
+                            "^$getFood|strawberrylizard"
+                        ],
+                        "visibility_rules": ["foodquest_expanded,$hasFood|strawberrylizard"]
+                    },
+                    {
                         "name": "Train Lizard",
                         "access_rules": [
                             "^$getFood|trainlizard"
@@ -392,6 +399,13 @@
                             "^$getFood|firespritelarva"
                         ],
                         "visibility_rules": ["foodquest_expanded,$hasFood|firespritelarva"]
+                    },
+                    {
+                        "name": "Fire EggBug Egg",
+                        "access_rules": [
+                            "^$getFood|firebug"
+                        ],
+                        "visibility_rules": ["foodquest_expanded,$hasFood|firebug"]
                     },
                     {
                         "name": "Pomegranate",
@@ -971,6 +985,75 @@
                             "[Shoreline-access],Shoreline-ool",
                             "[Looks_to_the_Moon-access],Looks_to_the_Moon-ool"
                         ]
+                    }
+                ]
+            },
+            {
+                "name": "Spread Rot",
+                "visibility_rules": ["watcher"],
+                "sections":[
+                    {
+                        "name": "Region #1"
+                    },
+                    {
+                        "name": "Region #2"
+                    },
+                    {
+                        "name": "Region #3"
+                    },
+                    {
+                        "name": "Region #4"
+                    },
+                    {
+                        "name": "Region #5"
+                    },
+                    {
+                        "name": "Region #6"
+                    },
+                    {
+                        "name": "Region #7"
+                    },
+                    {
+                        "name": "Region #8"
+                    },
+                    {
+                        "name": "Region #9"
+                    },
+                    {
+                        "name": "Region #10"
+                    },
+                    {
+                        "name": "Region #11"
+                    },
+                    {
+                        "name": "Region #12"
+                    },
+                    {
+                        "name": "Region #13"
+                    },
+                    {
+                        "name": "Region #14"
+                    },
+                    {
+                        "name": "Region #15"
+                    },
+                    {
+                        "name": "Region #16"
+                    },
+                    {
+                        "name": "Region #17"
+                    },
+                    {
+                        "name": "Region #18"
+                    },
+                    {
+                        "name": "Region #19"
+                    },
+                    {
+                        "name": "Region #20"
+                    },
+                    {
+                        "name": "Region #21"
                     }
                 ]
             }
