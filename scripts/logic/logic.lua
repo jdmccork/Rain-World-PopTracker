@@ -473,6 +473,7 @@ function check_warp(warp, entrance)
 
     local has_warp = Tracker:FindObjectForCode(warp).Active 
         or (entrance == "Daemon" and not Tracker:FindObjectForCode("daemon_keys").Active and Tracker:ProviderCountForCode("ripple9") ~= 0)
+        or (is_spinning_top(warp) and not Tracker:FindObjectForCode("spinning_top_keys").Active)
     local can_access = has_access(entrance)
     
     -- Green if gate active and has access to region
@@ -498,22 +499,24 @@ function check_warp(warp, entrance)
     return AccessibilityLevel.None
 end
 
-function toggle_spinning_top_keys()
-    Tracker:FindObjectForCode("Warp-Aether_Ridge-Torrid_Desert").Active = not Tracker:FindObjectForCode("spinning_top_keys").Active
-    Tracker:FindObjectForCode("Warp-Badlands-Fractured_Gateways").Active = not Tracker:FindObjectForCode("spinning_top_keys").Active
-    Tracker:FindObjectForCode("Warp-Badlands-Torrid_Desert").Active = not Tracker:FindObjectForCode("spinning_top_keys").Active
-    Tracker:FindObjectForCode("Warp-Cold_Storage-Fractured_Gateways").Active = not Tracker:FindObjectForCode("spinning_top_keys").Active
-    Tracker:FindObjectForCode("Warp-Fetid_Glen-Verdant_Waterways").Active = not Tracker:FindObjectForCode("spinning_top_keys").Active
-    Tracker:FindObjectForCode("Warp-Heat_Ducts-Stormy_Coast").Active = not Tracker:FindObjectForCode("spinning_top_keys").Active
-    Tracker:FindObjectForCode("Warp-Heat_Ducts-Turbulent_Pump").Active = not Tracker:FindObjectForCode("spinning_top_keys").Active
-    Tracker:FindObjectForCode("Warp-Shattered_Terrace-Ancient_Urban").Active = not Tracker:FindObjectForCode("spinning_top_keys").Active
-    Tracker:FindObjectForCode("Warp-Shattered_Terrace-Salination").Active = not Tracker:FindObjectForCode("spinning_top_keys").Active
-    Tracker:FindObjectForCode("Warp-Shattered_Terrace-Signal_Spires").Active = not Tracker:FindObjectForCode("spinning_top_keys").Active
-    Tracker:FindObjectForCode("Warp-Signal_Spires-Stormy_Coast").Active = not Tracker:FindObjectForCode("spinning_top_keys").Active
-    Tracker:FindObjectForCode("Warp-Turbulent_Pump-Desolate_Tract").Active = not Tracker:FindObjectForCode("spinning_top_keys").Active
+function is_spinning_top(warp)
+    return contains(
+    {
+        "Warp-Aether_Ridge-Torrid_Desert",
+        "Warp-Badlands-Fractured_Gateways",
+        "Warp-Badlands-Torrid_Desert",
+        "Warp-Cold_Storage-Fractured_Gateways",
+        "Warp-Fetid_Glen-Verdant_Waterways",
+        "Warp-Heat_Ducts-Stormy_Coast",
+        "Warp-Heat_Ducts-Turbulent_Pump",
+        "Warp-Shattered_Terrace-Ancient_Urban",
+        "Warp-Shattered_Terrace-Fetid_Glen",
+        "Warp-Shattered_Terrace-Salination",
+        "Warp-Shattered_Terrace-Signal_Spires",
+        "Warp-Signal_Spires-Stormy_Coast",
+        "Warp-Turbulent_Pump-Desolate_Tract"
+    }, warp)
 end
-
-ScriptHost:AddWatchForCode("Spinning top key status changes", "spinning_top_keys", toggle_spinning_top_keys)
 
 -- Defaults for testing
 if DEBUG_MODE then

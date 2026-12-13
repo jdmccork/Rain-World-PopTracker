@@ -5,12 +5,18 @@
         "children": [
             {
                 "name": "Fixed Warp Status Shrouded_Stacks",
-                "access_rules": [
-                    "^$check_warp|Warp-The_Surface-Shrouded_Stacks|Shrouded_Stacks"
-                ],
                 "sections": [
                     {
-                        "name": "To Shrouded Stacks"
+                        "name": "From Shrouded Stacks",
+                        "access_rules": [
+                            "^$check_warp|Warp-The_Surface-Shrouded_Stacks|Shrouded_Stacks"
+                        ]
+                    },
+                    {
+                        "name": "From The Surface",
+                        "access_rules": [
+                            "^$check_warp|Warp-The_Surface-Shrouded_Stacks|The_Surface"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -42,12 +48,18 @@
             },
             {
                 "name": "Fixed Warp Status between The Surface and Torrid Desert",
-                "access_rules": [
-                    "^$check_warp|Warp-The_Surface-Torrid_Desert|Torrid_Desert"
-                ],
                 "sections": [
                     {
-                        "name": "To Torrid Desert"
+                        "name": "From The Surface",
+                        "access_rules": [
+                            "^$check_warp|Warp-The_Surface-Torrid_Desert|The_Surface"
+                        ]
+                    },
+                    {
+                        "name": "From Torrid Desert",
+                        "access_rules": [
+                            "^$check_warp|Warp-The_Surface-Torrid_Desert|Torrid_Desert"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -79,12 +91,18 @@
             },
             {
                 "name": "Fixed Warp Status between Turbulant Pump and Verdant Waterways",
-                "access_rules": [
-                    "^$check_warp|Warp-Turbulent_Pump-Verdant_Waterways|Verdant_Waterways"
-                ],
                 "sections": [
                     {
-                        "name": "To Verdant Waterways"
+                        "name": "From Verdant Waterways",
+                        "access_rules": [
+                            "^$check_warp|Warp-Turbulent_Pump-Verdant_Waterways|Verdant_Waterways"
+                        ]
+                    },
+                    {
+                        "name": "From Turbulent Pump",
+                        "access_rules": [
+                            "^$check_warp|Warp-Turbulent_Pump-Verdant_Waterways|Turbulent_Pump"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -119,13 +137,13 @@
                 "name": "Fixed Warp between Aether Ridge and Shrouded_Stacks",
                 "sections": [
                     {
-                        "name": "To Shrouded Stacks",
+                        "name": "From Shrouded Stacks",
                         "access_rules": [
                             "^$check_warp|Warp-Aether_Ridge-Shrouded_Stacks|Shrouded_Stacks"
                         ]
                     },
                     {
-                        "name": "To Aether Ridge",
+                        "name": "From Aether Ridge",
                         "access_rules": [
                             "^$check_warp|Warp-Aether_Ridge-Shrouded_Stacks|Aether_Ridge"
                         ]
@@ -162,13 +180,13 @@
                 "name": "Fixed Warp Status between Aether Ridge and Sunbaked_Alley",
                 "sections": [
                     {
-                        "name": "To Sunbaked Alley",
+                        "name": "From Sunbaked Alley",
                         "access_rules": [
                             "^$check_warp|Warp-Aether_Ridge-Sunbaked_Alley|Sunbaked_Alley"
                         ]
                     },
                     {
-                        "name": "To Aether Ridge",
+                        "name": "From Aether Ridge",
                         "access_rules": [
                             "^$check_warp|Warp-Aether_Ridge-Sunbaked_Alley|Aether_Ridge"
                         ]
@@ -203,12 +221,18 @@
             },
             {
                 "name": "Fixed Warp Status between Aether Ridge and Migration Path",
-                "access_rules": [
-                    "^$check_warp|Warp-Aether_Ridge-Migration_Path|Migration_Path_West"
-                ],
                 "sections": [
                     {
-                        "name": "To Migration Path (West side)"
+                        "name": "From Migration Path (West side)",
+                        "access_rules": [
+                            "^$check_warp|Warp-Aether_Ridge-Migration_Path|Migration_Path_West"
+                        ]
+                    },
+                    {
+                        "name": "From Aether Ridge",
+                        "access_rules": [
+                            "^$check_warp|Warp-Aether_Ridge-Migration_Path|Aether_Ridge"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -240,12 +264,18 @@
             },
             {
                 "name": "Fixed Warp Status between Aether Ridge and Torrential_Railways",
-                "access_rules": [
-                    "^$check_warp|Warp-Aether_Ridge-Torrential_Railways|Torrential_Railways"
-                ],
                 "sections": [
                     {
-                        "name": "To Torrential Railways"
+                        "name": "From Torrential Railways",
+                        "access_rules": [
+                            "^$check_warp|Warp-Aether_Ridge-Torrential_Railways|Torrential_Railways"
+                        ]
+                    },
+                    {
+                        "name": "From Aether Ridge",
+                        "access_rules": [
+                            "^$check_warp|Warp-Aether_Ridge-Torrential_Railways|Aether_Ridge"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -277,12 +307,18 @@
             },
             {
                 "name": "Fixed Warp Status between Aether Ridge and Coral_Caves",
-                "access_rules": [
-                    "^$check_warp|Warp-Aether_Ridge-Coral_Caves|Coral_Caves"
-                ],
                 "sections": [
                     {
-                        "name": "To Coral Caves"
+                        "name": "From Coral Caves",
+                        "access_rules": [
+                            "^$check_warp|Warp-Aether_Ridge-Coral_Caves|Coral_Caves"
+                        ]
+                    },
+                    {
+                        "name": "From Aether Ridge",
+                        "access_rules": [
+                            "^$check_warp|Warp-Aether_Ridge-Coral_Caves|Aether_Ridge"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -314,12 +350,18 @@
             },
             {
                 "name": "Fixed Warp Status between Migration Path and Badlands",
-                "access_rules": [
-                    "^$check_warp|Warp-Badlands-Migration_Path|Migration_Path_East"
-                ],
                 "sections": [
                     {
-                        "name": "To Migration Path (East)"
+                        "name": "From Migration Path (East)",
+                        "access_rules": [
+                            "^$check_warp|Warp-Badlands-Migration_Path|Migration_Path_East"
+                        ]
+                    },
+                    {
+                        "name": "From Badlands",
+                        "access_rules": [
+                            "^$check_warp|Warp-Badlands-Migration_Path|Badlands"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -351,12 +393,18 @@
             },
             {
                 "name": "Fixed Warp Status between Cold Storage and The Surface",
-                "access_rules": [
-                    "^$check_warp|Warp-Cold_Storage-The_Surface|The_Surface"
-                ],
                 "sections": [
                     {
-                        "name": "To The Surface"
+                        "name": "From The Surface",
+                        "access_rules": [
+                            "^$check_warp|Warp-Cold_Storage-The_Surface|The_Surface"
+                        ]
+                    },
+                    {
+                        "name": "From Cold Storage",
+                        "access_rules": [
+                            "^$check_warp|Warp-Cold_Storage-The_Surface|Cold_Storage"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -388,12 +436,18 @@
             },
             {
                 "name": "Fixed Warp Status between Cold Storage and Stormy_Coast",
-                "access_rules": [
-                    "^$check_warp|Warp-Cold_Storage-Stormy_Coast|Stormy_Coast"
-                ],
                 "sections": [
                     {
-                        "name": "To Stormy Coast"
+                        "name": "From Stormy Coast",
+                        "access_rules": [
+                            "^$check_warp|Warp-Cold_Storage-Stormy_Coast|Stormy_Coast"
+                        ]
+                    },
+                    {
+                        "name": "From Cold Storage",
+                        "access_rules": [
+                            "^$check_warp|Warp-Cold_Storage-Stormy_Coast|Cold_Storage"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -425,12 +479,18 @@
             },
             {
                 "name": "Fixed Warp Status between Cold Storage and Migration Path",
-                "access_rules": [
-                    "^$check_warp|Warp-Cold_Storage-Migration_Path|Migration_Path_East"
-                ],
                 "sections": [
                     {
-                        "name": "To Migration Path (East)"
+                        "name": "From Migration Path (East)",
+                        "access_rules": [
+                            "^$check_warp|Warp-Cold_Storage-Migration_Path|Migration_Path_East"
+                        ]
+                    },
+                    {
+                        "name": "From Cold Storage",
+                        "access_rules": [
+                            "^$check_warp|Warp-Cold_Storage-Migration_Path|Cold_Storage"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -462,12 +522,18 @@
             },
             {
                 "name": "Fixed Warp Status between Cold Storage and Unfortunate Evolution",
-                "access_rules": [
-                    "^$check_warp|Warp-Cold_Storage-Unfortunate_Evolution|Unfortunate_Evolution"
-                ],
                 "sections": [
                     {
-                        "name": "To Unfortunate Evolution"
+                        "name": "From Unfortunate Evolution",
+                        "access_rules": [
+                            "^$check_warp|Warp-Cold_Storage-Unfortunate_Evolution|Unfortunate_Evolution"
+                        ]
+                    },
+                    {
+                        "name": "From Cold Storage",
+                        "access_rules": [
+                            "^$check_warp|Warp-Cold_Storage-Unfortunate_Evolution|Cold_Storage"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -499,12 +565,18 @@
             },
             {
                 "name": "Fixed Warp Status between Cold Storage and Shrouded_Stacks",
-                "access_rules": [
-                    "^$check_warp|Warp-Cold_Storage-Shrouded_Stacks|Shrouded_Stacks"
-                ],
                 "sections": [
                     {
-                        "name": "To Shrouded Stacks"
+                        "name": "From Shrouded Stacks",
+                        "access_rules": [
+                            "^$check_warp|Warp-Cold_Storage-Shrouded_Stacks|Shrouded_Stacks"
+                        ]
+                    },
+                    {
+                        "name": "From Cold Storage",
+                        "access_rules": [
+                            "^$check_warp|Warp-Cold_Storage-Shrouded_Stacks|Cold_Storage"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -536,12 +608,18 @@
             },
             {
                 "name": "Fixed Warp Status between Coral Caves and Pillar_Grove",
-                "access_rules": [
-                    "^$check_warp|Warp-Pillar_Grove-Coral_Caves|Pillar_Grove"
-                ],
                 "sections": [
                     {
-                        "name": "To Pillar Grove"
+                        "name": "From Pillar Grove",
+                        "access_rules": [
+                            "^$check_warp|Warp-Pillar_Grove-Coral_Caves|Pillar_Grove"
+                        ]
+                    },
+                    {
+                        "name": "From Coral Caves",
+                        "access_rules": [
+                            "^$check_warp|Warp-Pillar_Grove-Coral_Caves|Coral_Caves"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -573,12 +651,18 @@
             },
             {
                 "name": "Fixed Warp Status between Coral Caves and Rusted_Wrecks",
-                "access_rules": [
-                    "^$check_warp|Warp-Coral_Caves-Rusted_Wrecks|Rusted_Wrecks"
-                ],
                 "sections": [
                     {
-                        "name": "To Rusted Wrecks"
+                        "name": "From Rusted Wrecks",
+                        "access_rules": [
+                            "^$check_warp|Warp-Coral_Caves-Rusted_Wrecks|Rusted_Wrecks"
+                        ]
+                    },
+                    {
+                        "name": "From Coral Caves",
+                        "access_rules": [
+                            "^$check_warp|Warp-Coral_Caves-Rusted_Wrecks|Coral_Caves"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -610,12 +694,12 @@
             },
             {
                 "name": "Fixed Warp Status between Daemon and Outer Rim",
-                "access_rules": [
-                    "^$check_warp|Warp-Outer_Rim-Daemon|Outer_Rim"
-                ],
                 "sections": [
                     {
-                        "name": "To Outer Rim"
+                        "name": "From Outer Rim",
+                        "access_rules": [
+                            "^$check_warp|Warp-Outer_Rim-Daemon|Daemon"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -639,12 +723,18 @@
             },
             {
                 "name": "Fixed Warp Status between Desolate Tract and Rusted Wrecks",
-                "access_rules": [
-                    "^$check_warp|Warp-Rusted_Wrecks-Desolate_Tract|Rusted_Wrecks"
-                ],
                 "sections": [
                     {
-                        "name": "To Rusted_Wrecks"
+                        "name": "From Rusted_Wrecks",
+                        "access_rules": [
+                            "^$check_warp|Warp-Rusted_Wrecks-Desolate_Tract|Rusted_Wrecks"
+                        ]
+                    },
+                    {
+                        "name": "From Desolate_Tract",
+                        "access_rules": [
+                            "^$check_warp|Warp-Rusted_Wrecks-Desolate_Tract|Desolate_Tract"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -676,12 +766,18 @@
             },
             {
                 "name": "Fixed Warp Status between Desolate Tract and The Surface",
-                "access_rules": [
-                    "^$check_warp|Warp-The_Surface-Desolate_Tract|The_Surface"
-                ],
                 "sections": [
                     {
-                        "name": "To The Surface"
+                        "name": "From The Surface",
+                        "access_rules": [
+                            "^$check_warp|Warp-The_Surface-Desolate_Tract|The_Surface"
+                        ]
+                    },
+                    {
+                        "name": "From Desolate Tract",
+                        "access_rules": [
+                            "^$check_warp|Warp-The_Surface-Desolate_Tract|Desolate_Tract"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -713,12 +809,18 @@
             },
             {
                 "name": "Fixed Warp Status between Fetid Glen and Salination",
-                "access_rules": [
-                    "^$check_warp|Warp-Salination-Fetid_Glen|Salination"
-                ],
                 "sections": [
                     {
-                        "name": "To Salination"
+                        "name": "From Salination",
+                        "access_rules": [
+                            "^$check_warp|Warp-Salination-Fetid_Glen|Salination"
+                        ]
+                    },
+                    {
+                        "name": "From Fetid Glen",
+                        "access_rules": [
+                            "^$check_warp|Warp-Salination-Fetid_Glen|Fetid_Glen"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -750,12 +852,18 @@
             },
             {
                 "name": "Fixed Warp Status between Fetid Glen and Fractured_Gateways",
-                "access_rules": [
-                    "^$check_warp|Warp-Fetid_Glen-Fractured_Gateways|Fractured_Gateways"
-                ],
                 "sections": [
                     {
-                        "name": "To Fractured Gateways"
+                        "name": "From Fractured Gateways",
+                        "access_rules": [
+                            "^$check_warp|Warp-Fetid_Glen-Fractured_Gateways|Fractured_Gateways"
+                        ]
+                    },
+                    {
+                        "name": "From Fetid Glen",
+                        "access_rules": [
+                            "^$check_warp|Warp-Fetid_Glen-Fractured_Gateways|Fetid_Glen"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -786,50 +894,19 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status between Fetid Glen and Shattered Terrace",
-                "access_rules": [
-                    "^$check_warp|Warp-Shattered_Terrace-Fetid_Glen|Shattered_Terrace"
-                ],
-                "sections": [
-                    {
-                        "name": "To Shattered Terrace (West)"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Fetid_Glen",
-                        "x": 96,
-                        "y": 104,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    },
-                    {
-                        "map": "Watcher_Shattered_Terrace",
-                        "x": 103,
-                        "y": 374,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "south"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 2250,
-                        "y": 1075,
-                        "size": 22,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
                 "name": "Fixed Warp Status between Heat Ducts and Torrid Desert",
-                "access_rules": [
-                    "^$check_warp|Warp-Heat_Ducts-Torrid_Desert|Torrid_Desert"
-                ],
                 "sections": [
                     {
-                        "name": "To Torrid Desert"
+                        "name": "From Torrid Desert",
+                        "access_rules": [
+                            "^$check_warp|Warp-Heat_Ducts-Torrid_Desert|Torrid_Desert"
+                        ]
+                    },
+                    {
+                        "name": "From Heat Ducts",
+                        "access_rules": [
+                            "^$check_warp|Warp-Heat_Ducts-Torrid_Desert|Heat_Ducts"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -861,12 +938,18 @@
             },
             {
                 "name": "Fixed Warp Status between Salination and Heat Ducts",
-                "access_rules": [
-                    "^$check_warp|Warp-Salination-Heat_Ducts|Salination"
-                ],
                 "sections": [
                     {
-                        "name": "To Salination"
+                        "name": "From Salination",
+                        "access_rules": [
+                            "^$check_warp|Warp-Salination-Heat_Ducts|Salination"
+                        ]
+                    },
+                    {
+                        "name": "From Heat Ducts",
+                        "access_rules": [
+                            "^$check_warp|Warp-Salination-Heat_Ducts|Heat_Ducts"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -897,13 +980,19 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status between Heat Ducts and Stormy_Coast",
-                "access_rules": [
-                    "^$check_warp|Warp-Heat_Ducts-Stormy_Coast|Stormy_Coast"
-                ],
+                "name": "Fixed Warp Status between Heat Ducts and Stormy Coast",
                 "sections": [
                     {
-                        "name": "To Stormy Coast"
+                        "name": "From Stormy Coast",
+                        "access_rules": [
+                            "^$check_warp|Warp-Heat_Ducts-Stormy_Coast|Stormy_Coast"
+                        ]
+                    },
+                    {
+                        "name": "From Heat Ducts",
+                        "access_rules": [
+                            "^$check_warp|Warp-Heat_Ducts-Stormy_Coast|Heat_Ducts"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -925,14 +1014,6 @@
                     },
                     {
                         "map": "Summary_watcher",
-                        "x": 527,
-                        "y": 937,
-                        "size": 22,
-                        "shape": "concave_kite",
-                        "orientation": "west"
-                    },
-                    {
-                        "map": "Summary_watcher",
                         "x": 640,
                         "y": 855,
                         "size": 22,
@@ -943,12 +1024,18 @@
             },
             {
                 "name": "Fixed Warp Status between Pillar Grove and Shrouded Stacks",
-                "access_rules": [
-                    "^$check_warp|Warp-Pillar_Grove-Shrouded_Stacks|Shrouded_Stacks"
-                ],
                 "sections": [
                     {
-                        "name": "To Shrouded Stacks"
+                        "name": "From Shrouded Stacks",
+                        "access_rules": [
+                            "^$check_warp|Warp-Pillar_Grove-Shrouded_Stacks|Shrouded_Stacks"
+                        ]
+                    },
+                    {
+                        "name": "From Pillar Grove",
+                        "access_rules": [
+                            "^$check_warp|Warp-Pillar_Grove-Shrouded_Stacks|Pillar_Grove"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -980,12 +1067,18 @@
             },
             {
                 "name": "Fixed Warp Status between Pillar Grove and Torrential Railways",
-                "access_rules": [
-                    "^$check_warp|Warp-Pillar_Grove-Torrential_Railways|Torrential_Railways"
-                ],
                 "sections": [
                     {
-                        "name": "To Torrential Railways"
+                        "name": "From Torrential Railways",
+                        "access_rules": [
+                            "^$check_warp|Warp-Pillar_Grove-Torrential_Railways|Torrential_Railways"
+                        ]
+                    },
+                    {
+                        "name": "From Pillar Grove",
+                        "access_rules": [
+                            "^$check_warp|Warp-Pillar_Grove-Torrential_Railways|Pillar_Grove"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -1017,12 +1110,18 @@
             },
             {
                 "name": "Fixed Warp Status between Rusted Wrecks and Sunbaked_Alley",
-                "access_rules": [
-                    "^$check_warp|Warp-Rusted_Wrecks-Sunbaked_Alley|Sunbaked_Alley"
-                ],
                 "sections": [
                     {
-                        "name": "To Sunbaked Alley"
+                        "name": "From Sunbaked Alley",
+                        "access_rules": [
+                            "^$check_warp|Warp-Rusted_Wrecks-Sunbaked_Alley|Sunbaked_Alley"
+                        ]
+                    },
+                    {
+                        "name": "From Rusted Wrecks",
+                        "access_rules": [
+                            "^$check_warp|Warp-Rusted_Wrecks-Sunbaked_Alley|Rusted_Wrecks"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -1054,12 +1153,18 @@
             },
             {
                 "name": "Fixed Warp Status between Shattered Terrace and Salination",
-                "access_rules": [
-                    "^$check_warp|Warp-Shattered_Terrace-Salination|Shattered_Terrace"
-                ],
                 "sections": [
                     {
-                        "name": "To Shattered_Terrace"
+                        "name": "From Shattered_Terrace (West)",
+                        "access_rules": [
+                            "^$check_warp|Warp-Shattered_Terrace-Salination|Shattered_Terrace_West"
+                        ]
+                    },
+                    {
+                        "name": "From Salination",
+                        "access_rules": [
+                            "^$check_warp|Warp-Shattered_Terrace-Salination|Salination"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -1091,12 +1196,18 @@
             },
             {
                 "name": "Fixed Warp Status between Shattered Terrace and Ancient_Urban",
-                "access_rules": [
-                    "^$check_warp|Warp-Shattered_Terrace-Ancient_Urban|Ancient_Urban"
-                ],
                 "sections": [
                     {
-                        "name": "To Ancient Urban"
+                        "name": "From Ancient Urban",
+                        "access_rules": [
+                            "^$check_warp|Warp-Shattered_Terrace-Ancient_Urban|Ancient_Urban"
+                        ]
+                    },
+                    {
+                        "name": "From Shattered Terrace (East)",
+                        "access_rules": [
+                            "^$check_warp|Warp-Shattered_Terrace-Ancient_Urban|Shattered_Terrace_East"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -1128,12 +1239,18 @@
             },
             {
                 "name": "Fixed Warp Status between Signal Spires and Verdant Waterways",
-                "access_rules": [
-                    "^$check_warp|Warp-Signal_Spires-Verdant_Waterways|Verdant_Waterways"
-                ],
                 "sections": [
                     {
-                        "name": "To Verdant Waterways"
+                        "name": "From Verdant Waterways",
+                        "access_rules": [
+                            "^$check_warp|Warp-Signal_Spires-Verdant_Waterways|Verdant_Waterways"
+                        ]
+                    },
+                    {
+                        "name": "From Signal Spires",
+                        "access_rules": [
+                            "^$check_warp|Warp-Signal_Spires-Verdant_Waterways|Signal_Spires"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -1169,11 +1286,54 @@
         "name": "Spinning Top Warp Access",
         "children": [
             {
+                "name": "Spinning Top Warp Status between Fetid Glen and Shattered Terrace",
+                "access_rules": [
+                    "^$check_warp|Warp-Shattered_Terrace-Fetid_Glen|Fetid_Glen"
+                ],
+                "sections": [
+                    {
+                        "name": "From Fetid Glen"
+                    },
+                    {
+                        "name": "To Shattered Terrace (West)"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Watcher_Fetid_Glen",
+                        "x": 96,
+                        "y": 104,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "Watcher_Shattered_Terrace",
+                        "x": 103,
+                        "y": 374,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "south"
+                    },
+                    {
+                        "map": "Summary_watcher",
+                        "x": 2250,
+                        "y": 1075,
+                        "size": 22,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
                 "name": "Spinning Top Warp Status from Verdant Waterways to Fetid Glen",
                 "access_rules": [
                     "^$check_warp|Warp-Fetid_Glen-Verdant_Waterways|Verdant_Waterways"
                 ],
                 "sections": [
+                    {
+                        "name": "From Verdant Waterways"
+                    },
                     {
                         "name": "To Fetid Glen"
                     }
@@ -1213,6 +1373,9 @@
                 "sections": [
                     {
                         "name": "From Desolate Tract"
+                    },
+                    {
+                        "name": "To Turbulant Pump"
                     }
                 ],
                 "map_locations": [
@@ -1248,6 +1411,9 @@
                     "^$check_warp|Warp-Heat_Ducts-Turbulent_Pump|Turbulent_Pump"
                 ],
                 "sections": [
+                    {
+                        "name": "From Turbulant Pump"
+                    },
                     {
                         "name": "To Heat Ducts"
                     }
@@ -1285,6 +1451,9 @@
                     "^$check_warp|Warp-Badlands-Torrid_Desert|Torrid_Desert"
                 ],
                 "sections": [
+                    {
+                        "name": "From Torrid Desert"
+                    },
                     {
                         "name": "To Badlands"
                     }
@@ -1324,6 +1493,9 @@
                 "sections": [
                     {
                         "name": "From Aether Ridge"
+                    },
+                    {
+                        "name": "To Torrid Desert"
                     }
                 ],
                 "map_locations": [
@@ -1359,6 +1531,9 @@
                     "^$check_warp|Warp-Signal_Spires-Stormy_Coast|Stormy_Coast"
                 ],
                 "sections": [
+                    {
+                        "name": "From Stormy Coast"
+                    },
                     {
                         "name": "To Signal Spires"
                     }
@@ -1398,6 +1573,9 @@
                 "sections": [
                     {
                         "name": "From Signal Spires"
+                    },
+                    {
+                        "name": "To Shattered Terrace"
                     }
                 ],
                 "map_locations": [
@@ -1434,6 +1612,9 @@
                 ],
                 "sections": [
                     {
+                        "name": "From Badlands"
+                    },
+                    {
                         "name": "To Fractured Gateways"
                     }
                 ],
@@ -1465,13 +1646,16 @@
                 ]
             },
             {
-                "name": "Spinning Top Warp Status from Cold Storage to Fractured Gateways",
+                "name": "Spinning Top Warp Status from Fractured Gateways to Cold Storage",
                 "access_rules": [
                     "^$check_warp|Warp-Cold_Storage-Fractured_Gateways|Fractured_Gateways"
                 ],
                 "sections": [
                     {
                         "name": "From Fractured Gateways"
+                    },
+                    {
+                        "name": "To Cold Storage"
                     }
                 ],
                 "map_locations": [
