@@ -197,10 +197,10 @@
         "h_alignment": "left",
         "rows": [
             [
-            "pilgrim","chieftain","nomad","dragon","friend","the_hunter","martyr"
+            "pilgrim","chieftain","nomad","friend","martyr","the_hunter","dragon"
             ],
             [
-            "outlaw","scholar","the_monk","mother","the_saint","the_survivor","wanderer"
+            "the_monk","the_saint","the_survivor","wanderer","outlaw","scholar","mother"
             ]
         ]
     }

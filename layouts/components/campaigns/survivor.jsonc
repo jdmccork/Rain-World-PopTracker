@@ -196,10 +196,10 @@
         "h_alignment": "left",
         "rows": [
             [
-            "","chieftain","","dragon","friend","the_hunter",""
+            "chieftain","dragon","friend","the_hunter","","",""
             ],
             [
-            "outlaw","","the_monk","","the_saint","the_survivor","wanderer"
+            "outlaw","the_monk","the_saint","the_survivor","wanderer","",""
             ]
         ]
     }
