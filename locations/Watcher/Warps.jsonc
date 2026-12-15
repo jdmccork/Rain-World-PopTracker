@@ -8,12 +8,14 @@
                 "sections": [
                     {
                         "name": "From Shrouded Stacks",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-The_Surface-Shrouded_Stacks|Shrouded_Stacks"
                         ]
                     },
                     {
                         "name": "From The Surface",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-The_Surface-Shrouded_Stacks|The_Surface"
                         ]
@@ -51,12 +53,14 @@
                 "sections": [
                     {
                         "name": "From The Surface",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-The_Surface-Torrid_Desert|The_Surface"
                         ]
                     },
                     {
                         "name": "From Torrid Desert",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-The_Surface-Torrid_Desert|Torrid_Desert"
                         ]
@@ -94,12 +98,14 @@
                 "sections": [
                     {
                         "name": "From Verdant Waterways",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Turbulent_Pump-Verdant_Waterways|Verdant_Waterways"
                         ]
                     },
                     {
                         "name": "From Turbulent Pump",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Turbulent_Pump-Verdant_Waterways|Turbulent_Pump"
                         ]
@@ -138,12 +144,14 @@
                 "sections": [
                     {
                         "name": "From Shrouded Stacks",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Aether_Ridge-Shrouded_Stacks|Shrouded_Stacks"
                         ]
                     },
                     {
                         "name": "From Aether Ridge",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Aether_Ridge-Shrouded_Stacks|Aether_Ridge"
                         ]
@@ -181,12 +189,14 @@
                 "sections": [
                     {
                         "name": "From Sunbaked Alley",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Aether_Ridge-Sunbaked_Alley|Sunbaked_Alley"
                         ]
                     },
                     {
                         "name": "From Aether Ridge",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Aether_Ridge-Sunbaked_Alley|Aether_Ridge"
                         ]
@@ -224,12 +234,14 @@
                 "sections": [
                     {
                         "name": "From Migration Path (West side)",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Aether_Ridge-Migration_Path|Migration_Path_West"
                         ]
                     },
                     {
                         "name": "From Aether Ridge",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Aether_Ridge-Migration_Path|Aether_Ridge"
                         ]
@@ -267,12 +279,14 @@
                 "sections": [
                     {
                         "name": "From Torrential Railways",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Aether_Ridge-Torrential_Railways|Torrential_Railways"
                         ]
                     },
                     {
                         "name": "From Aether Ridge",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Aether_Ridge-Torrential_Railways|Aether_Ridge"
                         ]
@@ -310,12 +324,14 @@
                 "sections": [
                     {
                         "name": "From Coral Caves",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Aether_Ridge-Coral_Caves|Coral_Caves"
                         ]
                     },
                     {
                         "name": "From Aether Ridge",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Aether_Ridge-Coral_Caves|Aether_Ridge"
                         ]
@@ -353,12 +369,14 @@
                 "sections": [
                     {
                         "name": "From Migration Path (East)",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Badlands-Migration_Path|Migration_Path_East"
                         ]
                     },
                     {
                         "name": "From Badlands",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Badlands-Migration_Path|Badlands"
                         ]
@@ -396,12 +414,14 @@
                 "sections": [
                     {
                         "name": "From The Surface",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Cold_Storage-The_Surface|The_Surface"
                         ]
                     },
                     {
                         "name": "From Cold Storage",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Cold_Storage-The_Surface|Cold_Storage"
                         ]
@@ -439,12 +459,14 @@
                 "sections": [
                     {
                         "name": "From Stormy Coast",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Cold_Storage-Stormy_Coast|Stormy_Coast"
                         ]
                     },
                     {
                         "name": "From Cold Storage",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Cold_Storage-Stormy_Coast|Cold_Storage"
                         ]
@@ -482,12 +504,14 @@
                 "sections": [
                     {
                         "name": "From Migration Path (East)",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Cold_Storage-Migration_Path|Migration_Path_East"
                         ]
                     },
                     {
                         "name": "From Cold Storage",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Cold_Storage-Migration_Path|Cold_Storage"
                         ]
@@ -525,12 +549,14 @@
                 "sections": [
                     {
                         "name": "From Unfortunate Evolution",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Cold_Storage-Unfortunate_Evolution|Unfortunate_Evolution"
                         ]
                     },
                     {
                         "name": "From Cold Storage",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Cold_Storage-Unfortunate_Evolution|Cold_Storage"
                         ]
@@ -568,12 +594,14 @@
                 "sections": [
                     {
                         "name": "From Shrouded Stacks",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Cold_Storage-Shrouded_Stacks|Shrouded_Stacks"
                         ]
                     },
                     {
                         "name": "From Cold Storage",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Cold_Storage-Shrouded_Stacks|Cold_Storage"
                         ]
@@ -611,12 +639,14 @@
                 "sections": [
                     {
                         "name": "From Pillar Grove",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Pillar_Grove-Coral_Caves|Pillar_Grove"
                         ]
                     },
                     {
                         "name": "From Coral Caves",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Pillar_Grove-Coral_Caves|Coral_Caves"
                         ]
@@ -654,12 +684,14 @@
                 "sections": [
                     {
                         "name": "From Rusted Wrecks",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Coral_Caves-Rusted_Wrecks|Rusted_Wrecks"
                         ]
                     },
                     {
                         "name": "From Coral Caves",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Coral_Caves-Rusted_Wrecks|Coral_Caves"
                         ]
@@ -696,7 +728,8 @@
                 "name": "Fixed Warp Status between Daemon and Outer Rim",
                 "sections": [
                     {
-                        "name": "From Outer Rim",
+                        "name": "To Outer Rim",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Outer_Rim-Daemon|Daemon"
                         ]
@@ -726,12 +759,14 @@
                 "sections": [
                     {
                         "name": "From Rusted_Wrecks",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Rusted_Wrecks-Desolate_Tract|Rusted_Wrecks"
                         ]
                     },
                     {
                         "name": "From Desolate_Tract",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Rusted_Wrecks-Desolate_Tract|Desolate_Tract"
                         ]
@@ -769,12 +804,14 @@
                 "sections": [
                     {
                         "name": "From The Surface",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-The_Surface-Desolate_Tract|The_Surface"
                         ]
                     },
                     {
                         "name": "From Desolate Tract",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-The_Surface-Desolate_Tract|Desolate_Tract"
                         ]
@@ -812,12 +849,14 @@
                 "sections": [
                     {
                         "name": "From Salination",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Salination-Fetid_Glen|Salination"
                         ]
                     },
                     {
                         "name": "From Fetid Glen",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Salination-Fetid_Glen|Fetid_Glen"
                         ]
@@ -855,12 +894,14 @@
                 "sections": [
                     {
                         "name": "From Fractured Gateways",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Fetid_Glen-Fractured_Gateways|Fractured_Gateways"
                         ]
                     },
                     {
                         "name": "From Fetid Glen",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Fetid_Glen-Fractured_Gateways|Fetid_Glen"
                         ]
@@ -898,12 +939,14 @@
                 "sections": [
                     {
                         "name": "From Torrid Desert",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Heat_Ducts-Torrid_Desert|Torrid_Desert"
                         ]
                     },
                     {
                         "name": "From Heat Ducts",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Heat_Ducts-Torrid_Desert|Heat_Ducts"
                         ]
@@ -941,12 +984,14 @@
                 "sections": [
                     {
                         "name": "From Salination",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Salination-Heat_Ducts|Salination"
                         ]
                     },
                     {
                         "name": "From Heat Ducts",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Salination-Heat_Ducts|Heat_Ducts"
                         ]
@@ -980,59 +1025,18 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status between Heat Ducts and Stormy Coast",
-                "sections": [
-                    {
-                        "name": "From Stormy Coast",
-                        "access_rules": [
-                            "^$check_warp|Warp-Heat_Ducts-Stormy_Coast|Stormy_Coast"
-                        ]
-                    },
-                    {
-                        "name": "From Heat Ducts",
-                        "access_rules": [
-                            "^$check_warp|Warp-Heat_Ducts-Stormy_Coast|Heat_Ducts"
-                        ]
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Heat_Ducts",
-                        "x": 834,
-                        "y": 230,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    },
-                    {
-                        "map": "Watcher_Stormy_Coast",
-                        "x": 1065,
-                        "y": 202,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "south"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 640,
-                        "y": 855,
-                        "size": 22,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
                 "name": "Fixed Warp Status between Pillar Grove and Shrouded Stacks",
                 "sections": [
                     {
                         "name": "From Shrouded Stacks",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Pillar_Grove-Shrouded_Stacks|Shrouded_Stacks"
                         ]
                     },
                     {
                         "name": "From Pillar Grove",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Pillar_Grove-Shrouded_Stacks|Pillar_Grove"
                         ]
@@ -1070,12 +1074,14 @@
                 "sections": [
                     {
                         "name": "From Torrential Railways",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Pillar_Grove-Torrential_Railways|Torrential_Railways"
                         ]
                     },
                     {
                         "name": "From Pillar Grove",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Pillar_Grove-Torrential_Railways|Pillar_Grove"
                         ]
@@ -1113,12 +1119,14 @@
                 "sections": [
                     {
                         "name": "From Sunbaked Alley",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Rusted_Wrecks-Sunbaked_Alley|Sunbaked_Alley"
                         ]
                     },
                     {
                         "name": "From Rusted Wrecks",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Rusted_Wrecks-Sunbaked_Alley|Rusted_Wrecks"
                         ]
@@ -1152,102 +1160,18 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status between Shattered Terrace and Salination",
-                "sections": [
-                    {
-                        "name": "From Shattered_Terrace (West)",
-                        "access_rules": [
-                            "^$check_warp|Warp-Shattered_Terrace-Salination|Shattered_Terrace_West"
-                        ]
-                    },
-                    {
-                        "name": "From Salination",
-                        "access_rules": [
-                            "^$check_warp|Warp-Shattered_Terrace-Salination|Salination"
-                        ]
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Salination",
-                        "x": 658,
-                        "y": 290,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    },
-                    {
-                        "map": "Watcher_Shattered_Terrace",
-                        "x": 340,
-                        "y": 377,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "south"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 2250,
-                        "y": 1173,
-                        "size": 22,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Fixed Warp Status between Shattered Terrace and Ancient_Urban",
-                "sections": [
-                    {
-                        "name": "From Ancient Urban",
-                        "access_rules": [
-                            "^$check_warp|Warp-Shattered_Terrace-Ancient_Urban|Ancient_Urban"
-                        ]
-                    },
-                    {
-                        "name": "From Shattered Terrace (East)",
-                        "access_rules": [
-                            "^$check_warp|Warp-Shattered_Terrace-Ancient_Urban|Shattered_Terrace_East"
-                        ]
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Watcher_Shattered_Terrace",
-                        "x": 654,
-                        "y": 264,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    },
-                    {
-                        "map": "Watcher_Ancient_Urban",
-                        "x": 2554,
-                        "y": 300,
-                        "size": 10,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    },
-                    {
-                        "map": "Summary_watcher",
-                        "x": 1925,
-                        "y": 1055,
-                        "size": 22,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
                 "name": "Fixed Warp Status between Signal Spires and Verdant Waterways",
                 "sections": [
                     {
                         "name": "From Verdant Waterways",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Signal_Spires-Verdant_Waterways|Verdant_Waterways"
                         ]
                     },
                     {
                         "name": "From Signal Spires",
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
                         "access_rules": [
                             "^$check_warp|Warp-Signal_Spires-Verdant_Waterways|Signal_Spires"
                         ]
@@ -1287,6 +1211,7 @@
         "children": [
             {
                 "name": "Spinning Top Warp Status between Fetid Glen and Shattered Terrace",
+                "chest_unopened_img": "images/icons/Warp_icon_echo.png",
                 "access_rules": [
                     "^$check_warp|Warp-Shattered_Terrace-Fetid_Glen|Fetid_Glen"
                 ],
@@ -1327,6 +1252,7 @@
             },
             {
                 "name": "Spinning Top Warp Status from Verdant Waterways to Fetid Glen",
+                "chest_unopened_img": "images/icons/Warp_icon_echo.png",
                 "access_rules": [
                     "^$check_warp|Warp-Fetid_Glen-Verdant_Waterways|Verdant_Waterways"
                 ],
@@ -1366,7 +1292,90 @@
                 ]
             },
             {
+                "name": "Spinning Top Warp Status from Heat Ducts to Stormy Coast",
+                "chest_unopened_img": "images/icons/Warp_icon_echo.png",
+                "access_rules": [
+                    "^$check_warp|Warp-Heat_Ducts-Stormy_Coast|Heat_Ducts"
+                ],
+                "sections": [
+                    {
+                        "name": "From Heat Ducts"
+                    },
+                    {
+                        "name": "To Stormy Coast"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Watcher_Heat_Ducts",
+                        "x": 834,
+                        "y": 230,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "Watcher_Stormy_Coast",
+                        "x": 1065,
+                        "y": 202,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "south"
+                    },
+                    {
+                        "map": "Summary_watcher",
+                        "x": 640,
+                        "y": 855,
+                        "size": 22,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Spinning Top Warp Status from Shattered Terrace to Ancient Urban",
+                "chest_unopened_img": "images/icons/Warp_icon_echo.png",
+                "access_rules": [
+                    "^$check_warp|Warp-Shattered_Terrace-Ancient_Urban|Shattered_Terrace_East"
+                ],
+                "sections": [
+                    {
+                        "name": "From Shattered Terrace (East)"
+                    },
+                    {
+                        "name": "To Ancient Urban"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Watcher_Shattered_Terrace",
+                        "x": 654,
+                        "y": 264,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "Watcher_Ancient_Urban",
+                        "x": 2554,
+                        "y": 300,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "Summary_watcher",
+                        "x": 1925,
+                        "y": 1055,
+                        "size": 22,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
                 "name": "Spinning Top Warp Status from Desolate Tract to Turbulant Pump",
+                "chest_unopened_img": "images/icons/Warp_icon_echo.png",
                 "access_rules": [
                     "^$check_warp|Warp-Turbulent_Pump-Desolate_Tract|Desolate_Tract"
                 ],
@@ -1406,7 +1415,49 @@
                 ]
             },
             {
+                "name": "Spinning Top Warp Status from Salination to Shattered Terrace",
+                "chest_unopened_img": "images/icons/Warp_icon_echo.png",
+                "access_rules": [
+                    "^$check_warp|Warp-Shattered_Terrace-Salination|Salination"
+                ],
+                "sections": [
+                    {
+                        "name": "From Salination"
+                    },
+                    {
+                        "name": "To Shattered_Terrace (West)"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Watcher_Salination",
+                        "x": 658,
+                        "y": 290,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "Watcher_Shattered_Terrace",
+                        "x": 340,
+                        "y": 377,
+                        "size": 10,
+                        "shape": "trapezoid",
+                        "orientation": "south"
+                    },
+                    {
+                        "map": "Summary_watcher",
+                        "x": 2250,
+                        "y": 1173,
+                        "size": 22,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
                 "name": "Spinning Top Warp Status from Turbulant Pump to Heat Ducts",
+                "chest_unopened_img": "images/icons/Warp_icon_echo.png",
                 "access_rules": [
                     "^$check_warp|Warp-Heat_Ducts-Turbulent_Pump|Turbulent_Pump"
                 ],
@@ -1447,6 +1498,7 @@
             },
             {
                 "name": "Spinning Top Warp Status from Torrid Desert to Badlands",
+                "chest_unopened_img": "images/icons/Warp_icon_echo.png",
                 "access_rules": [
                     "^$check_warp|Warp-Badlands-Torrid_Desert|Torrid_Desert"
                 ],
@@ -1487,6 +1539,7 @@
             },
             {
                 "name": "Spinning Top Warp Status from Aether Ridge to Torrid Desert",
+                "chest_unopened_img": "images/icons/Warp_icon_echo.png",
                 "access_rules": [
                     "^$check_warp|Warp-Aether_Ridge-Torrid_Desert|Aether_Ridge"
                 ],
@@ -1527,6 +1580,7 @@
             },
             {
                 "name": "Spinning Top Warp Status from Stormy Coast to Signal Spires",
+                "chest_unopened_img": "images/icons/Warp_icon_echo.png",
                 "access_rules": [
                     "^$check_warp|Warp-Signal_Spires-Stormy_Coast|Stormy_Coast"
                 ],
@@ -1567,6 +1621,7 @@
             },
             {
                 "name": "Spinning Top Warp Status from Signal Spires to Shattered Terrace",
+                "chest_unopened_img": "images/icons/Warp_icon_echo.png",
                 "access_rules": [
                     "^$check_warp|Warp-Shattered_Terrace-Signal_Spires|Signal_Spires"
                 ],
@@ -1607,6 +1662,7 @@
             },
             {
                 "name": "Spinning Top Warp Status from Badlands to Fractured Gateways",
+                "chest_unopened_img": "images/icons/Warp_icon_echo.png",
                 "access_rules": [
                     "^$check_warp|Warp-Badlands-Fractured_Gateways|Badlands"
                 ],
@@ -1647,6 +1703,7 @@
             },
             {
                 "name": "Spinning Top Warp Status from Fractured Gateways to Cold Storage",
+                "chest_unopened_img": "images/icons/Warp_icon_echo.png",
                 "access_rules": [
                     "^$check_warp|Warp-Cold_Storage-Fractured_Gateways|Fractured_Gateways"
                 ],
@@ -1692,7 +1749,8 @@
         "children": [
             {
                 "name": "Daemon Warp Status from Aether Ridge",
-                "access_rules": [
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
+                        "access_rules": [
                     "^$check_warp|Warp-Aether_Ridge-Daemon|Daemon"
                 ],
                 "sections": [
@@ -1713,7 +1771,8 @@
             },
             {
                 "name": "Daemon Warp Status from Badlands",
-                "access_rules": [
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
+                        "access_rules": [
                     "^$check_warp|Warp-Badlands-Daemon|Daemon"
                 ],
                 "sections": [
@@ -1734,7 +1793,8 @@
             },
             {
                 "name": "Daemon Warp Status from Cold Storage",
-                "access_rules": [
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
+                        "access_rules": [
                     "^$check_warp|Warp-Cold_Storage-Daemon|Daemon"
                 ],
                 "sections": [
@@ -1755,7 +1815,8 @@
             },
             {
                 "name": "Daemon Warp Status from Coral Caves",
-                "access_rules": [
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
+                        "access_rules": [
                     "^$check_warp|Warp-Coral_Caves-Daemon|Daemon"
                 ],
                 "sections": [
@@ -1776,7 +1837,8 @@
             },
             {
                 "name": "Daemon Warp Status from Desolate Tract",
-                "access_rules": [
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
+                        "access_rules": [
                     "^$check_warp|Warp-Daemon-Desolate_Tract|Daemon"
                 ],
                 "sections": [
@@ -1797,7 +1859,8 @@
             },
             {
                 "name": "Daemon Warp Status from Fetid Glen",
-                "access_rules": [
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
+                        "access_rules": [
                     "^$check_warp|Warp-Fetid_Glen-Daemon|Daemon"
                 ],
                 "sections": [
@@ -1818,7 +1881,8 @@
             },
             {
                 "name": "Daemon Warp Status from Fractured Gateways",
-                "access_rules": [
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
+                        "access_rules": [
                     "^$check_warp|Warp-Daemon-Fractured_Gateways|Daemon"
                 ],
                 "sections": [
@@ -1839,7 +1903,8 @@
             },
             {
                 "name": "Daemon Warp Status from Heat Ducts",
-                "access_rules": [
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
+                        "access_rules": [
                     "^$check_warp|Warp-Heat_Ducts-Daemon|Daemon"
                 ],
                 "sections": [
@@ -1860,7 +1925,8 @@
             },
             {
                 "name": "Daemon Warp Status from Migration Path",
-                "access_rules": [
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
+                        "access_rules": [
                     "^$check_warp|Warp-Migration_Path-Daemon|Daemon"
                 ],
                 "sections": [
@@ -1881,7 +1947,8 @@
             },
             {
                 "name": "Daemon Warp Status from Pillar Grove",
-                "access_rules": [
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
+                        "access_rules": [
                     "^$check_warp|Warp-Pillar_Grove-Daemon|Daemon"
                 ],
                 "sections": [
@@ -1902,7 +1969,8 @@
             },
             {
                 "name": "Daemon Warp Status from Rusted Wrecks",
-                "access_rules": [
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
+                        "access_rules": [
                     "^$check_warp|Warp-Rusted_Wrecks-Daemon|Daemon"
                 ],
                 "sections": [
@@ -1923,7 +1991,8 @@
             },
             {
                 "name": "Daemon Warp Status from Salination",
-                "access_rules": [
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
+                        "access_rules": [
                     "^$check_warp|Warp-Salination-Daemon|Daemon"
                 ],
                 "sections": [
@@ -1944,7 +2013,8 @@
             },
             {
                 "name": "Daemon Warp Status from Shrouded Stacks",
-                "access_rules": [
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
+                        "access_rules": [
                     "^$check_warp|Warp-Daemon-Shrouded_Stacks|Daemon"
                 ],
                 "sections": [
@@ -1965,7 +2035,8 @@
             },
             {
                 "name": "Daemon Warp Status from Signal Spires",
-                "access_rules": [
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
+                        "access_rules": [
                     "^$check_warp|Warp-Signal_Spires-Daemon|Daemon"
                 ],
                 "sections": [
@@ -1986,7 +2057,8 @@
             },
             {
                 "name": "Daemon Warp Status from Stormy Coast",
-                "access_rules": [
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
+                        "access_rules": [
                     "^$check_warp|Warp-Daemon-Stormy_Coast|Daemon"
                 ],
                 "sections": [
@@ -2007,7 +2079,8 @@
             },
             {
                 "name": "Daemon Warp Status from Sunbaked Alley",
-                "access_rules": [
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
+                        "access_rules": [
                     "^$check_warp|Warp-Daemon-Sunbaked_Alley|Daemon"
                 ],
                 "sections": [
@@ -2028,7 +2101,8 @@
             },
             {
                 "name": "Daemon Warp Status from Torrential Railways",
-                "access_rules": [
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
+                        "access_rules": [
                     "^$check_warp|Warp-Daemon-Torrential_Railways|Daemon"
                 ],
                 "sections": [
@@ -2049,7 +2123,8 @@
             },
             {
                 "name": "Daemon Warp Status from Torrid Desert",
-                "access_rules": [
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
+                        "access_rules": [
                     "^$check_warp|Warp-Daemon-Torrid_Desert|Daemon"
                 ],
                 "sections": [
@@ -2070,7 +2145,8 @@
             },
             {
                 "name": "Daemon Warp Status from Turbulent Pump",
-                "access_rules": [
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
+                        "access_rules": [
                     "^$check_warp|Warp-Turbulent_Pump-Daemon|Daemon"
                 ],
                 "sections": [
@@ -2091,7 +2167,8 @@
             },
             {
                 "name": "Daemon Warp Status from Verdant Waterways",
-                "access_rules": [
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
+                        "access_rules": [
                     "^$check_warp|Warp-Daemon-Verdant_Waterways|Daemon"
                 ],
                 "sections": [
@@ -2112,7 +2189,8 @@
             },
             {
                 "name": "Daemon Warp Status from The Surface",
-                "access_rules": [
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
+                        "access_rules": [
                     "^$check_warp|Warp-The_Surface-Daemon|The_Surface"
                 ],
                 "sections": [
@@ -2138,7 +2216,8 @@
         "children": [
             {
                 "name": "Fixed Warp Status Outer_Rim 1",
-                "access_rules": ["^$check_warp|ripple2|Outer_Rim"],
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
+                        "access_rules": ["^$check_warp|ripple2|Outer_Rim"],
                 "sections":[
                     {
                         "name": "To Outer Rim"
@@ -2156,7 +2235,8 @@
             },
             {
                 "name": "Fixed Warp Status Outer_Rim 2",
-                "access_rules": ["^$check_warp|ripple2|Outer_Rim"],
+                        "chest_unopened_img": "images/icons/Warp_icon.png",
+                        "access_rules": ["^$check_warp|ripple2|Outer_Rim"],
                 "sections":[
                     {
                         "name": "To Outer Rim"
