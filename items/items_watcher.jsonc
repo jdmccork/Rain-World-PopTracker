@@ -22,19 +22,19 @@
                 "name": "Weaver Encounters (False)",
                 "codes": "no_weaver_encounters,weaversanity,region_logic",
                 "inherit_codes": true,
-                "img": "images/items/Rarefaction Cell.png",
-                "img_mods": "@disabled"
+                "img": "images/items/Settings/Weaver.png",
+                "img_mods": "overlay|images/items/Settings/Weaver_sealed.png"
             },
             {
                 "name": "Weaver Encounters (Related Ending)",
                 "codes": "ending_weaver_encounters",
-                "img": "images/items/Rarefaction Cell.png",
-                "img_mods": "saturation|0.25"
+                "img": "images/items/Settings/Weaver_halo.png",
+                "img_mods": "overlay|images/items/Settings/Weaver.png"
             },
             {
                 "name": "Weaver Encounters (True)",
                 "codes": "all_weaver_encounters",
-                "img": "images/items/Rarefaction Cell.png"
+                "img": "images/items/Settings/Weaver.png"
             }
         ]
     },
