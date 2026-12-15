@@ -368,7 +368,8 @@
   {
     "name": "Scug-Watcher",
     "type": "toggle",
-    "codes": "watcher"
+    "codes": "watcher,campaign,region_logic",
+    "img": "images/items/scug/watcher.png"
   },
   {
     "name": "Scug",
