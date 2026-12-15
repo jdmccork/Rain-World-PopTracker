@@ -8,6 +8,11 @@ This is my first project of this nature. Please reach out if you have any sugges
 
 Just download the latest build or source and put in your packs folder (unpacked).
 
+## AI Disclosure
+This project currently has no AI generated code (to the best of my knowledge), nor has it been used in any way to assist development.
+This project contains zero assets made with generative AI.
+If this were to ever change in the future, I will update this disclosure.
+
 ## More Info
 
 Check out PopTrackers Documentation on
