@@ -95,19 +95,17 @@
                 "name": "Permarotted accessibility (None)",
                 "codes": "no_rotted,rot_logic,region_logic",
                 "inherit_codes": true,
-                "img": "images/items/Rarefaction Cell.png",
-                "img_mods": "@disabled"
+                "img": "images/icons/Rot Inert.png"
             },
             {
                 "name": "Permarotted accessibility (Passthrough)",
                 "codes": "some_rotted",
-                "img": "images/items/Rarefaction Cell.png",
-                "img_mods": "saturation|0.25"
+                "img": "images/icons/Rot Sentient.png"
             },
             {
                 "name": "Permarotted accessibility (Full)",
                 "codes": "full_rotted",
-                "img": "images/items/Rarefaction Cell.png"
+                "img": "images/icons/Mother Long Legs.png"
             }
         ]
     },

@@ -96,5 +96,13 @@ This sprite is licensed under Creative Commons Attribution-ShareAlike 4.0 Intern
 https://rainworld.miraheze.org/wiki/File:Warp_icon.png
 https://rainworld.miraheze.org/wiki/File:Echo_Return_Warp_icon.png
 
+Sentient Rot icon is sourced from the Rain World Wiki and was created by Ahirix and Foliage
+This sprite is licensed under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+https://rainworld.miraheze.org/wiki/File:Sentient_Rot_icon.png
+
+Inert Rot icon is sourced from the Rain World Wiki and was created by RW me; and LtDk
+This sprite is licensed under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+https://rainworld.miraheze.org/wiki/File:Rot_icon.png
+
 Most pickup icons displayed on the map were created by VIDEOCULT from the game Rain World
 These sprites have been modifed to make them greyscale
