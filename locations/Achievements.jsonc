@@ -11,14 +11,18 @@
                         "access_rules": [
                             "^$getFood|slimemold"
                         ],
-                        "visibility_rules": ["$hasFood|slimemold"]
+                        "visibility_rules": ["$hasFood|slimemold"],
+                        "chest_unopened_img": "images/icons/Slime Mold.png",
+                        "chest_opened_img": "images/gathered/Slime Mold.png"
                     },
                     {
                         "name": "Blue Fruit",
                         "access_rules": [
                             "^$getFood|bluefruit"
                         ],
-                        "visibility_rules": ["$hasFood|bluefruit"]
+                        "visibility_rules": ["$hasFood|bluefruit"],
+                        "chest_unopened_img": "images/icons/Blue Fruit.png",
+                        "chest_opened_img": "images/gathered/Blue Fruit.png"
                     },
                     {
                         "name": "Batfly",
@@ -31,24 +35,32 @@
                         "name": "Mushroom",
                         "access_rules": [
                             "^$getFood|mushroom"
-                        ]
+                        ],
+                        "chest_unopened_img": "images/icons/Mushroom.png",
+                        "chest_opened_img": "images/gathered/Mushroom.png"
                     },
                     {
                         "name": "Black Lizard",
                         "access_rules": [
                             "^$getFood|blacklizard"
                         ],
-                        "visibility_rules": ["$hasFood|blacklizard"]
+                        "visibility_rules": ["$hasFood|blacklizard"],
+                        "chest_unopened_img": "images/icons/Black Lizard.png",
+                        "chest_opened_img": "images/gathered/Black Lizard.png"
                     },
                     {
                         "name": "Bubble Fruit",
                         "access_rules": [
                             "^$getFood|bubblefruit"
                         ],
-                        "visibility_rules": ["$hasFood|bubblefruit"]
+                        "visibility_rules": ["$hasFood|bubblefruit"],
+                        "chest_unopened_img": "images/icons/Bubble Fruit.png",
+                        "chest_opened_img": "images/gathered/Bubble Fruit.png"
                     },
                     {
                         "name": "Jellyfish",
+                        "chest_unopened_img": "images/icons/Jellyfish.png",
+                        "chest_opened_img": "images/gathered/Jellyfish.png",
                         "access_rules": [
                             "^$getFood|jellyfish"
                         ],
@@ -56,6 +68,8 @@
                     },
                     {
                         "name": "Jetfish",
+                        "chest_unopened_img": "images/icons/Jetfish.png",
+                        "chest_opened_img": "images/gathered/Jetfish.png",
                         "access_rules": [
                             "^$getFood|jetfish"
                         ],
@@ -63,6 +77,8 @@
                     },
                     {
                         "name": "Glow Weed",
+                        "chest_unopened_img": "images/icons/Glow Weed.png",
+                        "chest_opened_img": "images/gathered/Glow Weed.png",
                         "access_rules": [
                             "^$getFood|glowweed"
                         ],
@@ -70,6 +86,8 @@
                     },
                     {
                         "name": "Eel Lizard or Salamander",
+                        "chest_unopened_img": "images/icons/Salamander.png",
+                        "chest_opened_img": "images/gathered/Salamander.png",
                         "access_rules": [
                             "^$getFood|eellizard"
                         ],
@@ -77,6 +95,8 @@
                     },
                     {
                         "name": "Snail",
+                        "chest_unopened_img": "images/icons/Snail.png",
+                        "chest_opened_img": "images/gathered/Snail.png",
                         "access_rules": [
                             "^$getFood|snail"
                         ],
@@ -84,6 +104,8 @@
                     },
                     {
                         "name": "Hazer",
+                        "chest_unopened_img": "images/icons/Hazer.png",
+                        "chest_opened_img": "images/gathered/Hazer.png",
                         "access_rules": [
                             "^$getFood|hazer"
                         ],
@@ -91,6 +113,8 @@
                     },
                     {
                         "name": "Eggbug",
+                        "chest_unopened_img": "images/icons/Eggbug.png",
+                        "chest_opened_img": "images/gathered/Eggbug.png",
                         "access_rules": [
                             "^$getFood|eggbug"
                         ],
@@ -98,6 +122,8 @@
                     },
                     {
                         "name": "Lilypuck",
+                        "chest_unopened_img": "images/icons/Lilypuck.png",
+                        "chest_opened_img": "images/gathered/Lilypuck.png",
                         "access_rules": [
                             "^$getFood|lilypuck"
                         ],
@@ -105,6 +131,8 @@
                     },
                     {
                         "name": "Yellow Lizard",
+                        "chest_unopened_img": "images/icons/Yellow Lizard.png",
+                        "chest_opened_img": "images/gathered/Yellow Lizard.png",
                         "access_rules": [
                             "^$getFood|yellowlizard"
                         ],
@@ -112,6 +140,8 @@
                     },
                     {
                         "name": "Grapple Worm",
+                        "chest_unopened_img": "images/icons/Grapple Worm.png",
+                        "chest_opened_img": "images/gathered/Grapple Worm.png",
                         "access_rules": [
                             "^$getFood|grappleworm"
                         ],
@@ -119,6 +149,8 @@
                     },
                     {
                         "name": "Neuron Fly",
+                        "chest_unopened_img": "images/icons/Neuron Fly.png",
+                        "chest_opened_img": "images/gathered/Neuron Fly.png",
                         "access_rules": [
                             "^$getFood|neuronfly"
                         ],
@@ -126,6 +158,8 @@
                     },
                     {
                         "name": "Centiwing",
+                        "chest_unopened_img": "images/icons/Centiwing.png",
+                        "chest_opened_img": "images/gathered/Centiwing.png",
                         "access_rules": [
                             "^$getFood|centiwing"
                         ],
@@ -133,6 +167,8 @@
                     },
                     {
                         "name": "Dandelion Peach",
+                        "chest_unopened_img": "images/icons/Dandelion Peach.png",
+                        "chest_opened_img": "images/gathered/Dandelion Peach.png",
                         "access_rules": [
                             "^$getFood|dandelionpeach"
                         ],
@@ -140,6 +176,8 @@
                     },
                     {
                         "name": "Cyan Lizard",
+                        "chest_unopened_img": "images/icons/Cyan Lizard.png",
+                        "chest_opened_img": "images/gathered/Cyan Lizard.png",
                         "access_rules": [
                             "^$getFood|cyanlizard"
                         ],
@@ -147,6 +185,8 @@
                     },
                     {
                         "name": "Gooieduck",
+                        "chest_unopened_img": "images/icons/Gooieduck.png",
+                        "chest_opened_img": "images/gathered/Gooieduck.png",
                         "access_rules": [
                             "^$getFood|gooieduck"
                         ],
@@ -154,6 +194,8 @@
                     },
                     {
                         "name": "Aquapede or Red Centipede",
+                        "chest_unopened_img": "images/icons/Red Centipede.png",
+                        "chest_opened_img": "images/gathered/Red Centipede.png",
                         "access_rules": [
                             "^$getFood|aquapede",
                             "^$getFood|redcentipede"
@@ -162,6 +204,8 @@
                     },
                     {
                         "name": "Popcorn Plant",
+                        "chest_unopened_img": "images/icons/Popcorn Plant.png",
+                        "chest_opened_img": "images/gathered/Popcorn Plant.png",
                         "access_rules": [
                             "^$getFood|popcorn"
                         ],
@@ -169,6 +213,8 @@
                     },
                     {
                         "name": "Centipede",
+                        "chest_unopened_img": "images/icons/Centipede.png",
+                        "chest_opened_img": "images/gathered/Centipede.png",
                         "access_rules": [
                             "^$getFood|centipede"
                         ],
@@ -176,6 +222,8 @@
                     },
                     {
                         "name": "Vulture Grub",
+                        "chest_unopened_img": "images/icons/Vulture Grub.png",
+                        "chest_opened_img": "images/gathered/Vulture Grub.png",
                         "access_rules": [
                             "^$getFood|vulturegrub"
                         ],
@@ -183,6 +231,8 @@
                     },
                     {
                         "name": "Noodlefly",
+                        "chest_unopened_img": "images/icons/Noodlefly.png",
+                        "chest_opened_img": "images/gathered/Noodlefly.png",
                         "access_rules": [
                             "^$getFood|noodlefly"
                         ],
@@ -190,6 +240,8 @@
                     },
                     {
                         "name": "Green Lizard",
+                        "chest_unopened_img": "images/icons/Green Lizard.png",
+                        "chest_opened_img": "images/gathered/Green Lizard.png",
                         "access_rules": [
                             "^$getFood|greenlizard"
                         ],
@@ -197,6 +249,8 @@
                     },
                     {
                         "name": "Blue Lizard",
+                        "chest_unopened_img": "images/icons/Blue Lizard.png",
+                        "chest_opened_img": "images/gathered/Blue Lizard.png",
                         "access_rules": [
                             "^$getFood|bluelizard"
                         ],
@@ -204,6 +258,8 @@
                     },
                     {
                         "name": "Pink Lizard",
+                        "chest_unopened_img": "images/icons/Pink Lizard.png",
+                        "chest_opened_img": "images/gathered/Pink Lizard.png",
                         "access_rules": [
                             "^$getFood|pinklizard"
                         ],
@@ -211,6 +267,8 @@
                     },
                     {
                         "name": "White Lizard",
+                        "chest_unopened_img": "images/icons/White Lizard.png",
+                        "chest_opened_img": "images/gathered/White Lizard.png",
                         "access_rules": [
                             "^$getFood|whitelizard"
                         ],
@@ -218,6 +276,8 @@
                     },
                     {
                         "name": "Red Lizard",
+                        "chest_unopened_img": "images/icons/Red Lizard.png",
+                        "chest_opened_img": "images/gathered/Red Lizard.png",
                         "access_rules": [
                             "^$getFood|redlizard"
                         ],
@@ -225,6 +285,8 @@
                     },
                     {
                         "name": "Caramel Lizard",
+                        "chest_unopened_img": "images/icons/Caramel Lizard.png",
+                        "chest_opened_img": "images/gathered/Caramel Lizard.png",
                         "access_rules": [
                             "^$getFood|caramellizard"
                         ],
@@ -232,6 +294,8 @@
                     },
                     {
                         "name": "Strawberry Lizard",
+                        "chest_unopened_img": "images/icons/Strawberry Lizard.png",
+                        "chest_opened_img": "images/gathered/Strawberry Lizard.png",
                         "access_rules": [
                             "^$getFood|strawberrylizard"
                         ],
@@ -239,6 +303,8 @@
                     },
                     {
                         "name": "Train Lizard",
+                        "chest_unopened_img": "images/icons/Train Lizard.png",
+                        "chest_opened_img": "images/gathered/Train Lizard.png",
                         "access_rules": [
                             "^$getFood|trainlizard"
                         ],
@@ -246,6 +312,8 @@
                     },
                     {
                         "name": "Spider",
+                        "chest_unopened_img": "images/icons/Spider.png",
+                        "chest_opened_img": "images/gathered/Spider.png",
                         "access_rules": [
                             "^$getFood|spider"
                         ],
@@ -253,6 +321,8 @@
                     },
                     {
                         "name": "Spitter Spider",
+                        "chest_unopened_img": "images/icons/Spitter Spider.png",
+                        "chest_opened_img": "images/gathered/Spitter Spider.png",
                         "access_rules": [
                             "^$getFood|spitterspider"
                         ],
@@ -260,6 +330,8 @@
                     },
                     {
                         "name": "Mother Spider",
+                        "chest_unopened_img": "images/icons/Mother Spider.png",
+                        "chest_opened_img": "images/gathered/Mother Spider.png",
                         "access_rules": [
                             "^$getFood|motherspider"
                         ],
@@ -267,6 +339,8 @@
                     },
                     {
                         "name": "Vulture",
+                        "chest_unopened_img": "images/icons/Vulture.png",
+                        "chest_opened_img": "images/gathered/Vulture.png",
                         "access_rules": [
                             "^$getFood|vulture"
                         ],
@@ -274,6 +348,8 @@
                     },
                     {
                         "name": "King Vulture",
+                        "chest_unopened_img": "images/icons/King Vulture.png",
+                        "chest_opened_img": "images/gathered/King Vulture.png",
                         "access_rules": [
                             "^$getFood|kingvulture"
                         ],
@@ -283,6 +359,8 @@
                     },
                     {
                         "name": "Miros Vulture",
+                        "chest_unopened_img": "images/icons/Miros Vulture.png",
+                        "chest_opened_img": "images/gathered/Miros Vulture.png",
                         "access_rules": [
                             "^$getFood|mirosvulture"
                         ],
@@ -290,6 +368,8 @@
                     },
                     {
                         "name": "Lantern Mouse",
+                        "chest_unopened_img": "images/icons/Lantern Mouse.png",
+                        "chest_opened_img": "images/gathered/Lantern Mouse.png",
                         "access_rules": [
                             "^$getFood|lanternmouse"
                         ],
@@ -297,6 +377,8 @@
                     },
                     {
                         "name": "Squidcada",
+                        "chest_unopened_img": "images/icons/Squidcada.png",
+                        "chest_opened_img": "images/gathered/Squidcada.png",
                         "access_rules": [
                             "^$getFood|squidcada"
                         ],
@@ -304,6 +386,8 @@
                     },
                     {
                         "name": "Yeek",
+                        "chest_unopened_img": "images/icons/Yeek.png",
+                        "chest_opened_img": "images/gathered/Yeek.png",
                         "access_rules": [
                             "^$getFood|yeek"
                         ],
@@ -311,6 +395,8 @@
                     },
                     {
                         "name": "Dropwig",
+                        "chest_unopened_img": "images/icons/Dropwig.png",
+                        "chest_opened_img": "images/gathered/Dropwig.png",
                         "access_rules": [
                             "^$getFood|dropwig"
                         ],
@@ -318,6 +404,8 @@
                     },
                     {
                         "name": "Miros Bird",
+                        "chest_unopened_img": "images/icons/Miros Bird.png",
+                        "chest_opened_img": "images/gathered/Miros Bird.png",
                         "access_rules": [
                             "^$getFood|mirosbird"
                         ],
@@ -325,6 +413,8 @@
                     },
                     {
                         "name": "Scavenger",
+                        "chest_unopened_img": "images/icons/Scavenger.png",
+                        "chest_opened_img": "images/gathered/Scavenger.png",
                         "access_rules": [
                             "^$getFood|scavenger"
                         ],
@@ -332,6 +422,8 @@
                     },
                     {
                         "name": "Rot",
+                        "chest_unopened_img": "images/icons/Rot.png",
+                        "chest_opened_img": "images/gathered/Rot.png",
                         "access_rules": [
                             "^$getFood|rotcyst"
                         ],
@@ -339,6 +431,8 @@
                     },
                     {
                         "name": "Pole Plant",
+                        "chest_unopened_img": "images/icons/Pole Plant.png",
+                        "chest_opened_img": "images/gathered/Pole Plant.png",
                         "access_rules": [
                             "^$getFood|poleplant"
                         ],
@@ -346,6 +440,8 @@
                     },
                     {
                         "name": "Monster Kelp",
+                        "chest_unopened_img": "images/icons/Monster Kelp.png",
+                        "chest_opened_img": "images/gathered/Monster Kelp.png",
                         "access_rules": [
                             "^$getFood|monsterkelp"
                         ],
@@ -353,6 +449,8 @@
                     },
                     {
                         "name": "Leviathan",
+                        "chest_unopened_img": "images/icons/Leviathan.png",
+                        "chest_opened_img": "images/gathered/Leviathan.png",
                         "access_rules": [
                             "^$getFood|leviathan"
                         ],
@@ -360,6 +458,8 @@
                     },
                     {
                         "name": "Inspector",
+                        "chest_unopened_img": "images/icons/Inspector.png",
+                        "chest_opened_img": "images/gathered/Inspector.png",
                         "access_rules": [
                             "^$getFood|inspector"
                         ],
@@ -367,6 +467,8 @@
                     },
                     {
                         "name": "Frog",
+                        "chest_unopened_img": "images/icons/Frog.png",
+                        "chest_opened_img": "images/gathered/Frog.png",
                         "access_rules": [
                             "^$getFood|frog"
                         ],
@@ -374,6 +476,8 @@
                     },
                     {
                         "name": "Tardigrade",
+                        "chest_unopened_img": "images/icons/Tardigrade.png",
+                        "chest_opened_img": "images/gathered/Tardigrade.png",
                         "access_rules": [
                             "^$getFood|tardigrade"
                         ],
@@ -381,6 +485,8 @@
                     },
                     {
                         "name": "Sand Grub",
+                        "chest_unopened_img": "images/icons/Sand Grub.png",
+                        "chest_opened_img": "images/gathered/Sand Grub.png",
                         "access_rules": [
                             "^$getFood|sandgrub"
                         ],
@@ -388,6 +494,8 @@
                     },
                     {
                         "name": "Rat",
+                        "chest_unopened_img": "images/icons/Rat.png",
+                        "chest_opened_img": "images/gathered/Rat.png",
                         "access_rules": [
                             "^$getFood|rat"
                         ],
@@ -395,6 +503,8 @@
                     },
                     {
                         "name": "Fire Sprite Larva",
+                        "chest_unopened_img": "images/icons/Fire Sprite Larva.png",
+                        "chest_opened_img": "images/gathered/Fire Sprite Larva.png",
                         "access_rules": [
                             "^$getFood|firespritelarva"
                         ],
@@ -402,6 +512,8 @@
                     },
                     {
                         "name": "Fire EggBug Egg",
+                        "chest_unopened_img": "images/icons/Fire EggBug Egg.png",
+                        "chest_opened_img": "images/gathered/Fire EggBug Egg.png",
                         "access_rules": [
                             "^$getFood|fireegg"
                         ],
@@ -409,6 +521,8 @@
                     },
                     {
                         "name": "Pomegranate",
+                        "chest_unopened_img": "images/icons/Pomegranate.png",
+                        "chest_opened_img": "images/gathered/Pomegranate.png",
                         "access_rules": [
                             "^$getFood|pomegranate"
                         ],
@@ -416,6 +530,8 @@
                     },
                     {
                         "name": "Barnacle",
+                        "chest_unopened_img": "images/icons/Barnacle.png",
+                        "chest_opened_img": "images/gathered/Barnacle.png",
                         "access_rules": [
                             "^$getFood|barnacle"
                         ],
