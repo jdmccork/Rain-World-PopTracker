@@ -126,7 +126,6 @@
         "name": "Ripplespace",
         "type": "progressive",
         "initial_stage_idx": 3,
-        "allow_disabled": false,
         "stages": [
             {
                 "name": "Ripplespace Out Of Logic",

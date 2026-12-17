@@ -233,7 +233,7 @@ end
 
 function hasFood(food)
     if food == "redcentipede" and CAMPAIGN_NAMES[Tracker:FindObjectForCode("scug").CurrentStage] == "watcher" then
-        return Tracker:FindObjectForCode("rot_logic").CurrentStage == 3
+        return Tracker:FindObjectForCode("rot_logic").CurrentStage == 2
     end
     return contains(FOOD_TABLE[food], CAMPAIGN_NAMES[Tracker:FindObjectForCode("scug").CurrentStage])
 end
