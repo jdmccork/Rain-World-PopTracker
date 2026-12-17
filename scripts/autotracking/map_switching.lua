@@ -46,7 +46,7 @@ SPAWN_NAMING =
     ["Cold_Storage"] = "Cold Storage",
     ["Heat_Ducts"] = "Heat Ducts",
     ["Aether_Ridge"] = "Aether Ridge",
-    ["Surface"] = "Surface",
+    ["The_Surface"] = "The Surface",
     ["Badlands"] = "Badlands",
     ["Migration_Path_West"] = "Migration Path",
     ["Migration_Path_East"] = "Migration Path",
@@ -62,7 +62,7 @@ SPAWN_NAMING =
     ["Torrid_Desert"] = "Torrid Desert",
     ["Desolate_Tract"] = "Desolate Tract",
     ["Verdant_Waterways"] = "Verdant Waterways",
-    ["Fractured_Gateway"] = "Fractured Gateway"
+    ["Fractured_Gateways"] = "Fractured Gateways"
 }
 
 CAMPAIGN_NAMING =
@@ -199,7 +199,7 @@ TABS_MAPPING =
     ["ward"] = "Cold Storage",
     ["ware"] = "Heat Ducts",
     ["warf"] = "Aether Ridge",
-    ["warg"] = "Surface",
+    ["warg"] = "The Surface",
     ["waua"] = "Ancient Urban",
     ["wbla"] = "Badlands",
     ["wdsr"] = "Decaying Tunnels",

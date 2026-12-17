@@ -69,5 +69,42 @@
                 ]
             }
         ]
+    },
+    "spawn_grid": {
+        "type": "itemgrid",
+        "item_size": "48,48",
+        "h_alignment": "left",
+        "rows": [
+            [
+                "",
+                "Sky_Islands-spawn",
+                "Chimney_Canopy-spawn",
+                "The_Exterior-spawn",
+                "Underhang-spawn",
+                "Five_Pebbles-spawn",
+                "Metropolis-spawn"
+            ],
+            [
+                "",
+                "Pipeyard-spawn",
+                "Industrial_Complex-spawn",
+                "Shaded_Citadel-spawn"
+            ],
+            [
+                "Farm_Arrays-spawn",
+                "Outskirts-spawn",
+                "Garbage_Wastes-spawn",
+                "Shoreline-spawn"
+            ],
+            [
+                "Outer_Expanse-spawn",
+                "Drainage_System-spawn",
+                "",
+                "Submerged_Superstructure-spawn"
+            ],
+            [
+                "Subterranean-spawn"
+            ]
+        ]
     }
 }

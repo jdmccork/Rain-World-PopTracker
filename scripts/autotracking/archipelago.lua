@@ -131,6 +131,7 @@ function apply_slot_data(slot_data)
 	if spawn then
 		apprint(string.format("%s is the starting region",spawn))
 		apprint(string.format("%s is the full name of starting region", name))
+		Tracker:FindObjectForCode(string.format("%s_spawn_region", spawn)).Active = true
 		Tracker:FindObjectForCode(string.format("%s", spawn)).CurrentStage = 3
 		if CURRENT_CAMPAIGN == 7 and SAINT_TABLE[name] then
 			Tracker:UiHint("ActivateTab", SAINT_TABLE[name] or 'Unknown')
@@ -167,6 +168,7 @@ function apply_slot_data(slot_data)
 			Tracker:UiHint("ActivateTab","Shaded Citadel")
 		elseif CURRENT_CAMPAIGN == 9 then
 			Tracker:FindObjectForCode("Sunbaked_Alley").CurrentStage = 3
+			Tracker:FindObjectForCode("Sunbaked_Alley_spawn_region").Active = true
 			Tracker:UiHint("ActivateTab","Sunbaked Alley")
 		end
 	end
@@ -276,7 +278,7 @@ end
 -- called when an item gets collected
 function onItem(index, item_id, item_name, player_number)
 	if AUTOTRACKER_ENABLE_DEBUG_LOGGING_AP then
-		-- apprint(string.format("called onItem: %s, %s, %s, from slot %s, %s", index, item_id, item_name, player_number, CUR_INDEX))
+		apprint(string.format("called onItem: %s, %s, %s, from slot %s, %s", index, item_id, item_name, player_number, CUR_INDEX))
 	end
 	if not AUTOTRACKER_ENABLE_ITEM_TRACKING then
 		return
@@ -297,7 +299,7 @@ function onItem(index, item_id, item_name, player_number)
 		local item_type = item_table[2]
 		local multiplier = item_table[3] or 1
 		if item_code == "unknown" then
-			-- apprint(string.format("onItem: Unknown item %s requires mapping", item_name))
+			apprint(string.format("onItem: Unknown item %s requires mapping", item_name))
 		elseif item_code then
 			incrementItem(item_code, item_type, multiplier)
 			-- keep track which items we touch are local and which are global
@@ -319,8 +321,8 @@ function onItem(index, item_id, item_name, player_number)
 		end
 	end
 	if AUTOTRACKER_ENABLE_DEBUG_LOGGING_AP then
-		-- apprint(string.format("local items: %s", dump_table(LOCAL_ITEMS)))
-		-- apprint(string.format("global items: %s", dump_table(GLOBAL_ITEMS)))
+		apprint(string.format("local items: %s", dump_table(LOCAL_ITEMS)))
+		apprint(string.format("global items: %s", dump_table(GLOBAL_ITEMS)))
 	end
 	-- track local items via snes interface
 	if PopVersion < "0.20.1" or AutoTracker:GetConnectionState("SNES") == 3 then

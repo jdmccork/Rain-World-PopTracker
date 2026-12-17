@@ -94,7 +94,7 @@
                 ]
             },
             {
-                "name": "Fixed Warp Status between Turbulant Pump and Verdant Waterways",
+                "name": "Fixed Warp Status between Turbulent Pump and Verdant Waterways",
                 "sections": [
                     {
                         "name": "From Verdant Waterways",
@@ -1374,7 +1374,7 @@
                 ]
             },
             {
-                "name": "Spinning Top Warp Status from Desolate Tract to Turbulant Pump",
+                "name": "Spinning Top Warp Status from Desolate Tract to Turbulent Pump",
                 "chest_unopened_img": "images/icons/Warp_icon_echo.png",
                 "access_rules": [
                     "^$check_warp|Warp-Turbulent_Pump-Desolate_Tract|Desolate_Tract"
@@ -1384,7 +1384,7 @@
                         "name": "From Desolate Tract"
                     },
                     {
-                        "name": "To Turbulant Pump"
+                        "name": "To Turbulent Pump"
                     }
                 ],
                 "map_locations": [
@@ -1456,14 +1456,14 @@
                 ]
             },
             {
-                "name": "Spinning Top Warp Status from Turbulant Pump to Heat Ducts",
+                "name": "Spinning Top Warp Status from Turbulent Pump to Heat Ducts",
                 "chest_unopened_img": "images/icons/Warp_icon_echo.png",
                 "access_rules": [
                     "^$check_warp|Warp-Heat_Ducts-Turbulent_Pump|Turbulent_Pump"
                 ],
                 "sections": [
                     {
-                        "name": "From Turbulant Pump"
+                        "name": "From Turbulent Pump"
                     },
                     {
                         "name": "To Heat Ducts"

@@ -39,33 +39,20 @@ end
 
 -- Update the item which stores the access a region has.
 function SubRegion:update_access(access)
-    if Tracker:FindObjectForCode(string.format("%s", self.name)).CurrentStage ~= self:get_access() then
-        Tracker:FindObjectForCode(string.format("%s", self.name)).CurrentStage = access
+    local current_access = Tracker:FindObjectForCode(string.format("%s", self.name)).CurrentStage
+    if current_access ~= self.access then
+        print(string.format("Updating %s access from %s to %s", self.name, current_access, self.access))
+        Tracker:FindObjectForCode(string.format("%s", self.name)).CurrentStage = self.access
     end
 end
 
 function SubRegion:reset_region()
-    if self.isperma then
-        self:set_spawn()
-        return 3
-    end
-    if Tracker:FindObjectForCode(string.format("%s", self.name)).CurrentStage ~= 3 then
-        self.access = 0
-    else
+    if self.isperma or Tracker:FindObjectForCode(string.format("%s", self.name)).CurrentStage == 3 then
         self.access = 3
+    else
+        self.access = 0
     end
     return self.access
-end
-
-function SubRegion:set_spawn()
-    self.access = 3
-    if Tracker:FindObjectForCode(string.format("%s", self.name)).CurrentStage == 3 then
-        return
-    end
-    Tracker:FindObjectForCode(string.format("%s", self.name)).CurrentStage = 3
-    for _, parent in pairs(self.parents) do
-        Tracker:FindObjectForCode(string.format("%s", parent)).CurrentStage = 3
-    end
 end
 
 function SubRegion:get_applicable_movement()

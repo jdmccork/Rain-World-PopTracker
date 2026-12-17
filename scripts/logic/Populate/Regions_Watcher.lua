@@ -82,7 +82,7 @@ function get_watcher_regions()
         OneWay("Ripplespace", "Decaying_Tunnels", {{{"warp_ability", true}}, {{"ripple3", true}}}, {{{"some_rotted", true}}}),
         OneWay("Ripplespace", "Infested_Wastes", {{{"warp_ability", true}}, {{"ripple3", true}}}, {{{"some_rotted", true}}}),
         -- Dynamic warp across the gap is OOL
-        OneWay("Migration_Path_West", "Migration_Path_East", {{{"warp_ability", true}}, {{"ripple3", true}}, {{"Migration_Path-access", "1"}}}, {{{"false", true}}}),
+        OneWay("Migration_Path_East", "Migration_Path_West", {{{"warp_ability", true}}, {{"ripple3", true}}, {{"Migration_Path-access", "1"}}}, {{{"false", true}}}),
 
         OneWay("Shattered_Terrace_West", "Shattered_Terrace_East", {}, {{{"ripple5", true}}}),
         OneWay("Shattered_Terrace_East", "Shattered_Terrace_West", {}, {}),
@@ -157,7 +157,6 @@ function get_watcher_regions()
         ["Ripplespace"] = SubRegion:new("Ripplespace", access, {}, false, true)
     }
 
-    print("Regions created for The Watcher")
     return regions
 end
 

@@ -67,5 +67,42 @@
                 ]
             }
         ]
+    },
+    "spawn_grid": {
+        "type": "itemgrid",
+        "item_size": "48,48",
+        "h_alignment": "left",
+        "rows": [
+            [
+                "Salination_spawn_region",
+                "Fetid_Glen_spawn_region",
+                "Cold_Storage_spawn_region",
+                "Heat_Ducts_spawn_region",
+                "Aether_Ridge_spawn_region",
+                "The_Surface_spawn_region"
+            ],
+            [
+                "Badlands_spawn_region",
+                "Migration_Path_West_spawn_region",
+                "Migration_Path_East_spawn_region",
+                "Pillar_Grove_spawn_region",
+                "Signal_Spires_spawn_region",
+                "Coral_Caves_East_spawn_region",
+                "Turbulent_Pump_spawn_region"
+            ],
+            [
+                "Rusted_Wrecks_spawn_region",
+                "Torrential_Railways_spawn_region",
+                "Sunbaked_Alley_spawn_region",
+                "Stormy_Coast_spawn_region",
+                "Shrouded_Stacks_spawn_region",
+                "Torrid_Desert_spawn_region"
+            ],
+            [
+                "Desolate_Tract_spawn_region",
+                "Verdant_Waterways_spawn_region",
+                "Fractured_Gateways_spawn_region"
+            ]
+        ]
     }
 }

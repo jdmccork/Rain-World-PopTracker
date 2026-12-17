@@ -360,10 +360,10 @@ function is_glowing()
     return false
 end
 
-function bfs_search(graph, starting_node)
+function bfs_search(graph, starting_node, existing_access)
     local queue = Queue.new()
     Queue.pushright(queue, starting_node)
-    local visited = {}
+    local visited = existing_access or {}
     local counter = 0
     -- Check access from the next region in the queue
     repeat
@@ -410,19 +410,6 @@ function bfs_search(graph, starting_node)
         visited[region.name] = region_access
     until Queue.isempty(queue)
 
-    local parent_access = {}
-    for _, region in pairs(graph) do
-        region:update_access(visited[region.name] or 0)
-        for _, parent in pairs(region.parents) do
-            parent_access[parent] = math.max(parent_access[parent] or 0, visited[region.name] or 0)
-        end
-    end
-
-    for parent_region, access in pairs(parent_access) do
-        if Tracker:FindObjectForCode(string.format("%s", parent_region)).CurrentStage ~= access then
-            Tracker:FindObjectForCode(string.format("%s", parent_region)).CurrentStage = access
-        end
-    end
     return visited
 end
 
@@ -433,8 +420,8 @@ function get_region_accessiblity()
 end
 
 function update_region_logic()
-    local stating_regions = {}
-    print("Resetting regions")
+    local starting_regions = {}
+    region_accessiblity = {}
     local logic_regions 
     if Tracker:FindObjectForCode("watcher").Active then
         logic_regions = get_watcher_regions()
@@ -443,18 +430,70 @@ function update_region_logic()
     end
     for region_name, region in pairs(logic_regions) do
         if region:reset_region() == 3 then
-            table.insert(stating_regions, region)
+            table.insert(starting_regions, region)
         end
     end
     
-    for _, region in ipairs(stating_regions) do
-        region:set_spawn()
-        region_accessiblity = bfs_search(logic_regions, region.name)
+    for _, region in ipairs(starting_regions) do
+        region:upgrade_access(3)
+        region_accessiblity = bfs_search(logic_regions, region.name, region_accessiblity)
+    end
+
+    local parent_access = {}
+    for _, region in pairs(logic_regions) do
+        region:update_access(region_accessiblity[region.name] or 0)
+        for _, parent in pairs(region.parents) do
+            parent_access[parent] = math.max(parent_access[parent] or 0, region_accessiblity[region.name] or 0)
+        end
+    end
+
+    for parent_region, access in pairs(parent_access) do
+        local current_access = Tracker:FindObjectForCode(string.format("%s", parent_region)).CurrentStage
+        if current_access ~= access then
+            regionprint(string.format("Updating parent region %s from %s to %s", parent_region, current_access, access))
+            Tracker:FindObjectForCode(string.format("%s", parent_region)).CurrentStage = access
+        end
     end
 end
- 
+
+function update_spawn_region()
+    local starting_region = "Sunbaked_Alley"
+    regionprint("Updating spawn region")
+    for region_name, access in pairs(get_region_accessiblity()) do
+        if access == 3 and region_name ~= "Ripplespace" then
+            starting_region = region_name
+        end
+    end
+
+    local spawn_regions = {}
+    for room, region in pairs(SPAWN_TABLE) do
+        if string.sub(room,1,1) == 'W' then
+            spawn_regions[region] = true
+        end
+    end
+
+    local new_spawn
+    for region, _ in pairs(spawn_regions) do
+        if region ~= starting_region and Tracker:FindObjectForCode(string.format("%s_spawn_region", region)).Active then
+            Tracker:FindObjectForCode(string.format("%s", region)).CurrentStage = 3
+            new_spawn = region
+        end
+    end
+
+    if new_spawn == nil then
+        return
+    end
+
+    Tracker:FindObjectForCode(string.format("%s", starting_region)).CurrentStage = 0
+    Tracker:FindObjectForCode(string.format("%s_spawn_region", starting_region)).Active = false
+
+    regionprint("Updated spawn region from", starting_region, "to", new_spawn)
+    update_region_logic()
+end
+
 -- Things that can cause gate logic to change
 ScriptHost:AddWatchForCode("Code related to region logic updated", "region_logic", update_region_logic)
+ScriptHost:AddWatchForCode("Spawn region has changed", "spawn_region", update_spawn_region)
 
 function passage_check(needs_enabled)
     local passage_settings = Tracker:FindObjectForCode("passage_progress").CurrentStage
