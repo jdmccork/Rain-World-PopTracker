@@ -1,6 +1,15 @@
 {
     "versions": [
         {
+            "package_version": "0.8.0.5",
+            "download_url": "https://github.com/jdmccork/Rain-World-PopTracker/archive/refs/tags/v0.8.0.5.zip",
+            "sha256": "cc12be0f22a8599262b951a7d704d0e3243c0811704a03b01c101a2e0111c464",
+            "changelog": [
+                "Add placeholder spawn regions for base game + downpour region spawns",
+                "Fix Aquapede/Red Centipede location and Ripplespace index issues"
+            ]
+        },
+        {
             "package_version": "0.8.0.4",
             "download_url": "https://github.com/jdmccork/Rain-World-PopTracker/archive/refs/tags/v0.8.0.4.zip",
             "sha256": "5e7c93d8def45ad3e87d304814d9ced28b9ce2b0979aee736416c593b0fe5053",
