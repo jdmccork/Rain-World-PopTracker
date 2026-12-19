@@ -46,13 +46,10 @@
             "item_margin": "10, 10",
             "rows": [
               [
-                "monk","survivor","hunter","gourmand"
+                "monk","survivor","hunter","gourmand","arti"
               ],
               [
-                "arti","riv","spearmaster","saint"
-              ],
-              [
-                "inv", "watcher"
+                "riv","spearmaster","saint","inv", "watcher"
               ]
             ]
           }

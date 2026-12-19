@@ -4,7 +4,6 @@
 -- addition it will keep track of what items are local items and which one are remote using the globals LOCAL_ITEMS and GLOBAL_ITEMS
 -- this is useful since remote items will not reset but local items might
 -- if you run into issues when touching A LOT of items/locations here, see the comment about Tracker.AllowDeferredLogicUpdate in autotracking.lua
-ScriptHost:LoadScript("scripts/autotracking/spawn_table.lua")
 ScriptHost:LoadScript("scripts/autotracking/item_mapping.lua")
 ScriptHost:LoadScript("scripts/autotracking/location_mapping.lua")
 
@@ -127,50 +126,23 @@ function apply_slot_data(slot_data)
 	Tracker:FindObjectForCode("scug").CurrentStage = CURRENT_CAMPAIGN
 
 	local spawn = SPAWN_TABLE[string.upper(slot_data["starting_room"])]
-	local name = SPAWN_NAMING[spawn] or 'Unknown'
-	if spawn then
-		apprint(string.format("%s is the starting region",spawn))
-		apprint(string.format("%s is the full name of starting region", name))
-		Tracker:FindObjectForCode(string.format("%s_spawn_region", spawn)).Active = true
-		Tracker:FindObjectForCode(string.format("%s", spawn)).CurrentStage = 3
-		if CURRENT_CAMPAIGN == 7 and SAINT_TABLE[name] then
-			Tracker:UiHint("ActivateTab", SAINT_TABLE[name] or 'Unknown')
-		elseif CURRENT_CAMPAIGN == 8 and INV_TABLE[name] then
-			Tracker:UiHint("ActivateTab", INV_TABLE[name] or 'Unknown')
-		else
-			Tracker:UiHint("ActivateTab", name)
-		end
-	else
+	if not spawn then
 		apprint("Default spawn")
-		if CURRENT_CAMPAIGN == 0 or CURRENT_CAMPAIGN == 1 then
-			Tracker:FindObjectForCode("Outskirts_Center").CurrentStage = 3
-			Tracker:UiHint("ActivateTab","Outskirts")
-		elseif CURRENT_CAMPAIGN == 2 then
-			Tracker:FindObjectForCode("Farm_Arrays").CurrentStage = 3
-			Tracker:UiHint("ActivateTab","Farm Arrays")
-		elseif CURRENT_CAMPAIGN == 3 then
-			Tracker:FindObjectForCode("Shaded_Citadel_Dark").CurrentStage = 3
-			Tracker:UiHint("ActivateTab","Shaded Citadel")
-		elseif CURRENT_CAMPAIGN == 4 then
-			Tracker:FindObjectForCode("Garbage_Wastes").CurrentStage = 3
-			Tracker:UiHint("ActivateTab","Garbage Wastes")
-		elseif CURRENT_CAMPAIGN == 5 then
-			Tracker:FindObjectForCode("Drainage_System").CurrentStage = 3
-			Tracker:UiHint("ActivateTab","Drainage System")
-		elseif CURRENT_CAMPAIGN == 6 then
-			Tracker:FindObjectForCode("Above_Spawn").CurrentStage = 3 -- Roots would allow access to OuterExpanse which spearmaster does not have
-			Tracker:UiHint("ActivateTab","Outskirts")
-		elseif CURRENT_CAMPAIGN == 7 then
-			Tracker:FindObjectForCode("Sky_Islands").CurrentStage = 3
-			Tracker:UiHint("ActivateTab",SAINT_TABLE["Sky Islands"] or 'Unknown')
-		elseif CURRENT_CAMPAIGN == 8 then
-			Tracker:FindObjectForCode("Shaded_Citadel_Dark").CurrentStage = 3
-			Tracker:UiHint("ActivateTab","Shaded Citadel")
-		elseif CURRENT_CAMPAIGN == 9 then
-			Tracker:FindObjectForCode("Sunbaked_Alley").CurrentStage = 3
-			Tracker:FindObjectForCode("Sunbaked_Alley_spawn_region").Active = true
-			Tracker:UiHint("ActivateTab","Sunbaked Alley")
-		end
+		spawn = get_default_spawn(CURRENT_CAMPAIGN)
+	end
+
+	local name = SPAWN_NAMING[spawn] or 'Unknown'
+	
+	apprint(string.format("%s is the starting region",spawn))
+	apprint(string.format("%s is the full name of starting region", name))
+	Tracker:FindObjectForCode(string.format("%s_spawn_region", spawn)).Active = true
+	Tracker:FindObjectForCode(string.format("%s", spawn)).CurrentStage = 3
+	if CURRENT_CAMPAIGN == 7 and SAINT_TABLE[name] then
+		Tracker:UiHint("ActivateTab", SAINT_TABLE[name] or 'Unknown')
+	elseif CURRENT_CAMPAIGN == 8 and INV_TABLE[name] then
+		Tracker:UiHint("ActivateTab", INV_TABLE[name] or 'Unknown')
+	else
+		Tracker:UiHint("ActivateTab", name)
 	end
 
 	Tracker:FindObjectForCode("nomad_difficulty").AcquiredCount = slot_data["difficulty_nomad"] or 0

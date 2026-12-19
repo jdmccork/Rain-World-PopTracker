@@ -83,6 +83,10 @@ function characterselect()
             
             character = Tracker:FindObjectForCode("scug").CurrentStage
             activecampaign = CAMPAIGN_NAMES[Tracker:FindObjectForCode("scug").CurrentStage]
+
+            local default_spawn = get_default_spawn(character)
+            Tracker:FindObjectForCode(string.format("%s_spawn_region", default_spawn)).Active = true
+            Tracker:FindObjectForCode(string.format("%s", default_spawn)).CurrentStage = 3
             
             scugprint(string.format("%s is the new placeholder",CAMPAIGN_NAMES[character]))
         else
@@ -457,38 +461,48 @@ function update_region_logic()
 end
 
 function update_spawn_region()
-    local starting_region = "Sunbaked_Alley"
     regionprint("Updating spawn region")
-    for region_name, access in pairs(get_region_accessiblity()) do
-        if access == 3 and region_name ~= "Ripplespace" then
-            starting_region = region_name
-        end
-    end
-
     local spawn_regions = {}
     for room, region in pairs(SPAWN_TABLE) do
-        if string.sub(room,1,1) == 'W' then
-            spawn_regions[region] = true
+        spawn_regions[region] = true
+    end
+    
+    local starting_region
+
+    for region, _ in pairs(spawn_regions) do
+        if Tracker:FindObjectForCode(string.format("%s", region)).CurrentStage == 3 then
+            starting_region = region
         end
     end
-
+    
     local new_spawn
     for region, _ in pairs(spawn_regions) do
         if region ~= starting_region and Tracker:FindObjectForCode(string.format("%s_spawn_region", region)).Active then
-            Tracker:FindObjectForCode(string.format("%s", region)).CurrentStage = 3
             new_spawn = region
         end
     end
-
-    if new_spawn == nil then
-        return
+    
+    if not starting_region then
+        starting_region = get_default_spawn(character)
     end
+    if not new_spawn then
+        new_spawn = starting_region or get_default_spawn(character)
+    end
+    
+    if starting_region ~= new_spawn then
+        Tracker:FindObjectForCode(string.format("%s", starting_region)).CurrentStage = 0
+    end
+    Tracker:FindObjectForCode(string.format("%s", new_spawn)).CurrentStage = 3
 
-    Tracker:FindObjectForCode(string.format("%s", starting_region)).CurrentStage = 0
-    Tracker:FindObjectForCode(string.format("%s_spawn_region", starting_region)).Active = false
-
-    regionprint("Updated spawn region from", starting_region, "to", new_spawn)
     update_region_logic()
+    if starting_region ~= new_spawn and Tracker:FindObjectForCode(string.format("%s_spawn_region", starting_region)).Active then
+        Tracker:FindObjectForCode(string.format("%s_spawn_region", starting_region)).Active = false
+    end
+    if not Tracker:FindObjectForCode(string.format("%s_spawn_region", new_spawn)).Active then
+        Tracker:FindObjectForCode(string.format("%s_spawn_region", new_spawn)).Active = true
+    end
+    
+    regionprint("Updated spawn region from", starting_region, "to", new_spawn)
 end
 
 -- Things that can cause gate logic to change

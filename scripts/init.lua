@@ -91,6 +91,7 @@ end
 --Static mappings used in logic defaults
 ScriptHost:LoadScript("scripts/autotracking/map_switching.lua")
 ScriptHost:LoadScript("scripts/autotracking/food_table.lua")
+ScriptHost:LoadScript("scripts/autotracking/spawn_table.lua")
 
 --Regions
 ScriptHost:LoadScript("scripts/logic/classes/Gate.lua")

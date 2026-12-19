@@ -238,3 +238,23 @@ SPAWN_TABLE = {
 ["WVWA_D01"] = "Verdant_Waterways",
 ["WVWB_H01"] = "Fractured_Gateways"
 }
+
+function get_default_spawn(campaign)
+    if campaign == 0 or campaign == 1 then
+        return "Outskirts_Center"
+    elseif campaign == 2 then
+        return "Farm_Arrays"
+    elseif campaign == 3 or campaign == 8 then
+        return "Shaded_Citadel_Dark"
+    elseif campaign == 4 then
+        return "Garbage_Wastes"
+    elseif campaign == 5 then
+        return "Drainage_System"
+    elseif campaign == 6 then
+        return "Above_Spawn"-- Roots would allow access to OuterExpanse which spearmaster should not have
+    elseif campaign == 7 then
+        return "Sky_Islands"
+    elseif campaign == 9 then
+        return "Sunbaked_Alley"
+    end
+end

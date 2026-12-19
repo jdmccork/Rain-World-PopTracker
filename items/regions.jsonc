@@ -1053,7 +1053,6 @@
     {
         "name": "Sunbaked_Alley",
         "type": "progressive",
-        "initial_stage_idx": 3,
         "stages": [
             {
                 "name": "Sunbaked_Alley Out Of Logic",
@@ -2521,8 +2520,7 @@
         "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
         "disabled_img": "images/items/Warps/WSKB.png",
         "disabled_img_mods": "@disabled",
-        "codes": "spawn_region, Sunbaked_Alley_spawn_region",
-        "initial_active_state": true
+        "codes": "spawn_region, Sunbaked_Alley_spawn_region"
     },
     {
         "name": "Is Stormy Coast Spawn",
@@ -2583,156 +2581,280 @@
     {
         "name": "Is Chimney_Canopy Spawn",
         "type": "toggle",
-        "codes": "spawn_region, Chimney_Canopy_spawn_region"
+        "codes": "spawn_region, Chimney_Canopy_spawn_region",
+        "img": "images/items/Regions/Chimney_Canopy.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Chimney_Canopy.png",
+        "disabled_img_mods": "@disabled"
     },
     {
         "name": "Is Drainage_System Spawn",
         "type": "toggle",
-        "codes": "spawn_region, Drainage_System_spawn_region"
+        "codes": "spawn_region, Drainage_System_spawn_region",
+        "img": "images/items/Regions/Drainage_System.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Drainage_System.png",
+        "disabled_img_mods": "@disabled"
     },
     {
         "name": "Is Garbage_Wastes Spawn",
         "type": "toggle",
-        "codes": "spawn_region, Garbage_Wastes_spawn_region"
+        "codes": "spawn_region, Garbage_Wastes_spawn_region",
+        "img": "images/items/Regions/Garbage_Wastes.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Garbage_Wastes.png",
+        "disabled_img_mods": "@disabled"
     },
     {
         "name": "Is Industrial_Complex Spawn",
         "type": "toggle",
-        "codes": "spawn_region, Industrial_Complex_spawn_region"
+        "codes": "spawn_region, Industrial_Complex_spawn_region",
+        "img": "images/items/Regions/Industrial_Complex.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Industrial_Complex.png",
+        "disabled_img_mods": "@disabled"
     },
     {
         "name": "Is Farm_Arrays Spawn",
         "type": "toggle",
-        "codes": "spawn_region, Farm_Arrays_spawn_region"
+        "codes": "spawn_region, Farm_Arrays_spawn_region",
+        "img": "images/items/Regions/Farm_Arrays.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Farm_Arrays.png",
+        "disabled_img_mods": "@disabled"
     },
     {
         "name": "Is Subway Spawn",
         "type": "toggle",
-        "codes": "spawn_region, Subway_spawn_region"
+        "codes": "spawn_region, Subway_spawn_region",
+        "img": "images/items/Regions/Subterranean.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Subterranean.png",
+        "disabled_img_mods": "@disabled"
     },
     {
         "name": "Is Filtration_System Spawn",
         "type": "toggle",
-        "codes": "spawn_region, Filtration_System_spawn_region"
+        "codes": "spawn_region, Filtration_System_spawn_region",
+        "img": "images/items/Regions/Subterranean.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Subterranean.png",
+        "disabled_img_mods": "@disabled"
     },
     {
         "name": "Is Filtration_System_DS Spawn",
         "type": "toggle",
-        "codes": "spawn_region, Filtration_System_DS_spawn_region"
+        "codes": "spawn_region, Filtration_System_DS_spawn_region",
+        "img": "images/items/Regions/Subterranean.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Subterranean.png",
+        "disabled_img_mods": "@disabled"
     },
     {
         "name": "Is Chasm Spawn",
         "type": "toggle",
-        "codes": "spawn_region, Chasm_spawn_region"
+        "codes": "spawn_region, Chasm_spawn_region",
+        "img": "images/items/Regions/Subterranean.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Subterranean.png",
+        "disabled_img_mods": "@disabled"
     },
     {
         "name": "Is Shaded_Citadel_Dark Spawn",
         "type": "toggle",
-        "codes": "spawn_region, Shaded_Citadel_Dark_spawn_region"
+        "codes": "spawn_region, Shaded_Citadel_Dark_spawn_region",
+        "img": "images/items/Regions/Shaded_Citadel.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Shaded_Citadel.png",
+        "disabled_img_mods": "@disabled"
     },
     {
         "name": "Is Shaded_Citadel_HI Spawn",
         "type": "toggle",
-        "codes": "spawn_region, Shaded_Citadel_HI_spawn_region"
+        "codes": "spawn_region, Shaded_Citadel_HI_spawn_region",
+        "img": "images/items/Regions/Shaded_Citadel.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Shaded_Citadel.png",
+        "disabled_img_mods": "@disabled"
     },
     {
         "name": "Is Shaded_Citadel_SL Spawn",
         "type": "toggle",
-        "codes": "spawn_region, Shaded_Citadel_SL_spawn_region"
+        "codes": "spawn_region, Shaded_Citadel_SL_spawn_region",
+        "img": "images/items/Regions/Shaded_Citadel.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Shaded_Citadel.png",
+        "disabled_img_mods": "@disabled"
     },
     {
         "name": "Is Shaded_Citadel_GW Spawn",
         "type": "toggle",
-        "codes": "spawn_region, Shaded_Citadel_GW_spawn_region"
+        "codes": "spawn_region, Shaded_Citadel_GW_spawn_region",
+        "img": "images/items/Regions/Shaded_Citadel.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Shaded_Citadel.png",
+        "disabled_img_mods": "@disabled"
     },
     {
         "name": "Is Sky_Islands Spawn",
         "type": "toggle",
-        "codes": "spawn_region, Sky_Islands_spawn_region"
+        "codes": "spawn_region, Sky_Islands_spawn_region",
+        "img": "images/items/Regions/Sky_Islands.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Sky_Islands.png",
+        "disabled_img_mods": "@disabled"
     },
     {
         "name": "Is Shore Spawn",
         "type": "toggle",
-        "codes": "spawn_region, Shore_spawn_region"
+        "codes": "spawn_region, Shore_spawn_region",
+        "img": "images/items/Regions/Shoreline.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Shoreline.png",
+        "disabled_img_mods": "@disabled"
     },
     {
         "name": "Is The_Precipice Spawn",
         "type": "toggle",
-        "codes": "spawn_region, The_Precipice_spawn_region"
+        "codes": "spawn_region, The_Precipice_spawn_region",
+        "img": "images/items/Regions/Shoreline.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Shoreline.png",
+        "disabled_img_mods": "@disabled"
     },
     {
         "name": "Is Submerged Spawn",
         "type": "toggle",
-        "codes": "spawn_region, Submerged_spawn_region"
+        "codes": "spawn_region, Submerged_spawn_region",
+        "img": "images/items/Regions/Shoreline.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Shoreline.png",
+        "disabled_img_mods": "@disabled"
     },
     {
         "name": "Is Above_Moon Spawn",
         "type": "toggle",
-        "codes": "spawn_region, Above_Moon_spawn_region"
+        "codes": "spawn_region, Above_Moon_spawn_region",
+        "img": "images/items/Regions/Shoreline.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Shoreline.png",
+        "disabled_img_mods": "@disabled"
     },
     {
         "name": "Is Memory_Conflux Spawn",
         "type": "toggle",
-        "codes": "spawn_region, Memory_Conflux_spawn_region"
+        "codes": "spawn_region, Memory_Conflux_spawn_region",
+        "img": "images/items/Regions/Five_Pebbles.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Five_Pebbles.png",
+        "disabled_img_mods": "@disabled"
     },
     {
         "name": "Is Access_Tunnel Spawn",
         "type": "toggle",
-        "codes": "spawn_region, Access_Tunnel_spawn_region"
+        "codes": "spawn_region, Access_Tunnel_spawn_region",
+        "img": "images/items/Regions/Five_Pebbles.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Five_Pebbles.png",
+        "disabled_img_mods": "@disabled"
     },
     {
         "name": "Is Outskirts_Center Spawn",
         "type": "toggle",
-        "codes": "spawn_region, Outskirts_Center_spawn_region"
+        "codes": "spawn_region, Outskirts_Center_spawn_region",
+        "img": "images/items/Regions/Outskirts.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Outskirts.png",
+        "disabled_img_mods": "@disabled"
     },
     {
         "name": "Is Above_Spawn Spawn",
         "type": "toggle",
-        "codes": "spawn_region, Above_Spawn_spawn_region"
+        "codes": "spawn_region, Above_Spawn_spawn_region",
+        "img": "images/items/Regions/Outskirts.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Outskirts.png",
+        "disabled_img_mods": "@disabled"
     },
     {
         "name": "Is The_Wall Spawn",
         "type": "toggle",
-        "codes": "spawn_region, The_Wall_spawn_region"
+        "codes": "spawn_region, The_Wall_spawn_region",
+        "img": "images/items/Regions/The_Exterior.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/The_Exterior.png",
+        "disabled_img_mods": "@disabled"
     },
     {
         "name": "Is Underhang Spawn",
         "type": "toggle",
-        "codes": "spawn_region, Underhang_spawn_region"
+        "codes": "spawn_region, Underhang_spawn_region",
+        "img": "images/items/Regions/The_Exterior.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/The_Exterior.png",
+        "disabled_img_mods": "@disabled"
     },
     {
         "name": "Is The_Leg Spawn",
         "type": "toggle",
-        "codes": "spawn_region, The_Leg_spawn_region"
+        "codes": "spawn_region, The_Leg_spawn_region",
+        "img": "images/items/Regions/The_Exterior.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/The_Exterior.png",
+        "disabled_img_mods": "@disabled"
     },
     {
         "name": "Is Looks_to_the_Moon Spawn",
         "type": "toggle",
-        "codes": "spawn_region, Looks_to_the_Moon_spawn_region"
+        "codes": "spawn_region, Looks_to_the_Moon_spawn_region",
+        "img": "images/items/Regions/Looks_to_the_Moon.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Looks_to_the_Moon.png",
+        "disabled_img_mods": "@disabled"
     },
     {
         "name": "Is Metropolis Spawn",
         "type": "toggle",
-        "codes": "spawn_region, Metropolis_spawn_region"
+        "codes": "spawn_region, Metropolis_spawn_region",
+        "img": "images/items/Regions/Metropolis.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Metropolis.png",
+        "disabled_img_mods": "@disabled"
     },
     {
         "name": "Is Outer_Expanse Spawn",
         "type": "toggle",
-        "codes": "spawn_region, Outer_Expanse_spawn_region"
+        "codes": "spawn_region, Outer_Expanse_spawn_region",
+        "img": "images/items/Regions/Outer_Expanse.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Outer_Expanse.png",
+        "disabled_img_mods": "@disabled"
     },
     {
         "name": "Is Pipeyard_Center Spawn",
         "type": "toggle",
-        "codes": "spawn_region, Pipeyard_Center_spawn_region"
+        "codes": "spawn_region, Pipeyard_Center_spawn_region",
+        "img": "images/items/Regions/Pipeyard.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Pipeyard.png",
+        "disabled_img_mods": "@disabled"
     },
     {
         "name": "Is Sump_Tunnel Spawn",
         "type": "toggle",
-        "codes": "spawn_region, Sump_Tunnel_spawn_region"
+        "codes": "spawn_region, Sump_Tunnel_spawn_region",
+        "img": "images/items/Regions/Pipeyard.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Pipeyard.png",
+        "disabled_img_mods": "@disabled"
     },
     {
         "name": "Is Pipe_Filter Spawn",
         "type": "toggle",
-        "codes": "spawn_region, Pipe_Filter_spawn_region"
+        "codes": "spawn_region, Pipe_Filter_spawn_region",
+        "img": "images/items/Regions/Pipeyard.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Pipeyard.png",
+        "disabled_img_mods": "@disabled"
     }
 ]
