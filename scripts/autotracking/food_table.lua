@@ -13,7 +13,7 @@ FOOD_TABLE = {
     ["snail"] = {"inv", "spearmaster", "arti", "gourmand", "hunter"},
     ["hazer"] = {"watcher", "inv", "spearmaster", "riv", "arti", "gourmand", "hunter", "survivor", "monk"},
     ["eggbug"] = {"inv", "spearmaster", "arti", "gourmand", "hunter"},
-    ["lillypuck"] = {"watcher", "inv", "saint", "riv", "arti", "gourmand", "hunter", "survivor", "monk"},
+    ["lilypuck"] = {"watcher", "inv", "saint", "riv", "arti", "gourmand", "hunter", "survivor", "monk"},
     ["yellowlizard"] = {"inv", "spearmaster", "arti", "gourmand", "hunter"},
     ["grappleworm"] = {"inv", "spearmaster", "arti", "gourmand", "hunter"},
     ["neuronfly"] = {"inv", "saint", "spearmaster", "riv", "arti", "gourmand", "hunter", "survivor", "monk"},
@@ -55,14 +55,14 @@ FOOD_TABLE = {
     ["firebug"] = {"saint"},
     ["frog"] = {"watcher"},
     ["tardigrade"] = {"watcher"},
-    ["sandgrubnetwork"] = {"watcher"},
+    ["sandgrub"] = {"watcher"},
     ["rat"] = {"watcher"},
     ["firespritelarva"] = {"watcher"},
     ["pomegranate"] = {"watcher"},
     ["barnacle"] = {"watcher"}
 }
 
-MONK_FOODS = {"bluefruit", "bubblefruit", "popcorn", "slimemold", "neuronfly", "lillypuck", "glowweed",
+MONK_FOODS = {"bluefruit", "bubblefruit", "popcorn", "slimemold", "neuronfly", "lilypuck", "glowweed",
               "dandelionpeach", "gooieduck", "fireegg", "pomegranate"}
 
 HUNTER_FOODS = {"batfly", "blacklizard", "jellyfish", "jetfish", "salamander", "eellizard", "snail", "hazer", "eggbug",
@@ -71,4 +71,4 @@ HUNTER_FOODS = {"batfly", "blacklizard", "jellyfish", "jetfish", "salamander", "
                 "caramellizard", "strawberrylizard", "trainlizard", "bigspider", "spitterspider", "motherspider",
                 "vulture", "kingvulture", "mirosvulture", "lanternmouse", "squidcada", "yeek", "dropwig", "mirosbird",
                 "scavenger", "rot", "poleplant", "monsterkelp", "leviathan", "inspector", "firebug", "frog",
-                "tardigrade", "sandgrubnetwork", "rat", "firespritelarva", "barnacle"}
+                "tardigrade", "sandgrub", "rat", "firespritelarva", "barnacle"}

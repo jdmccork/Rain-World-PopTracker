@@ -1013,6 +1013,7 @@
             },
             {
                 "name": "Dev Token Andrew's Basement",
+                "visibility_rules": ["inv"],
                 "sections": [
                     {
                         "name": "Dev Token 01"

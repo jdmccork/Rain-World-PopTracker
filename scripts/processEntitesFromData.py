@@ -96,7 +96,9 @@ objectRenames = {
     "DeadVultureGrub": "vulturegrub",
     "SeedCob": "popcorn",
     "PlacedRats": "rat",
-    "PlacedBoxWorm": "firespritelarva"
+    "PlacedBoxWorm": "firespritelarva",
+    "LillyPuck": "lilypuck",
+    "SandGrubNetwork": "sandgrub"
 }
 
 regionMappings = {
