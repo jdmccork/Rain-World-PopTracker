@@ -59,8 +59,6 @@ end
 
 ScriptHost:AddWatchForCode("DLC Change", "MSC", dlcselect)
 
-
-character = Tracker:FindObjectForCode("scug").CurrentStage
 --for updating the Slugcat campaign settings
 function characterselect()
     activecampaign = CAMPAIGN_NAMES[Tracker:FindObjectForCode("scug").CurrentStage]
@@ -83,10 +81,6 @@ function characterselect()
             
             character = Tracker:FindObjectForCode("scug").CurrentStage
             activecampaign = CAMPAIGN_NAMES[Tracker:FindObjectForCode("scug").CurrentStage]
-
-            local default_spawn = get_default_spawn(character)
-            Tracker:FindObjectForCode(string.format("%s_spawn_region", default_spawn)).Active = true
-            Tracker:FindObjectForCode(string.format("%s", default_spawn)).CurrentStage = 3
             
             scugprint(string.format("%s is the new placeholder",CAMPAIGN_NAMES[character]))
         else
@@ -117,9 +111,12 @@ function characterselect()
             Tracker:FindObjectForCode(code[1]).CurrentStage = code[2]
         end
     end
-
-    dlcselect()
     
+    dlcselect()
+
+    local default_spawn = get_default_spawn(character)
+    Tracker:FindObjectForCode(string.format("%s_spawn_region", default_spawn)).Active = true
+    Tracker:FindObjectForCode(string.format("%s", default_spawn)).CurrentStage = 3
 end
 
 ScriptHost:AddWatchForCode("Scug Change", "scug", characterselect)

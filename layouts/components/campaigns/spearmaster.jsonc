@@ -191,7 +191,7 @@
             "pilgrim","chieftain","nomad","friend","martyr","the_hunter","dragon"
             ],
             [
-            "the_monk","the_saint","the_survivor","wanderer","outlaw","scholar",""
+            "the_monk","the_saint","the_survivor","wanderer","outlaw","scholar","mother"
             ]
         ]
     },
@@ -216,7 +216,7 @@
                 "Underhang_spawn_region",
                 "The_Precipice_spawn_region",
                 "",
-                "Looks_to_the_Moon_spawn_region",
+                "Looks_to_the_Moon_spawn_region"
             ],
             [
                 "Farm_Arrays_spawn_region",
