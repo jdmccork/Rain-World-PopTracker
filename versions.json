@@ -1,6 +1,18 @@
 {
     "versions": [
         {
+            "package_version": "0.8.0.6",
+            "download_url": "https://github.com/jdmccork/Rain-World-PopTracker/archive/refs/tags/v0.8.0.6.zip",
+            "sha256": "d5dcf089da03188f3a2c4318f8b67146131b3d14725d3bed3192dd4ddb96f1b3",
+            "changelog": [
+                "Allow selecting the spawn region for base game + downpour",
+                "Fix typo in Sunbaked Alley's warp icons",
+                "Fix Lilypuck and Sand Grub food quest locations",
+                "Add pasages removed by v0.8.0.4",
+                "Fix visibility of Inv basement tokens on the summary page"
+            ]
+        },
+        {
             "package_version": "0.8.0.5",
             "download_url": "https://github.com/jdmccork/Rain-World-PopTracker/archive/refs/tags/v0.8.0.5.zip",
             "sha256": "cc12be0f22a8599262b951a7d704d0e3243c0811704a03b01c101a2e0111c464",
