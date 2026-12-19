@@ -175,6 +175,11 @@
         "codes": "ripple5"
       },
       {
+        "img": "images/items/Karma/Ripple6.png",
+        "inherit_codes": true,
+        "codes": "ripple6"
+      },
+      {
         "img": "images/items/Karma/Ripple7.png",
         "inherit_codes": true,
         "codes": "ripple7"
