@@ -116,7 +116,6 @@ function characterselect()
 
     local default_spawn = get_default_spawn(character)
     Tracker:FindObjectForCode(string.format("%s_spawn_region", default_spawn)).Active = true
-    Tracker:FindObjectForCode(string.format("%s", default_spawn)).CurrentStage = 3
 end
 
 ScriptHost:AddWatchForCode("Scug Change", "scug", characterselect)
@@ -310,7 +309,7 @@ function chieftainaccess()
             Tracker:FindObjectForCode("Outer_Expanse").CurrentStage,
             Tracker:FindObjectForCode("Drainage_System").CurrentStage,
             Tracker:FindObjectForCode("Garbage_Wastes").CurrentStage,
-            Tracker:FindObjectForCode("Silent_Construct").CurrentStage,
+            Tracker:FindObjectForCode("Shaded_Citadel_Saint").CurrentStage,
             1
     )
     if access == 1 then

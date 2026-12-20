@@ -1872,21 +1872,21 @@
         ]
     },
     {
-        "name": "Silent_Construct",
+        "name": "Silent_Construct's Subregion",
         "type": "progressive",
         "stages": [
             {
-                "name": "Silent_Construct Out Of Logic",
-                "codes": "Silent_Construct, Silent_Construct-ool, subregion"
+                "name": "Silent_Construct's Subregion Out Of Logic",
+                "codes": "Shaded_Citadel_Saint, Shaded_Citadel_Saint-ool, subregion"
             },
             {
-                "name": "Silent_Construct In Logic",
-                "codes": "Silent_Construct-access",
+                "name": "Silent_Construct's Subregion In Logic",
+                "codes": "Shaded_Citadel_Saint-access",
                 "inherit_codes": true
             },
             {
-                "name": "Silent_Construct Spawn",
-                "codes": "Silent_Construct-spawn",
+                "name": "Silent_Construct's Subregion Spawn",
+                "codes": "Shaded_Citadel_Saint-spawn",
                 "inherit_codes": true
             }
         ]

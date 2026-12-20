@@ -42,8 +42,8 @@ function get_regions()
         
         Gate:new("Shaded_Citadel_SL", "Shore", "Gate-Shaded_Citadel-Shoreline", 3, 2),
         TwoWay:new("Shaded_Citadel_SL", "Shore", {{{"notsaint", true}}}, {}),
-        Gate:new("Silent_Construct", "Shore", "Gate-Shaded_Citadel-Shoreline", 1, 5),
-        TwoWay:new("Silent_Construct", "Shaded_Citadel_SL", {{{"saint", true}}}, {}), -- Redirect Silent Construct to Shaded Citadel so logic isn't doubled
+        Gate:new("Shaded_Citadel_Saint", "Shore", "Gate-Shaded_Citadel-Shoreline", 1, 5),
+        TwoWay:new("Shaded_Citadel_Saint", "Shaded_Citadel_SL", {{{"saint", true}}}, {}), -- Redirect Silent Construct to Shaded Citadel so logic isn't doubled
         TwoWay:new("Shaded_Citadel_Dark", "Shaded_Citadel_SL", {}, {}),
         
         Gate:new("Subway", "Outer_Expanse", "Gate-Subterranean-Outer_Expanse", 2, 5),
@@ -168,7 +168,7 @@ function get_regions()
         ["Industrial_Complex"] = SubRegion:new("Industrial_Complex", access, {"Industrial_Complex", "Icy_Monument"}),
         ["Farm_Arrays"] = SubRegion:new("Farm_Arrays", access, {"Farm_Arrays", "Desolate_Fields"}),
         ["Sky_Islands"] = SubRegion:new("Sky_Islands", access, {"Sky_Islands", "Windswept_Spires"}),
-        ["Silent_Construct"] = SubRegion:new("Silent_Construct", access, {"Silent_Construct"}),
+        ["Shaded_Citadel_Saint"] = SubRegion:new("Shaded_Citadel_Saint", access, {"Silent_Construct", "Shaded_Citadel"}),
         ["Looks_to_the_Moon"] = SubRegion:new("Looks_to_the_Moon", access, {"Looks_to_the_Moon"}),
         ["Metropolis"] = SubRegion:new("Metropolis", access, {"Metropolis"}),
         ["Outer_Expanse"] = SubRegion:new("Outer_Expanse", access, {"Outer_Expanse"}),
