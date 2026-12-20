@@ -70,19 +70,17 @@
                 "name": "Weaver Ability (False)",
                 "codes": "no_weaver_items,weaver_items,region_logic",
                 "inherit_codes": true,
-                "img": "images/items/Rarefaction Cell.png",
-                "img_mods": "@disabled"
+                "img": "images/items/Settings/watcher.png"
             },
             {
                 "name": "Weaver Ability (Related Ending)",
-                "codes": "ending_weaver_items",
-                "img": "images/items/Rarefaction Cell.png",
-                "img_mods": "saturation|0.25"
+                "codes": "ending_weaver_items",                
+                "img": "images/items/Settings/watcher_tail.png"
             },
             {
                 "name": "Weaver Ability (True)",
                 "codes": "all_weaver_items",
-                "img": "images/items/Rarefaction Cell.png"
+                "img": "images/items/Settings/watcher_feathers.png"
             }
         ]
     },
