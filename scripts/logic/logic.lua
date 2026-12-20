@@ -89,6 +89,11 @@ function characterselect()
             character = Tracker:FindObjectForCode("scug").CurrentStage
             activecampaign = CAMPAIGN_NAMES[Tracker:FindObjectForCode("scug").CurrentStage]
         end
+    
+        if not CONNECTION_STATUS then
+            local default_spawn = get_default_spawn(character)
+            Tracker:FindObjectForCode(string.format("%s_spawn_region", default_spawn)).Active = true
+        end
     else
         for names, code in pairs(CAMPAIGN_NAMES) do
             if Tracker:FindObjectForCode(code).Active and (code ~= activecampaign) then
@@ -99,6 +104,10 @@ function characterselect()
                 activecampaign = code
                 Tracker:FindObjectForCode("scug").CurrentStage = names
                 scugprint(string.format("scug stage set to %s", names))
+                if not CONNECTION_STATUS then
+                    local default_spawn = get_default_spawn(character)
+                    Tracker:FindObjectForCode(string.format("%s_spawn_region", default_spawn)).Active = true
+                end
             end
         end
     end
@@ -114,8 +123,6 @@ function characterselect()
     
     dlcselect()
 
-    local default_spawn = get_default_spawn(character)
-    Tracker:FindObjectForCode(string.format("%s_spawn_region", default_spawn)).Active = true
 end
 
 ScriptHost:AddWatchForCode("Scug Change", "scug", characterselect)
@@ -593,7 +600,6 @@ if DEBUG_MODE then
     if DEFAULT_DEV_CHECKS ~= nil then
         Tracker:FindObjectForCode("devchecks").Active = DEFAULT_DEV_CHECKS
     end
-    Tracker:FindObjectForCode("Aether_Ridge").Active = true
-    Tracker:FindObjectForCode("Aether_Ridge").CurrentStage = 3
     update_region_logic()
 end
+characterselect()

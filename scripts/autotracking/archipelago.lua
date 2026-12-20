@@ -190,7 +190,8 @@ end
 function onClear(slot_data)
 	-- use bulk update to pause logic updates until we are done resetting all items/locations
 	-- slot_name = string.format("RW_%s_room", Archipelago:GetPlayerAlias(Archipelago.PlayerNumber))
-	Tracker.BulkUpdate = true	
+	Tracker.BulkUpdate = true
+	CONNECTION_STATUS = true
 	if AUTOTRACKER_ENABLE_DEBUG_LOGGING_AP then
 		apprint(string.format("called onClear, slot_data:\n%s", dump_table(slot_data)))
 	end
@@ -243,6 +244,8 @@ function onClear(slot_data)
 	GLOBAL_ITEMS = {}
 	
 	Tracker.BulkUpdate = false
+	CONNECTION_STATUS = false
+
 	-- update_region_logic()
 	print(dump_table(slot_data))
 end
