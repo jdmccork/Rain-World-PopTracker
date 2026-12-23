@@ -69,7 +69,6 @@
       }
     ]
   },
-  
   {
     "name": "Vanilla",
     "type": "toggle",
@@ -177,6 +176,12 @@
     "type": "toggle",
     "codes": "sheltersanity",
     "img": "images/icons/Shelter.png"
+  },
+  {
+    "name": "Open Metropolis",
+    "type": "toggle",
+    "codes": "metrosanity",
+    // "img": "images/icons/Shelter.png"
   },
   {
     "name": "Aquatic",
@@ -479,7 +484,6 @@
     "img": "images/items/Dots.png",
     "codes": "speech,region_logic"
   },
-
   // SECTION: Gates
   {
     "name": "Gate: Outskirts to Drainage System",
@@ -850,16 +854,20 @@
       {
         "name": "Off",
         "inherit_codes": false,
+        "img": "images/items/Settings/Submerged_time_off.png",
+        "img_mods": "@disabled",
         "codes": "difficulty_submerged_off,difficulty_submerged,region_logic"
       },
       {
         "name": "Aquatic",
         "inherit_codes": false,
+        "img": "images/items/Settings/Submerged_time_aquatic.png",
         "codes": "difficulty_submerged_aquatic,difficulty_submerged,region_logic"
       },
       {
         "name": "Longer Cycles",
         "inherit_codes": false,
+        "img": "images/items/Settings/Submerged_time.png",
         "codes": "difficulty_submerged_cycles,difficulty_submerged,region_logic"
       }
     ]
@@ -937,7 +945,6 @@
     "codes": "fireegg",
     "initial_quantity": 0
   },
-
   {
     "name": "Fire Sprite Larva",
     "type": "consumable",

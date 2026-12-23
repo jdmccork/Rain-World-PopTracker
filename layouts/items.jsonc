@@ -20,7 +20,8 @@
             "h_alignment": "left",
             "rows": [
               [
-                "aquatic-perk", "jump-perk"
+                "aquatic-perk",
+                "jump-perk"
               ]
             ]
           },
@@ -33,87 +34,140 @@
     ]
   },
   "popoutsettings": {
-    "type":"array",
-    "orientation": "vertical",
-    "content": [
+    "type": "tabbed",
+    "tabs": [
       {
-        "type": "group",
-        "header": "Slug Cat Campaign",
-        "content": [
-          {
-            "type": "itemgrid",
-            "item_size": "48,48",
-            "item_margin": "10, 10",
-            "rows": [
-              [
-                "monk","survivor","hunter","gourmand","arti"
-              ],
-              [
-                "riv","spearmaster","saint","inv", "watcher"
+        "title": "Basic Settings",
+        "content": {
+          "type": "array",
+          "orientation": "vertical",
+          "content": [
+            {
+              "type": "group",
+              "header": "Slug Cat Campaign",
+              "content": [
+                {
+                  "type": "itemgrid",
+                  "item_size": "48,48",
+                  "item_margin": "10, 10",
+                  "rows": [
+                    [
+                      "monk",
+                      "survivor",
+                      "hunter",
+                      "gourmand",
+                      "arti"
+                    ],
+                    [
+                      "riv",
+                      "spearmaster",
+                      "saint",
+                      "inv",
+                      "watcher"
+                    ]
+                  ]
+                }
               ]
-            ]
-          }
-        ]
-      },
-      {
-        "type": "group",
-        "header": "Logic Settings",
-        "content": [
-          {
-            "type": "itemgrid",
-            "item_size": "48,48",
-            "item_margin": "10,10",
-            "rows": [
-              [
-                "gatelogic","glow-option","subsanity", "extreme_threats", "passage_progress"
+            },
+            {
+              "type": "group",
+              "header": "Vanilla Settings",
+              "content": [
+                {
+                  "type": "itemgrid",
+                  "item_size": "48,48",
+                  "item_margin": "10, 10",
+                  "h_alignment": "left",
+                  "rows": [
+                    [
+                      "gatelogic",
+                      "glow-option",
+                      "sheltersanity",
+                      "passage_progress",
+                      "flowerchecks",
+                      "platform_difficulty"
+                    ]
+                  ]
+                }
               ]
-            ]
-          }
-        ]
-      },
-      {
-        "type": "group",
-        "header": "Game Settings",
-        "content": [
-          {
-          "type": "itemgrid",
-          "item_size": "48,48",
-          "rows": [
-            [
-              "MSC", "Watcher_DLC","sheltersanity","flowerchecks", "devchecks"
-            ],
-            [
-              "foodquest", "foodquest_expanded"
-            ]
+            },
+            {
+              "type": "group",
+              "header": "MSC Settings",
+              "content": [
+                {
+                  "type": "itemgrid",
+                  "item_size": "48,48",
+                  "h_alignment": "left",
+                  "rows": [
+                    [
+                      "MSC",
+                      "foodquest",
+                      "foodquest_expanded",
+                      "extreme_threats",
+                      "devchecks",
+                      "metrosanity",
+                      "subsanity",
+                      "difficulty_submerged"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "header": "Watcher Settings",
+              "content": [
+                {
+                  "type": "itemgrid",
+                  "item_size": "48,48",
+                  "h_alignment": "left",
+                  "rows": [
+                    [
+                      "Watcher_DLC",
+                      "daemon_keys",
+                      "spinning_top_keys",
+                      "weaversanity",
+                      "rotsanity",
+                      "weaver_items",
+                      "rot_logic"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "header": "Enabled Expedition Perks",
+              "content": [
+                {
+                  "type": "itemgrid",
+                  "item_size": "48,48",
+                  "rows": [
+                    [
+                      "aquatic-perk-option",
+                      "jump-perk-option"
+                    ]
+                  ]
+                }
+              ]
+            }
           ]
-          }
-        ]
+        }
       },
       {
-        "type": "group",
-        "header": "Expedition Perks",
-        "content": [
-          {
-          "type": "itemgrid",
-          "item_size": "48,48",
-          "rows": [
-            [
-              "jump-perk-option", "aquatic-perk-option"
-            ]
+        "title": "Spawn Settings",
+        "content": {
+          "type": "group",
+          "header": "Starting Region",
+          "content": [
+            {
+              "type": "layout",
+              "key": "spawn_grid"
+            }
           ]
-          }
-        ]
-      },
-      {
-        "type": "group",
-        "header": "Starting Region",
-        "content": [
-          {
-            "type": "layout",
-            "key": "spawn_grid"
-          }
-				]
+        }
       }
-		]
+    ]
   }
 }
