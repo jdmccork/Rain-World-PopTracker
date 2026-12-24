@@ -45,16 +45,22 @@
                         "rows": [
                             [
                                 "autotab",
-                                "MSC",
-                                "Watcher_DLC"
+                                "goal"
                             ],
                             [
                                 "sheltersanity",
+                                "passage_progress",
                                 "flowerchecks",
-                                "foodquest",
-                                "foodquest_expanded"
+                                "platform_difficulty"
                             ],
                             [
+                                "MSC",
+                                "foodquest",
+                                "foodquest_expanded",
+                                "extreme_threats"
+                            ],
+                            [
+                                "Watcher_DLC",
                                 "daemon_keys",
                                 "spinning_top_keys",
                                 "weaversanity",

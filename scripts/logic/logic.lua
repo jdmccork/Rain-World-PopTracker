@@ -38,7 +38,7 @@ end
 -- for manually adjusting dlc settings if tracker isn't connected to AP
 dlcplaceholder = Tracker:FindObjectForCode("MSC").Active
 function dlcselect()
-    if Tracker:FindObjectForCode("scug").CurrentStage > 2 then
+    if Tracker:FindObjectForCode("scug").CurrentStage > 2 and Tracker:FindObjectForCode("scug").CurrentStage ~= 9 then
         Tracker:FindObjectForCode("vanilla").Active = false
         Tracker:FindObjectForCode("MSC").Active = true
         dlcscug = true
