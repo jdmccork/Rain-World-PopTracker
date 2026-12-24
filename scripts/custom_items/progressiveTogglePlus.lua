@@ -53,8 +53,8 @@ ProgressiveTogglePlus = class(CustomItemProgressiveTogglePlus)
     -- enables progression of progressionChildren (only via :setState)
 ]]
 
-function ProgressiveTogglePlus:init(name, code, states, loop, disableToggle, disableProgessive, initialStage, initialActive, toggleChildren, enableChildToggle,
-    progressionChildren, enableChildProgression)
+function ProgressiveTogglePlus:init(name, code, states, loop, disableToggle, disableProgessive, initialStage,
+    initialActive, toggleChildren, enableChildToggle, progressionChildren, enableChildProgression)
 
     self:createItem(name)
     self.code = code
@@ -87,10 +87,10 @@ function ProgressiveTogglePlus:getState()
 end
 
 function ProgressiveTogglePlus:setState(state)
-    self:propertyChanged("state",state)
+    self:propertyChanged("state", state)
     if self.enableChildProgression then
         if self.progressionChildren.states[state] then
-            for k,v in pairs(self.progressionChildren.states[state]) do
+            for k, v in pairs(self.progressionChildren.states[state]) do
                 if self.progressionChildren.children[k] then
                     self.progressionChildren.children[k]:setState(v)
                 end
@@ -134,9 +134,9 @@ function ProgressiveTogglePlus:decreaseState()
 end
 
 function ProgressiveTogglePlus:setActive(active)
-    self:setProperty("active",active)
+    self:setProperty("active", active)
     if self.enableChildToggle then
-        for _,v in pairs(self.toggleChildren) do
+        for _, v in pairs(self.toggleChildren) do
             v:setActive(active)
         end
     end
@@ -149,7 +149,7 @@ end
 function ProgressiveTogglePlus:updateIcon()
     self.ItemInstance.Icon = self.images[self.state]
     if PopVersion and PopVersion > "0.1.0" then
-        if self.active then   
+        if self.active then
             self.ItemInstance.IconMods = ""
         else
             self.ItemInstance.IconMods = "@disabled"
@@ -158,7 +158,9 @@ function ProgressiveTogglePlus:updateIcon()
 end
 
 function ProgressiveTogglePlus:onLeftClick()
-    if self.disableToggle and self.disableProgessive then return end
+    if self.disableToggle and self.disableProgessive then
+        return
+    end
     if self.disableProgessive then
         self:setActive(not self.active)
     else
@@ -167,7 +169,9 @@ function ProgressiveTogglePlus:onLeftClick()
 end
 
 function ProgressiveTogglePlus:onRightClick()
-    if self.disableToggle and self.disableProgessive then return end
+    if self.disableToggle and self.disableProgessive then
+        return
+    end
     if self.disableToggle then
         self:decreaseState()
     else
@@ -218,22 +222,22 @@ end
 
 function ProgressiveTogglePlus:load(data)
     if data["state"] ~= nil then
-        self:setProperty("state",data["state"])
+        self:setProperty("state", data["state"])
     end
     if data["active"] ~= nil then
-        self:setProperty("active",data["active"])
+        self:setProperty("active", data["active"])
     end
     if data["disableToggle"] ~= nil then
-        self:setProperty("disableToggle",data["disableToggle"])
+        self:setProperty("disableToggle", data["disableToggle"])
     end
     if data["disableProgessive"] ~= nil then
-        self:setProperty("disableProgessive",data["disableProgessive"])
+        self:setProperty("disableProgessive", data["disableProgessive"])
     end
     return true
 end
 
 function ProgressiveTogglePlus:propertyChanged(key, value)
-    print(string.format("ProgressiveTogglePlus:propertyChanged key %s with value %s",key,value))
+    print(string.format("ProgressiveTogglePlus:propertyChanged key %s with value %s", key, value))
     if key == "state" then
         self.state = value
     end

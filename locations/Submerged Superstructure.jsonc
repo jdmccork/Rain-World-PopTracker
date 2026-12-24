@@ -1,16 +1,24 @@
 [
     {
         "name": "Submerged Superstructure",
-        "access_rules": ["[Submerged_Superstructure-access],Submerged_Superstructure-ool"],
-        "visibility_rules": ["$submergedvis"],
+        "access_rules": [
+            "[Submerged_Superstructure-access],Submerged_Superstructure-ool"
+        ],
+        "visibility_rules": [
+            "$submergedvis"
+        ],
         "children": [
             {
                 "name": "Submerged Superstructure",
                 "sections": [
                     {
                         "name": "Echo",
-                        "access_rules": ["[Bitter_Aerie-access], Bitter_Aerie-ool"],
-                        "visibility_rules": ["saint"],
+                        "access_rules": [
+                            "[Bitter_Aerie-access], Bitter_Aerie-ool"
+                        ],
+                        "visibility_rules": [
+                            "saint"
+                        ],
                         "chest_unopened_img": "images/icons/Echo.png",
                         "chest_opened_img": "images/gathered/Echo.png"
                     },
@@ -21,14 +29,21 @@
                     },
                     {
                         "name": "Safari Token",
-                        "access_rules": ["[Bitter_Aerie-access], Bitter_Aerie-ool"],
-                        "visibility_rules": ["riv","saint"],
+                        "access_rules": [
+                            "[Bitter_Aerie-access], Bitter_Aerie-ool"
+                        ],
+                        "visibility_rules": [
+                            "riv",
+                            "saint"
+                        ],
                         "chest_unopened_img": "images/icons/Safari Token.png",
                         "chest_opened_img": "images/gathered/Safari Token.png"
                     },
                     {
                         "name": "Rivulet Token",
-                        "visibility_rules": ["riv"],
+                        "visibility_rules": [
+                            "riv"
+                        ],
                         "chest_unopened_img": "images/icons/Rivulet.png",
                         "chest_opened_img": "images/gathered/Rivulet.png"
                     },
@@ -78,8 +93,12 @@
                     },
                     {
                         "name": "Miros Vulture Token",
-                        "access_rules": ["[Bitter_Aerie-access], Bitter_Aerie-ool"],
-                        "visibility_rules": ["riv"],
+                        "access_rules": [
+                            "[Bitter_Aerie-access], Bitter_Aerie-ool"
+                        ],
+                        "visibility_rules": [
+                            "riv"
+                        ],
                         "chest_unopened_img": "images/icons/Miros Vulture.png",
                         "chest_opened_img": "images/gathered/Miros Vulture.png"
                     },
@@ -374,7 +393,9 @@
                         "name": "Dev Token",
                         "chest_unopened_img": "images/icons/Dev Token.png",
                         "chest_opened_img": "images/gathered/Dev Token.png",
-                        "visibility_rules": ["devchecks"]
+                        "visibility_rules": [
+                            "devchecks"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -558,8 +579,12 @@
     },
     {
         "name": "Submerged Dev Tokens",
-        "access_rules": ["[Submerged_Superstructure-access],Submerged_Superstructure-ool"],
-        "visibility_rules": ["$submergedvis,devchecks"],
+        "access_rules": [
+            "[Submerged_Superstructure-access],Submerged_Superstructure-ool"
+        ],
+        "visibility_rules": [
+            "$submergedvis,devchecks"
+        ],
         "chest_unopened_img": "images/icons/Dev Token.png",
         "chest_opened_img": "images/gathered/Dev Token.png",
         "children": [
@@ -970,8 +995,13 @@
             },
             {
                 "name": "Dev Token Sewer Bridge",
-                "access_rules": ["[Bitter_Aerie-access], Bitter_Aerie-ool"],
-                "visibility_rules": ["riv","saint"],
+                "access_rules": [
+                    "[Bitter_Aerie-access], Bitter_Aerie-ool"
+                ],
+                "visibility_rules": [
+                    "riv",
+                    "saint"
+                ],
                 "sections": [
                     {
                         "name": "Dev Token"
@@ -992,13 +1022,18 @@
             },
             {
                 "name": "Dev Token Bitter Edge",
-                "access_rules": ["[Bitter_Aerie-access], Bitter_Aerie-ool"],
+                "access_rules": [
+                    "[Bitter_Aerie-access], Bitter_Aerie-ool"
+                ],
                 "sections": [
                     {
                         "name": "Dev Token"
                     }
                 ],
-                "visibility_rules": ["riv", "saint"],
+                "visibility_rules": [
+                    "riv",
+                    "saint"
+                ],
                 "map_locations": [
                     {
                         "map": "Riv_Submerged",
@@ -1014,13 +1049,18 @@
             },
             {
                 "name": "Dev Token X02",
-                "access_rules": ["[Bitter_Aerie-access], Bitter_Aerie-ool"],
+                "access_rules": [
+                    "[Bitter_Aerie-access], Bitter_Aerie-ool"
+                ],
                 "sections": [
                     {
                         "name": "Dev Token"
                     }
                 ],
-                "visibility_rules": ["riv", "saint"],
+                "visibility_rules": [
+                    "riv",
+                    "saint"
+                ],
                 "map_locations": [
                     {
                         "map": "Riv_Submerged",
@@ -1036,13 +1076,17 @@
             },
             {
                 "name": "Dev Token Artery 7",
-                "access_rules": ["[Submerged_Superstructure_Center-access], Submerged_Superstructure_Center-ool"],
+                "access_rules": [
+                    "[Submerged_Superstructure_Center-access], Submerged_Superstructure_Center-ool"
+                ],
                 "sections": [
                     {
                         "name": "Dev Token"
                     }
                 ],
-                "visibility_rules": ["inv"],
+                "visibility_rules": [
+                    "inv"
+                ],
                 "map_locations": [
                     {
                         "map": "Inv_Submerged",
@@ -1053,13 +1097,17 @@
             },
             {
                 "name": "Dev Token Vent 6",
-                "access_rules": ["[Submerged_Superstructure_Center-access], Submerged_Superstructure_Center-ool"],
+                "access_rules": [
+                    "[Submerged_Superstructure_Center-access], Submerged_Superstructure_Center-ool"
+                ],
                 "sections": [
                     {
                         "name": "Dev Token"
                     }
                 ],
-                "visibility_rules": ["inv"],
+                "visibility_rules": [
+                    "inv"
+                ],
                 "map_locations": [
                     {
                         "map": "Inv_Submerged",
@@ -1072,8 +1120,12 @@
     },
     {
         "name": "Submerged Shelters",
-        "access_rules": ["[Submerged_Superstructure-access],Submerged_Superstructure-ool"],
-        "visibility_rules": ["$submergedvis,sheltersanity"],
+        "access_rules": [
+            "[Submerged_Superstructure-access],Submerged_Superstructure-ool"
+        ],
+        "visibility_rules": [
+            "$submergedvis,sheltersanity"
+        ],
         "chest_unopened_img": "images/icons/Shelter.png",
         "chest_opened_img": "images/gathered/Shelter.png",
         "children": [
@@ -1183,8 +1235,12 @@
             },
             {
                 "name": "Shelter S04",
-                "access_rules": ["riv"],
-                "visibility_rules": ["riv"],
+                "access_rules": [
+                    "riv"
+                ],
+                "visibility_rules": [
+                    "riv"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -1305,8 +1361,13 @@
             },
             {
                 "name": "Shelter S07",
-                "access_rules": ["[Bitter_Aerie-access], Bitter_Aerie-ool"],
-                "visibility_rules": ["riv","saint"],
+                "access_rules": [
+                    "[Bitter_Aerie-access], Bitter_Aerie-ool"
+                ],
+                "visibility_rules": [
+                    "riv",
+                    "saint"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -1381,8 +1442,13 @@
             },
             {
                 "name": "Shelter S10",
-                "access_rules": ["[Bitter_Aerie-access], Bitter_Aerie-ool"],
-                "visibility_rules": ["riv","saint"],
+                "access_rules": [
+                    "[Bitter_Aerie-access], Bitter_Aerie-ool"
+                ],
+                "visibility_rules": [
+                    "riv",
+                    "saint"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -1457,8 +1523,13 @@
             },
             {
                 "name": "Bitter Shelter",
-                "access_rules": ["[Bitter_Aerie-access], Bitter_Aerie-ool"],
-                "visibility_rules":["riv","saint"],
+                "access_rules": [
+                    "[Bitter_Aerie-access], Bitter_Aerie-ool"
+                ],
+                "visibility_rules": [
+                    "riv",
+                    "saint"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"

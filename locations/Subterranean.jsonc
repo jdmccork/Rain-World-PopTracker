@@ -15,8 +15,12 @@
                     },
                     {
                         "name": "Safari Token",
-                        "access_rules": ["[Subway-access],Subway-ool"],
-                        "visibility_rules":["MSC"],
+                        "access_rules": [
+                            "[Subway-access],Subway-ool"
+                        ],
+                        "visibility_rules": [
+                            "MSC"
+                        ],
                         "chest_unopened_img": "images/icons/Safari Token.png",
                         "chest_opened_img": "images/gathered/Safari Token.png"
                     },
@@ -26,7 +30,9 @@
                     },
                     {
                         "name": "Red Centipede Token",
-                        "access_rules": ["[Subway-access],Subway-ool"],
+                        "access_rules": [
+                            "[Subway-access],Subway-ool"
+                        ],
                         "visibility_rules": [
                             "hunter",
                             "arti",
@@ -39,7 +45,9 @@
                     },
                     {
                         "name": "Mushroom Token",
-                        "access_rules": ["[Subway-access],Subway-ool"],
+                        "access_rules": [
+                            "[Subway-access],Subway-ool"
+                        ],
                         "chest_unopened_img": "images/icons/Mushroom.png",
                         "chest_opened_img": "images/gathered/Mushroom.png"
                     },
@@ -53,13 +61,17 @@
                     },
                     {
                         "name": "Centipede Token",
-                        "access_rules": ["[Subway-access],Subway-ool"],
+                        "access_rules": [
+                            "[Subway-access],Subway-ool"
+                        ],
                         "chest_unopened_img": "images/icons/Centipede.png",
                         "chest_opened_img": "images/gathered/Centipede.png"
                     },
                     {
                         "name": "Monster Kelp Token",
-                        "access_rules": ["[Subway-access],Subway-ool"],
+                        "access_rules": [
+                            "[Subway-access],Subway-ool"
+                        ],
                         "visibility_rules": [
                             "hunter",
                             "gourmand",
@@ -72,8 +84,12 @@
                     },
                     {
                         "name": "Broadcast",
-                        "access_rules":["[Subway-access],Subway-ool"],
-                        "visibility_rules": ["spearmaster"],
+                        "access_rules": [
+                            "[Subway-access],Subway-ool"
+                        ],
+                        "visibility_rules": [
+                            "spearmaster"
+                        ],
                         "chest_unopened_img": "images/icons/Overseer.png",
                         "chest_opened_img": "images/gathered/Overseer.png"
                     },
@@ -82,7 +98,9 @@
                         "access_rules": [
                             "[Chasm-access],Chasm-ool"
                         ],
-                        "visibility_rules": ["spearmaster"],
+                        "visibility_rules": [
+                            "spearmaster"
+                        ],
                         "chest_unopened_img": "images/icons/Overseer.png",
                         "chest_opened_img": "images/gathered/Overseer.png"
                     },
@@ -587,7 +605,9 @@
             },
             {
                 "name": "Subterranean Token",
-                "access_rules": ["[Filtration_System-access],Filtration_System-ool"],
+                "access_rules": [
+                    "[Filtration_System-access],Filtration_System-ool"
+                ],
                 "sections": [
                     {
                         "name": "Level Token"
@@ -658,8 +678,12 @@
             },
             {
                 "name": "Filtration System Token",
-                "access_rules": ["[Filtration_System-access],Filtration_System-ool"],
-                "visibility_rules": ["MSC"],
+                "access_rules": [
+                    "[Filtration_System-access],Filtration_System-ool"
+                ],
+                "visibility_rules": [
+                    "MSC"
+                ],
                 "sections": [
                     {
                         "name": "Level Token"
@@ -773,9 +797,13 @@
                 "name": "Dark Magenta Pearl",
                 "sections": [
                     {
-                        "name": "Pearl",                
-                        "access_rules": ["[Chasm-access],Chasm-ool"],
-                        "visibility_rules": ["notarti,notspearmaster,MSC"],
+                        "name": "Pearl",
+                        "access_rules": [
+                            "[Chasm-access],Chasm-ool"
+                        ],
+                        "visibility_rules": [
+                            "notarti,notspearmaster,MSC"
+                        ],
                         "chest_unopened_img": "images/icons/Dark Magenta Pearl.png",
                         "chest_opened_img": "images/gathered/Pearl.png"
                     }
@@ -820,11 +848,17 @@
             },
             {
                 "name": "Teal Pearl",
-                "access_rules": ["[Subway-access],Subway-ool"],
+                "access_rules": [
+                    "[Subway-access],Subway-ool"
+                ],
                 "sections": [
                     {
                         "name": "Pearl",
-                        "visibility_rules": ["MSC","survivor","hunter"],
+                        "visibility_rules": [
+                            "MSC",
+                            "survivor",
+                            "hunter"
+                        ],
                         "chest_unopened_img": "images/icons/Teal Pearl.png",
                         "chest_opened_img": "images/gathered/Pearl.png"
                     }
@@ -1223,13 +1257,17 @@
     },
     {
         "name": "Subterranean Dev Tokens",
-        "visibility_rules": ["MSC,devchecks"],
+        "visibility_rules": [
+            "MSC,devchecks"
+        ],
         "chest_unopened_img": "images/icons/Dev Token.png",
         "chest_opened_img": "images/gathered/Dev Token.png",
         "children": [
             {
                 "name": "Dev Token H03",
-                "access_rules": ["[Subway-access],Subway-ool"],
+                "access_rules": [
+                    "[Subway-access],Subway-ool"
+                ],
                 "sections": [
                     {
                         "name": "Dev Token"
@@ -1285,7 +1323,9 @@
             },
             {
                 "name": "Dev Token A04",
-                "access_rules": ["[Subway-access],Subway-ool"],
+                "access_rules": [
+                    "[Subway-access],Subway-ool"
+                ],
                 "sections": [
                     {
                         "name": "Dev Token"
@@ -1341,7 +1381,9 @@
             },
             {
                 "name": "Dev Token E07",
-                "access_rules": ["[Filtration_System-access],Filtration_System-ool"],
+                "access_rules": [
+                    "[Filtration_System-access],Filtration_System-ool"
+                ],
                 "sections": [
                     {
                         "name": "Dev Token"
@@ -1397,7 +1439,9 @@
             },
             {
                 "name": "Dev Token GOR",
-                "access_rules": ["[Subway-access],Subway-ool"],
+                "access_rules": [
+                    "[Subway-access],Subway-ool"
+                ],
                 "sections": [
                     {
                         "name": "Dev Token"
@@ -1455,13 +1499,17 @@
     },
     {
         "name": "Subterranean Karma Flowers",
-        "visibility_rules": ["nothunter,flowerchecks"],
+        "visibility_rules": [
+            "nothunter,flowerchecks"
+        ],
         "chest_unopened_img": "images/icons/Karma Flower.png",
         "chest_opened_img": "images/gathered/Karma Flower.png",
         "children": [
             {
                 "name": "Flower A09",
-                "access_rules": ["[Subway-access],Subway-ool"],
+                "access_rules": [
+                    "[Subway-access],Subway-ool"
+                ],
                 "sections": [
                     {
                         "name": "Karma Flower"
@@ -1522,8 +1570,12 @@
             },
             {
                 "name": "Flower Test B",
-                "access_rules": ["[Subway-access],Subway-ool"],
-                "visibility_rules": ["MSC"],
+                "access_rules": [
+                    "[Subway-access],Subway-ool"
+                ],
+                "visibility_rules": [
+                    "MSC"
+                ],
                 "sections": [
                     {
                         "name": "Karma Flower"
@@ -1576,13 +1628,17 @@
     },
     {
         "name": "Subterranean Shelters",
-        "visibility_rules": ["sheltersanity"],
+        "visibility_rules": [
+            "sheltersanity"
+        ],
         "chest_unopened_img": "images/icons/Shelter.png",
         "chest_opened_img": "images/gathered/Shelter.png",
         "children": [
             {
                 "name": "Shelter S01",
-                "access_rules": ["[Filtration_System-access],Filtration_System-ool"],
+                "access_rules": [
+                    "[Filtration_System-access],Filtration_System-ool"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -1665,7 +1721,9 @@
             },
             {
                 "name": "Shelter S02",
-                "access_rules": ["[Subway-access],Subway-ool"],
+                "access_rules": [
+                    "[Subway-access],Subway-ool"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -1748,7 +1806,9 @@
             },
             {
                 "name": "Shelter S03",
-                "access_rules": ["[Filtration_System-access],Filtration_System-ool"],
+                "access_rules": [
+                    "[Filtration_System-access],Filtration_System-ool"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -1916,7 +1976,9 @@
             },
             {
                 "name": "Shelter S05",
-                "access_rules": ["[Subway-access],Subway-ool"],
+                "access_rules": [
+                    "[Subway-access],Subway-ool"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -1999,7 +2061,9 @@
             },
             {
                 "name": "Shelter S06",
-                "access_rules": ["[Subway-access],Subway-ool"],
+                "access_rules": [
+                    "[Subway-access],Subway-ool"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -2082,7 +2146,9 @@
             },
             {
                 "name": "Shelter S07",
-                "access_rules": ["[Subway-access],Subway-ool"],
+                "access_rules": [
+                    "[Subway-access],Subway-ool"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -2168,7 +2234,9 @@
                 "access_rules": [
                     "MSC,[Chasm-access],Chasm-ool"
                 ],
-                "visibility_rules": ["MSC"],
+                "visibility_rules": [
+                    "MSC"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -2233,8 +2301,12 @@
             },
             {
                 "name": "Shelter S10",
-                "access_rules": ["[Filtration_System-access],Filtration_System-ool"],
-                "visibility_rules": ["MSC"],
+                "access_rules": [
+                    "[Filtration_System-access],Filtration_System-ool"
+                ],
+                "visibility_rules": [
+                    "MSC"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"

@@ -21,8 +21,9 @@ function SpinningTopWarp:check_access(source)
     if source ~= self.region1 then
         return 2
     end
-    local has_key = not Tracker:FindObjectForCode("spinning_top_keys").Active or Tracker:FindObjectForCode(self.name).Active
-    
+    local has_key = not Tracker:FindObjectForCode("spinning_top_keys").Active or
+                        Tracker:FindObjectForCode(self.name).Active
+
     if has_key then
         return 2
     end

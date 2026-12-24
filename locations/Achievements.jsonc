@@ -4,14 +4,19 @@
         "children": [
             {
                 "name": "Food Quest",
-                "visibility_rules": ["MSC,foodquest", "gourmandquest,gourmand"],
+                "visibility_rules": [
+                    "MSC,foodquest",
+                    "gourmandquest,gourmand"
+                ],
                 "sections": [
                     {
                         "name": "Slime Mold",
                         "access_rules": [
                             "^$getFood|slimemold"
                         ],
-                        "visibility_rules": ["$hasFood|slimemold"],
+                        "visibility_rules": [
+                            "$hasFood|slimemold"
+                        ],
                         "chest_unopened_img": "images/icons/Slime Mold.png",
                         "chest_opened_img": "images/gathered/Slime Mold.png"
                     },
@@ -20,7 +25,9 @@
                         "access_rules": [
                             "^$getFood|bluefruit"
                         ],
-                        "visibility_rules": ["$hasFood|bluefruit"],
+                        "visibility_rules": [
+                            "$hasFood|bluefruit"
+                        ],
                         "chest_unopened_img": "images/icons/Blue Fruit.png",
                         "chest_opened_img": "images/gathered/Blue Fruit.png"
                     },
@@ -29,7 +36,9 @@
                         "access_rules": [
                             "^$getFood|batfly"
                         ],
-                        "visibility_rules": ["$hasFood|batfly"]
+                        "visibility_rules": [
+                            "$hasFood|batfly"
+                        ]
                     },
                     {
                         "name": "Mushroom",
@@ -44,7 +53,9 @@
                         "access_rules": [
                             "^$getFood|blacklizard"
                         ],
-                        "visibility_rules": ["$hasFood|blacklizard"],
+                        "visibility_rules": [
+                            "$hasFood|blacklizard"
+                        ],
                         "chest_unopened_img": "images/icons/Black Lizard.png",
                         "chest_opened_img": "images/gathered/Black Lizard.png"
                     },
@@ -53,7 +64,9 @@
                         "access_rules": [
                             "^$getFood|bubblefruit"
                         ],
-                        "visibility_rules": ["$hasFood|bubblefruit"],
+                        "visibility_rules": [
+                            "$hasFood|bubblefruit"
+                        ],
                         "chest_unopened_img": "images/icons/Bubble Fruit.png",
                         "chest_opened_img": "images/gathered/Bubble Fruit.png"
                     },
@@ -64,7 +77,9 @@
                         "access_rules": [
                             "^$getFood|jellyfish"
                         ],
-                        "visibility_rules": ["notsaint,notspearmaster"]
+                        "visibility_rules": [
+                            "notsaint,notspearmaster"
+                        ]
                     },
                     {
                         "name": "Jetfish",
@@ -73,7 +88,9 @@
                         "access_rules": [
                             "^$getFood|jetfish"
                         ],
-                        "visibility_rules": ["$hasFood|jetfish"]
+                        "visibility_rules": [
+                            "$hasFood|jetfish"
+                        ]
                     },
                     {
                         "name": "Glow Weed",
@@ -82,7 +99,9 @@
                         "access_rules": [
                             "^$getFood|glowweed"
                         ],
-                        "visibility_rules": ["$hasFood|glowweed"]
+                        "visibility_rules": [
+                            "$hasFood|glowweed"
+                        ]
                     },
                     {
                         "name": "Eel Lizard or Salamander",
@@ -91,7 +110,9 @@
                         "access_rules": [
                             "^$getFood|eellizard"
                         ],
-                        "visibility_rules": ["$hasFood|eellizard"]
+                        "visibility_rules": [
+                            "$hasFood|eellizard"
+                        ]
                     },
                     {
                         "name": "Snail",
@@ -100,7 +121,9 @@
                         "access_rules": [
                             "^$getFood|snail"
                         ],
-                        "visibility_rules": ["$hasFood|snail"]
+                        "visibility_rules": [
+                            "$hasFood|snail"
+                        ]
                     },
                     {
                         "name": "Hazer",
@@ -109,7 +132,9 @@
                         "access_rules": [
                             "^$getFood|hazer"
                         ],
-                        "visibility_rules": ["$hasFood|hazer"]
+                        "visibility_rules": [
+                            "$hasFood|hazer"
+                        ]
                     },
                     {
                         "name": "Eggbug",
@@ -118,7 +143,9 @@
                         "access_rules": [
                             "^$getFood|eggbug"
                         ],
-                        "visibility_rules": ["$hasFood|eggbug"]
+                        "visibility_rules": [
+                            "$hasFood|eggbug"
+                        ]
                     },
                     {
                         "name": "Lilypuck",
@@ -127,7 +154,9 @@
                         "access_rules": [
                             "^$getFood|lilypuck"
                         ],
-                        "visibility_rules": ["$hasFood|lilypuck"]
+                        "visibility_rules": [
+                            "$hasFood|lilypuck"
+                        ]
                     },
                     {
                         "name": "Yellow Lizard",
@@ -136,7 +165,9 @@
                         "access_rules": [
                             "^$getFood|yellowlizard"
                         ],
-                        "visibility_rules": ["$hasFood|yellowlizard"]
+                        "visibility_rules": [
+                            "$hasFood|yellowlizard"
+                        ]
                     },
                     {
                         "name": "Grapple Worm",
@@ -145,7 +176,9 @@
                         "access_rules": [
                             "^$getFood|grappleworm"
                         ],
-                        "visibility_rules": ["$hasFood|grappleworm"]
+                        "visibility_rules": [
+                            "$hasFood|grappleworm"
+                        ]
                     },
                     {
                         "name": "Neuron Fly",
@@ -154,7 +187,9 @@
                         "access_rules": [
                             "^$getFood|neuronfly"
                         ],
-                        "visibility_rules": ["$hasFood|neuronfly"]
+                        "visibility_rules": [
+                            "$hasFood|neuronfly"
+                        ]
                     },
                     {
                         "name": "Centiwing",
@@ -163,7 +198,9 @@
                         "access_rules": [
                             "^$getFood|centiwing"
                         ],
-                        "visibility_rules": ["$hasFood|centiwing"]
+                        "visibility_rules": [
+                            "$hasFood|centiwing"
+                        ]
                     },
                     {
                         "name": "Dandelion Peach",
@@ -172,7 +209,9 @@
                         "access_rules": [
                             "^$getFood|dandelionpeach"
                         ],
-                        "visibility_rules": ["$hasFood|dandelionpeach"]
+                        "visibility_rules": [
+                            "$hasFood|dandelionpeach"
+                        ]
                     },
                     {
                         "name": "Cyan Lizard",
@@ -181,7 +220,9 @@
                         "access_rules": [
                             "^$getFood|cyanlizard"
                         ],
-                        "visibility_rules": ["$hasFood|cyanlizard"]
+                        "visibility_rules": [
+                            "$hasFood|cyanlizard"
+                        ]
                     },
                     {
                         "name": "Gooieduck",
@@ -190,7 +231,9 @@
                         "access_rules": [
                             "^$getFood|gooieduck"
                         ],
-                        "visibility_rules": ["$hasFood|gooieduck"]
+                        "visibility_rules": [
+                            "$hasFood|gooieduck"
+                        ]
                     },
                     {
                         "name": "Aquapede or Red Centipede",
@@ -200,7 +243,10 @@
                             "^$getFood|aquapede",
                             "^$getFood|redcentipede"
                         ],
-                        "visibility_rules": ["$hasFood|aquapede,extreme_threats", "$hasFood|redcentipede,extreme_threats"]
+                        "visibility_rules": [
+                            "$hasFood|aquapede,extreme_threats",
+                            "$hasFood|redcentipede,extreme_threats"
+                        ]
                     },
                     {
                         "name": "Popcorn Plant",
@@ -209,7 +255,9 @@
                         "access_rules": [
                             "^$getFood|popcorn"
                         ],
-                        "visibility_rules": ["foodquest_expanded"]
+                        "visibility_rules": [
+                            "foodquest_expanded"
+                        ]
                     },
                     {
                         "name": "Centipede",
@@ -218,7 +266,9 @@
                         "access_rules": [
                             "^$getFood|centipede"
                         ],
-                        "visibility_rules": ["foodquest_expanded,$hasFood|centipede"]
+                        "visibility_rules": [
+                            "foodquest_expanded,$hasFood|centipede"
+                        ]
                     },
                     {
                         "name": "Vulture Grub",
@@ -227,7 +277,9 @@
                         "access_rules": [
                             "^$getFood|vulturegrub"
                         ],
-                        "visibility_rules": ["foodquest_expanded,$hasFood|vulturegrub"]
+                        "visibility_rules": [
+                            "foodquest_expanded,$hasFood|vulturegrub"
+                        ]
                     },
                     {
                         "name": "Noodlefly",
@@ -236,7 +288,9 @@
                         "access_rules": [
                             "^$getFood|noodlefly"
                         ],
-                        "visibility_rules": ["foodquest_expanded,$hasFood|noodlefly"]
+                        "visibility_rules": [
+                            "foodquest_expanded,$hasFood|noodlefly"
+                        ]
                     },
                     {
                         "name": "Green Lizard",
@@ -245,7 +299,9 @@
                         "access_rules": [
                             "^$getFood|greenlizard"
                         ],
-                        "visibility_rules": ["foodquest_expanded,$hasFood|greenlizard"]
+                        "visibility_rules": [
+                            "foodquest_expanded,$hasFood|greenlizard"
+                        ]
                     },
                     {
                         "name": "Blue Lizard",
@@ -254,7 +310,9 @@
                         "access_rules": [
                             "^$getFood|bluelizard"
                         ],
-                        "visibility_rules": ["foodquest_expanded,$hasFood|bluelizard"]
+                        "visibility_rules": [
+                            "foodquest_expanded,$hasFood|bluelizard"
+                        ]
                     },
                     {
                         "name": "Pink Lizard",
@@ -263,7 +321,9 @@
                         "access_rules": [
                             "^$getFood|pinklizard"
                         ],
-                        "visibility_rules": ["foodquest_expanded,$hasFood|pinklizard"]
+                        "visibility_rules": [
+                            "foodquest_expanded,$hasFood|pinklizard"
+                        ]
                     },
                     {
                         "name": "White Lizard",
@@ -272,7 +332,9 @@
                         "access_rules": [
                             "^$getFood|whitelizard"
                         ],
-                        "visibility_rules": ["foodquest_expanded,$hasFood|whitelizard"]
+                        "visibility_rules": [
+                            "foodquest_expanded,$hasFood|whitelizard"
+                        ]
                     },
                     {
                         "name": "Red Lizard",
@@ -281,7 +343,9 @@
                         "access_rules": [
                             "^$getFood|redlizard"
                         ],
-                        "visibility_rules": ["foodquest_expanded,$hasFood|redlizard,extreme_threats"]
+                        "visibility_rules": [
+                            "foodquest_expanded,$hasFood|redlizard,extreme_threats"
+                        ]
                     },
                     {
                         "name": "Caramel Lizard",
@@ -290,7 +354,9 @@
                         "access_rules": [
                             "^$getFood|caramellizard"
                         ],
-                        "visibility_rules": ["foodquest_expanded,$hasFood|caramellizard"]
+                        "visibility_rules": [
+                            "foodquest_expanded,$hasFood|caramellizard"
+                        ]
                     },
                     {
                         "name": "Strawberry Lizard",
@@ -299,7 +365,9 @@
                         "access_rules": [
                             "^$getFood|strawberrylizard"
                         ],
-                        "visibility_rules": ["foodquest_expanded,$hasFood|strawberrylizard"]
+                        "visibility_rules": [
+                            "foodquest_expanded,$hasFood|strawberrylizard"
+                        ]
                     },
                     {
                         "name": "Train Lizard",
@@ -308,7 +376,9 @@
                         "access_rules": [
                             "^$getFood|trainlizard"
                         ],
-                        "visibility_rules": ["foodquest_expanded,$hasFood|trainlizard"]
+                        "visibility_rules": [
+                            "foodquest_expanded,$hasFood|trainlizard"
+                        ]
                     },
                     {
                         "name": "Spider",
@@ -317,7 +387,9 @@
                         "access_rules": [
                             "^$getFood|spider"
                         ],
-                        "visibility_rules": ["foodquest_expanded,$hasFood|spider"]
+                        "visibility_rules": [
+                            "foodquest_expanded,$hasFood|spider"
+                        ]
                     },
                     {
                         "name": "Spitter Spider",
@@ -326,7 +398,9 @@
                         "access_rules": [
                             "^$getFood|spitterspider"
                         ],
-                        "visibility_rules": ["foodquest_expanded,$hasFood|spitterspider"]
+                        "visibility_rules": [
+                            "foodquest_expanded,$hasFood|spitterspider"
+                        ]
                     },
                     {
                         "name": "Mother Spider",
@@ -335,7 +409,9 @@
                         "access_rules": [
                             "^$getFood|motherspider"
                         ],
-                        "visibility_rules": ["foodquest_expanded,$hasFood|motherspider"]
+                        "visibility_rules": [
+                            "foodquest_expanded,$hasFood|motherspider"
+                        ]
                     },
                     {
                         "name": "Vulture",
@@ -344,7 +420,9 @@
                         "access_rules": [
                             "^$getFood|vulture"
                         ],
-                        "visibility_rules": ["foodquest_expanded,$hasFood|vulture"]
+                        "visibility_rules": [
+                            "foodquest_expanded,$hasFood|vulture"
+                        ]
                     },
                     {
                         "name": "King Vulture",
@@ -364,7 +442,9 @@
                         "access_rules": [
                             "^$getFood|mirosvulture"
                         ],
-                        "visibility_rules": ["foodquest_expanded,$hasFood|mirosvulture,extreme_threats"]
+                        "visibility_rules": [
+                            "foodquest_expanded,$hasFood|mirosvulture,extreme_threats"
+                        ]
                     },
                     {
                         "name": "Lantern Mouse",
@@ -373,7 +453,9 @@
                         "access_rules": [
                             "^$getFood|lanternmouse"
                         ],
-                        "visibility_rules": ["foodquest_expanded,$hasFood|lanternmouse"]
+                        "visibility_rules": [
+                            "foodquest_expanded,$hasFood|lanternmouse"
+                        ]
                     },
                     {
                         "name": "Squidcada",
@@ -382,7 +464,9 @@
                         "access_rules": [
                             "^$getFood|squidcada"
                         ],
-                        "visibility_rules": ["foodquest_expanded,$hasFood|squidcada"]
+                        "visibility_rules": [
+                            "foodquest_expanded,$hasFood|squidcada"
+                        ]
                     },
                     {
                         "name": "Yeek",
@@ -391,7 +475,9 @@
                         "access_rules": [
                             "^$getFood|yeek"
                         ],
-                        "visibility_rules": ["foodquest_expanded,$hasFood|yeek"]
+                        "visibility_rules": [
+                            "foodquest_expanded,$hasFood|yeek"
+                        ]
                     },
                     {
                         "name": "Dropwig",
@@ -400,7 +486,9 @@
                         "access_rules": [
                             "^$getFood|dropwig"
                         ],
-                        "visibility_rules": ["foodquest_expanded,$hasFood|dropwig"]
+                        "visibility_rules": [
+                            "foodquest_expanded,$hasFood|dropwig"
+                        ]
                     },
                     {
                         "name": "Miros Bird",
@@ -409,7 +497,9 @@
                         "access_rules": [
                             "^$getFood|mirosbird"
                         ],
-                        "visibility_rules": ["foodquest_expanded,$hasFood|mirosbird,extreme_threats"]
+                        "visibility_rules": [
+                            "foodquest_expanded,$hasFood|mirosbird,extreme_threats"
+                        ]
                     },
                     {
                         "name": "Scavenger",
@@ -418,7 +508,9 @@
                         "access_rules": [
                             "^$getFood|scavenger"
                         ],
-                        "visibility_rules": ["foodquest_expanded,$hasFood|scavenger"]
+                        "visibility_rules": [
+                            "foodquest_expanded,$hasFood|scavenger"
+                        ]
                     },
                     {
                         "name": "Rot",
@@ -427,7 +519,9 @@
                         "access_rules": [
                             "^$getFood|rotcyst"
                         ],
-                        "visibility_rules": ["foodquest_expanded,$hasFood|rotcyst,extreme_threats"]
+                        "visibility_rules": [
+                            "foodquest_expanded,$hasFood|rotcyst,extreme_threats"
+                        ]
                     },
                     {
                         "name": "Pole Plant",
@@ -436,7 +530,9 @@
                         "access_rules": [
                             "^$getFood|poleplant"
                         ],
-                        "visibility_rules": ["foodquest_expanded,$hasFood|poleplant"]
+                        "visibility_rules": [
+                            "foodquest_expanded,$hasFood|poleplant"
+                        ]
                     },
                     {
                         "name": "Monster Kelp",
@@ -445,7 +541,9 @@
                         "access_rules": [
                             "^$getFood|monsterkelp"
                         ],
-                        "visibility_rules": ["foodquest_expanded,$hasFood|monsterkelp"]
+                        "visibility_rules": [
+                            "foodquest_expanded,$hasFood|monsterkelp"
+                        ]
                     },
                     {
                         "name": "Leviathan",
@@ -454,7 +552,9 @@
                         "access_rules": [
                             "^$getFood|leviathan"
                         ],
-                        "visibility_rules": ["foodquest_expanded,$hasFood|leviathan"]
+                        "visibility_rules": [
+                            "foodquest_expanded,$hasFood|leviathan"
+                        ]
                     },
                     {
                         "name": "Inspector",
@@ -463,7 +563,9 @@
                         "access_rules": [
                             "^$getFood|inspector"
                         ],
-                        "visibility_rules": ["foodquest_expanded,$hasFood|inspector"]
+                        "visibility_rules": [
+                            "foodquest_expanded,$hasFood|inspector"
+                        ]
                     },
                     {
                         "name": "Frog",
@@ -472,7 +574,9 @@
                         "access_rules": [
                             "^$getFood|frog"
                         ],
-                        "visibility_rules": ["foodquest_expanded,$hasFood|frog"]
+                        "visibility_rules": [
+                            "foodquest_expanded,$hasFood|frog"
+                        ]
                     },
                     {
                         "name": "Tardigrade",
@@ -481,7 +585,9 @@
                         "access_rules": [
                             "^$getFood|tardigrade"
                         ],
-                        "visibility_rules": ["foodquest_expanded,$hasFood|tardigrade"]
+                        "visibility_rules": [
+                            "foodquest_expanded,$hasFood|tardigrade"
+                        ]
                     },
                     {
                         "name": "Sand Grub",
@@ -490,7 +596,9 @@
                         "access_rules": [
                             "^$getFood|sandgrub"
                         ],
-                        "visibility_rules": ["foodquest_expanded,$hasFood|sandgrub"]
+                        "visibility_rules": [
+                            "foodquest_expanded,$hasFood|sandgrub"
+                        ]
                     },
                     {
                         "name": "Rat",
@@ -499,7 +607,9 @@
                         "access_rules": [
                             "^$getFood|rat"
                         ],
-                        "visibility_rules": ["foodquest_expanded,$hasFood|rat"]
+                        "visibility_rules": [
+                            "foodquest_expanded,$hasFood|rat"
+                        ]
                     },
                     {
                         "name": "Fire Sprite Larva",
@@ -508,7 +618,9 @@
                         "access_rules": [
                             "^$getFood|firespritelarva"
                         ],
-                        "visibility_rules": ["foodquest_expanded,$hasFood|firespritelarva"]
+                        "visibility_rules": [
+                            "foodquest_expanded,$hasFood|firespritelarva"
+                        ]
                     },
                     {
                         "name": "Fire EggBug Egg",
@@ -517,7 +629,9 @@
                         "access_rules": [
                             "^$getFood|fireegg"
                         ],
-                        "visibility_rules": ["foodquest_expanded,$hasFood|fireegg"]
+                        "visibility_rules": [
+                            "foodquest_expanded,$hasFood|fireegg"
+                        ]
                     },
                     {
                         "name": "Pomegranate",
@@ -526,7 +640,9 @@
                         "access_rules": [
                             "^$getFood|pomegranate"
                         ],
-                        "visibility_rules": ["foodquest_expanded,$hasFood|pomegranate"]
+                        "visibility_rules": [
+                            "foodquest_expanded,$hasFood|pomegranate"
+                        ]
                     },
                     {
                         "name": "Barnacle",
@@ -535,7 +651,9 @@
                         "access_rules": [
                             "^$getFood|barnacle"
                         ],
-                        "visibility_rules": ["foodquest_expanded,$hasFood|barnacle"]
+                        "visibility_rules": [
+                            "foodquest_expanded,$hasFood|barnacle"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -601,7 +719,9 @@
                 "name": "The Martyr",
                 "sections": [
                     {
-                        "visibility_rules": ["MSC"],
+                        "visibility_rules": [
+                            "MSC"
+                        ],
                         "name": "The Martyr"
                     }
                 ],
@@ -617,20 +737,27 @@
                 "name": "The Mother",
                 "access_rules": [
                     "[Industrial_Complex-access],Industrial_Complex-ool",
-                    "[Drainage_System-access],Drainage_System-ool", 
-                    "[Garbage_Wastes-access],Garbage_Wastes-ool", 
-                    "[Shaded_Citadel-access],Shaded_Citadel-ool", 
-                    "[Chimney_Canopy-access],Chimney_Canopy-ool", 
-                    "[Sky_Islands-access],Sky_Islands-ool", 
-                    "[Farm_Arrays-access],Farm_Arrays-ool", 
-                    "[Subterranean-access],Subterranean-ool", 
+                    "[Drainage_System-access],Drainage_System-ool",
+                    "[Garbage_Wastes-access],Garbage_Wastes-ool",
+                    "[Shaded_Citadel-access],Shaded_Citadel-ool",
+                    "[Chimney_Canopy-access],Chimney_Canopy-ool",
+                    "[Sky_Islands-access],Sky_Islands-ool",
+                    "[Farm_Arrays-access],Farm_Arrays-ool",
+                    "[Subterranean-access],Subterranean-ool",
                     "[Pipeyard-access],Pipeyard-ool"
                 ],
-                "visibility_rules":["MSC"],
+                "visibility_rules": [
+                    "MSC"
+                ],
                 "sections": [
                     {
                         "name": "The Mother",
-                        "visibility_rules": ["survivor","hunter","gourmand","inv"]
+                        "visibility_rules": [
+                            "survivor",
+                            "hunter",
+                            "gourmand",
+                            "inv"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -643,13 +770,16 @@
             },
             {
                 "name": "The Chieftain",
-                "access_rules": ["$passage_check"],
+                "access_rules": [
+                    "$passage_check"
+                ],
                 "sections": [
                     {
                         "name": "The Chieftain",
-                        "visibility_rules": ["notarti"],
-                        "access_rules": 
-                            "^$chieftainaccess"
+                        "visibility_rules": [
+                            "notarti"
+                        ],
+                        "access_rules": "^$chieftainaccess"
                     }
                 ],
                 "map_locations": [
@@ -662,11 +792,15 @@
             },
             {
                 "name": "The Monk",
-                "access_rules": ["$passage_check"],
+                "access_rules": [
+                    "$passage_check"
+                ],
                 "sections": [
                     {
                         "name": "The Monk",
-                        "access_rules": ["^$monkaccess"]
+                        "access_rules": [
+                            "^$monkaccess"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -697,12 +831,18 @@
             },
             {
                 "name": "The Hunter",
-                "access_rules": ["$passage_check"],
+                "access_rules": [
+                    "$passage_check"
+                ],
                 "sections": [
                     {
                         "name": "The Hunter",
-                        "access_rules": ["^$hunteraccess"],
-                        "visibility_rules": ["notsaint"]
+                        "access_rules": [
+                            "^$hunteraccess"
+                        ],
+                        "visibility_rules": [
+                            "notsaint"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -715,11 +855,15 @@
             },
             {
                 "name": "The Saint",
-                "access_rules": ["$passage_check"],
+                "access_rules": [
+                    "$passage_check"
+                ],
                 "sections": [
                     {
                         "name": "The Saint",
-                        "access_rules": ["^$monkaccess"]
+                        "access_rules": [
+                            "^$monkaccess"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -732,7 +876,9 @@
             },
             {
                 "name": "The Friend",
-                "access_rules": ["$passage_check|true"],
+                "access_rules": [
+                    "$passage_check|true"
+                ],
                 "sections": [
                     {
                         "name": "The Friend"
@@ -749,8 +895,8 @@
             {
                 "name": "The Scholar",
                 "access_rules": [
-                        "speech,$passage_check,$available_regions|3"
-                    ],
+                    "speech,$passage_check,$available_regions|3"
+                ],
                 "sections": [
                     {
                         "name": "The Scholar",
@@ -763,7 +909,9 @@
                             "riv",
                             "spearmaster"
                         ],
-                        "visibility_rules": ["notsaint,notinv,MSC"]
+                        "visibility_rules": [
+                            "notsaint,notinv,MSC"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -776,7 +924,9 @@
             },
             {
                 "name": "The Wanderer",
-                "access_rules": ["$passage_check|true"],
+                "access_rules": [
+                    "$passage_check|true"
+                ],
                 "sections": [
                     {
                         "name": "The Wanderer",
@@ -795,14 +945,18 @@
             },
             {
                 "name": "The Nomad",
-                "access_rules": ["$passage_check"],
+                "access_rules": [
+                    "$passage_check"
+                ],
                 "sections": [
                     {
                         "name": "The Nomad",
                         "access_rules": [
                             "^$nomadaccess"
                         ],
-                        "visibility_rules": ["MSC"]
+                        "visibility_rules": [
+                            "MSC"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -815,8 +969,12 @@
             },
             {
                 "name": "The Dragon Slayer",
-                "visibility_rules": ["notsaint"],
-                "access_rules": ["$passage_check|true,^$getDragonAccess"],
+                "visibility_rules": [
+                    "notsaint"
+                ],
+                "access_rules": [
+                    "$passage_check|true,^$getDragonAccess"
+                ],
                 "sections": [
                     {
                         "name": "The Dragon Slayer"
@@ -838,7 +996,9 @@
                         "access_rules": [
                             "$echoaccess,[Chimney_Canopy-access], Chimney_Canopy-ool,[Shaded_Citadel_Dark-access],Shaded_Citadel-ool,[Sky_Islands-access],Sky_Islands-ool,[Farm_Arrarys-access],Farm_Arrays-ool,[The_Wall-access],The_Wall-ool,[Chasm-access],Chasm-ool"
                         ],
-                        "visibility_rules": ["MSC"]
+                        "visibility_rules": [
+                            "MSC"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -851,8 +1011,12 @@
             },
             {
                 "name": "The Outlaw",
-                "visibility_rules": ["notsaint"],
-                "access_rules": ["$passage_check"],
+                "visibility_rules": [
+                    "notsaint"
+                ],
+                "access_rules": [
+                    "$passage_check"
+                ],
                 "sections": [
                     {
                         "name": "The Outlaw"
@@ -888,7 +1052,9 @@
                 "sections": [
                     {
                         "name": "2 pips",
-                        "access_rules": ["^$available_regions|2"]
+                        "access_rules": [
+                            "^$available_regions|2"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -906,7 +1072,9 @@
                 "sections": [
                     {
                         "name": "3 pips",
-                        "access_rules": ["^$available_regions|3"]
+                        "access_rules": [
+                            "^$available_regions|3"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -924,7 +1092,9 @@
                 "sections": [
                     {
                         "name": "4 pips",
-                        "access_rules": ["^$available_regions|4"]
+                        "access_rules": [
+                            "^$available_regions|4"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -942,7 +1112,9 @@
                 "sections": [
                     {
                         "name": "5 pips",
-                        "access_rules": ["^$available_regions|5"]
+                        "access_rules": [
+                            "^$available_regions|5"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -960,7 +1132,9 @@
                 "sections": [
                     {
                         "name": "6 pips",
-                        "access_rules": ["^$available_regions|6"]
+                        "access_rules": [
+                            "^$available_regions|6"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -978,7 +1152,9 @@
                 "sections": [
                     {
                         "name": "7 pips",
-                        "access_rules": ["^$available_regions|7"]
+                        "access_rules": [
+                            "^$available_regions|7"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -996,7 +1172,9 @@
                 "sections": [
                     {
                         "name": "8 pips",
-                        "access_rules": ["^$available_regions|8"]
+                        "access_rules": [
+                            "^$available_regions|8"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -1014,7 +1192,9 @@
                 "sections": [
                     {
                         "name": "9 pips",
-                        "access_rules": ["^$available_regions|9"]
+                        "access_rules": [
+                            "^$available_regions|9"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -1032,7 +1212,9 @@
                 "sections": [
                     {
                         "name": "10 pips",
-                        "access_rules": ["^$available_regions|10"]
+                        "access_rules": [
+                            "^$available_regions|10"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -1050,7 +1232,9 @@
                 "sections": [
                     {
                         "name": "11 pips",
-                        "access_rules": ["^$available_regions|11"]
+                        "access_rules": [
+                            "^$available_regions|11"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -1068,17 +1252,30 @@
                 "sections": [
                     {
                         "name": "12 pips",
-                        "access_rules": ["^$available_regions|12"]
+                        "access_rules": [
+                            "^$available_regions|12"
+                        ]
                     },
                     {
                         "name": "13 pips",
-                        "access_rules": ["^$available_regions|13"],
-                        "visibility_rules": ["notsaint,MSC"]
+                        "access_rules": [
+                            "^$available_regions|13"
+                        ],
+                        "visibility_rules": [
+                            "notsaint,MSC"
+                        ]
                     },
                     {
                         "name": "14 pips",
-                        "access_rules": ["^$available_regions|14"],
-                        "visibility_rules": ["riv","gourmand","arti","spearmaster"]
+                        "access_rules": [
+                            "^$available_regions|14"
+                        ],
+                        "visibility_rules": [
+                            "riv",
+                            "gourmand",
+                            "arti",
+                            "spearmaster"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -1106,8 +1303,10 @@
             },
             {
                 "name": "Spread Rot",
-                "visibility_rules": ["watcher"],
-                "sections":[
+                "visibility_rules": [
+                    "watcher"
+                ],
+                "sections": [
                     {
                         "name": "Region #1"
                     },

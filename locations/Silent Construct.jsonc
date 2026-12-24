@@ -1,8 +1,12 @@
 [
     {
         "name": "Silent Construct",
-        "access_rules": ["[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"],
-        "visibility_rules": ["saint"],
+        "access_rules": [
+            "[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"
+        ],
+        "visibility_rules": [
+            "saint"
+        ],
         "children": [
             {
                 "name": "Silent Construct",
@@ -14,7 +18,9 @@
                     },
                     {
                         "name": "Ascend Five Pebbles",
-                        "access_rules": ["Karma10"],
+                        "access_rules": [
+                            "Karma10"
+                        ],
                         "chest_unopened_img": "images/icons/Five Pebbles.png",
                         "chest_opened_img": "images/gathered/Five Pebbles.png"
                     },
@@ -334,8 +340,12 @@
     },
     {
         "name": "Silent Dev Tokens",
-        "access_rules": ["[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"],
-        "visibility_rules": ["devchecks,saint"],
+        "access_rules": [
+            "[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"
+        ],
+        "visibility_rules": [
+            "devchecks,saint"
+        ],
         "chest_unopened_img": "images/icons/Dev Token.png",
         "chest_opened_img": "images/gathered/Dev Token.png",
         "children": [
@@ -448,8 +458,12 @@
     },
     {
         "name": "Silent Karma Flowers",
-        "access_rules": ["[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"],
-        "visibility_rules": ["flowerchecks,saint"],
+        "access_rules": [
+            "[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"
+        ],
+        "visibility_rules": [
+            "flowerchecks,saint"
+        ],
         "chest_unopened_img": "images/icons/Karma Flower.png",
         "chest_opened_img": "images/gathered/Karma Flower.png",
         "children": [
@@ -487,8 +501,12 @@
     },
     {
         "name": "Silent Shelters",
-        "access_rules": ["[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"],
-        "visibility_rules": ["sheltersanity,saint"],
+        "access_rules": [
+            "[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"
+        ],
+        "visibility_rules": [
+            "sheltersanity,saint"
+        ],
         "chest_unopened_img": "images/icons/Shelter.png",
         "chest_opened_img": "images/gathered/Shelter.png",
         "children": [

@@ -48,15 +48,14 @@ function Gate:check_access(source)
     local has_gate = gate and gate.Active
 
     local has_karma = Tracker:FindObjectForCode("Karma").CurrentStage + 1 >= karma_required
-    
-    local gate_logic = 
-    {
+
+    local gate_logic = {
         [0] = has_gate,
         [1] = has_gate and has_karma,
         [2] = has_gate or has_karma,
         [3] = has_karma
     }
-    
+
     if gate_logic[Tracker:FindObjectForCode("gatelogic").CurrentStage] then
         return 2
     end

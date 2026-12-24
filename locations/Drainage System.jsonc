@@ -1,8 +1,19 @@
 [
     {
         "name": "Drainage System",
-        "access_rules": ["[Drainage_System-access], Drainage_System-ool"],
-        "visibility_rules": ["survivor", "monk", "arti", "spearmaster", "riv", "hunter", "gourmand", "inv"],
+        "access_rules": [
+            "[Drainage_System-access], Drainage_System-ool"
+        ],
+        "visibility_rules": [
+            "survivor",
+            "monk",
+            "arti",
+            "spearmaster",
+            "riv",
+            "hunter",
+            "gourmand",
+            "inv"
+        ],
         "children": [
             {
                 "name": "Drainage System",
@@ -14,13 +25,19 @@
                     },
                     {
                         "name": "Safari Token",
-                        "visibility_rules": ["MSC"],
+                        "visibility_rules": [
+                            "MSC"
+                        ],
                         "chest_unopened_img": "images/icons/Safari Token.png",
                         "chest_opened_img": "images/gathered/Safari Token.png"
                     },
                     {
                         "name": "Pearl",
-                        "visibility_rules": ["MSC","survivor","hunter"],
+                        "visibility_rules": [
+                            "MSC",
+                            "survivor",
+                            "hunter"
+                        ],
                         "chest_unopened_img": "images/icons/Bright Green Pearl.png",
                         "chest_opened_img": "images/gathered/Pearl.png"
                     },
@@ -68,13 +85,17 @@
                     },
                     {
                         "name": "Chatlog",
-                        "visibility_rules": ["spearmaster"],
+                        "visibility_rules": [
+                            "spearmaster"
+                        ],
                         "chest_unopened_img": "images/icons/Overseer.png",
                         "chest_opened_img": "images/gathered/Overseer.png"
                     },
                     {
                         "name": "Broadcast",
-                        "visibility_rules": ["spearmaster"],
+                        "visibility_rules": [
+                            "spearmaster"
+                        ],
                         "chest_unopened_img": "images/icons/Overseer.png",
                         "chest_opened_img": "images/gathered/Overseer.png"
                     },
@@ -527,7 +548,9 @@
             },
             {
                 "name": "Safari Token",
-                "access_rules": ["MSC"],
+                "access_rules": [
+                    "MSC"
+                ],
                 "sections": [
                     {
                         "name": "Safari Token",
@@ -955,7 +978,9 @@
             },
             {
                 "name": "Chatlog",
-                "access_rules": ["spearmaster"],
+                "access_rules": [
+                    "spearmaster"
+                ],
                 "sections": [
                     {
                         "name": "Broadcast",
@@ -972,7 +997,9 @@
             },
             {
                 "name": "Broadcast",
-                "access_rules": ["spearmaster"],
+                "access_rules": [
+                    "spearmaster"
+                ],
                 "sections": [
                     {
                         "name": "Broadcast",
@@ -991,8 +1018,19 @@
     },
     {
         "name": "Drainage Dev Tokens",
-        "access_rules": ["[Drainage_System-access],Drainage_System-ool,MSC"],
-        "visibility_rules": ["devchecks,MSC,survivor", "devchecks,MSC,monk", "devchecks,arti", "devchecks,spearmaster", "devchecks,riv", "devchecks,MSC,hunter", "devchecks,gourmand", "devchecks,inv"],
+        "access_rules": [
+            "[Drainage_System-access],Drainage_System-ool,MSC"
+        ],
+        "visibility_rules": [
+            "devchecks,MSC,survivor",
+            "devchecks,MSC,monk",
+            "devchecks,arti",
+            "devchecks,spearmaster",
+            "devchecks,riv",
+            "devchecks,MSC,hunter",
+            "devchecks,gourmand",
+            "devchecks,inv"
+        ],
         "chest_unopened_img": "images/icons/Dev Token.png",
         "chest_opened_img": "images/gathered/Dev Token.png",
         "children": [
@@ -1200,8 +1238,12 @@
     },
     {
         "name": "Drainage Flowers",
-        "access_rules": ["[Drainage_System-access],Drainage_System-ool,nothunter"],
-        "visibility_rules": ["flowerchecks,nothunter"],
+        "access_rules": [
+            "[Drainage_System-access],Drainage_System-ool,nothunter"
+        ],
+        "visibility_rules": [
+            "flowerchecks,nothunter"
+        ],
         "chest_unopened_img": "images/icons/Karma Flower.png",
         "chest_opened_img": "images/gathered/Karma Flower.png",
         "children": [
@@ -1372,8 +1414,12 @@
             },
             {
                 "name": "Riv Start Flower",
-                "access_rules": ["MSC"],
-                "visibility_rules": ["MSC"],
+                "access_rules": [
+                    "MSC"
+                ],
+                "visibility_rules": [
+                    "MSC"
+                ],
                 "sections": [
                     {
                         "name": "Karma Flower"
@@ -1421,8 +1467,12 @@
     },
     {
         "name": "Drainage Shelters",
-        "access_rules": ["[Drainage_System-access],Drainage_System-ool"],
-        "visibility_rules": ["sheltersanity"],
+        "access_rules": [
+            "[Drainage_System-access],Drainage_System-ool"
+        ],
+        "visibility_rules": [
+            "sheltersanity"
+        ],
         "chest_unopened_img": "images/icons/Shelter.png",
         "chest_opened_img": "images/gathered/Shelter.png",
         "children": [

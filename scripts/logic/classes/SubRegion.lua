@@ -29,7 +29,7 @@ end
 
 -- Gets the current access level of a region. 0 = No access, 1 = Out of Logic access, 2 = Full access
 function SubRegion:get_access()
-    return self.access --Tracker:FindObjectForCode(string.format("%s", self.name)).CurrentStage
+    return self.access -- Tracker:FindObjectForCode(string.format("%s", self.name)).CurrentStage
 end
 
 -- Upgrade the interal access a region has.

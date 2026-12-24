@@ -1,14 +1,16 @@
 [
     {
         "name": "Garbage Wastes",
-        "access_rules": ["[Garbage_Wastes-access],Garbage_Wastes-ool"],
-        "children":[
+        "access_rules": [
+            "[Garbage_Wastes-access],Garbage_Wastes-ool"
+        ],
+        "children": [
             {
                 "name": "Garbage Wastes",
-                "sections":[
+                "sections": [
                     {
                         "name": "Scavenger Token",
-                        "visibility_rules":[
+                        "visibility_rules": [
                             "monk",
                             "survivor",
                             "hunter,vanilla",
@@ -23,7 +25,7 @@
                     },
                     {
                         "name": "Explosive Spear Token",
-                        "visibility_rules":[
+                        "visibility_rules": [
                             "monk",
                             "survivor",
                             "hunter",
@@ -43,7 +45,7 @@
                     },
                     {
                         "name": "Red Lizard Token",
-                        "visibility_rules":[
+                        "visibility_rules": [
                             "hunter",
                             "arti",
                             "spearmaster",
@@ -127,8 +129,12 @@
                     },
                     {
                         "name": "Safari Token",
-                        "access_rules": ["MSC"],
-                        "visibility_rules": ["MSC"],
+                        "access_rules": [
+                            "MSC"
+                        ],
+                        "visibility_rules": [
+                            "MSC"
+                        ],
                         "chest_unopened_img": "images/icons/Safari Token.png",
                         "chest_opened_img": "images/gathered/Safari Token.png"
                     },
@@ -217,7 +223,7 @@
                         "ref": "Garbage Shelters/Shelter S09/Shelter"
                     }
                 ],
-                "map_locations":[
+                "map_locations": [
                     {
                         "size": 48,
                         "shape": "rect",
@@ -586,13 +592,13 @@
             },
             {
                 "name": "Safari Token",
-                "sections":[
+                "sections": [
                     {
                         "name": "Safari Token",
                         "ref": "Garbage Wastes/Garbage Wastes/Safari Token"
                     }
                 ],
-                "map_locations":[
+                "map_locations": [
                     {
                         "map": "MSC_Monk_Garbage",
                         "x": 1434,
@@ -642,7 +648,7 @@
             },
             {
                 "name": "Arena Tokens",
-                "sections":[
+                "sections": [
                     {
                         "name": "Scavenger Token",
                         "ref": "Garbage Wastes/Garbage Wastes/Scavenger Token"
@@ -652,7 +658,7 @@
                         "ref": "Garbage Wastes/Garbage Wastes/Explosive Spear Token"
                     }
                 ],
-                "map_locations":[
+                "map_locations": [
                     {
                         "map": "Vanilla_Monk_Garbage",
                         "x": 1326,
@@ -712,13 +718,13 @@
             },
             {
                 "name": "Grenade Token",
-                "sections":[
+                "sections": [
                     {
                         "name": "Arena Token",
                         "ref": "Garbage Wastes/Garbage Wastes/Grenade Token"
                     }
                 ],
-                "map_locations":[
+                "map_locations": [
                     {
                         "map": "Vanilla_Monk_Garbage",
                         "x": 1088,
@@ -783,13 +789,13 @@
             },
             {
                 "name": "Red Lizard Token",
-                "sections":[
+                "sections": [
                     {
                         "name": "Arena Token",
                         "ref": "Garbage Wastes/Garbage Wastes/Red Lizard Token"
                     }
                 ],
-                "map_locations":[
+                "map_locations": [
                     {
                         "map": "Vanilla_Hunter_Garbage",
                         "x": 720,
@@ -819,13 +825,13 @@
             },
             {
                 "name": "Bubble Fruit Token",
-                "sections":[
+                "sections": [
                     {
                         "name": "Arena Token",
                         "ref": "Garbage Wastes/Garbage Wastes/Bubble Fruit Token"
                     }
                 ],
-                "map_locations":[
+                "map_locations": [
                     {
                         "map": "Vanilla_Monk_Garbage",
                         "x": 489,
@@ -880,13 +886,13 @@
             },
             {
                 "name": "Garbage Wastes Token",
-                "sections":[
+                "sections": [
                     {
                         "name": "Level Token",
                         "ref": "Garbage Wastes/Garbage Wastes/Garbage Wastes Token"
                     }
                 ],
-                "map_locations":[
+                "map_locations": [
                     {
                         "map": "Vanilla_Monk_Garbage",
                         "x": 588,
@@ -941,13 +947,13 @@
             },
             {
                 "name": "Past Garbage Wastes Token",
-                "sections":[
+                "sections": [
                     {
                         "name": "Level Token",
                         "ref": "Garbage Wastes/Garbage Wastes/Past Garbage Wastes Token"
                     }
                 ],
-                "map_locations":[
+                "map_locations": [
                     {
                         "map": "Arti_Garbage",
                         "x": 1210,
@@ -962,13 +968,13 @@
             },
             {
                 "name": "Brother Long Legs Token",
-                "sections":[
+                "sections": [
                     {
                         "name": "Arena Token",
                         "ref": "Garbage Wastes/Garbage Wastes/Brother Long Legs Token"
                     }
                 ],
-                "map_locations":[
+                "map_locations": [
                     {
                         "map": "Vanilla_Monk_Garbage",
                         "x": 966,
@@ -1013,141 +1019,153 @@
             },
             {
                 "name": "Dull Yellow Pearl",
-                "sections":[
+                "sections": [
                     {
                         "name": "Pearl",
                         "ref": "Garbage Wastes/Garbage Wastes/Dull Yellow Pearl"
                     }
                 ],
-                "map_locations":[
+                "map_locations": [
                     {
                         "map": "Spear_Garbage",
                         "x": 430,
                         "y": 294
-                      },
-                      {
+                    },
+                    {
                         "map": "Arti_Garbage",
                         "x": 430,
                         "y": 294
-                      }
+                    }
                 ]
             },
             {
                 "name": "Viridian Pearl",
-                "sections":[
+                "sections": [
                     {
                         "name": "Pearl",
                         "ref": "Garbage Wastes/Garbage Wastes/Viridian Pearl"
                     }
                 ],
-                "map_locations":[
+                "map_locations": [
                     {
                         "map": "Vanilla_Monk_Garbage",
                         "x": 935,
                         "y": 370
-                      },
-                      {
+                    },
+                    {
                         "map": "MSC_Monk_Garbage",
                         "x": 933,
                         "y": 379
-                      },
-                      {
+                    },
+                    {
                         "map": "Vanilla_Survivor_Garbage",
                         "x": 935,
                         "y": 370
-                      },
-                      {
+                    },
+                    {
                         "map": "MSC_Survivor_Garbage",
                         "x": 933,
                         "y": 379
-                      },
-                      {
+                    },
+                    {
                         "map": "Vanilla_Hunter_Garbage",
                         "x": 935,
                         "y": 370
-                      },
-                      {
+                    },
+                    {
                         "map": "MSC_Hunter_Garbage",
                         "x": 933,
                         "y": 379
-                      },
-                      {
+                    },
+                    {
                         "map": "Gourmand_Garbage",
                         "x": 933,
                         "y": 379
-                      },
-                      {
+                    },
+                    {
                         "map": "Arti_Garbage",
                         "x": 952,
                         "y": 482
-                      },
-                      {
+                    },
+                    {
                         "map": "Riv_Garbage",
                         "x": 933,
                         "y": 379
-                      },
-                      {
+                    },
+                    {
                         "map": "Spear_Garbage",
                         "x": 952,
                         "y": 482
-                      },
-                      {
+                    },
+                    {
                         "map": "Inv_Garbage",
                         "x": 933,
                         "y": 379
-                      }
+                    }
                 ]
             },
             {
                 "name": "Chatlog GW0",
-                "access_rules": ["spearmaster"],
-                "visibility_rules": ["spearmaster"],
-                "sections":[
+                "access_rules": [
+                    "spearmaster"
+                ],
+                "visibility_rules": [
+                    "spearmaster"
+                ],
+                "sections": [
                     {
                         "name": "Chatlog",
                         "chest_unopened_img": "images/icons/Overseer.png",
                         "chest_opened_img": "images/gathered/Overseer.png"
                     }
                 ],
-                "map_locations":[
+                "map_locations": [
                     {
                         "map": "Spear_Garbage",
                         "x": 571,
-                        "y":309
+                        "y": 309
                     }
                 ]
             },
             {
                 "name": "Chatlog GW1",
-                "access_rules": ["spearmaster"],
-                "visibility_rules": ["spearmaster"],
-                "sections":[
+                "access_rules": [
+                    "spearmaster"
+                ],
+                "visibility_rules": [
+                    "spearmaster"
+                ],
+                "sections": [
                     {
                         "name": "Chatlog",
                         "chest_unopened_img": "images/icons/Overseer.png",
                         "chest_opened_img": "images/gathered/Overseer.png"
                     }
                 ],
-                "map_locations":[
+                "map_locations": [
                     {
                         "map": "Spear_Garbage",
                         "x": 776,
-                        "y":108
+                        "y": 108
                     }
                 ]
             },
             {
                 "name": "Chatlog GW2",
-                "access_rules": ["spearmaster"],
-                "visibility_rules": ["spearmaster"],
-                "sections":[
+                "access_rules": [
+                    "spearmaster"
+                ],
+                "visibility_rules": [
+                    "spearmaster"
+                ],
+                "sections": [
                     {
                         "name": "Chatlog",
                         "chest_unopened_img": "images/icons/Overseer.png",
                         "chest_opened_img": "images/gathered/Overseer.png"
                     }
                 ],
-                "map_locations":[
+                "map_locations": [
                     {
                         "map": "Spear_Garbage",
                         "x": 1410,
@@ -1159,8 +1177,12 @@
     },
     {
         "name": "Garbage Dev Tokens",
-        "access_rules": ["[Garbage_Wastes-access],Garbage_Wastes-ool,MSC"],
-        "visibility_rules": ["MSC,devchecks"],
+        "access_rules": [
+            "[Garbage_Wastes-access],Garbage_Wastes-ool,MSC"
+        ],
+        "visibility_rules": [
+            "MSC,devchecks"
+        ],
         "chest_unopened_img": "images/icons/Dev Token.png",
         "chest_opened_img": "images/gathered/Dev Token.png",
         "children": [
@@ -1171,7 +1193,10 @@
                         "name": "Dev Token"
                     }
                 ],
-                "visibility_rules": ["spearmaster", "arti"],
+                "visibility_rules": [
+                    "spearmaster",
+                    "arti"
+                ],
                 "map_locations": [
                     {
                         "map": "Spear_Garbage",
@@ -1192,7 +1217,10 @@
                         "name": "Dev Token"
                     }
                 ],
-                "visibility_rules": ["spearmaster", "arti"],
+                "visibility_rules": [
+                    "spearmaster",
+                    "arti"
+                ],
                 "map_locations": [
                     {
                         "map": "Spear_Garbage",
@@ -1213,7 +1241,9 @@
                         "name": "Dev Token"
                     }
                 ],
-                "visibility_rules": ["arti"],
+                "visibility_rules": [
+                    "arti"
+                ],
                 "map_locations": [
                     {
                         "map": "Arti_Garbage",
@@ -1229,7 +1259,9 @@
                         "name": "Dev Token"
                     }
                 ],
-                "visibility_rules": ["arti"],
+                "visibility_rules": [
+                    "arti"
+                ],
                 "map_locations": [
                     {
                         "map": "Arti_Garbage",
@@ -1245,7 +1277,10 @@
                         "name": "Dev Token"
                     }
                 ],
-                "visibility_rules": ["arti", "spearmaster"],
+                "visibility_rules": [
+                    "arti",
+                    "spearmaster"
+                ],
                 "map_locations": [
                     {
                         "map": "Arti_Garbage",
@@ -1373,8 +1408,12 @@
     },
     {
         "name": "Garbage Flowers",
-        "access_rules": ["[Garbage_Wastes-access],Garbage_Wastes-ool"],
-        "visibility_rules": ["flowerchecks,nothunter,notarti,notspearmaster"],
+        "access_rules": [
+            "[Garbage_Wastes-access],Garbage_Wastes-ool"
+        ],
+        "visibility_rules": [
+            "flowerchecks,nothunter,notarti,notspearmaster"
+        ],
         "chest_unopened_img": "images/icons/Karma Flower.png",
         "chest_opened_img": "images/gathered/Karma Flower.png",
         "children": [
@@ -1482,19 +1521,23 @@
     },
     {
         "name": "Garbage Shelters",
-        "access_rules": ["[Garbage_Wastes-access],Garbage_Wastes-ool"],
-        "visibility_rules": ["sheltersanity"],
+        "access_rules": [
+            "[Garbage_Wastes-access],Garbage_Wastes-ool"
+        ],
+        "visibility_rules": [
+            "sheltersanity"
+        ],
         "chest_unopened_img": "images/icons/Shelter.png",
         "chest_opened_img": "images/gathered/Shelter.png",
-        "children":[
+        "children": [
             {
                 "name": "Shelter S01",
-                "sections":[
+                "sections": [
                     {
                         "name": "Shelter"
                     }
                 ],
-                "map_locations":[
+                "map_locations": [
                     {
                         "shape": "rect",
                         "map": "Vanilla_Monk_Garbage",
@@ -1571,12 +1614,12 @@
             },
             {
                 "name": "Shelter S02",
-                "sections":[
+                "sections": [
                     {
                         "name": "Shelter"
                     }
                 ],
-                "map_locations":[
+                "map_locations": [
                     {
                         "shape": "rect",
                         "map": "Vanilla_Monk_Garbage",
@@ -1653,12 +1696,12 @@
             },
             {
                 "name": "Shelter S03",
-                "sections":[
+                "sections": [
                     {
                         "name": "Shelter"
                     }
                 ],
-                "map_locations":[
+                "map_locations": [
                     {
                         "shape": "rect",
                         "map": "Vanilla_Monk_Garbage",
@@ -1735,12 +1778,12 @@
             },
             {
                 "name": "Shelter S04",
-                "sections":[
+                "sections": [
                     {
                         "name": "Shelter"
                     }
                 ],
-                "map_locations":[
+                "map_locations": [
                     {
                         "shape": "rect",
                         "map": "Vanilla_Monk_Garbage",
@@ -1817,12 +1860,12 @@
             },
             {
                 "name": "Shelter S05",
-                "sections":[
+                "sections": [
                     {
                         "name": "Shelter"
                     }
                 ],
-                "map_locations":[
+                "map_locations": [
                     {
                         "shape": "rect",
                         "map": "Vanilla_Monk_Garbage",
@@ -1899,12 +1942,12 @@
             },
             {
                 "name": "Shelter S06",
-                "sections":[
+                "sections": [
                     {
                         "name": "Shelter"
                     }
                 ],
-                "map_locations":[
+                "map_locations": [
                     {
                         "shape": "rect",
                         "map": "Vanilla_Monk_Garbage",
@@ -1981,12 +2024,12 @@
             },
             {
                 "name": "Shelter S07",
-                "sections":[
+                "sections": [
                     {
                         "name": "Shelter"
                     }
                 ],
-                "map_locations":[
+                "map_locations": [
                     {
                         "shape": "rect",
                         "map": "Vanilla_Monk_Garbage",
@@ -2063,12 +2106,12 @@
             },
             {
                 "name": "Shelter S08",
-                "sections":[
+                "sections": [
                     {
                         "name": "Shelter"
                     }
                 ],
-                "map_locations":[
+                "map_locations": [
                     {
                         "shape": "rect",
                         "map": "Vanilla_Monk_Garbage",
@@ -2146,12 +2189,12 @@
             {
                 "name": "Shelter S09",
                 "visibility_rules": "MSC",
-                "sections":[
+                "sections": [
                     {
                         "name": "Shelter"
                     }
                 ],
-                "map_locations":[
+                "map_locations": [
                     {
                         "shape": "rect",
                         "map": "MSC_Monk_Garbage",

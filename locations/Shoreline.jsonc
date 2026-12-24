@@ -1,28 +1,50 @@
 [
     {
         "name": "Shoreline",
-        "visibility_rules": ["survivor", "monk", "riv", "hunter", "gourmand", "saint"],
+        "visibility_rules": [
+            "survivor",
+            "monk",
+            "riv",
+            "hunter",
+            "gourmand",
+            "saint"
+        ],
         "children": [
             {
                 "name": "Shoreline",
                 "sections": [
                     {
                         "name": "Echo",
-                        "access_rules": ["speech,[Shore-access],Shore-ool"],
-                        "visibility_rules": ["saint"],
+                        "access_rules": [
+                            "speech,[Shore-access],Shore-ool"
+                        ],
+                        "visibility_rules": [
+                            "saint"
+                        ],
                         "chest_unopened_img": "images/icons/Echo.png",
                         "chest_opened_img": "images/gathered/Echo.png"
                     },
                     {
                         "name": "Meet Looks to the Moon",
-                        "access_rules": ["speech,[Shore-access],Shore-ool,nothunter", "key,speech,[Shore-access],Shore-ool,hunter"],
-                        "visibility_rules": ["monk","survivor","gourmand", "hunter", "saint"],
+                        "access_rules": [
+                            "speech,[Shore-access],Shore-ool,nothunter",
+                            "key,speech,[Shore-access],Shore-ool,hunter"
+                        ],
+                        "visibility_rules": [
+                            "monk",
+                            "survivor",
+                            "gourmand",
+                            "hunter",
+                            "saint"
+                        ],
                         "chest_unopened_img": "images/icons/Looks to the Moon.png",
                         "chest_opened_img": "images/gathered/Looks to the Moon.png"
                     },
                     {
                         "name": "Give a Neuron Fly to Looks to the Moon",
-                        "access_rules": ["[Five_Pebbles],Five_Pebbles-ool,[Shore-access],Shore-ool"],
+                        "access_rules": [
+                            "[Five_Pebbles],Five_Pebbles-ool,[Shore-access],Shore-ool"
+                        ],
                         "visibility_rules": [
                             "monk",
                             "survivor",
@@ -33,28 +55,42 @@
                     },
                     {
                         "name": "Revive Looks to the Moon",
-                        "access_rules": ["key,[Shore-access],Shore-ool"],
-                        "visibility_rules": ["hunter"],
+                        "access_rules": [
+                            "key,[Shore-access],Shore-ool"
+                        ],
+                        "visibility_rules": [
+                            "hunter"
+                        ],
                         "chest_unopened_img": "images/icons/Looks to the Moon.png",
                         "chest_opened_img": "images/gathered/Looks to the Moon.png"
                     },
                     {
                         "name": "Ascend Looks to the Moon",
-                        "access_rules": ["Karma10,[Shore-access],Shore-ool"],
-                        "visibility_rules": ["saint"],
+                        "access_rules": [
+                            "Karma10,[Shore-access],Shore-ool"
+                        ],
+                        "visibility_rules": [
+                            "saint"
+                        ],
                         "chest_unopened_img": "images/icons/Looks to the Moon.png",
                         "chest_opened_img": "images/gathered/Looks to the Moon.png"
                     },
                     {
                         "name": "Level Token",
-                        "access_rules": ["[Shore-access],Shore-ool"],
+                        "access_rules": [
+                            "[Shore-access],Shore-ool"
+                        ],
                         "chest_unopened_img": "images/icons/Level Token.png",
                         "chest_opened_img": "images/gathered/Level Token.png"
                     },
                     {
                         "name": "Safari Token",
-                        "access_rules": ["[Shore-access],Shore-ool"],
-                        "visibility_rules": ["MSC"],
+                        "access_rules": [
+                            "[Shore-access],Shore-ool"
+                        ],
+                        "visibility_rules": [
+                            "MSC"
+                        ],
                         "chest_unopened_img": "images/icons/Safari Token.png",
                         "chest_opened_img": "images/gathered/Safari Token.png"
                     },
@@ -72,13 +108,17 @@
                     },
                     {
                         "name": "Jellyfish Token",
-                        "access_rules": ["[Shore-access],Shore-ool"],
+                        "access_rules": [
+                            "[Shore-access],Shore-ool"
+                        ],
                         "chest_unopened_img": "images/icons/Jellyfish.png",
                         "chest_opened_img": "images/gathered/Jellyfish.png"
                     },
                     {
                         "name": "Jetfish Token",
-                        "access_rules": ["[Shore-access],Shore-ool"],
+                        "access_rules": [
+                            "[Shore-access],Shore-ool"
+                        ],
                         "visibility_rules": [
                             "monk",
                             "survivor",
@@ -91,7 +131,9 @@
                     },
                     {
                         "name": "Leviathan Token",
-                        "access_rules": ["[Shore-access],Shore-ool"],
+                        "access_rules": [
+                            "[Shore-access],Shore-ool"
+                        ],
                         "visibility_rules": [
                             "hunter",
                             "gourmand",
@@ -102,7 +144,9 @@
                     },
                     {
                         "name": "SeaLeech Token",
-                        "access_rules": ["[Shore-access],Shore-ool"],
+                        "access_rules": [
+                            "[Shore-access],Shore-ool"
+                        ],
                         "visibility_rules": [
                             "monk,MSC",
                             "survivor",
@@ -751,8 +795,14 @@
                 "sections": [
                     {
                         "name": "Pearl",
-                        "access_rules": ["[Shore-access],Shore-ool"],
-                        "visibility_rules": ["MSC","survivor","hunter"],
+                        "access_rules": [
+                            "[Shore-access],Shore-ool"
+                        ],
+                        "visibility_rules": [
+                            "MSC",
+                            "survivor",
+                            "hunter"
+                        ],
                         "chest_unopened_img": "images/icons/Bright Purple Pearl.png",
                         "chest_opened_img": "images/gathered/Pearl.png"
                     }
@@ -810,8 +860,14 @@
                 "sections": [
                     {
                         "name": "Pearl",
-                        "access_rules": ["[Shore-access],Shore-ool"],
-                        "visibility_rules": ["MSC","survivor","hunter"],
+                        "access_rules": [
+                            "[Shore-access],Shore-ool"
+                        ],
+                        "visibility_rules": [
+                            "MSC",
+                            "survivor",
+                            "hunter"
+                        ],
                         "chest_unopened_img": "images/icons/Pale Yellow Pearl.png",
                         "chest_opened_img": "images/gathered/Pearl.png"
                     }
@@ -869,8 +925,14 @@
                 "sections": [
                     {
                         "name": "Pearl",
-                        "access_rules": ["[Shore-access],Shore-ool"],
-                        "visibility_rules": ["MSC","survivor","hunter"],
+                        "access_rules": [
+                            "[Shore-access],Shore-ool"
+                        ],
+                        "visibility_rules": [
+                            "MSC",
+                            "survivor",
+                            "hunter"
+                        ],
                         "chest_unopened_img": "images/icons/Bright Magenta Pearl.png",
                         "chest_opened_img": "images/gathered/Pearl.png"
                     }
@@ -1070,14 +1132,20 @@
     },
     {
         "name": "Shoreline Dev Tokens",
-        "visibility_rules": ["MSC,devchecks,notarti,notspearmaster"],
+        "visibility_rules": [
+            "MSC,devchecks,notarti,notspearmaster"
+        ],
         "chest_unopened_img": "images/icons/Dev Token.png",
         "chest_opened_img": "images/gathered/Dev Token.png",
         "children": [
             {
                 "name": "Dev Token Bridge 1",
-                "access_rules": ["[The_Precipice-access],The_Precipice-ool"],
-                "visibility_rules": ["notsaint"],
+                "access_rules": [
+                    "[The_Precipice-access],The_Precipice-ool"
+                ],
+                "visibility_rules": [
+                    "notsaint"
+                ],
                 "sections": [
                     {
                         "name": "Dev Token"
@@ -1118,8 +1186,13 @@
             },
             {
                 "name": "Dev Token Roof 4",
-                "access_rules": ["[Above_Moon-access],Above_Moon-ool"],
-                "visibility_rules": ["riv","saint"],
+                "access_rules": [
+                    "[Above_Moon-access],Above_Moon-ool"
+                ],
+                "visibility_rules": [
+                    "riv",
+                    "saint"
+                ],
                 "sections": [
                     {
                         "name": "Dev Token"
@@ -1140,8 +1213,13 @@
             },
             {
                 "name": "Dev Token Roof 3",
-                "access_rules": ["[Above_Moon-access],Above_Moon-ool"],
-                "visibility_rules": ["riv", "saint"],
+                "access_rules": [
+                    "[Above_Moon-access],Above_Moon-ool"
+                ],
+                "visibility_rules": [
+                    "riv",
+                    "saint"
+                ],
                 "sections": [
                     {
                         "name": "Dev Token"
@@ -1162,8 +1240,13 @@
             },
             {
                 "name": "Dev Token Temple",
-                "access_rules": ["[Above_Moon-access],Above_Moon-ool"],
-                "visibility_rules": ["riv", "saint"],
+                "access_rules": [
+                    "[Above_Moon-access],Above_Moon-ool"
+                ],
+                "visibility_rules": [
+                    "riv",
+                    "saint"
+                ],
                 "sections": [
                     {
                         "name": "Dev Token"
@@ -1186,13 +1269,21 @@
     },
     {
         "name": "Shoreline Karma Flowers",
-        "visibility_rules": ["survivor,flowerchecks", "monk,flowerchecks", "riv,flowerchecks", "gourmand,flowerchecks", "saint,flowerchecks"],
+        "visibility_rules": [
+            "survivor,flowerchecks",
+            "monk,flowerchecks",
+            "riv,flowerchecks",
+            "gourmand,flowerchecks",
+            "saint,flowerchecks"
+        ],
         "chest_unopened_img": "images/icons/Karma Flower.png",
         "chest_opened_img": "images/gathered/Karma Flower.png",
         "children": [
             {
                 "name": "Flower A08",
-                "access_rules": ["[Shore-access],Shore-ool"],
+                "access_rules": [
+                    "[Shore-access],Shore-ool"
+                ],
                 "sections": [
                     {
                         "name": "Karma Flower"
@@ -1243,7 +1334,9 @@
             },
             {
                 "name": "Flower C01",
-                "access_rules": ["[Shore-access],Shore-ool"],
+                "access_rules": [
+                    "[Shore-access],Shore-ool"
+                ],
                 "sections": [
                     {
                         "name": "Karma Flower"
@@ -1296,13 +1389,17 @@
     },
     {
         "name": "Shoreline Shelters",
-        "visibility_rules": ["sheltersanity"],
+        "visibility_rules": [
+            "sheltersanity"
+        ],
         "chest_unopened_img": "images/icons/Shelter.png",
         "chest_opened_img": "images/gathered/Shelter.png",
         "children": [
             {
                 "name": "Shelter S02",
-                "access_rules": ["[Shore-access],Shore-ool"],
+                "access_rules": [
+                    "[Shore-access],Shore-ool"
+                ],
                 "visibility_rules": [
                     "monk",
                     "survivor",
@@ -1375,7 +1472,9 @@
             },
             {
                 "name": "Shelter S03",
-                "access_rules": ["[Shore-access],Shore-ool"],
+                "access_rules": [
+                    "[Shore-access],Shore-ool"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -1446,7 +1545,9 @@
             },
             {
                 "name": "Shelter S04",
-                "access_rules": ["[Shore-access],Shore-ool"],
+                "access_rules": [
+                    "[Shore-access],Shore-ool"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -1517,7 +1618,9 @@
             },
             {
                 "name": "Shelter S05",
-                "access_rules": ["[Shore-access],Shore-ool"],
+                "access_rules": [
+                    "[Shore-access],Shore-ool"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -1588,7 +1691,9 @@
             },
             {
                 "name": "Shelter S06",
-                "access_rules": ["[Shore-access],Shore-ool"],
+                "access_rules": [
+                    "[Shore-access],Shore-ool"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -1659,7 +1764,9 @@
             },
             {
                 "name": "Shelter S07",
-                "access_rules": ["[Shore-access],Shore-ool"],
+                "access_rules": [
+                    "[Shore-access],Shore-ool"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -1730,7 +1837,9 @@
             },
             {
                 "name": "Shelter S08",
-                "access_rules": ["[Shore-access],Shore-ool"],
+                "access_rules": [
+                    "[Shore-access],Shore-ool"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -1801,7 +1910,9 @@
             },
             {
                 "name": "Shelter S09",
-                "access_rules": ["[Shore-access],Shore-ool"],
+                "access_rules": [
+                    "[Shore-access],Shore-ool"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -1872,7 +1983,9 @@
             },
             {
                 "name": "Shelter S10",
-                "access_rules": ["[Shore-access],Shore-ool"],
+                "access_rules": [
+                    "[Shore-access],Shore-ool"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -1943,8 +2056,14 @@
             },
             {
                 "name": "Shelter S11",
-                "access_rules": ["[Shore-access],Shore-ool"],
-                "visibility_rules": ["monk","riv","inv"],
+                "access_rules": [
+                    "[Shore-access],Shore-ool"
+                ],
+                "visibility_rules": [
+                    "monk",
+                    "riv",
+                    "inv"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -1979,7 +2098,9 @@
             },
             {
                 "name": "Shelter S13",
-                "access_rules": ["[The_Precipice-access],The_Precipice-ool"],
+                "access_rules": [
+                    "[The_Precipice-access],The_Precipice-ool"
+                ],
                 "visibility_rules": [
                     "monk,MSC",
                     "survivor,MSC",
@@ -2052,8 +2173,12 @@
             },
             {
                 "name": "Shelter S15",
-                "access_rules": ["[Submerged-access],Submerged-ool"],
-                "visibility_rules": ["MSC"],
+                "access_rules": [
+                    "[Submerged-access],Submerged-ool"
+                ],
+                "visibility_rules": [
+                    "MSC"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -2106,8 +2231,13 @@
             },
             {
                 "name": "Top Shelter",
-                "access_rules": ["[Above_Moon-access],Above_Moon-ool"],
-                "visibility_rules": ["riv", "saint"],
+                "access_rules": [
+                    "[Above_Moon-access],Above_Moon-ool"
+                ],
+                "visibility_rules": [
+                    "riv",
+                    "saint"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -2130,8 +2260,12 @@
             },
             {
                 "name": "Crushed Shelter",
-                "access_rules": ["[Shore-access],Shore-ool"],
-                "visibility_rules": ["saint"],
+                "access_rules": [
+                    "[Shore-access],Shore-ool"
+                ],
+                "visibility_rules": [
+                    "saint"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"

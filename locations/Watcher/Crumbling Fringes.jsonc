@@ -1,16 +1,20 @@
 [
     {
         "name": "Crumbling Fringes",
-        "access_rules": ["[Crumbling_Fringes-access],Crumbling_Fringes-ool"],
-        "visibility_rules":["full_rotted"],
-        "children":[
+        "access_rules": [
+            "[Crumbling_Fringes-access],Crumbling_Fringes-ool"
+        ],
+        "visibility_rules": [
+            "full_rotted"
+        ],
+        "children": [
             {
                 "name": "Shelter",
                 "visibility_rules": "sheltersanity",
-                "children":[
+                "children": [
                     {
                         "name": "Shelter - WSUR_S04",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WSUR_S04",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -27,7 +31,7 @@
                     },
                     {
                         "name": "Shelter - WSUR_S06",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WSUR_S06",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -46,10 +50,10 @@
             },
             {
                 "name": "Fixed Warp",
-                "children":[
+                "children": [
                     {
                         "name": "Fixed Warp - WSUR_B09",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WSUR_B09"
                             }

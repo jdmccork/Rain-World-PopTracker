@@ -1,16 +1,20 @@
 [
     {
         "name": "Corrupted Factories",
-        "access_rules": ["[Corrupted_Factories-access],Corrupted_Factories-ool"],
-        "visibility_rules":["full_rotted"],
-        "children":[
+        "access_rules": [
+            "[Corrupted_Factories-access],Corrupted_Factories-ool"
+        ],
+        "visibility_rules": [
+            "full_rotted"
+        ],
+        "children": [
             {
                 "name": "Shelter",
                 "visibility_rules": "sheltersanity",
-                "children":[
+                "children": [
                     {
                         "name": "Shelter - WHIR_S03",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WHIR_S03",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -27,7 +31,7 @@
                     },
                     {
                         "name": "Shelter - WHIR_S01",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WHIR_S01",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -44,7 +48,7 @@
                     },
                     {
                         "name": "Shelter - WHIR_S02",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WHIR_S02",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -61,7 +65,7 @@
                     },
                     {
                         "name": "Shelter - WHIR_S05",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WHIR_S05",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -78,7 +82,7 @@
                     },
                     {
                         "name": "Shelter - WHIR_S04",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WHIR_S04",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -97,10 +101,10 @@
             },
             {
                 "name": "Fixed Warp",
-                "children":[
+                "children": [
                     {
                         "name": "Fixed Warp - WHIR_B13",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WHIR_B13"
                             }
@@ -115,7 +119,7 @@
                     },
                     {
                         "name": "Fixed Warp - WHIR_A22",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WHIR_A22"
                             }
@@ -130,7 +134,7 @@
                     },
                     {
                         "name": "Fixed Warp - WHIR_A06",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WHIR_A06"
                             }
@@ -148,10 +152,10 @@
             {
                 "name": "Karma Flower",
                 "visibility_rules": "flowerchecks",
-                "children":[
+                "children": [
                     {
                         "name": "Karma Flower - WHIR_A27",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WHIR_A27",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",

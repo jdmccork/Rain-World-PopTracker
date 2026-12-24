@@ -1,8 +1,7 @@
 Creature = class()
 
-local extremethreats = {
-    "redlizard", "redcentipede", "kingvulture", "mirosbird", "rot", "leviathan", "aquapede", "spitterspider", "motherspider", "trainlizard"
-}
+local extremethreats = {"redlizard", "redcentipede", "kingvulture", "mirosbird", "rot", "leviathan", "aquapede",
+                        "spitterspider", "motherspider", "trainlizard"}
 
 --- func desc
 ---@param region string What region the creature is found in

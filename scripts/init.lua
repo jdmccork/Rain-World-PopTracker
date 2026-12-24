@@ -88,19 +88,18 @@ if not IS_ITEMS_ONLY then -- <--- use variant info to optimize loading
     Tracker:AddLocations("locations/watcher/Warps.jsonc")
 end
 
---Static mappings used in logic defaults
+-- Static mappings used in logic defaults
 ScriptHost:LoadScript("scripts/autotracking/map_switching.lua")
 ScriptHost:LoadScript("scripts/autotracking/food_table.lua")
 ScriptHost:LoadScript("scripts/autotracking/spawn_table.lua")
 
---Regions
+-- Regions
 ScriptHost:LoadScript("scripts/logic/classes/Gate.lua")
 ScriptHost:LoadScript("scripts/logic/classes/OneWay.lua")
 ScriptHost:LoadScript("scripts/logic/classes/TwoWay.lua")
 ScriptHost:LoadScript("scripts/logic/classes/SubRegion.lua")
 
 ScriptHost:LoadScript("scripts/logic/Populate/Regions.lua")
-
 
 ScriptHost:LoadScript("scripts/logic/classes/SpinningTopWarp.lua")
 ScriptHost:LoadScript("scripts/logic/classes/FixedWarp.lua")

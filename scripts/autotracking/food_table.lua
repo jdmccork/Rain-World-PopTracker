@@ -62,8 +62,8 @@ FOOD_TABLE = {
     ["barnacle"] = {"watcher"}
 }
 
-MONK_FOODS = {"bluefruit", "bubblefruit", "popcorn", "slimemold", "neuronfly", "lilypuck", "glowweed",
-              "dandelionpeach", "gooieduck", "fireegg", "pomegranate"}
+MONK_FOODS = {"bluefruit", "bubblefruit", "popcorn", "slimemold", "neuronfly", "lilypuck", "glowweed", "dandelionpeach",
+              "gooieduck", "fireegg", "pomegranate"}
 
 HUNTER_FOODS = {"batfly", "blacklizard", "jellyfish", "jetfish", "salamander", "eellizard", "snail", "hazer", "eggbug",
                 "yellowlizard", "grappleworm", "centiwing", "cyanlizard", "redcentipede", "aquapede", "centipede",

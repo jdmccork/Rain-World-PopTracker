@@ -1,11 +1,17 @@
 [
     {
         "name": "Outer Expanse",
-        "access_rules": ["[Outer_Expanse-access],Outer_Expanse-ool"],
-        "visibility_rules": ["MSC,survivor", "MSC,monk", "MSC,gourmand"],
+        "access_rules": [
+            "[Outer_Expanse-access],Outer_Expanse-ool"
+        ],
+        "visibility_rules": [
+            "MSC,survivor",
+            "MSC,monk",
+            "MSC,gourmand"
+        ],
         "children": [
             {
-                "name":"Outer Expanse",
+                "name": "Outer Expanse",
                 "sections": [
                     {
                         "name": "Level Token",
@@ -19,7 +25,9 @@
                     },
                     {
                         "name": "Gourmand Token",
-                        "visibility_rules": ["gourmand"],
+                        "visibility_rules": [
+                            "gourmand"
+                        ],
                         "chest_unopened_img": "images/icons/Gourmand.png",
                         "chest_opened_img": "images/gathered/Gourmand.png"
                     },
@@ -54,7 +62,7 @@
                     },
                     {
                         "name": "Slugpup Token",
-                        "visibility_rules":[
+                        "visibility_rules": [
                             "monk",
                             "survivor"
                         ],
@@ -242,7 +250,9 @@
             },
             {
                 "name": "Scug Token",
-                "access_rules": ["gourmand"],
+                "access_rules": [
+                    "gourmand"
+                ],
                 "sections": [
                     {
                         "name": "Gourmand Token",
@@ -337,7 +347,10 @@
             },
             {
                 "name": "JungleLeech Token",
-                "access_rules": ["survivor","gourmand"],
+                "access_rules": [
+                    "survivor",
+                    "gourmand"
+                ],
                 "sections": [
                     {
                         "name": "Arena Token",
@@ -385,7 +398,10 @@
             },
             {
                 "name": "Slugpup Token",
-                "access_rules": ["survivor","monk"],
+                "access_rules": [
+                    "survivor",
+                    "monk"
+                ],
                 "sections": [
                     {
                         "name": "Arena Token",
@@ -409,8 +425,14 @@
     },
     {
         "name": "Outer Dev Tokens",
-        "access_rules": ["[Outer_Expanse-access],Outer_Expanse-ool"],
-        "visibility_rules": ["MSC,survivor,devchecks", "MSC,monk,devchecks", "MSC,gourmand,devchecks"],
+        "access_rules": [
+            "[Outer_Expanse-access],Outer_Expanse-ool"
+        ],
+        "visibility_rules": [
+            "MSC,survivor,devchecks",
+            "MSC,monk,devchecks",
+            "MSC,gourmand,devchecks"
+        ],
         "chest_unopened_img": "images/icons/Dev Token.png",
         "chest_opened_img": "images/gathered/Dev Token.png",
         "children": [
@@ -768,8 +790,14 @@
     },
     {
         "name": "Outer Karma Flowers",
-        "access_rules": ["[Outer_Expanse-access],Outer_Expanse-ool"],
-        "visibility_rules": ["MSC,survivor,flowerchecks", "MSC,monk,flowerchecks", "MSC,gourmand,flowerchecks"],
+        "access_rules": [
+            "[Outer_Expanse-access],Outer_Expanse-ool"
+        ],
+        "visibility_rules": [
+            "MSC,survivor,flowerchecks",
+            "MSC,monk,flowerchecks",
+            "MSC,gourmand,flowerchecks"
+        ],
         "chest_unopened_img": "images/icons/Karma Flower.png",
         "chest_opened_img": "images/gathered/Karma Flower.png",
         "children": [
@@ -802,8 +830,14 @@
     },
     {
         "name": "Outer Shelters",
-        "access_rules": ["[Outer_Expanse-access],Outer_Expanse-ool"],
-        "visibility_rules": ["MSC,survivor,sheltersanity", "MSC,monk,sheltersanity", "MSC,gourmand,sheltersanity"],
+        "access_rules": [
+            "[Outer_Expanse-access],Outer_Expanse-ool"
+        ],
+        "visibility_rules": [
+            "MSC,survivor,sheltersanity",
+            "MSC,monk,sheltersanity",
+            "MSC,gourmand,sheltersanity"
+        ],
         "chest_unopened_img": "images/icons/Shelter.png",
         "chest_opened_img": "images/gathered/Shelter.png",
         "children": [
@@ -896,7 +930,10 @@
                 "sections": [
                     {
                         "name": "Shelter",
-                        "visibility_rules": ["survivor", "gourmand"]
+                        "visibility_rules": [
+                            "survivor",
+                            "gourmand"
+                        ]
                     }
                 ],
                 "map_locations": [

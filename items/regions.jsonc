@@ -1,5 +1,5 @@
 [
-// SECTION: Region definitions. These are used for the region indicators in the menu
+    // SECTION: Region definitions. These are used for the region indicators in the menu
     {
         "name": "Aether_Ridge",
         "type": "progressive",
@@ -1250,7 +1250,7 @@
             }
         ]
     },
-// SECTION: SubRegion definitions. These are used to 
+    // SECTION: SubRegion definitions. These are used to 
     {
         "name": "Above_Moon",
         "type": "progressive",
@@ -2051,7 +2051,7 @@
             }
         ]
     },
-// SECTION: Alternate Region name definitions. These are used for the region indicators in the menu for saint/riv
+    // SECTION: Alternate Region name definitions. These are used for the region indicators in the menu for saint/riv
     {
         "name": "Barren_Conduits",
         "type": "progressive",
@@ -2377,7 +2377,6 @@
             }
         ]
     },
-
     {
         "name": "Is Salination Spawn",
         "type": "toggle",
@@ -2576,7 +2575,6 @@
         "disabled_img_mods": "@disabled",
         "codes": "spawn_region, Fractured_Gateways_spawn_region"
     },
-
     // Base game spawns
     {
         "name": "Is Chimney_Canopy Spawn",

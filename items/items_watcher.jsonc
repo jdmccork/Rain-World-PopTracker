@@ -74,7 +74,7 @@
             },
             {
                 "name": "Weaver Ability (Related Ending)",
-                "codes": "ending_weaver_items",                
+                "codes": "ending_weaver_items",
                 "img": "images/items/Settings/watcher_tail.png"
             },
             {
@@ -113,7 +113,6 @@
         "codes": "ripplespace_requirement,region_logic",
         "initial_quantity": 5
     },
-
     {
         "name": "Dial Warp Ability",
         "type": "toggle",
@@ -142,59 +141,58 @@
         ]
     },
     {
-    "name": "Ripple",
-    "type": "progressive",
-    "allow_disabled": false,
-    "initial_stage_idx": 0,
-    "stages": [
-      {
-        "img": "images/items/Karma/Ripple1.png",
-        "inherit_codes": true,
-        "codes": "ripple1,ripple,region_logic"
-      },
-      {
-        "img": "images/items/Karma/Ripple2.png",
-        "inherit_codes": true,
-        "codes": "ripple2"
-      },
-      {
-        "img": "images/items/Karma/Ripple3.png",
-        "inherit_codes": true,
-        "codes": "ripple3"
-      },
-      {
-        "img": "images/items/Karma/Ripple4.png",
-        "inherit_codes": true,
-        "codes": "ripple4"
-      },
-      {
-        "img": "images/items/Karma/Ripple5.png",
-        "inherit_codes": true,
-        "codes": "ripple5"
-      },
-      {
-        "img": "images/items/Karma/Ripple6.png",
-        "inherit_codes": true,
-        "codes": "ripple6"
-      },
-      {
-        "img": "images/items/Karma/Ripple7.png",
-        "inherit_codes": true,
-        "codes": "ripple7"
-      },
-      {
-        "img": "images/items/Karma/Ripple8.png",
-        "inherit_codes": true,
-        "codes": "ripple8"
-      },
-      {
-        "img": "images/items/Karma/Ripple9.png",
-        "inherit_codes": true,
-        "codes": "ripple9"
-      }
-    ]
-  },
-
+        "name": "Ripple",
+        "type": "progressive",
+        "allow_disabled": false,
+        "initial_stage_idx": 0,
+        "stages": [
+            {
+                "img": "images/items/Karma/Ripple1.png",
+                "inherit_codes": true,
+                "codes": "ripple1,ripple,region_logic"
+            },
+            {
+                "img": "images/items/Karma/Ripple2.png",
+                "inherit_codes": true,
+                "codes": "ripple2"
+            },
+            {
+                "img": "images/items/Karma/Ripple3.png",
+                "inherit_codes": true,
+                "codes": "ripple3"
+            },
+            {
+                "img": "images/items/Karma/Ripple4.png",
+                "inherit_codes": true,
+                "codes": "ripple4"
+            },
+            {
+                "img": "images/items/Karma/Ripple5.png",
+                "inherit_codes": true,
+                "codes": "ripple5"
+            },
+            {
+                "img": "images/items/Karma/Ripple6.png",
+                "inherit_codes": true,
+                "codes": "ripple6"
+            },
+            {
+                "img": "images/items/Karma/Ripple7.png",
+                "inherit_codes": true,
+                "codes": "ripple7"
+            },
+            {
+                "img": "images/items/Karma/Ripple8.png",
+                "inherit_codes": true,
+                "codes": "ripple8"
+            },
+            {
+                "img": "images/items/Karma/Ripple9.png",
+                "inherit_codes": true,
+                "codes": "ripple9"
+            }
+        ]
+    },
     // Warps
     {
         "name": "Fixed Warp between Aether Ridge and Coral Caves",

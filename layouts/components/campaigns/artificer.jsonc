@@ -5,134 +5,164 @@
             {
                 "title": "Chimney Canopy",
                 "content": [
-                {
-                    "type": "map",
-                    "maps": ["Arti_Chimney"]
-                }
+                    {
+                        "type": "map",
+                        "maps": [
+                            "Arti_Chimney"
+                        ]
+                    }
                 ]
             },
             {
                 "title": "Drainage System",
                 "content": [
-                {
-                    "type": "map",
-                    "maps": ["Arti_Drainage"]
-                }
+                    {
+                        "type": "map",
+                        "maps": [
+                            "Arti_Drainage"
+                        ]
+                    }
                 ]
             },
             {
                 "title": "The Exterior",
                 "content": [
-                {
-                    "type": "map",
-                    "maps": ["Arti_Exterior"]
-                }
+                    {
+                        "type": "map",
+                        "maps": [
+                            "Arti_Exterior"
+                        ]
+                    }
                 ]
             },
             {
                 "title": "Farm Arrays",
                 "content": [
-                {
-                    "type": "map",
-                    "maps": ["Arti_Farm_Arrays"]
-                }
+                    {
+                        "type": "map",
+                        "maps": [
+                            "Arti_Farm_Arrays"
+                        ]
+                    }
                 ]
             },
             {
                 "title": "Five Pebbles",
                 "content": [
-                {
-                    "type": "map",
-                    "maps": ["Arti_Five_Pebbles"]
-                }
+                    {
+                        "type": "map",
+                        "maps": [
+                            "Arti_Five_Pebbles"
+                        ]
+                    }
                 ]
             },
             {
                 "title": "Garbage Wastes",
                 "content": [
-                {
-                    "type": "map",
-                    "maps": ["Arti_Garbage"]
-                }
+                    {
+                        "type": "map",
+                        "maps": [
+                            "Arti_Garbage"
+                        ]
+                    }
                 ]
             },
             {
                 "title": "Industrial Complex",
                 "content": [
-                {
-                    "type": "map",
-                    "maps": ["Arti_Industrial"]
-                }
+                    {
+                        "type": "map",
+                        "maps": [
+                            "Arti_Industrial"
+                        ]
+                    }
                 ]
             },
             {
                 "title": "Outskirts",
                 "content": [
-                {
-                    "type": "map",
-                    "maps": ["Arti_Outskirts"]
-                }
+                    {
+                        "type": "map",
+                        "maps": [
+                            "Arti_Outskirts"
+                        ]
+                    }
                 ]
             },
             {
                 "title": "Shaded Citadel",
                 "content": [
-                {
-                    "type": "map",
-                    "maps": ["Arti_Shaded"]
-                }
+                    {
+                        "type": "map",
+                        "maps": [
+                            "Arti_Shaded"
+                        ]
+                    }
                 ]
             },
             {
                 "title": "Waterfront Facility",
                 "content": [
-                {
-                    "type": "map",
-                    "maps": ["Arti_Waterfront"]
-                }
+                    {
+                        "type": "map",
+                        "maps": [
+                            "Arti_Waterfront"
+                        ]
+                    }
                 ]
             },
             {
                 "title": "Sky Islands",
                 "content": [
-                {
-                    "type": "map",
-                    "maps": ["Arti_Sky_Islands"]
-                }
+                    {
+                        "type": "map",
+                        "maps": [
+                            "Arti_Sky_Islands"
+                        ]
+                    }
                 ]
             },
             {
                 "title": "Subterranean",
                 "content": [
-                {
-                    "type": "map",
-                    "maps": ["Arti_Subterranean"]
-                }
+                    {
+                        "type": "map",
+                        "maps": [
+                            "Arti_Subterranean"
+                        ]
+                    }
                 ]
             },
             {
                 "title": "Metropolis",
                 "content": [
-                {
-                    "type": "map",
-                    "maps": ["Arti_Metropolis"]
-                }
+                    {
+                        "type": "map",
+                        "maps": [
+                            "Arti_Metropolis"
+                        ]
+                    }
                 ]
             },
             {
                 "title": "Pipeyard",
                 "content": [
-                {
-                    "type": "map",
-                    "maps": ["Arti_Pipeyard"]
-                }
+                    {
+                        "type": "map",
+                        "maps": [
+                            "Arti_Pipeyard"
+                        ]
+                    }
                 ]
             }
         ]
     },
     "summary": {
         "type": "map",
-        "maps": ["Summary_arti"]
+        "maps": [
+            "Summary_arti"
+        ]
     },
     "Item-grid": {
         "type": "itemgrid",
@@ -140,7 +170,11 @@
         "h_alignment": "left",
         "rows": [
             [
-                "Karma1","scug","glow-item","speech","drone"
+                "Karma1",
+                "scug",
+                "glow-item",
+                "speech",
+                "drone"
             ]
         ]
     },
@@ -148,33 +182,76 @@
         "type": "array",
         "orientation": "vertical",
         "margin": "0,0",
-        "content": 
-        [
+        "content": [
             {
                 "type": "array",
                 "orientation": "horizontal",
                 "margin": "0,0",
-                "content": 
-                [
+                "content": [
                     {
                         "type": "itemgrid",
                         "item_margin": "5, 5",
                         "h_alignment": "left",
                         "rows": [
                             [
-                            "","Sky_Islands","Gate-Chimney_Canopy-Sky_Islands","Chimney_Canopy","Gate-Chimney_Canopy-The_Wall","The_Exterior","Gate-The_Wall-Five_Pebbles","Gate-Underhang-Five_Pebbles","Five_Pebbles","Gate-The_Wall-Metropolis","Metropolis"
+                                "",
+                                "Sky_Islands",
+                                "Gate-Chimney_Canopy-Sky_Islands",
+                                "Chimney_Canopy",
+                                "Gate-Chimney_Canopy-The_Wall",
+                                "The_Exterior",
+                                "Gate-The_Wall-Five_Pebbles",
+                                "Gate-Underhang-Five_Pebbles",
+                                "Five_Pebbles",
+                                "Gate-The_Wall-Metropolis",
+                                "Metropolis"
                             ],
                             [
-                                "Gate-Farm_Arrays-Sky_Islands","Gate-Pipeyard-Sky_Islands","","Gate-Industrial_Complex-Chimney_Canopy","","Gate-Shaded_Citadel-The_Leg","Gate-The_Leg-The_Precipice","Gate-Pipeyard-Shoreline",""
+                                "Gate-Farm_Arrays-Sky_Islands",
+                                "Gate-Pipeyard-Sky_Islands",
+                                "",
+                                "Gate-Industrial_Complex-Chimney_Canopy",
+                                "",
+                                "Gate-Shaded_Citadel-The_Leg",
+                                "Gate-The_Leg-The_Precipice",
+                                "Gate-Pipeyard-Shoreline",
+                                ""
                             ],
                             [
-                                "Farm_Arrays","Pipeyard","Gate-Industrial_Complex-Pipeyard","Industrial_Complex","Gate-Industrial_Complex-Shaded_Citadel","Shaded_Citadel","Gate-Shaded_Citadel-Shoreline","Shoreline", "",""
+                                "Farm_Arrays",
+                                "Pipeyard",
+                                "Gate-Industrial_Complex-Pipeyard",
+                                "Industrial_Complex",
+                                "Gate-Industrial_Complex-Shaded_Citadel",
+                                "Shaded_Citadel",
+                                "Gate-Shaded_Citadel-Shoreline",
+                                "Shoreline",
+                                "",
+                                ""
                             ],
                             [
-                                "Gate-Outskirts-Farm_Arrays","Gate-Pipeyard-Subterranean","Outskirts","Gate-Outskirts-Industrial_Complex","Gate-Industrial_Complex-Garbage_Wastes","Garbage_Wastes","Gate-Garbage_Wastes-Shaded_Citadel","Gate-Garbage_Wastes-Shoreline", ""
+                                "Gate-Outskirts-Farm_Arrays",
+                                "Gate-Pipeyard-Subterranean",
+                                "Outskirts",
+                                "Gate-Outskirts-Industrial_Complex",
+                                "Gate-Industrial_Complex-Garbage_Wastes",
+                                "Garbage_Wastes",
+                                "Gate-Garbage_Wastes-Shaded_Citadel",
+                                "Gate-Garbage_Wastes-Shoreline",
+                                ""
                             ],
                             [
-                                "Gate-Farm_Arrays-Subterranean","Subterranean","","","","Gate-Subterranean-Drainage_System","Gate-Outskirts-Drainage_System","Drainage_System","Gate-Drainage_System-Garbage_Wastes","Gate-Drainage_System-Chimney_Canopy","Gate-Subterranean-Shoreline"
+                                "Gate-Farm_Arrays-Subterranean",
+                                "Subterranean",
+                                "",
+                                "",
+                                "",
+                                "Gate-Subterranean-Drainage_System",
+                                "Gate-Outskirts-Drainage_System",
+                                "Drainage_System",
+                                "Gate-Drainage_System-Garbage_Wastes",
+                                "Gate-Drainage_System-Chimney_Canopy",
+                                "Gate-Subterranean-Shoreline"
                             ]
                         ]
                     }
@@ -188,10 +265,22 @@
         "h_alignment": "left",
         "rows": [
             [
-            "pilgrim","chieftain","nomad","friend","martyr","the_hunter","dragon"
+                "pilgrim",
+                "chieftain",
+                "nomad",
+                "friend",
+                "martyr",
+                "the_hunter",
+                "dragon"
             ],
             [
-            "the_monk","the_saint","the_survivor","wanderer","outlaw","scholar","mother"
+                "the_monk",
+                "the_saint",
+                "the_survivor",
+                "wanderer",
+                "outlaw",
+                "scholar",
+                "mother"
             ]
         ]
     },
@@ -245,7 +334,6 @@
                 "Drainage_System_spawn_region",
                 "",
                 "Garbage_Wastes_spawn_region"
-
             ],
             [
                 "",

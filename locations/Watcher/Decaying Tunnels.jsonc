@@ -1,16 +1,20 @@
 [
     {
         "name": "Decaying Tunnels",
-        "access_rules": ["[Decaying_Tunnels-access],Decaying_Tunnels-ool"],
-        "visibility_rules":["full_rotted"],
-        "children":[
+        "access_rules": [
+            "[Decaying_Tunnels-access],Decaying_Tunnels-ool"
+        ],
+        "visibility_rules": [
+            "full_rotted"
+        ],
+        "children": [
             {
                 "name": "Shelter",
                 "visibility_rules": "sheltersanity",
-                "children":[
+                "children": [
                     {
                         "name": "Shelter - WDSR_S04",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WDSR_S04",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -29,10 +33,10 @@
             },
             {
                 "name": "Fixed Warp",
-                "children":[
+                "children": [
                     {
                         "name": "Fixed Warp - WDSR_A25",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WDSR_A25"
                             }

@@ -1,8 +1,7 @@
 CURRENT_REGION = nil
 CURRENT_CAMPAIGN = nil
 
-SPAWN_NAMING =
-{
+SPAWN_NAMING = {
     ["Chimney_Canopy"] = "Chimney Canopy",
     ["Drainage_System"] = "Drainage System",
     ["Garbage_Wastes"] = "Garbage Wastes",
@@ -65,8 +64,7 @@ SPAWN_NAMING =
     ["Fractured_Gateways"] = "Fractured Gateways"
 }
 
-CAMPAIGN_NAMING =
-{
+CAMPAIGN_NAMING = {
     [0] = "Monk",
     [1] = "Survivor",
     [2] = "Hunter",
@@ -79,8 +77,7 @@ CAMPAIGN_NAMING =
     [9] = "Watcher"
 }
 
-CAMPAIGN_ARCHIPELAGO =
-{
+CAMPAIGN_ARCHIPELAGO = {
     ["Yellow"] = 0,
     ["White"] = 1,
     ["Red"] = 2,
@@ -93,8 +90,7 @@ CAMPAIGN_ARCHIPELAGO =
     ["Watcher"] = 9
 }
 
-CAMPAIGN_NAMES = 
-{
+CAMPAIGN_NAMES = {
     [0] = "monk",
     [1] = "survivor",
     [2] = "hunter",
@@ -107,8 +103,7 @@ CAMPAIGN_NAMES =
     [9] = "watcher"
 }
 
-CAMPAIGN_NUMBERS = 
-{
+CAMPAIGN_NUMBERS = {
     ["monk"] = 0,
     ["survivor"] = 1,
     ["hunter"] = 2,
@@ -121,33 +116,23 @@ CAMPAIGN_NUMBERS =
     ["watcher"] = 9
 }
 
-SLUGCAT_RESET_CODES = {
-    "nothunter", 
-    "notarti", 
-    "notspearmaster", 
-    "notsaint", 
-    "notriv", 
-    "notinv",
-    "crunch",
-    "notwatcher"
-}
+SLUGCAT_RESET_CODES = {"nothunter", "notarti", "notspearmaster", "notsaint", "notriv", "notinv", "crunch", "notwatcher"}
 
-SLUGCAT_CODES = 
-{
+SLUGCAT_CODES = {
     ["monk"] = {"nothunter", "notarti", "notspearmaster", "notsaint", "notriv", "notinv", "notwatcher"},
     ["survivor"] = {"nothunter", "notarti", "notspearmaster", "notsaint", "notriv", "notinv", "notwatcher"},
     ["hunter"] = {"notarti", "crunch", "notspearmaster", "notsaint", "notriv", "notinv", "notwatcher"},
-    ["gourmand"] = {"nothunter",  "notarti", "crunch", "notspearmaster", "notsaint", "notriv", "MSC", "notinv", "notwatcher"},
+    ["gourmand"] = {"nothunter", "notarti", "crunch", "notspearmaster", "notsaint", "notriv", "MSC", "notinv",
+                    "notwatcher"},
     ["arti"] = {"nothunter", "crunch", "notspearmaster", "notsaint", "notriv", "MSC", "notinv", "notwatcher"},
-    ["riv"] = {"nothunter",  "notarti", "notspearmaster", "notsaint", "MSC", "notinv", "notwatcher"},
-    ["spearmaster"] = {"nothunter",  "notarti", "crunch", "notsaint", "notriv", "MSC", "notinv", "notwatcher"},
-    ["saint"] = {"nothunter",  "notarti", "notspearmaster", "notriv", "MSC", "notinv", "notwatcher"},
-    ["inv"] = {"nothunter",  "notarti", "crunch", "notspearmaster", "notsaint", "notriv", "MSC", "notwatcher"},
-    ["watcher"] = {"nothunter",  "notarti", "notspearmaster", "notsaint", "notriv", "Watcher_DLC"}
+    ["riv"] = {"nothunter", "notarti", "notspearmaster", "notsaint", "MSC", "notinv", "notwatcher"},
+    ["spearmaster"] = {"nothunter", "notarti", "crunch", "notsaint", "notriv", "MSC", "notinv", "notwatcher"},
+    ["saint"] = {"nothunter", "notarti", "notspearmaster", "notriv", "MSC", "notinv", "notwatcher"},
+    ["inv"] = {"nothunter", "notarti", "crunch", "notspearmaster", "notsaint", "notriv", "MSC", "notwatcher"},
+    ["watcher"] = {"nothunter", "notarti", "notspearmaster", "notsaint", "notriv", "Watcher_DLC"}
 }
 
-SAINT_TABLE =
-{
+SAINT_TABLE = {
     ["Outskirts"] = "Suburban Drifts",
     ["Industrial Complex"] = "Icy Monument",
     ["Chimney Canopy"] = "Solitary Towers",
@@ -159,8 +144,7 @@ SAINT_TABLE =
     ["Shoreline"] = "Frigid Coast"
 }
 
-INV_TABLE = 
-{
+INV_TABLE = {
     ["Outskirts"] = "i forgot to make this map, sorry",
     ["Drainage System"] = "Painage System",
     ["Garbage Wastes"] = "Nachos Will Never Be the Same",
@@ -169,8 +153,7 @@ INV_TABLE =
     ["Five Pebbles"] = "Pebbsi"
 }
 
-TABS_MAPPING =
-{
+TABS_MAPPING = {
     ["cc"] = "Chimney Canopy",
     ["ds"] = "Drainage System",
     ["gw"] = "Garbage Wastes",

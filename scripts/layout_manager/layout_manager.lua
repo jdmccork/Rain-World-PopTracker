@@ -3,8 +3,7 @@ Tracker:AddLayouts("layouts/components/campaign_tabs.jsonc")
 function CampaignChange()
     local scug = Tracker:FindObjectForCode("scug").CurrentStage
 
-    local campagin_layout = 
-    {
+    local campagin_layout = {
         [0] = "layouts/components/campaigns/%smonk.jsonc",
         [1] = "layouts/components/campaigns/%ssurvivor.jsonc",
         [2] = "layouts/components/campaigns/%shunter.jsonc",
@@ -16,9 +15,10 @@ function CampaignChange()
         [8] = "layouts/components/campaigns/inv.jsonc",
         [9] = "layouts/components/campaigns/watcher/watcher.jsonc"
     }
-    
+
     if scug <= 2 then
-        Tracker:AddLayouts(string.format(campagin_layout[scug], Tracker:FindObjectForCode("MSC").Active and "msc_" or ""))
+        Tracker:AddLayouts(
+            string.format(campagin_layout[scug], Tracker:FindObjectForCode("MSC").Active and "msc_" or ""))
     else
         Tracker:AddLayouts(campagin_layout[scug])
     end

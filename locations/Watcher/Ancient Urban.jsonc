@@ -1,14 +1,16 @@
 [
     {
         "name": "Ancient Urban",
-        "access_rules": ["[Ancient_Urban-access],Ancient_Urban-ool"],
-        "children":[
+        "access_rules": [
+            "[Ancient_Urban-access],Ancient_Urban-ool"
+        ],
+        "children": [
             {
                 "name": "Arena Token",
-                "children":[
+                "children": [
                     {
                         "name": "Arena Token - Rat",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "Rat"
                             }
@@ -23,7 +25,7 @@
                     },
                     {
                         "name": "Arena Token - SmallMoth",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "SmallMoth"
                             }
@@ -40,10 +42,10 @@
             },
             {
                 "name": "Pearl",
-                "children":[
+                "children": [
                     {
                         "name": "Pearl - TEXT_AUDIO_TALKSHOW",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "TEXT_AUDIO_TALKSHOW"
                             }
@@ -58,7 +60,7 @@
                     },
                     {
                         "name": "Pearl - WAUA",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WAUA"
                             }
@@ -75,10 +77,10 @@
             },
             {
                 "name": "Level Token",
-                "children":[
+                "children": [
                     {
                         "name": "Level Token - WAUA",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WAUA",
                                 "chest_unopened_img": "images/icons/Level Token.png",
@@ -98,10 +100,10 @@
             {
                 "name": "Shelter",
                 "visibility_rules": "sheltersanity",
-                "children":[
+                "children": [
                     {
                         "name": "Shelter - WAUA_S01B",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WAUA_S01B",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -118,7 +120,7 @@
                     },
                     {
                         "name": "Shelter - WAUA_S02B",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WAUA_S02B",
                                 "chest_unopened_img": "images/icons/Shelter.png",
@@ -137,10 +139,10 @@
             },
             {
                 "name": "Spinning Top",
-                "children":[
+                "children": [
                     {
                         "name": "Spinning Top - Ancient Urban",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "Ancient Urban",
                                 "chest_opened_img": "images/gathered/Spinning Top.png",
@@ -160,10 +162,10 @@
             {
                 "name": "Karma Flower",
                 "visibility_rules": "flowerchecks",
-                "children":[
+                "children": [
                     {
                         "name": "Karma Flower - WAUA_E02B",
-                        "sections":[
+                        "sections": [
                             {
                                 "name": "WAUA_E02B",
                                 "chest_unopened_img": "images/icons/Karma Flower.png",
