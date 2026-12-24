@@ -362,11 +362,10 @@
                             ],
                             [
                                 "gatelogic",
-                                "glow-option",
                                 "sheltersanity",
-                                "passage_progress",
                                 "flowerchecks",
-                                "platform_difficulty"
+                                "platform_difficulty",
+                                "passage_progress"
                             ],
                             [
                                 "MSC",

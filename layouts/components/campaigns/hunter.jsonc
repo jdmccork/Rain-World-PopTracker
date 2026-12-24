@@ -343,8 +343,8 @@
                                 "gatelogic",
                                 "glow-option",
                                 "sheltersanity",
-                                "passage_progress",
-                                "platform_difficulty"
+                                "platform_difficulty",
+                                "passage_progress"
                             ],
                             [
                                 "MSC"
