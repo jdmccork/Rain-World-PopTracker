@@ -48,6 +48,8 @@
             },
             {
                 "name": "Elder Ripple Spawn",
+                "chest_unopened_img": "images/items/Dial Warp.png",
+                "chest_opened_img": "images/gathered/Dial Warp.png",
                 "children": [
                     {
                         "name": "Meet Elder Ripple Spawn",
@@ -56,9 +58,7 @@
                         ],
                         "sections": [
                             {
-                                "name": "Meet Elder Ripple",
-                                "chest_unopened_img": "images/items/Dial Warp.png",
-                                "chest_opened_img": "images/gathered/Dial Warp.png"
+                                "name": "Meet Elder Ripple"
                             }
                         ],
                         "map_locations": [
@@ -124,6 +124,8 @@
             {
                 "name": "Shelter",
                 "visibility_rules": "sheltersanity",
+                "chest_unopened_img": "images/icons/Shelter.png",
+                "chest_opened_img": "images/gathered/Shelter.png",
                 "children": [
                     {
                         "name": "Shelter - WORA_S01",
@@ -132,9 +134,7 @@
                         ],
                         "sections": [
                             {
-                                "name": "WORA_S01",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WORA_S01"
                             }
                         ],
                         "map_locations": [
@@ -152,9 +152,7 @@
                         ],
                         "sections": [
                             {
-                                "name": "WORA_S04",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WORA_S04"
                             }
                         ],
                         "map_locations": [
@@ -172,9 +170,7 @@
                         ],
                         "sections": [
                             {
-                                "name": "WORA_S02",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WORA_S02"
                             }
                         ],
                         "map_locations": [
@@ -192,9 +188,7 @@
                         ],
                         "sections": [
                             {
-                                "name": "WORA_S03",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WORA_S03"
                             }
                         ],
                         "map_locations": [
@@ -212,9 +206,7 @@
                         ],
                         "sections": [
                             {
-                                "name": "WORA_THRONES01",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WORA_THRONES01"
                             }
                         ],
                         "map_locations": [
@@ -232,9 +224,7 @@
                         ],
                         "sections": [
                             {
-                                "name": "WORA_S05",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WORA_S05"
                             }
                         ],
                         "map_locations": [
@@ -293,6 +283,8 @@
             {
                 "name": "Karma Flower",
                 "visibility_rules": "flowerchecks",
+                "chest_unopened_img": "images/icons/Karma Flower.png",
+                "chest_opened_img": "images/gathered/Karma Flower.png",
                 "children": [
                     {
                         "name": "Karma Flower - WORA_THRONE05",
@@ -301,9 +293,7 @@
                         ],
                         "sections": [
                             {
-                                "name": "WORA_THRONE05",
-                                "chest_unopened_img": "images/icons/Karma Flower.png",
-                                "chest_opened_img": "images/gathered/Karma Flower.png"
+                                "name": "WORA_THRONE05"
                             }
                         ],
                         "map_locations": [
@@ -321,9 +311,7 @@
                         ],
                         "sections": [
                             {
-                                "name": "WORA_THRONE10",
-                                "chest_unopened_img": "images/icons/Karma Flower.png",
-                                "chest_opened_img": "images/gathered/Karma Flower.png"
+                                "name": "WORA_THRONE10"
                             }
                         ],
                         "map_locations": [
@@ -341,9 +329,7 @@
                         ],
                         "sections": [
                             {
-                                "name": "WORA_THRONE07",
-                                "chest_unopened_img": "images/icons/Karma Flower.png",
-                                "chest_opened_img": "images/gathered/Karma Flower.png"
+                                "name": "WORA_THRONE07"
                             }
                         ],
                         "map_locations": [
@@ -361,9 +347,7 @@
                         ],
                         "sections": [
                             {
-                                "name": "WORA_THRONE09",
-                                "chest_unopened_img": "images/icons/Karma Flower.png",
-                                "chest_opened_img": "images/gathered/Karma Flower.png"
+                                "name": "WORA_THRONE09"
                             }
                         ],
                         "map_locations": [
@@ -381,9 +365,7 @@
                         ],
                         "sections": [
                             {
-                                "name": "WORA_AI",
-                                "chest_unopened_img": "images/icons/Karma Flower.png",
-                                "chest_opened_img": "images/gathered/Karma Flower.png"
+                                "name": "WORA_AI"
                             }
                         ],
                         "map_locations": [

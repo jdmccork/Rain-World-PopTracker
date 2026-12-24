@@ -11,14 +11,14 @@
             {
                 "name": "Shelter",
                 "visibility_rules": "sheltersanity",
+                "chest_unopened_img": "images/icons/Shelter.png",
+                "chest_opened_img": "images/gathered/Shelter.png",
                 "children": [
                     {
                         "name": "Shelter - WSUR_S04",
                         "sections": [
                             {
-                                "name": "WSUR_S04",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WSUR_S04"
                             }
                         ],
                         "map_locations": [
@@ -33,9 +33,7 @@
                         "name": "Shelter - WSUR_S06",
                         "sections": [
                             {
-                                "name": "WSUR_S06",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WSUR_S06"
                             }
                         ],
                         "map_locations": [

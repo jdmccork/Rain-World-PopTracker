@@ -50,14 +50,14 @@
             },
             {
                 "name": "Level Token",
+                "chest_unopened_img": "images/icons/Level Token.png",
+                "chest_opened_img": "images/gathered/Level Token.png",
                 "children": [
                     {
                         "name": "Level Token - WBLA",
                         "sections": [
                             {
-                                "name": "WBLA",
-                                "chest_unopened_img": "images/icons/Level Token.png",
-                                "chest_opened_img": "images/gathered/Level Token.png"
+                                "name": "WBLA"
                             }
                         ],
                         "map_locations": [
@@ -100,15 +100,15 @@
             },
             {
                 "name": "Shelter",
+                "chest_unopened_img": "images/icons/Shelter.png",
+                "chest_opened_img": "images/gathered/Shelter.png",
                 "visibility_rules": "sheltersanity",
                 "children": [
                     {
                         "name": "Shelter - WBLA_S01",
                         "sections": [
                             {
-                                "name": "WBLA_S01",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WBLA_S01"
                             }
                         ],
                         "map_locations": [
@@ -126,9 +126,7 @@
                         "name": "Shelter - WBLA_S02",
                         "sections": [
                             {
-                                "name": "WBLA_S02",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WBLA_S02"
                             }
                         ],
                         "map_locations": [
@@ -146,9 +144,7 @@
                         "name": "Shelter - WBLA_S03",
                         "sections": [
                             {
-                                "name": "WBLA_S03",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WBLA_S03"
                             }
                         ],
                         "map_locations": [
@@ -228,14 +224,14 @@
             },
             {
                 "name": "Spinning Top",
+                "chest_unopened_img": "images/icons/Spinning Top.png",
+                "chest_opened_img": "images/gathered/Spinning Top.png",
                 "children": [
                     {
                         "name": "Spinning Top - Badlands",
                         "sections": [
                             {
-                                "name": "Badlands",
-                                "chest_unopened_img": "images/icons/Spinning Top.png",
-                                "chest_opened_img": "images/gathered/Spinning Top.png"
+                                "name": "Badlands"
                             }
                         ],
                         "map_locations": [
@@ -253,15 +249,15 @@
             },
             {
                 "name": "Karma Flower",
+                "chest_unopened_img": "images/icons/Karma Flower.png",
+                "chest_opened_img": "images/gathered/Karma Flower.png",
                 "visibility_rules": "flowerchecks",
                 "children": [
                     {
                         "name": "Karma Flower - WBLA_A06",
                         "sections": [
                             {
-                                "name": "WBLA_A06",
-                                "chest_unopened_img": "images/icons/Karma Flower.png",
-                                "chest_opened_img": "images/gathered/Karma Flower.png"
+                                "name": "WBLA_A06"
                             }
                         ],
                         "map_locations": [
@@ -279,9 +275,7 @@
                         "name": "Karma Flower - WBLA_C01",
                         "sections": [
                             {
-                                "name": "WBLA_C01",
-                                "chest_unopened_img": "images/icons/Karma Flower.png",
-                                "chest_opened_img": "images/gathered/Karma Flower.png"
+                                "name": "WBLA_C01"
                             }
                         ],
                         "map_locations": [

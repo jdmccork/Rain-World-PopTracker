@@ -7,14 +7,14 @@
         "children": [
             {
                 "name": "Level Token",
+                "chest_unopened_img": "images/icons/Level Token.png",
+                "chest_opened_img": "images/gathered/Level Token.png",
                 "children": [
                     {
                         "name": "Level Token - WARE",
                         "sections": [
                             {
-                                "name": "WARE",
-                                "chest_unopened_img": "images/icons/Level Token.png",
-                                "chest_opened_img": "images/gathered/Level Token.png"
+                                "name": "WARE"
                             }
                         ],
                         "map_locations": [
@@ -83,14 +83,14 @@
             {
                 "name": "Shelter",
                 "visibility_rules": "sheltersanity",
+                "chest_unopened_img": "images/icons/Shelter.png",
+                "chest_opened_img": "images/gathered/Shelter.png",
                 "children": [
                     {
                         "name": "Shelter - WARE_S12",
                         "sections": [
                             {
-                                "name": "WARE_S12",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WARE_S12"
                             }
                         ],
                         "map_locations": [
@@ -108,9 +108,7 @@
                         "name": "Shelter - WARE_S05",
                         "sections": [
                             {
-                                "name": "WARE_S05",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WARE_S05"
                             }
                         ],
                         "map_locations": [
@@ -128,9 +126,7 @@
                         "name": "Shelter - WARE_S25",
                         "sections": [
                             {
-                                "name": "WARE_S25",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WARE_S25"
                             }
                         ],
                         "map_locations": [
@@ -148,9 +144,7 @@
                         "name": "Shelter - WARE_S28",
                         "sections": [
                             {
-                                "name": "WARE_S28",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WARE_S28"
                             }
                         ],
                         "map_locations": [
@@ -168,9 +162,7 @@
                         "name": "Shelter - WARE_S30",
                         "sections": [
                             {
-                                "name": "WARE_S30",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WARE_S30"
                             }
                         ],
                         "map_locations": [

@@ -11,14 +11,14 @@
             {
                 "name": "Shelter",
                 "visibility_rules": "sheltersanity",
+                "chest_unopened_img": "images/icons/Shelter.png",
+                "chest_opened_img": "images/gathered/Shelter.png",
                 "children": [
                     {
                         "name": "Shelter - WDSR_S04",
                         "sections": [
                             {
-                                "name": "WDSR_S04",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WDSR_S04"
                             }
                         ],
                         "map_locations": [

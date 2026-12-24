@@ -11,14 +11,14 @@
             {
                 "name": "Shelter",
                 "visibility_rules": "sheltersanity",
+                "chest_unopened_img": "images/icons/Shelter.png",
+                "chest_opened_img": "images/gathered/Shelter.png",
                 "children": [
                     {
                         "name": "Shelter - WGWR_S01",
                         "sections": [
                             {
-                                "name": "WGWR_S01",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WGWR_S01"
                             }
                         ],
                         "map_locations": [
@@ -33,9 +33,7 @@
                         "name": "Shelter - WGWR_S06",
                         "sections": [
                             {
-                                "name": "WGWR_S06",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WGWR_S06"
                             }
                         ],
                         "map_locations": [
@@ -50,9 +48,7 @@
                         "name": "Shelter - WGWR_S08",
                         "sections": [
                             {
-                                "name": "WGWR_S08",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WGWR_S08"
                             }
                         ],
                         "map_locations": [

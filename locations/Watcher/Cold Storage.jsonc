@@ -61,14 +61,14 @@
             },
             {
                 "name": "Level Token",
+                "chest_unopened_img": "images/icons/Level Token.png",
+                "chest_opened_img": "images/gathered/Level Token.png",
                 "children": [
                     {
                         "name": "Level Token - WARD",
                         "sections": [
                             {
-                                "name": "WARD",
-                                "chest_unopened_img": "images/icons/Level Token.png",
-                                "chest_opened_img": "images/gathered/Level Token.png"
+                                "name": "WARD"
                             }
                         ],
                         "map_locations": [
@@ -87,14 +87,14 @@
             {
                 "name": "Shelter",
                 "visibility_rules": "sheltersanity",
+                "chest_unopened_img": "images/icons/Shelter.png",
+                "chest_opened_img": "images/gathered/Shelter.png",
                 "children": [
                     {
                         "name": "Shelter - WARD_S19",
                         "sections": [
                             {
-                                "name": "WARD_S19",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WARD_S19"
                             }
                         ],
                         "map_locations": [
@@ -112,9 +112,7 @@
                         "name": "Shelter - WARD_S23",
                         "sections": [
                             {
-                                "name": "WARD_S23",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WARD_S23"
                             }
                         ],
                         "map_locations": [
@@ -132,9 +130,7 @@
                         "name": "Shelter - WARD_S07",
                         "sections": [
                             {
-                                "name": "WARD_S07",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WARD_S07"
                             }
                         ],
                         "map_locations": [
@@ -152,9 +148,7 @@
                         "name": "Shelter - WARD_S09",
                         "sections": [
                             {
-                                "name": "WARD_S09",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WARD_S09"
                             }
                         ],
                         "map_locations": [
@@ -172,9 +166,7 @@
                         "name": "Shelter - WARD_S13",
                         "sections": [
                             {
-                                "name": "WARD_S13",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WARD_S13"
                             }
                         ],
                         "map_locations": [
@@ -308,14 +300,14 @@
             {
                 "name": "Karma Flower",
                 "visibility_rules": "flowerchecks",
+                "chest_unopened_img": "images/icons/Karma Flower.png",
+                "chest_opened_img": "images/gathered/Karma Flower.png",
                 "children": [
                     {
                         "name": "Karma Flower - WARD_R16",
                         "sections": [
                             {
-                                "name": "WARD_R16",
-                                "chest_unopened_img": "images/icons/Karma Flower.png",
-                                "chest_opened_img": "images/gathered/Karma Flower.png"
+                                "name": "WARD_R16"
                             }
                         ],
                         "map_locations": [
@@ -333,9 +325,7 @@
                         "name": "Karma Flower - WARD_R20",
                         "sections": [
                             {
-                                "name": "WARD_R20",
-                                "chest_unopened_img": "images/icons/Karma Flower.png",
-                                "chest_opened_img": "images/gathered/Karma Flower.png"
+                                "name": "WARD_R20"
                             }
                         ],
                         "map_locations": [
@@ -353,9 +343,7 @@
                         "name": "Karma Flower - WARD_E01",
                         "sections": [
                             {
-                                "name": "WARD_E01",
-                                "chest_unopened_img": "images/icons/Karma Flower.png",
-                                "chest_opened_img": "images/gathered/Karma Flower.png"
+                                "name": "WARD_E01"
                             }
                         ],
                         "map_locations": [
@@ -373,9 +361,7 @@
                         "name": "Karma Flower - WARD_E15",
                         "sections": [
                             {
-                                "name": "WARD_E15",
-                                "chest_unopened_img": "images/icons/Karma Flower.png",
-                                "chest_opened_img": "images/gathered/Karma Flower.png"
+                                "name": "WARD_E15"
                             }
                         ],
                         "map_locations": [
@@ -393,9 +379,7 @@
                         "name": "Karma Flower - WARD_E20",
                         "sections": [
                             {
-                                "name": "WARD_E20",
-                                "chest_unopened_img": "images/icons/Karma Flower.png",
-                                "chest_opened_img": "images/gathered/Karma Flower.png"
+                                "name": "WARD_E20"
                             }
                         ],
                         "map_locations": [

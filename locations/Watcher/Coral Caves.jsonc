@@ -10,14 +10,14 @@
                 "children": [
                     {
                         "name": "Level Token - WRFA",
+                        "chest_unopened_img": "images/icons/Level Token.png",
+                        "chest_opened_img": "images/gathered/Level Token.png",
                         "access_rules": [
                             "[Coral_Caves_East-access],Coral_Caves_East-ool"
                         ],
                         "sections": [
                             {
-                                "name": "WRFA",
-                                "chest_unopened_img": "images/icons/Level Token.png",
-                                "chest_opened_img": "images/gathered/Level Token.png"
+                                "name": "WRFA"
                             }
                         ],
                         "map_locations": [
@@ -64,6 +64,8 @@
             {
                 "name": "Shelter",
                 "visibility_rules": "sheltersanity",
+                "chest_unopened_img": "images/icons/Shelter.png",
+                "chest_opened_img": "images/gathered/Shelter.png",
                 "children": [
                     {
                         "name": "Shelter - WRFA_S01",
@@ -72,9 +74,7 @@
                         ],
                         "sections": [
                             {
-                                "name": "WRFA_S01",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WRFA_S01"
                             }
                         ],
                         "map_locations": [
@@ -95,9 +95,7 @@
                         ],
                         "sections": [
                             {
-                                "name": "WRFA_S02",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WRFA_S02"
                             }
                         ],
                         "map_locations": [
@@ -118,9 +116,7 @@
                         ],
                         "sections": [
                             {
-                                "name": "WRFA_S08",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WRFA_S08"
                             }
                         ],
                         "map_locations": [
@@ -141,9 +137,7 @@
                         ],
                         "sections": [
                             {
-                                "name": "WRFA_S07",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WRFA_S07"
                             }
                         ],
                         "map_locations": [
@@ -252,6 +246,8 @@
             },
             {
                 "name": "Karma Flower",
+                "chest_unopened_img": "images/icons/Karma Flower.png",
+                "chest_opened_img": "images/gathered/Karma Flower.png",
                 "access_rules": [
                     "[Coral_Caves_East-access],Coral_Caves_East-ool"
                 ],
@@ -261,9 +257,7 @@
                         "name": "Karma Flower - WRFA_A05",
                         "sections": [
                             {
-                                "name": "WRFA_A05",
-                                "chest_unopened_img": "images/icons/Karma Flower.png",
-                                "chest_opened_img": "images/gathered/Karma Flower.png"
+                                "name": "WRFA_A05"
                             }
                         ],
                         "map_locations": [
@@ -281,9 +275,7 @@
                         "name": "Karma Flower - WRFA_A07",
                         "sections": [
                             {
-                                "name": "WRFA_A07",
-                                "chest_unopened_img": "images/icons/Karma Flower.png",
-                                "chest_opened_img": "images/gathered/Karma Flower.png"
+                                "name": "WRFA_A07"
                             }
                         ],
                         "map_locations": [
@@ -301,9 +293,7 @@
                         "name": "Karma Flower - WRFA_F05",
                         "sections": [
                             {
-                                "name": "WRFA_F05",
-                                "chest_unopened_img": "images/icons/Karma Flower.png",
-                                "chest_opened_img": "images/gathered/Karma Flower.png"
+                                "name": "WRFA_F05"
                             }
                         ],
                         "map_locations": [
@@ -321,9 +311,7 @@
                         "name": "Karma Flower - WRFA_SK04",
                         "sections": [
                             {
-                                "name": "WRFA_SK04",
-                                "chest_unopened_img": "images/icons/Karma Flower.png",
-                                "chest_opened_img": "images/gathered/Karma Flower.png"
+                                "name": "WRFA_SK04"
                             }
                         ],
                         "map_locations": [

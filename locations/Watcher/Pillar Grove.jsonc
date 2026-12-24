@@ -36,14 +36,14 @@
             },
             {
                 "name": "Level Token",
+                "chest_unopened_img": "images/icons/Level Token.png",
+                "chest_opened_img": "images/gathered/Level Token.png",
                 "children": [
                     {
                         "name": "Level Token - WPGA",
                         "sections": [
                             {
-                                "name": "WPGA",
-                                "chest_unopened_img": "images/icons/Level Token.png",
-                                "chest_opened_img": "images/gathered/Level Token.png"
+                                "name": "WPGA"
                             }
                         ],
                         "map_locations": [
@@ -62,14 +62,14 @@
             {
                 "name": "Shelter",
                 "visibility_rules": "sheltersanity",
+                "chest_unopened_img": "images/icons/Shelter.png",
+                "chest_opened_img": "images/gathered/Shelter.png",
                 "children": [
                     {
                         "name": "Shelter - WPGA_S02",
                         "sections": [
                             {
-                                "name": "WPGA_S02",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WPGA_S02"
                             }
                         ],
                         "map_locations": [
@@ -87,9 +87,7 @@
                         "name": "Shelter - WPGA_S04",
                         "sections": [
                             {
-                                "name": "WPGA_S04",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WPGA_S04"
                             }
                         ],
                         "map_locations": [
@@ -107,9 +105,7 @@
                         "name": "Shelter - WPGA_S03",
                         "sections": [
                             {
-                                "name": "WPGA_S03",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WPGA_S03"
                             }
                         ],
                         "map_locations": [
@@ -127,9 +123,7 @@
                         "name": "Shelter - WPGA_S01",
                         "sections": [
                             {
-                                "name": "WPGA_S01",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WPGA_S01"
                             }
                         ],
                         "map_locations": [
@@ -227,14 +221,14 @@
             {
                 "name": "Karma Flower",
                 "visibility_rules": "flowerchecks",
+                "chest_unopened_img": "images/icons/Karma Flower.png",
+                "chest_opened_img": "images/gathered/Karma Flower.png",
                 "children": [
                     {
                         "name": "Karma Flower - WPGA_A16",
                         "sections": [
                             {
-                                "name": "WPGA_A16",
-                                "chest_unopened_img": "images/icons/Karma Flower.png",
-                                "chest_opened_img": "images/gathered/Karma Flower.png"
+                                "name": "WPGA_A16"
                             }
                         ],
                         "map_locations": [
@@ -252,9 +246,7 @@
                         "name": "Karma Flower - WPGA_B12",
                         "sections": [
                             {
-                                "name": "WPGA_B12",
-                                "chest_unopened_img": "images/icons/Karma Flower.png",
-                                "chest_opened_img": "images/gathered/Karma Flower.png"
+                                "name": "WPGA_B12"
                             }
                         ],
                         "map_locations": [

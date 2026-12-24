@@ -7,15 +7,15 @@
         "children": [
             {
                 "name": "Shelter",
+                "chest_unopened_img": "images/icons/Shelter.png",
+                "chest_opened_img": "images/gathered/Shelter.png",
                 "visibility_rules": "sheltersanity",
                 "children": [
                     {
                         "name": "Shelter - WSSR_S03",
                         "sections": [
                             {
-                                "name": "WSSR_S03",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WSSR_S03"
                             }
                         ],
                         "map_locations": [

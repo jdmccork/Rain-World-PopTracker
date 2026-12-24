@@ -81,14 +81,14 @@
             },
             {
                 "name": "Level Token",
+                "chest_unopened_img": "images/icons/Level Token.png",
+                "chest_opened_img": "images/gathered/Level Token.png",
                 "children": [
                     {
                         "name": "Level Token - WAUA",
                         "sections": [
                             {
-                                "name": "WAUA",
-                                "chest_unopened_img": "images/icons/Level Token.png",
-                                "chest_opened_img": "images/gathered/Level Token.png"
+                                "name": "WAUA"
                             }
                         ],
                         "map_locations": [
@@ -103,15 +103,15 @@
             },
             {
                 "name": "Shelter",
+                "chest_unopened_img": "images/icons/Shelter.png",
+                "chest_opened_img": "images/gathered/Shelter.png",
                 "visibility_rules": "sheltersanity",
                 "children": [
                     {
                         "name": "Shelter - WAUA_S01B",
                         "sections": [
                             {
-                                "name": "WAUA_S01B",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WAUA_S01B"
                             }
                         ],
                         "map_locations": [
@@ -126,9 +126,7 @@
                         "name": "Shelter - WAUA_S02B",
                         "sections": [
                             {
-                                "name": "WAUA_S02B",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WAUA_S02B"
                             }
                         ],
                         "map_locations": [
@@ -143,14 +141,14 @@
             },
             {
                 "name": "Spinning Top",
+                "chest_opened_img": "images/gathered/Spinning Top.png",
+                "chest_unopened_img": "images/icons/Spinning Top.png",
                 "children": [
                     {
                         "name": "Spinning Top - Ancient Urban",
                         "sections": [
                             {
-                                "name": "Ancient Urban",
-                                "chest_opened_img": "images/gathered/Spinning Top.png",
-                                "chest_unopened_img": "images/icons/Spinning Top.png"
+                                "name": "Ancient Urban"
                             }
                         ],
                         "map_locations": [
@@ -165,15 +163,15 @@
             },
             {
                 "name": "Karma Flower",
+                "chest_unopened_img": "images/icons/Karma Flower.png",
+                "chest_opened_img": "images/gathered/Karma Flower.png",
                 "visibility_rules": "flowerchecks",
                 "children": [
                     {
                         "name": "Karma Flower - WAUA_E02B",
                         "sections": [
                             {
-                                "name": "WAUA_E02B",
-                                "chest_unopened_img": "images/icons/Karma Flower.png",
-                                "chest_opened_img": "images/gathered/Karma Flower.png"
+                                "name": "WAUA_E02B"
                             }
                         ],
                         "map_locations": [

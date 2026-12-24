@@ -7,14 +7,14 @@
         "children": [
             {
                 "name": "Level Token",
+                "chest_unopened_img": "images/icons/Level Token.png",
+                "chest_opened_img": "images/gathered/Level Token.png",
                 "children": [
                     {
                         "name": "Level Token - WTDB",
                         "sections": [
                             {
-                                "name": "WTDB",
-                                "chest_unopened_img": "images/icons/Level Token.png",
-                                "chest_opened_img": "images/gathered/Level Token.png"
+                                "name": "WTDB"
                             }
                         ],
                         "map_locations": [
@@ -87,14 +87,14 @@
             {
                 "name": "Shelter",
                 "visibility_rules": "sheltersanity",
+                "chest_unopened_img": "images/icons/Shelter.png",
+                "chest_opened_img": "images/gathered/Shelter.png",
                 "children": [
                     {
                         "name": "Shelter - WTDB_S01",
                         "sections": [
                             {
-                                "name": "WTDB_S01",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WTDB_S01"
                             }
                         ],
                         "map_locations": [
@@ -112,9 +112,7 @@
                         "name": "Shelter - WTDB_S02",
                         "sections": [
                             {
-                                "name": "WTDB_S02",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WTDB_S02"
                             }
                         ],
                         "map_locations": [
@@ -132,9 +130,7 @@
                         "name": "Shelter - WTDB_S04",
                         "sections": [
                             {
-                                "name": "WTDB_S04",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WTDB_S04"
                             }
                         ],
                         "map_locations": [
@@ -152,9 +148,7 @@
                         "name": "Shelter - WTDB_S03",
                         "sections": [
                             {
-                                "name": "WTDB_S03",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WTDB_S03"
                             }
                         ],
                         "map_locations": [
@@ -252,14 +246,14 @@
             },
             {
                 "name": "Spinning Top",
+                "chest_unopened_img": "images/icons/Spinning Top.png",
+                "chest_opened_img": "images/gathered/Spinning Top.png",
                 "children": [
                     {
                         "name": "Spinning Top - Desolate Tract",
                         "sections": [
                             {
-                                "name": "Desolate Tract",
-                                "chest_unopened_img": "images/icons/Spinning Top.png",
-                                "chest_opened_img": "images/gathered/Spinning Top.png"
+                                "name": "Desolate Tract"
                             }
                         ],
                         "map_locations": [
@@ -278,14 +272,14 @@
             {
                 "name": "Karma Flower",
                 "visibility_rules": "flowerchecks",
+                "chest_unopened_img": "images/icons/Karma Flower.png",
+                "chest_opened_img": "images/gathered/Karma Flower.png",
                 "children": [
                     {
                         "name": "Karma Flower - WTDB_A12",
                         "sections": [
                             {
-                                "name": "WTDB_A12",
-                                "chest_unopened_img": "images/icons/Karma Flower.png",
-                                "chest_opened_img": "images/gathered/Karma Flower.png"
+                                "name": "WTDB_A12"
                             }
                         ],
                         "map_locations": [
@@ -303,9 +297,7 @@
                         "name": "Karma Flower - WTDB_A40",
                         "sections": [
                             {
-                                "name": "WTDB_A40",
-                                "chest_unopened_img": "images/icons/Karma Flower.png",
-                                "chest_opened_img": "images/gathered/Karma Flower.png"
+                                "name": "WTDB_A40"
                             }
                         ],
                         "map_locations": [

@@ -7,14 +7,14 @@
         "children": [
             {
                 "name": "Level Token",
+                "chest_unopened_img": "images/icons/Level Token.png",
+                "chest_opened_img": "images/gathered/Level Token.png",
                 "children": [
                     {
                         "name": "Level Token - WSKC",
                         "sections": [
                             {
-                                "name": "WSKC",
-                                "chest_unopened_img": "images/icons/Level Token.png",
-                                "chest_opened_img": "images/gathered/Level Token.png"
+                                "name": "WSKC"
                             }
                         ],
                         "map_locations": [
@@ -62,14 +62,14 @@
             {
                 "name": "Shelter",
                 "visibility_rules": "sheltersanity",
+                "chest_unopened_img": "images/icons/Shelter.png",
+                "chest_opened_img": "images/gathered/Shelter.png",
                 "children": [
                     {
                         "name": "Shelter - WSKC_S01",
                         "sections": [
                             {
-                                "name": "WSKC_S01",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WSKC_S01"
                             }
                         ],
                         "map_locations": [
@@ -87,9 +87,7 @@
                         "name": "Shelter - WSKC_S02",
                         "sections": [
                             {
-                                "name": "WSKC_S02",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WSKC_S02"
                             }
                         ],
                         "map_locations": [
@@ -169,14 +167,14 @@
             },
             {
                 "name": "Spinning Top",
+                "chest_unopened_img": "images/icons/Spinning Top.png",
+                "chest_opened_img": "images/gathered/Spinning Top.png",
                 "children": [
                     {
                         "name": "Spinning Top - Stormy Coast",
                         "sections": [
                             {
-                                "name": "Stormy Coast",
-                                "chest_unopened_img": "images/icons/Spinning Top.png",
-                                "chest_opened_img": "images/gathered/Spinning Top.png"
+                                "name": "Stormy Coast"
                             }
                         ],
                         "map_locations": [
@@ -195,14 +193,14 @@
             {
                 "name": "Karma Flower",
                 "visibility_rules": "flowerchecks",
+                "chest_unopened_img": "images/icons/Karma Flower.png",
+                "chest_opened_img": "images/gathered/Karma Flower.png",
                 "children": [
                     {
                         "name": "Karma Flower - WSKC_A27",
                         "sections": [
                             {
-                                "name": "WSKC_A27",
-                                "chest_unopened_img": "images/icons/Karma Flower.png",
-                                "chest_opened_img": "images/gathered/Karma Flower.png"
+                                "name": "WSKC_A27"
                             }
                         ],
                         "map_locations": [

@@ -75,14 +75,14 @@
             },
             {
                 "name": "Level Token",
+                "chest_unopened_img": "images/icons/Level Token.png",
+                "chest_opened_img": "images/gathered/Level Token.png",
                 "children": [
                     {
                         "name": "Level Token - WARC",
                         "sections": [
                             {
-                                "name": "WARC",
-                                "chest_unopened_img": "images/icons/Level Token.png",
-                                "chest_opened_img": "images/gathered/Level Token.png"
+                                "name": "WARC"
                             }
                         ],
                         "map_locations": [
@@ -101,14 +101,14 @@
             {
                 "name": "Shelter",
                 "visibility_rules": "sheltersanity",
+                "chest_unopened_img": "images/icons/Shelter.png",
+                "chest_opened_img": "images/gathered/Shelter.png",
                 "children": [
                     {
                         "name": "Shelter - WARC_S01",
                         "sections": [
                             {
-                                "name": "WARC_S01",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WARC_S01"
                             }
                         ],
                         "map_locations": [
@@ -126,9 +126,7 @@
                         "name": "Shelter - WARC_S02",
                         "sections": [
                             {
-                                "name": "WARC_S02",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WARC_S02"
                             }
                         ],
                         "map_locations": [
@@ -146,9 +144,7 @@
                         "name": "Shelter - WARC_S03",
                         "sections": [
                             {
-                                "name": "WARC_S03",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WARC_S03"
                             }
                         ],
                         "map_locations": [
@@ -166,9 +162,7 @@
                         "name": "Shelter - WARC_S04",
                         "sections": [
                             {
-                                "name": "WARC_S04",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WARC_S04"
                             }
                         ],
                         "map_locations": [
@@ -186,9 +180,7 @@
                         "name": "Shelter - WARC_S05",
                         "sections": [
                             {
-                                "name": "WARC_S05",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WARC_S05"
                             }
                         ],
                         "map_locations": [
@@ -206,9 +198,7 @@
                         "name": "Shelter - WARC_S06",
                         "sections": [
                             {
-                                "name": "WARC_S06",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WARC_S06"
                             }
                         ],
                         "map_locations": [
@@ -226,9 +216,7 @@
                         "name": "Shelter - WARC_S07",
                         "sections": [
                             {
-                                "name": "WARC_S07",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WARC_S07"
                             }
                         ],
                         "map_locations": [
@@ -326,14 +314,14 @@
             },
             {
                 "name": "Spinning Top",
+                "chest_unopened_img": "images/icons/Spinning Top.png",
+                "chest_opened_img": "images/gathered/Spinning Top.png",
                 "children": [
                     {
                         "name": "Spinning Top - Fetid Glen",
                         "sections": [
                             {
-                                "name": "Fetid Glen",
-                                "chest_unopened_img": "images/icons/Spinning Top.png",
-                                "chest_opened_img": "images/gathered/Spinning Top.png"
+                                "name": "Fetid Glen"
                             }
                         ],
                         "map_locations": [

@@ -7,14 +7,14 @@
         "children": [
             {
                 "name": "Level Token",
+                "chest_unopened_img": "images/icons/Level Token.png",
+                "chest_opened_img": "images/gathered/Level Token.png",
                 "children": [
                     {
                         "name": "Level Token - WSKB",
                         "sections": [
                             {
-                                "name": "WSKB",
-                                "chest_unopened_img": "images/icons/Level Token.png",
-                                "chest_opened_img": "images/gathered/Level Token.png"
+                                "name": "WSKB"
                             }
                         ],
                         "map_locations": [
@@ -33,14 +33,14 @@
             {
                 "name": "Shelter",
                 "visibility_rules": "sheltersanity",
+                "chest_unopened_img": "images/icons/Shelter.png",
+                "chest_opened_img": "images/gathered/Shelter.png",
                 "children": [
                     {
                         "name": "Shelter - WSKB_S06",
                         "sections": [
                             {
-                                "name": "WSKB_S06",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WSKB_S06"
                             }
                         ],
                         "map_locations": [
@@ -58,9 +58,7 @@
                         "name": "Shelter - WSKB_S0N",
                         "sections": [
                             {
-                                "name": "WSKB_S0N",
-                                "chest_unopened_img": "images/icons/Shelter.png",
-                                "chest_opened_img": "images/gathered/Shelter.png"
+                                "name": "WSKB_S0N"
                             }
                         ],
                         "map_locations": [
@@ -140,14 +138,14 @@
             {
                 "name": "Karma Flower",
                 "visibility_rules": "flowerchecks",
+                "chest_unopened_img": "images/icons/Karma Flower.png",
+                "chest_opened_img": "images/gathered/Karma Flower.png",
                 "children": [
                     {
                         "name": "Karma Flower - WSKB_C12",
                         "sections": [
                             {
-                                "name": "WSKB_C12",
-                                "chest_unopened_img": "images/icons/Karma Flower.png",
-                                "chest_opened_img": "images/gathered/Karma Flower.png"
+                                "name": "WSKB_C12"
                             }
                         ],
                         "map_locations": [
@@ -165,9 +163,7 @@
                         "name": "Karma Flower - WSKB_C15",
                         "sections": [
                             {
-                                "name": "WSKB_C15",
-                                "chest_unopened_img": "images/icons/Karma Flower.png",
-                                "chest_opened_img": "images/gathered/Karma Flower.png"
+                                "name": "WSKB_C15"
                             }
                         ],
                         "map_locations": [
@@ -185,9 +181,7 @@
                         "name": "Karma Flower - WSKB_N06",
                         "sections": [
                             {
-                                "name": "WSKB_N06",
-                                "chest_unopened_img": "images/icons/Karma Flower.png",
-                                "chest_opened_img": "images/gathered/Karma Flower.png"
+                                "name": "WSKB_N06"
                             }
                         ],
                         "map_locations": [
