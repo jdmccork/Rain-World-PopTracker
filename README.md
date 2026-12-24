@@ -44,7 +44,7 @@ These are the settings that have no DLC requirement to activate. These settings,
 These are the settings that require MSC to be active. These settings, from left to right, include
 * Enabling Food Quest/Expanded Food Quest + including extreme threats like vultures and red lizards (3 settings)
 * Enabling Dev Token checks
-* Changing accesibility requirements for Metropolis and Submerged Superstructure (3 settings)
+* Changing accesibility requirements for Submerged Superstructure (3 settings)
 
 ##### Watcher Settings
 These are the settings that require The Watcher to be active. Only the DLC toggle has an impact on the 9 vanilla slugcats. These settings, from left to right, include
