@@ -32,6 +32,8 @@
             },
             {
                 "name": "Pearl",
+                "chest_unopened_img": "images/icons/Light Pink Pearl.png",
+                "chest_opened_img": "images/gathered/Pearl.png",
                 "children": [
                     {
                         "name": "Pearl - TEXT_KITESDAY",
@@ -55,6 +57,8 @@
             },
             {
                 "name": "Arena Token",
+                "chest_unopened_img": "images/icons/Arena Token.png",
+                "chest_opened_img": "images/gathered/Arena Token.png",
                 "children": [
                     {
                         "name": "Arena Token - Pomegranate",
@@ -144,6 +148,8 @@
             },
             {
                 "name": "Fixed Warp",
+                "chest_unopened_img": "images/icons/Warp.png",
+                "chest_opened_img": "images/gathered/Warp.png",
                 "children": [
                     {
                         "name": "Fixed Warp - WVWA_E01",
@@ -201,6 +207,7 @@
                     },
                     {
                         "name": "Fixed Warp - WVWA_F03",
+                        "chest_unopened_img": "images/icons/Warp Echo.png",
                         "sections": [
                             {
                                 "name": "WVWA_F03"

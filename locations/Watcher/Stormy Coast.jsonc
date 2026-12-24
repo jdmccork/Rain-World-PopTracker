@@ -32,6 +32,8 @@
             },
             {
                 "name": "Pearl",
+                "chest_unopened_img": "images/icons/Light Pink Pearl.png",
+                "chest_opened_img": "images/gathered/Pearl.png",
                 "children": [
                     {
                         "name": "Pearl - ABSTRACT",
@@ -105,6 +107,8 @@
             },
             {
                 "name": "Fixed Warp",
+                "chest_unopened_img": "images/icons/Warp.png",
+                "chest_opened_img": "images/gathered/Warp.png",
                 "children": [
                     {
                         "name": "Fixed Warp - WSKC_A25",
@@ -144,6 +148,7 @@
                     },
                     {
                         "name": "Fixed Warp - WSKC_A23",
+                        "chest_unopened_img": "images/icons/Warp Echo.png",
                         "sections": [
                             {
                                 "name": "WSKC_A23"

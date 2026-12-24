@@ -32,6 +32,8 @@
             },
             {
                 "name": "Pearl",
+                "chest_unopened_img": "images/icons/Light Pink Pearl.png",
+                "chest_opened_img": "images/gathered/Pearl.png",
                 "children": [
                     {
                         "name": "Pearl - TEXT_NOTIONOFSELF",
@@ -165,6 +167,8 @@
             },
             {
                 "name": "Fixed Warp",
+                "chest_unopened_img": "images/icons/Warp.png",
+                "chest_opened_img": "images/gathered/Warp.png",
                 "children": [
                     {
                         "name": "Fixed Warp - WMPA_C06",

@@ -7,6 +7,8 @@
         "children": [
             {
                 "name": "Arena Token",
+                "chest_unopened_img": "images/icons/Arena Token.png",
+                "chest_opened_img": "images/gathered/Arena Token.png",
                 "children": [
                     {
                         "name": "Arena Token - Rat",
@@ -42,6 +44,8 @@
             },
             {
                 "name": "Pearl",
+                "chest_unopened_img": "images/icons/Light Pink Pearl.png",
+                "chest_opened_img": "images/gathered/Pearl.png",
                 "children": [
                     {
                         "name": "Pearl - TEXT_AUDIO_TALKSHOW",

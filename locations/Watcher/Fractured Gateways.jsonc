@@ -36,6 +36,8 @@
             },
             {
                 "name": "Arena Token",
+                "chest_unopened_img": "images/icons/Arena Token.png",
+                "chest_opened_img": "images/gathered/Arena Token.png",
                 "children": [
                     {
                         "name": "Arena Token - AltSkyWhale",
@@ -105,6 +107,8 @@
             },
             {
                 "name": "Fixed Warp",
+                "chest_unopened_img": "images/icons/Warp.png",
+                "chest_opened_img": "images/gathered/Warp.png",
                 "children": [
                     {
                         "name": "Fixed Warp - WVWB_B02",
@@ -144,6 +148,7 @@
                     },
                     {
                         "name": "Fixed Warp - WVWB_A04",
+                        "chest_unopened_img": "images/icons/Warp Echo.png",
                         "sections": [
                             {
                                 "name": "WVWB_A04"

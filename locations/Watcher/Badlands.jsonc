@@ -7,6 +7,8 @@
         "children": [
             {
                 "name": "Arena Token",
+                "chest_unopened_img": "images/icons/Arena Token.png",
+                "chest_opened_img": "images/gathered/Arena Token.png",
                 "children": [
                     {
                         "name": "Arena Token - BigSandGrub",
@@ -73,6 +75,8 @@
             },
             {
                 "name": "Pearl",
+                "chest_unopened_img": "images/icons/Light Pink Pearl.png",
+                "chest_opened_img": "images/gathered/Pearl.png",
                 "children": [
                     {
                         "name": "Pearl - AUDIO_VOICEWIND1",
@@ -162,6 +166,8 @@
             },
             {
                 "name": "Fixed Warp",
+                "chest_unopened_img": "images/icons/Warp.png",
+                "chest_opened_img": "images/gathered/Warp.png",
                 "children": [
                     {
                         "name": "Fixed Warp - WBLA_B08",
@@ -201,6 +207,7 @@
                     },
                     {
                         "name": "Fixed Warp - WBLA_D03",
+                        "chest_unopened_img": "images/icons/Warp Echo.png",
                         "sections": [
                             {
                                 "name": "WBLA_D03"
