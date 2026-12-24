@@ -1,5 +1,5 @@
-// This file is used to track what warps are open to the player. None of these locations should ever get collected
 [
+    // This file is used to track what warps are open to the player. None of these locations should ever get collected
     {
         "name": "Fixed Warp Access",
         "children": [
@@ -120,7 +120,6 @@
                         "shape": "trapezoid",
                         "orientation": "north"
                     },
-                    
                     {
                         "map": "Watcher_Verdant_Waterways",
                         "x": 1343,
@@ -1749,8 +1748,8 @@
         "children": [
             {
                 "name": "Daemon Warp Status from Aether Ridge",
-                        "chest_unopened_img": "images/icons/Warp_icon.png",
-                        "access_rules": [
+                "chest_unopened_img": "images/icons/Warp_icon.png",
+                "access_rules": [
                     "^$check_warp|Warp-Aether_Ridge-Daemon|Daemon"
                 ],
                 "sections": [
@@ -1771,8 +1770,8 @@
             },
             {
                 "name": "Daemon Warp Status from Badlands",
-                        "chest_unopened_img": "images/icons/Warp_icon.png",
-                        "access_rules": [
+                "chest_unopened_img": "images/icons/Warp_icon.png",
+                "access_rules": [
                     "^$check_warp|Warp-Badlands-Daemon|Daemon"
                 ],
                 "sections": [
@@ -1793,8 +1792,8 @@
             },
             {
                 "name": "Daemon Warp Status from Cold Storage",
-                        "chest_unopened_img": "images/icons/Warp_icon.png",
-                        "access_rules": [
+                "chest_unopened_img": "images/icons/Warp_icon.png",
+                "access_rules": [
                     "^$check_warp|Warp-Cold_Storage-Daemon|Daemon"
                 ],
                 "sections": [
@@ -1815,8 +1814,8 @@
             },
             {
                 "name": "Daemon Warp Status from Coral Caves",
-                        "chest_unopened_img": "images/icons/Warp_icon.png",
-                        "access_rules": [
+                "chest_unopened_img": "images/icons/Warp_icon.png",
+                "access_rules": [
                     "^$check_warp|Warp-Coral_Caves-Daemon|Daemon"
                 ],
                 "sections": [
@@ -1837,8 +1836,8 @@
             },
             {
                 "name": "Daemon Warp Status from Desolate Tract",
-                        "chest_unopened_img": "images/icons/Warp_icon.png",
-                        "access_rules": [
+                "chest_unopened_img": "images/icons/Warp_icon.png",
+                "access_rules": [
                     "^$check_warp|Warp-Daemon-Desolate_Tract|Daemon"
                 ],
                 "sections": [
@@ -1859,8 +1858,8 @@
             },
             {
                 "name": "Daemon Warp Status from Fetid Glen",
-                        "chest_unopened_img": "images/icons/Warp_icon.png",
-                        "access_rules": [
+                "chest_unopened_img": "images/icons/Warp_icon.png",
+                "access_rules": [
                     "^$check_warp|Warp-Fetid_Glen-Daemon|Daemon"
                 ],
                 "sections": [
@@ -1881,8 +1880,8 @@
             },
             {
                 "name": "Daemon Warp Status from Fractured Gateways",
-                        "chest_unopened_img": "images/icons/Warp_icon.png",
-                        "access_rules": [
+                "chest_unopened_img": "images/icons/Warp_icon.png",
+                "access_rules": [
                     "^$check_warp|Warp-Daemon-Fractured_Gateways|Daemon"
                 ],
                 "sections": [
@@ -1903,8 +1902,8 @@
             },
             {
                 "name": "Daemon Warp Status from Heat Ducts",
-                        "chest_unopened_img": "images/icons/Warp_icon.png",
-                        "access_rules": [
+                "chest_unopened_img": "images/icons/Warp_icon.png",
+                "access_rules": [
                     "^$check_warp|Warp-Heat_Ducts-Daemon|Daemon"
                 ],
                 "sections": [
@@ -1925,8 +1924,8 @@
             },
             {
                 "name": "Daemon Warp Status from Migration Path",
-                        "chest_unopened_img": "images/icons/Warp_icon.png",
-                        "access_rules": [
+                "chest_unopened_img": "images/icons/Warp_icon.png",
+                "access_rules": [
                     "^$check_warp|Warp-Migration_Path-Daemon|Daemon"
                 ],
                 "sections": [
@@ -1947,8 +1946,8 @@
             },
             {
                 "name": "Daemon Warp Status from Pillar Grove",
-                        "chest_unopened_img": "images/icons/Warp_icon.png",
-                        "access_rules": [
+                "chest_unopened_img": "images/icons/Warp_icon.png",
+                "access_rules": [
                     "^$check_warp|Warp-Pillar_Grove-Daemon|Daemon"
                 ],
                 "sections": [
@@ -1969,8 +1968,8 @@
             },
             {
                 "name": "Daemon Warp Status from Rusted Wrecks",
-                        "chest_unopened_img": "images/icons/Warp_icon.png",
-                        "access_rules": [
+                "chest_unopened_img": "images/icons/Warp_icon.png",
+                "access_rules": [
                     "^$check_warp|Warp-Rusted_Wrecks-Daemon|Daemon"
                 ],
                 "sections": [
@@ -1991,8 +1990,8 @@
             },
             {
                 "name": "Daemon Warp Status from Salination",
-                        "chest_unopened_img": "images/icons/Warp_icon.png",
-                        "access_rules": [
+                "chest_unopened_img": "images/icons/Warp_icon.png",
+                "access_rules": [
                     "^$check_warp|Warp-Salination-Daemon|Daemon"
                 ],
                 "sections": [
@@ -2013,8 +2012,8 @@
             },
             {
                 "name": "Daemon Warp Status from Shrouded Stacks",
-                        "chest_unopened_img": "images/icons/Warp_icon.png",
-                        "access_rules": [
+                "chest_unopened_img": "images/icons/Warp_icon.png",
+                "access_rules": [
                     "^$check_warp|Warp-Daemon-Shrouded_Stacks|Daemon"
                 ],
                 "sections": [
@@ -2035,8 +2034,8 @@
             },
             {
                 "name": "Daemon Warp Status from Signal Spires",
-                        "chest_unopened_img": "images/icons/Warp_icon.png",
-                        "access_rules": [
+                "chest_unopened_img": "images/icons/Warp_icon.png",
+                "access_rules": [
                     "^$check_warp|Warp-Signal_Spires-Daemon|Daemon"
                 ],
                 "sections": [
@@ -2057,8 +2056,8 @@
             },
             {
                 "name": "Daemon Warp Status from Stormy Coast",
-                        "chest_unopened_img": "images/icons/Warp_icon.png",
-                        "access_rules": [
+                "chest_unopened_img": "images/icons/Warp_icon.png",
+                "access_rules": [
                     "^$check_warp|Warp-Daemon-Stormy_Coast|Daemon"
                 ],
                 "sections": [
@@ -2079,8 +2078,8 @@
             },
             {
                 "name": "Daemon Warp Status from Sunbaked Alley",
-                        "chest_unopened_img": "images/icons/Warp_icon.png",
-                        "access_rules": [
+                "chest_unopened_img": "images/icons/Warp_icon.png",
+                "access_rules": [
                     "^$check_warp|Warp-Daemon-Sunbaked_Alley|Daemon"
                 ],
                 "sections": [
@@ -2101,8 +2100,8 @@
             },
             {
                 "name": "Daemon Warp Status from Torrential Railways",
-                        "chest_unopened_img": "images/icons/Warp_icon.png",
-                        "access_rules": [
+                "chest_unopened_img": "images/icons/Warp_icon.png",
+                "access_rules": [
                     "^$check_warp|Warp-Daemon-Torrential_Railways|Daemon"
                 ],
                 "sections": [
@@ -2123,8 +2122,8 @@
             },
             {
                 "name": "Daemon Warp Status from Torrid Desert",
-                        "chest_unopened_img": "images/icons/Warp_icon.png",
-                        "access_rules": [
+                "chest_unopened_img": "images/icons/Warp_icon.png",
+                "access_rules": [
                     "^$check_warp|Warp-Daemon-Torrid_Desert|Daemon"
                 ],
                 "sections": [
@@ -2145,8 +2144,8 @@
             },
             {
                 "name": "Daemon Warp Status from Turbulent Pump",
-                        "chest_unopened_img": "images/icons/Warp_icon.png",
-                        "access_rules": [
+                "chest_unopened_img": "images/icons/Warp_icon.png",
+                "access_rules": [
                     "^$check_warp|Warp-Turbulent_Pump-Daemon|Daemon"
                 ],
                 "sections": [
@@ -2167,8 +2166,8 @@
             },
             {
                 "name": "Daemon Warp Status from Verdant Waterways",
-                        "chest_unopened_img": "images/icons/Warp_icon.png",
-                        "access_rules": [
+                "chest_unopened_img": "images/icons/Warp_icon.png",
+                "access_rules": [
                     "^$check_warp|Warp-Daemon-Verdant_Waterways|Daemon"
                 ],
                 "sections": [
@@ -2189,8 +2188,8 @@
             },
             {
                 "name": "Daemon Warp Status from The Surface",
-                        "chest_unopened_img": "images/icons/Warp_icon.png",
-                        "access_rules": [
+                "chest_unopened_img": "images/icons/Warp_icon.png",
+                "access_rules": [
                     "^$check_warp|Warp-The_Surface-Daemon|The_Surface"
                 ],
                 "sections": [
@@ -2216,9 +2215,11 @@
         "children": [
             {
                 "name": "Fixed Warp Status Outer_Rim 1",
-                        "chest_unopened_img": "images/icons/Warp_icon.png",
-                        "access_rules": ["^$check_warp|ripple2|Outer_Rim"],
-                "sections":[
+                "chest_unopened_img": "images/icons/Warp_icon.png",
+                "access_rules": [
+                    "^$check_warp|ripple2|Outer_Rim"
+                ],
+                "sections": [
                     {
                         "name": "To Outer Rim"
                     }
@@ -2235,9 +2236,11 @@
             },
             {
                 "name": "Fixed Warp Status Outer_Rim 2",
-                        "chest_unopened_img": "images/icons/Warp_icon.png",
-                        "access_rules": ["^$check_warp|ripple2|Outer_Rim"],
-                "sections":[
+                "chest_unopened_img": "images/icons/Warp_icon.png",
+                "access_rules": [
+                    "^$check_warp|ripple2|Outer_Rim"
+                ],
+                "sections": [
                     {
                         "name": "To Outer Rim"
                     }

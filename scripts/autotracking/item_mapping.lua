@@ -211,7 +211,8 @@ DUMMYITEMS = {
     [221] = {"Pipeyard_Center_spawn_region", "toggle"},
     [222] = {"Sump_Tunnel_spawn_region", "toggle"},
     [223] = {"Pipe_Filter_spawn_region", "toggle"},
-    [224] = {"metrosanity", "toggle"}
+    [224] = {"metrosanity", "progressive"},
+    [225] = {"goal", "progressive"}
 }
 
 ITEM_MAPPING = {

@@ -179,12 +179,31 @@
   },
   {
     "name": "Open Metropolis",
-    "type": "toggle",
-    "codes": "metrosanity",
-    // "img": "images/icons/Shelter.png"
+    "type": "progressive",
+    "allow_disabled": false,
+    "stages": [
+      {
+        "name": "Artificer Only",
+        "codes": "metrosanity,metrosanity_arti,region_logic",
+        "img": "images/items/Settings/metro_access_arti.png",
+        "inherit_codes": false
+      },
+      {
+        "name": "Explosive Jump Only",
+        "codes": "metrosanity,metrosanity_ejump,region_logic",
+        "img": "images/items/Settings/metro_access_ejump.png",
+        "inherit_codes": false
+      },
+      {
+        "name": "All Slugcats",
+        "codes": "metrosanity,metrosanity_all,region_logic",
+        "img": "images/items/Settings/metro_access_all.png",
+        "inherit_codes": false
+      }
+    ]
   },
   {
-    "name": "Aquatic",
+    "name": "Open Submerged Superstructure",
     "type": "progressive",
     "allow_disabled": false,
     "stages": [
@@ -855,7 +874,6 @@
         "name": "Off",
         "inherit_codes": false,
         "img": "images/items/Settings/Submerged_time_off.png",
-        "img_mods": "@disabled",
         "codes": "difficulty_submerged_off,difficulty_submerged,region_logic"
       },
       {
@@ -869,6 +887,37 @@
         "inherit_codes": false,
         "img": "images/items/Settings/Submerged_time.png",
         "codes": "difficulty_submerged_cycles,difficulty_submerged,region_logic"
+      }
+    ]
+  },
+  {
+    "type": "progressive",
+    "name": "Goal Condition",
+    "stages": [
+      {
+        "name": "Ascension/Spinning Top",
+        "inherit_codes": false,
+        "codes": "goal, goal_ascend"
+      },
+      {
+        "name": "Story/Prince",
+        "inherit_codes": false,
+        "codes": "goal, goal_story"
+      },
+      {
+        "name": "Echos/Weaver",
+        "inherit_codes": false,
+        "codes": "goal, goal_echo"
+      },
+      {
+        "name": "Food Quest",
+        "inherit_codes": false,
+        "codes": "goal, goal_food"
+      },
+      {
+        "name": "True Ending",
+        "inherit_codes": false,
+        "codes": "goal, goal_true"
       }
     ]
   },

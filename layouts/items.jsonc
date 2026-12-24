@@ -85,7 +85,8 @@
                       "sheltersanity",
                       "passage_progress",
                       "flowerchecks",
-                      "platform_difficulty"
+                      "platform_difficulty",
+                      "goal"
                     ]
                   ]
                 }

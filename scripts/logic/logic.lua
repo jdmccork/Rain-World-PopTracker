@@ -344,11 +344,25 @@ function echoaccess()
 end
 
 function submergedvis()
-    if Tracker:FindObjectForCode("riv").Active and Tracker:FindObjectForCode("subsanity").CurrentStage == 1 then
+    -- Riv has checks in submerged forced for story goal
+    if Tracker:FindObjectForCode("riv").Active and Tracker:FindObjectForCode("goal").CurrentStage == 1 then
+        return true
+    elseif (Tracker:FindObjectForCode("aquatic-perk-option").Active or Tracker:FindObjectForCode("riv").Active) and
+        Tracker:FindObjectForCode("subsanity").CurrentStage == 1 then
         return true
     elseif Tracker:FindObjectForCode("subsanity").CurrentStage == 2 then
         return true
-    elseif Tracker:FindObjectForCode("aquatic-perk-option").Active and Tracker:FindObjectForCode("subsanity").CurrentStage == 1 then
+    end
+    return false
+end
+
+function metrovis()
+    if Tracker:FindObjectForCode("arti").Active then
+        return true
+    elseif Tracker:FindObjectForCode("jump-perk-option").Active and
+        Tracker:FindObjectForCode("metrosanity").CurrentStage == 1 then
+        return true
+    elseif Tracker:FindObjectForCode("metrosanity").CurrentStage == 2 then
         return true
     end
     return false
