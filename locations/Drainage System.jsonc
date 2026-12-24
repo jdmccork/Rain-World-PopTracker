@@ -5,14 +5,7 @@
             "[Drainage_System-access], Drainage_System-ool"
         ],
         "visibility_rules": [
-            "survivor",
-            "monk",
-            "arti",
-            "spearmaster",
-            "riv",
-            "hunter",
-            "gourmand",
-            "inv"
+            "notsaint"
         ],
         "children": [
             {
@@ -1019,17 +1012,10 @@
     {
         "name": "Drainage Dev Tokens",
         "access_rules": [
-            "[Drainage_System-access],Drainage_System-ool,MSC"
+            "[Drainage_System-access],Drainage_System-ool"
         ],
         "visibility_rules": [
-            "devchecks,MSC,survivor",
-            "devchecks,MSC,monk",
-            "devchecks,arti",
-            "devchecks,spearmaster",
-            "devchecks,riv",
-            "devchecks,MSC,hunter",
-            "devchecks,gourmand",
-            "devchecks,inv"
+            "devchecks,notsaint,MSC"
         ],
         "chest_unopened_img": "images/icons/Dev Token.png",
         "chest_opened_img": "images/gathered/Dev Token.png",
@@ -1239,10 +1225,10 @@
     {
         "name": "Drainage Flowers",
         "access_rules": [
-            "[Drainage_System-access],Drainage_System-ool,nothunter"
+            "[Drainage_System-access],Drainage_System-ool"
         ],
         "visibility_rules": [
-            "flowerchecks,nothunter"
+            "flowerchecks,nothunter,notsaint"
         ],
         "chest_unopened_img": "images/icons/Karma Flower.png",
         "chest_opened_img": "images/gathered/Karma Flower.png",
@@ -1471,7 +1457,7 @@
             "[Drainage_System-access],Drainage_System-ool"
         ],
         "visibility_rules": [
-            "sheltersanity"
+            "sheltersanity,notsaint"
         ],
         "chest_unopened_img": "images/icons/Shelter.png",
         "chest_opened_img": "images/gathered/Shelter.png",

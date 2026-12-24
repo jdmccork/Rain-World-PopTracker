@@ -26,14 +26,7 @@
                     {
                         "name": "Explosive Spear Token",
                         "visibility_rules": [
-                            "monk",
-                            "survivor",
-                            "hunter",
-                            "gourmand",
-                            "riv",
-                            "spearmaster",
-                            "saint",
-                            "inv"
+                            "notarti"
                         ],
                         "chest_unopened_img": "images/icons/Explosive Spear.png",
                         "chest_opened_img": "images/gathered/Explosive Spear.png"
@@ -129,9 +122,6 @@
                     },
                     {
                         "name": "Safari Token",
-                        "access_rules": [
-                            "MSC"
-                        ],
                         "visibility_rules": [
                             "MSC"
                         ],
@@ -1106,9 +1096,6 @@
             },
             {
                 "name": "Chatlog GW0",
-                "access_rules": [
-                    "spearmaster"
-                ],
                 "visibility_rules": [
                     "spearmaster"
                 ],
@@ -1129,9 +1116,6 @@
             },
             {
                 "name": "Chatlog GW1",
-                "access_rules": [
-                    "spearmaster"
-                ],
                 "visibility_rules": [
                     "spearmaster"
                 ],
@@ -1152,9 +1136,6 @@
             },
             {
                 "name": "Chatlog GW2",
-                "access_rules": [
-                    "spearmaster"
-                ],
                 "visibility_rules": [
                     "spearmaster"
                 ],
@@ -1178,7 +1159,7 @@
     {
         "name": "Garbage Dev Tokens",
         "access_rules": [
-            "[Garbage_Wastes-access],Garbage_Wastes-ool,MSC"
+            "[Garbage_Wastes-access],Garbage_Wastes-ool"
         ],
         "visibility_rules": [
             "MSC,devchecks"

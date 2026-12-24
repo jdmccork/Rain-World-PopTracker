@@ -500,7 +500,7 @@
             },
             {
                 "name": "Safari Token",
-                "access_rules": [
+                "visibility_rules": [
                     "MSC"
                 ],
                 "sections": [
@@ -866,7 +866,7 @@
             },
             {
                 "name": "Broadcast",
-                "access_rules": [
+                "visibility_rules": [
                     "spearmaster"
                 ],
                 "sections": [

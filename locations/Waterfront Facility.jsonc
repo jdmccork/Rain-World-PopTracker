@@ -396,9 +396,6 @@
             },
             {
                 "name": "Broadcast",
-                "access_rules": [
-                    "spearmaster"
-                ],
                 "visibility_rules": [
                     "spearmaster"
                 ],
@@ -419,9 +416,6 @@
             },
             {
                 "name": "Broadcast LM1",
-                "access_rules": [
-                    "spearmaster"
-                ],
                 "visibility_rules": [
                     "spearmaster"
                 ],
@@ -877,9 +871,6 @@
             },
             {
                 "name": "Shelter S15",
-                "access_rules": [
-                    "spearmaster"
-                ],
                 "visibility_rules": [
                     "spearmaster"
                 ],

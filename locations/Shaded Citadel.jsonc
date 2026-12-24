@@ -656,7 +656,7 @@
             },
             {
                 "name": "Safari Token",
-                "access_rules": [
+                "visibility_rules": [
                     "MSC"
                 ],
                 "sections": [
@@ -1156,7 +1156,7 @@
                     {
                         "name": "Chatlog",
                         "access_rules": [
-                            "spearmaster,[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"
+                            "[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"
                         ],
                         "visibility_rules": [
                             "spearmaster"
@@ -1179,7 +1179,7 @@
                     {
                         "name": "Chatlog",
                         "access_rules": [
-                            "spearmaster,[Shaded_Citadel_SL-access],Shaded_Citadel_SL-ool"
+                            "[Shaded_Citadel_SL-access],Shaded_Citadel_SL-ool"
                         ],
                         "visibility_rules": [
                             "spearmaster"
@@ -1209,7 +1209,7 @@
             {
                 "name": "Dev Token Riv",
                 "access_rules": [
-                    "riv,[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"
+                    "[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"
                 ],
                 "visibility_rules": [
                     "riv"

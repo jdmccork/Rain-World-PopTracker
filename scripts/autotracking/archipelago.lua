@@ -199,7 +199,7 @@ function onClear(slot_data)
         for _, location_table in ipairs(mapping_entry) do
             for _, location_code in ipairs(mapping_entry) do
                 if AUTOTRACKER_ENABLE_DEBUG_LOGGING_AP then
-                    -- apprint(string.format("onClear: clearing location %s", location_code))
+                    apprint(string.format("onClear: clearing location %s", location_code))
                 end
                 if location_code:sub(1, 1) == "@" then
                     local obj = Tracker:FindObjectForCode(location_code)
@@ -244,8 +244,7 @@ function onClear(slot_data)
     Tracker.BulkUpdate = false
     CONNECTION_STATUS = false
 
-    -- update_region_logic()
-    print(dump_table(slot_data))
+    apprint(dump_table(slot_data))
 end
 
 -- called when an item gets collected

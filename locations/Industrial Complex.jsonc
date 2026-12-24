@@ -15,9 +15,6 @@
                     },
                     {
                         "name": "Safari Token",
-                        "access_rules": [
-                            "MSC"
-                        ],
                         "visibility_rules": [
                             "MSC"
                         ],
@@ -1097,7 +1094,7 @@
     {
         "name": "Industrial Dev Tokens",
         "access_rules": [
-            "[Industrial_Complex-access],Industrial_Complex-ool,MSC"
+            "[Industrial_Complex-access],Industrial_Complex-ool"
         ],
         "visibility_rules": [
             "MSC,devchecks"

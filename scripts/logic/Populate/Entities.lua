@@ -28,7 +28,6 @@ function create_objects()
     local flowers = {"monk", "survivor", "riv", "gourmand", "arti", "spearmaster", "saint", "inv"}
         
     return {
-        -- TODO: Neuron fly will need special logic, specifically for hunter
         Placeable:new("Shore", "neuronfly", {"monk", "monk_msc", "survivor", "survivor_msc", "hunter_msc", "hunter", "gourmand", "saint", "inv"}),
         Placeable:new("Memory_Conflux", "neuronfly", {"monk", "monk_msc", "survivor", "survivor_msc", "hunter_msc", "hunter", "riv", "gourmand", "arti", "spearmaster", "saint", "inv"}),
         Placeable:new("Metropolis", "neuronfly", {"arti"}),

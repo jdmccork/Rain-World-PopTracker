@@ -2232,7 +2232,7 @@
             {
                 "name": "Shelter S09",
                 "access_rules": [
-                    "MSC,[Chasm-access],Chasm-ool"
+                    "[Chasm-access],Chasm-ool"
                 ],
                 "visibility_rules": [
                     "MSC"

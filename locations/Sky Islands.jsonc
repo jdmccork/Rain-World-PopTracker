@@ -607,9 +607,6 @@
                 "visibility_rules": [
                     "MSC,notinv"
                 ],
-                "access_rules": [
-                    "MSC"
-                ],
                 "sections": [
                     {
                         "name": "Safari Token",
@@ -840,9 +837,6 @@
             },
             {
                 "name": "Dark Purple Pearl",
-                "access_rules": [
-                    "MSC"
-                ],
                 "visibility_rules": [
                     "MSC,notinv"
                 ],
@@ -898,9 +892,6 @@
             },
             {
                 "name": "Dark Magenta Pearl",
-                "access_rules": [
-                    "MSC"
-                ],
                 "visibility_rules": [
                     "MSC,notinv"
                 ],
@@ -1016,7 +1007,7 @@
             },
             {
                 "name": "Vulture Mask Token",
-                "access_rules": [
+                "visibility_rules": [
                     "MSC"
                 ],
                 "sections": [
@@ -1207,7 +1198,7 @@
             },
             {
                 "name": "Dandelion Peach Token",
-                "access_rules": [
+                "visibility_rules": [
                     "MSC"
                 ],
                 "sections": [
@@ -1251,9 +1242,6 @@
             },
             {
                 "name": "Broadcast SI2",
-                "access_rules": [
-                    "spearmaster"
-                ],
                 "visibility_rules": [
                     "spearmaster"
                 ],
@@ -1274,9 +1262,6 @@
             },
             {
                 "name": "Broadcast SI3",
-                "access_rules": [
-                    "spearmaster"
-                ],
                 "visibility_rules": [
                     "spearmaster"
                 ],
@@ -1297,9 +1282,6 @@
             },
             {
                 "name": "Broadcast SI4",
-                "access_rules": [
-                    "spearmaster"
-                ],
                 "visibility_rules": [
                     "spearmaster"
                 ],

@@ -80,8 +80,8 @@
                             "^$getFood|jellyfish"
                         ],
                         "visibility_rules": [
-                            "notsaint,notspearmaster"
-                        ]
+                            "$hasFood|jellyfish"
+                        ],
                     },
                     {
                         "name": "Jetfish",

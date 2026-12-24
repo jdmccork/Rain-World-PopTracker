@@ -2177,7 +2177,7 @@
                     "[Submerged-access],Submerged-ool"
                 ],
                 "visibility_rules": [
-                    "MSC"
+                    "MSC,$submergedvis"
                 ],
                 "sections": [
                     {
