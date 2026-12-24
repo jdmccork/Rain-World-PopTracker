@@ -1,0 +1,69 @@
+{
+    "Gate-grid": {
+        "type": "array",
+        "orientation": "vertical",
+        "margin": "0,0",
+        "content": [
+            {
+                "type": "array",
+                "orientation": "horizontal",
+                "margin": "0,0",
+                "content": [
+                    {
+                        "type": "itemgrid",
+                        "item_margin": "5, 5",
+                        "h_alignment": "left",
+                        "rows": [
+                            [
+                                "Warp-Aether_Ridge-Coral_Caves",
+                                "Warp-Aether_Ridge-Migration_Path",
+                                "Warp-Aether_Ridge-Shrouded_Stacks",
+                                "Warp-Aether_Ridge-Sunbaked_Alley",
+                                "Warp-Aether_Ridge-Torrential_Railways",
+                                "Warp-Badlands-Migration_Path",
+                                "Warp-Cold_Storage-Migration_Path"
+                            ],
+                            [
+                                "Warp-Cold_Storage-Shrouded_Stacks",
+                                "Warp-Cold_Storage-Stormy_Coast",
+                                "Warp-Cold_Storage-The_Surface",
+                                "Warp-Cold_Storage-Unfortunate_Evolution",
+                                "Warp-Coral_Caves-Rusted_Wrecks",
+                                "Warp-Fetid_Glen-Fractured_Gateways",
+                                "Warp-Heat_Ducts-Torrid_Desert"
+                            ],
+                            [
+                                "Warp-Pillar_Grove-Coral_Caves",
+                                "Warp-Pillar_Grove-Shrouded_Stacks",
+                                "Warp-Pillar_Grove-Torrential_Railways",
+                                "Warp-Rusted_Wrecks-Desolate_Tract",
+                                "Warp-Rusted_Wrecks-Sunbaked_Alley",
+                                "Warp-Salination-Fetid_Glen",
+                                "Warp-Salination-Heat_Ducts"
+                            ],
+                            [
+                                "Warp-Signal_Spires-Verdant_Waterways",
+                                "Warp-The_Surface-Desolate_Tract",
+                                "Warp-The_Surface-Shrouded_Stacks",
+                                "Warp-The_Surface-Torrid_Desert",
+                                "Warp-Turbulent_Pump-Verdant_Waterways",
+                                "",
+                                "",
+                                "",
+                                "",
+                                "",
+                                "",
+                                "",
+                                "",
+                                "",
+                                "",
+                                "",
+                                ""
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

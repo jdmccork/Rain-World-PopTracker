@@ -1,33 +1,47 @@
 [
     {
         "name": "Shaded Citadel",
-        "children":[
+        "children": [
             {
                 "name": "Shaded Citadel",
                 "sections": [
                     {
                         "name": "Echo",
-                        "access_rules": ["[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool,$echoaccess"],
+                        "access_rules": [
+                            "[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool,$echoaccess"
+                        ],
                         "chest_unopened_img": "images/icons/Echo.png",
                         "chest_opened_img": "images/gathered/Echo.png"
                     },
                     {
                         "name": "Level Token",
-                        "access_rules": ["[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"],
+                        "access_rules": [
+                            "[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"
+                        ],
                         "chest_unopened_img": "images/icons/Level Token.png",
                         "chest_opened_img": "images/gathered/Level Token.png"
                     },
                     {
                         "name": "Safari Token",
-                        "visibility_rules": ["MSC"],
-                        "access_rules": ["[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"],
+                        "visibility_rules": [
+                            "MSC"
+                        ],
+                        "access_rules": [
+                            "[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"
+                        ],
                         "chest_unopened_img": "images/icons/Safari Token.png",
                         "chest_opened_img": "images/gathered/Safari Token.png"
                     },
                     {
                         "name": "Pearl",
-                        "access_rules": ["[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"],
-                        "visibility_rules": ["MSC","survivor","hunter"],
+                        "access_rules": [
+                            "[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"
+                        ],
+                        "visibility_rules": [
+                            "MSC",
+                            "survivor",
+                            "hunter"
+                        ],
                         "chest_unopened_img": "images/icons/Deep Magenta Pearl.png",
                         "chest_opened_img": "images/gathered/Pearl.png"
                     },
@@ -41,7 +55,9 @@
                     },
                     {
                         "name": "Coalescipede Token",
-                        "access_rules": ["[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"],
+                        "access_rules": [
+                            "[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"
+                        ],
                         "chest_unopened_img": "images/icons/Coalescipede.png",
                         "chest_opened_img": "images/gathered/Coalescipede.png"
                     },
@@ -79,7 +95,9 @@
                     },
                     {
                         "name": "Lantern Token",
-                        "access_rules": ["[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"],
+                        "access_rules": [
+                            "[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"
+                        ],
                         "chest_unopened_img": "images/icons/Lantern.png",
                         "chest_opened_img": "images/gathered/Lantern.png"
                     },
@@ -172,7 +190,7 @@
                         "ref": "Shaded Shelters/Shelter S11/Shelter"
                     }
                 ],
-                "map_locations":[
+                "map_locations": [
                     {
                         "size": 48,
                         "shape": "rect",
@@ -638,7 +656,9 @@
             },
             {
                 "name": "Safari Token",
-                "access_rules": ["MSC"],
+                "visibility_rules": [
+                    "MSC"
+                ],
                 "sections": [
                     {
                         "name": "Safari Token",
@@ -1135,8 +1155,12 @@
                 "sections": [
                     {
                         "name": "Chatlog",
-                        "access_rules": ["spearmaster,[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"],
-                        "visibility_rules":["spearmaster"],
+                        "access_rules": [
+                            "[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"
+                        ],
+                        "visibility_rules": [
+                            "spearmaster"
+                        ],
                         "chest_unopened_img": "images/icons/Overseer.png",
                         "chest_opened_img": "images/gathered/Overseer.png"
                     }
@@ -1155,9 +1179,11 @@
                     {
                         "name": "Chatlog",
                         "access_rules": [
-                            "spearmaster,[Shaded_Citadel_SL-access],Shaded_Citadel_SL-ool"
+                            "[Shaded_Citadel_SL-access],Shaded_Citadel_SL-ool"
                         ],
-                        "visibility_rules": ["spearmaster"],
+                        "visibility_rules": [
+                            "spearmaster"
+                        ],
                         "chest_unopened_img": "images/icons/Overseer.png",
                         "chest_opened_img": "images/gathered/Overseer.png"
                     }
@@ -1174,14 +1200,20 @@
     },
     {
         "name": "Shaded Dev Tokens",
-        "visibility_rules": ["MSC,devchecks"],
+        "visibility_rules": [
+            "MSC,devchecks"
+        ],
         "chest_unopened_img": "images/icons/Dev Token.png",
         "chest_opened_img": "images/gathered/Dev Token.png",
         "children": [
             {
                 "name": "Dev Token Riv",
-                "access_rules": ["riv,[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"],
-                "visibility_rules": ["riv"],
+                "access_rules": [
+                    "[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"
+                ],
+                "visibility_rules": [
+                    "riv"
+                ],
                 "sections": [
                     {
                         "name": "Dev Token"
@@ -1197,8 +1229,12 @@
             },
             {
                 "name": "Dev Token Gourmand",
-                "access_rules": ["gourmand,[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"],
-                "visibility_rules": ["gourmand"],
+                "access_rules": [
+                    "[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"
+                ],
+                "visibility_rules": [
+                    "gourmand"
+                ],
                 "sections": [
                     {
                         "name": "Dev Token"
@@ -1214,8 +1250,12 @@
             },
             {
                 "name": "Dev Token E03",
-                "access_rules": ["inv"],
-                "visibility_rules": ["inv"],
+                "access_rules": [
+                    "[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"
+                ],
+                "visibility_rules": [
+                    "inv"
+                ],
                 "sections": [
                     {
                         "name": "Dev Token"
@@ -1231,8 +1271,12 @@
             },
             {
                 "name": "Dev Token E01",
-                "access_rules": ["[Shaded_Citadel_UW-access],Shaded_Citadel_UW-ool"],
-                "visibility_rules": ["notriv"],
+                "access_rules": [
+                    "[Shaded_Citadel_UW-access],Shaded_Citadel_UW-ool"
+                ],
+                "visibility_rules": [
+                    "notriv"
+                ],
                 "sections": [
                     {
                         "name": "Dev Token"
@@ -1278,7 +1322,9 @@
             },
             {
                 "name": "Dev Token A21",
-                "access_rules": ["[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"],
+                "access_rules": [
+                    "[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"
+                ],
                 "sections": [
                     {
                         "name": "Dev Token"
@@ -1329,7 +1375,9 @@
             },
             {
                 "name": "Dev Token E05",
-                "access_rules": ["[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"],
+                "access_rules": [
+                    "[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"
+                ],
                 "sections": [
                     {
                         "name": "Dev Token"
@@ -1382,13 +1430,17 @@
     },
     {
         "name": "Shaded Karma Flowers",
-        "visibility_rules": ["flowerchecks,nothunter"],
+        "visibility_rules": [
+            "flowerchecks,nothunter"
+        ],
         "chest_unopened_img": "images/icons/Karma Flower.png",
         "chest_opened_img": "images/gathered/Karma Flower.png",
         "children": [
             {
                 "name": "Flower E05",
-                "access_rules": ["[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"],
+                "access_rules": [
+                    "[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"
+                ],
                 "sections": [
                     {
                         "name": "Karma Flower"
@@ -1444,7 +1496,9 @@
             },
             {
                 "name": "Flower B16",
-                "access_rules": ["[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"],
+                "access_rules": [
+                    "[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"
+                ],
                 "sections": [
                     {
                         "name": "Karma Flower"
@@ -1500,7 +1554,9 @@
             },
             {
                 "name": "Flower D02",
-                "access_rules": ["[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"],
+                "access_rules": [
+                    "[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"
+                ],
                 "sections": [
                     {
                         "name": "Karma Flower"
@@ -1558,7 +1614,9 @@
     },
     {
         "name": "Shaded Shelters",
-        "visibility_rules": ["sheltersanity"],
+        "visibility_rules": [
+            "sheltersanity"
+        ],
         "chest_unopened_img": "images/icons/Shelter.png",
         "chest_opened_img": "images/gathered/Shelter.png",
         "children": [
@@ -1643,7 +1701,9 @@
             },
             {
                 "name": "Shelter S02",
-                "access_rules": ["[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"],
+                "access_rules": [
+                    "[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -1799,7 +1859,9 @@
             },
             {
                 "name": "Shelter S04",
-                "access_rules": ["[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"],
+                "access_rules": [
+                    "[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -1876,7 +1938,7 @@
             },
             {
                 "name": "Shelter S05",
-                "access_rules": [                    
+                "access_rules": [
                     "[Shaded_Citadel_SL-access],Shaded_Citadel_SL-ool"
                 ],
                 "sections": [
@@ -1955,7 +2017,9 @@
             },
             {
                 "name": "Shelter S06",
-                "access_rules": ["[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"],
+                "access_rules": [
+                    "[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -2032,7 +2096,9 @@
             },
             {
                 "name": "Shelter S07",
-                "access_rules": ["[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"],
+                "access_rules": [
+                    "[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -2109,7 +2175,9 @@
             },
             {
                 "name": "Shelter S08",
-                "access_rules": ["[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"],
+                "access_rules": [
+                    "[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -2186,7 +2254,7 @@
             },
             {
                 "name": "Shelter S09",
-                "access_rules": [                    
+                "access_rules": [
                     "[Shaded_Citadel_UW-access],Shaded_Citadel_UW-ool"
                 ],
                 "sections": [
@@ -2265,7 +2333,9 @@
             },
             {
                 "name": "Shelter S10",
-                "access_rules": ["[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"],
+                "access_rules": [
+                    "[Shaded_Citadel_Dark-access],Shaded_Citadel_Dark-ool"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -2344,9 +2414,10 @@
                 "name": "Shelter S11",
                 "access_rules": [
                     "[Shaded_Citadel_GW-access],Shaded_Citadel_GW-ool"
-
                 ],
-                "visibility_rules": ["MSC"],
+                "visibility_rules": [
+                    "MSC"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"

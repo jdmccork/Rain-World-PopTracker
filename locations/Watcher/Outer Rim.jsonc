@@ -1,0 +1,383 @@
+[
+    {
+        "name": "Outer Rim",
+        "access_rules": [
+            "[Outer_Rim-access],Outer_Rim-ool"
+        ],
+        "children": [
+            {
+                "name": "Prince",
+                "children": [
+                    {
+                        "name": "Prince Encounters",
+                        "sections": [
+                            {
+                                "name": "Encounter #1",
+                                "access_rules": [
+                                    "[Outer_Rim_Ripple3-access],Outer_Rim_Ripple3-ool"
+                                ]
+                            },
+                            {
+                                "name": "Encounter #2",
+                                "access_rules": [
+                                    "[Outer_Rim_Ripple5-access],Outer_Rim_Ripple5-ool"
+                                ]
+                            },
+                            {
+                                "name": "Encounter #3",
+                                "access_rules": [
+                                    "[Outer_Rim_Ripple7-access],Outer_Rim_Ripple7-ool"
+                                ]
+                            },
+                            {
+                                "name": "Encounter #4",
+                                "access_rules": [
+                                    "[Outer_Rim_Ripple9-access],Outer_Rim_Ripple9-ool"
+                                ]
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Outer_Rim",
+                                "x": 35,
+                                "y": 646
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Elder Ripple Spawn",
+                "chest_unopened_img": "images/items/Dial Warp.png",
+                "chest_opened_img": "images/gathered/Dial Warp.png",
+                "children": [
+                    {
+                        "name": "Meet Elder Ripple Spawn",
+                        "access_rules": [
+                            "[Outer_Rim_Egg-access],Outer_Rim_Egg-ool"
+                        ],
+                        "sections": [
+                            {
+                                "name": "Meet Elder Ripple"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Outer_Rim",
+                                "x": 3158,
+                                "y": 82
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Pearl",
+                "chest_unopened_img": "images/icons/Light Pink Pearl.png",
+                "chest_opened_img": "images/gathered/Pearl.png",
+                "children": [
+                    {
+                        "name": "Pearl - WORA",
+                        "access_rules": [
+                            "[Outer_Rim_City-access],Outer_Rim_City-ool"
+                        ],
+                        "sections": [
+                            {
+                                "name": "WORA"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Outer_Rim",
+                                "x": 1843,
+                                "y": 509
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Arena Token",
+                "chest_unopened_img": "images/icons/Arena Token.png",
+                "chest_opened_img": "images/gathered/Arena Token.png",
+                "children": [
+                    {
+                        "name": "Arena Token - Watcher",
+                        "access_rules": [
+                            "[Outer_Rim_Egg-access],Outer_Rim_Egg-ool"
+                        ],
+                        "sections": [
+                            {
+                                "name": "Watcher"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Outer_Rim",
+                                "x": 3217,
+                                "y": 59
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Shelter",
+                "visibility_rules": "sheltersanity",
+                "chest_unopened_img": "images/icons/Shelter.png",
+                "chest_opened_img": "images/gathered/Shelter.png",
+                "children": [
+                    {
+                        "name": "Shelter - WORA_S01",
+                        "access_rules": [
+                            "[Outer_Rim_City-access],Outer_Rim_City-ool"
+                        ],
+                        "sections": [
+                            {
+                                "name": "WORA_S01"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Outer_Rim",
+                                "x": 1421,
+                                "y": 822
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Shelter - WORA_S04",
+                        "access_rules": [
+                            "[Outer_Rim_Egg-access],Outer_Rim_Egg-ool"
+                        ],
+                        "sections": [
+                            {
+                                "name": "WORA_S04"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Outer_Rim",
+                                "x": 2786,
+                                "y": 525
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Shelter - WORA_S02",
+                        "access_rules": [
+                            "[Outer_Rim_Egg-access],Outer_Rim_Egg-ool"
+                        ],
+                        "sections": [
+                            {
+                                "name": "WORA_S02"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Outer_Rim",
+                                "x": 2438,
+                                "y": 686
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Shelter - WORA_S03",
+                        "access_rules": [
+                            "[Outer_Rim_Throne-access],Outer_Rim_Throne-ool"
+                        ],
+                        "sections": [
+                            {
+                                "name": "WORA_S03"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Outer_Rim",
+                                "x": 1003,
+                                "y": 999
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Shelter - WORA_THRONES01",
+                        "access_rules": [
+                            "[Outer_Rim_Ripple9-access],Outer_Rim_Ripple9-ool"
+                        ],
+                        "sections": [
+                            {
+                                "name": "WORA_THRONES01"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Outer_Rim",
+                                "x": 292,
+                                "y": 722
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Shelter - WORA_S05",
+                        "access_rules": [
+                            "[Outer_Rim_City-access],Outer_Rim_City-ool"
+                        ],
+                        "sections": [
+                            {
+                                "name": "WORA_S05"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Outer_Rim",
+                                "x": 1743,
+                                "y": 693
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Fixed Warp",
+                "chest_unopened_img": "images/icons/Warp.png",
+                "chest_opened_img": "images/gathered/Warp.png",
+                "children": [
+                    {
+                        "name": "Fixed Warp - WORA_EGG04",
+                        "access_rules": [
+                            "[Outer_Rim_Egg-access],Outer_Rim_Egg-ool"
+                        ],
+                        "sections": [
+                            {
+                                "name": "WORA_EGG04"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Outer_Rim",
+                                "x": 3256,
+                                "y": 209
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Fixed Warp - WORA_STARCATCHER03",
+                        "access_rules": [
+                            "[Outer_Rim_City-access],Outer_Rim_City-ool"
+                        ],
+                        "sections": [
+                            {
+                                "name": "WORA_STARCATCHER03"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Outer_Rim",
+                                "x": 1900,
+                                "y": 488
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Karma Flower",
+                "visibility_rules": "flowerchecks",
+                "chest_unopened_img": "images/icons/Karma Flower.png",
+                "chest_opened_img": "images/gathered/Karma Flower.png",
+                "children": [
+                    {
+                        "name": "Karma Flower - WORA_THRONE05",
+                        "access_rules": [
+                            "[Outer_Rim_Ripple5-access],Outer_Rim_Ripple5-ool"
+                        ],
+                        "sections": [
+                            {
+                                "name": "WORA_THRONE05"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Outer_Rim",
+                                "x": 118,
+                                "y": 807
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Karma Flower - WORA_THRONE10",
+                        "access_rules": [
+                            "[Outer_Rim_Ripple3-access],Outer_Rim_Ripple3-ool"
+                        ],
+                        "sections": [
+                            {
+                                "name": "WORA_THRONE10"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Outer_Rim",
+                                "x": 272,
+                                "y": 838
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Karma Flower - WORA_THRONE07",
+                        "access_rules": [
+                            "[Outer_Rim_Ripple7-access],Outer_Rim_Ripple7-ool"
+                        ],
+                        "sections": [
+                            {
+                                "name": "WORA_THRONE07"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Outer_Rim",
+                                "x": 313,
+                                "y": 758
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Karma Flower - WORA_THRONE09",
+                        "access_rules": [
+                            "[Outer_Rim_Ripple9-access],Outer_Rim_Ripple9-ool"
+                        ],
+                        "sections": [
+                            {
+                                "name": "WORA_THRONE09"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Outer_Rim",
+                                "x": 114,
+                                "y": 739
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Karma Flower - WORA_AI",
+                        "access_rules": [
+                            "[Outer_Rim_Throne-access],Outer_Rim_Throne-ool"
+                        ],
+                        "sections": [
+                            {
+                                "name": "WORA_AI"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Outer_Rim",
+                                "x": 160,
+                                "y": 662
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

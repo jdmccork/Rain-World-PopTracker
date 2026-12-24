@@ -1,0 +1,239 @@
+[
+    {
+        "name": "Fractured Gateways",
+        "access_rules": [
+            "[Fractured_Gateways-access],Fractured_Gateways-ool"
+        ],
+        "children": [
+            {
+                "name": "Level Token",
+                "chest_unopened_img": "images/icons/Level Token.png",
+                "chest_opened_img": "images/gathered/Level Token.png",
+                "children": [
+                    {
+                        "name": "Level Token - WVWB",
+                        "access_rules": [
+                            "jump-perk",
+                            "ripple4"
+                        ],
+                        "sections": [
+                            {
+                                "name": "WVWB"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Fractured_Gateways",
+                                "x": 521,
+                                "y": 58,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Arena Token",
+                "chest_unopened_img": "images/icons/Arena Token.png",
+                "chest_opened_img": "images/gathered/Arena Token.png",
+                "children": [
+                    {
+                        "name": "Arena Token - AltSkyWhale",
+                        "sections": [
+                            {
+                                "name": "AltSkyWhale"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Fractured_Gateways",
+                                "x": 1185,
+                                "y": 333,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Shelter",
+                "visibility_rules": "sheltersanity",
+                "chest_unopened_img": "images/icons/Shelter.png",
+                "chest_opened_img": "images/gathered/Shelter.png",
+                "children": [
+                    {
+                        "name": "Shelter - WVWB_S01",
+                        "sections": [
+                            {
+                                "name": "WVWB_S01"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Fractured_Gateways",
+                                "x": 1283,
+                                "y": 397,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Shelter - WVWB_S02",
+                        "sections": [
+                            {
+                                "name": "WVWB_S02"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Fractured_Gateways",
+                                "x": 209,
+                                "y": 126,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Fixed Warp",
+                "chest_unopened_img": "images/icons/Warp.png",
+                "chest_opened_img": "images/gathered/Warp.png",
+                "children": [
+                    {
+                        "name": "Fixed Warp - WVWB_B02",
+                        "sections": [
+                            {
+                                "name": "WVWB_B02"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Fractured_Gateways",
+                                "x": 778,
+                                "y": 212,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Fixed Warp - WVWB_E01",
+                        "sections": [
+                            {
+                                "name": "WVWB_E01"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Fractured_Gateways",
+                                "x": 1618,
+                                "y": 441,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Fixed Warp - WVWB_A04",
+                        "chest_unopened_img": "images/icons/Warp Echo.png",
+                        "sections": [
+                            {
+                                "name": "WVWB_A04"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Fractured_Gateways",
+                                "x": 141,
+                                "y": 132,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Spinning Top",
+                "chest_unopened_img": "images/icons/Spinning Top.png",
+                "chest_opened_img": "images/gathered/Spinning Top.png",
+                "children": [
+                    {
+                        "name": "Spinning Top - Fractured Gateways",
+                        "sections": [
+                            {
+                                "name": "Fractured Gateways"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Fractured_Gateways",
+                                "x": 118,
+                                "y": 126,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Karma Flower",
+                "chest_unopened_img": "images/icons/Karma Flower.png",
+                "chest_opened_img": "images/gathered/Karma Flower.png",
+                "visibility_rules": "flowerchecks",
+                "children": [
+                    {
+                        "name": "Karma Flower - WVWB_B04",
+                        "sections": [
+                            {
+                                "name": "WVWB_B04"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Fractured_Gateways",
+                                "x": 977,
+                                "y": 380,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Karma Flower - WVWB_D01",
+                        "sections": [
+                            {
+                                "name": "WVWB_D01"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Fractured_Gateways",
+                                "x": 889,
+                                "y": 229,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

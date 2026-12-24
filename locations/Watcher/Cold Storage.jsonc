@@ -1,0 +1,400 @@
+[
+    {
+        "name": "Cold Storage",
+        "access_rules": [
+            "[Cold_Storage-access],Cold_Storage-ool"
+        ],
+        "children": [
+            {
+                "name": "Pearl",
+                "chest_unopened_img": "images/icons/Light Pink Pearl.png",
+                "chest_opened_img": "images/gathered/Pearl.png",
+                "children": [
+                    {
+                        "name": "Pearl - TEXT_STARDUST",
+                        "sections": [
+                            {
+                                "name": "TEXT_STARDUST"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Cold_Storage",
+                                "x": 194,
+                                "y": 446,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Arena Token",
+                "chest_unopened_img": "images/icons/Arena Token.png",
+                "chest_opened_img": "images/gathered/Arena Token.png",
+                "children": [
+                    {
+                        "name": "Arena Token - ProtoLizard",
+                        "access_rules": [
+                            "jump-perk",
+                            "ripple4"
+                        ],
+                        "sections": [
+                            {
+                                "name": "ProtoLizard"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Cold_Storage",
+                                "x": 38,
+                                "y": 525,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Level Token",
+                "chest_unopened_img": "images/icons/Level Token.png",
+                "chest_opened_img": "images/gathered/Level Token.png",
+                "children": [
+                    {
+                        "name": "Level Token - WARD",
+                        "sections": [
+                            {
+                                "name": "WARD"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Cold_Storage",
+                                "x": 331,
+                                "y": 311,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Shelter",
+                "visibility_rules": "sheltersanity",
+                "chest_unopened_img": "images/icons/Shelter.png",
+                "chest_opened_img": "images/gathered/Shelter.png",
+                "children": [
+                    {
+                        "name": "Shelter - WARD_S19",
+                        "sections": [
+                            {
+                                "name": "WARD_S19"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Cold_Storage",
+                                "x": 381,
+                                "y": 885,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Shelter - WARD_S23",
+                        "sections": [
+                            {
+                                "name": "WARD_S23"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Cold_Storage",
+                                "x": 239,
+                                "y": 524,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Shelter - WARD_S07",
+                        "sections": [
+                            {
+                                "name": "WARD_S07"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Cold_Storage",
+                                "x": 369,
+                                "y": 408,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Shelter - WARD_S09",
+                        "sections": [
+                            {
+                                "name": "WARD_S09"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Cold_Storage",
+                                "x": 612,
+                                "y": 281,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Shelter - WARD_S13",
+                        "sections": [
+                            {
+                                "name": "WARD_S13"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Cold_Storage",
+                                "x": 508,
+                                "y": 501,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Fixed Warp",
+                "chest_unopened_img": "images/icons/Warp.png",
+                "chest_opened_img": "images/gathered/Warp.png",
+                "children": [
+                    {
+                        "name": "Fixed Warp - WARD_E01",
+                        "sections": [
+                            {
+                                "name": "WARD_E01"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Cold_Storage",
+                                "x": 568,
+                                "y": 427,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Fixed Warp - WARD_E09",
+                        "sections": [
+                            {
+                                "name": "WARD_E09"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Cold_Storage",
+                                "x": 857,
+                                "y": 343,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Fixed Warp - WARD_E33",
+                        "sections": [
+                            {
+                                "name": "WARD_E33"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Cold_Storage",
+                                "x": 301,
+                                "y": 78,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Fixed Warp - WARD_E12",
+                        "sections": [
+                            {
+                                "name": "WARD_E12"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Cold_Storage",
+                                "x": 809,
+                                "y": 286,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Fixed Warp - WARD_R10",
+                        "sections": [
+                            {
+                                "name": "WARD_R10"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Cold_Storage",
+                                "x": 429,
+                                "y": 892,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Fixed Warp - WARD_B41",
+                        "sections": [
+                            {
+                                "name": "WARD_B41"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Cold_Storage",
+                                "x": 788,
+                                "y": 517,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Karma Flower",
+                "visibility_rules": "flowerchecks",
+                "chest_unopened_img": "images/icons/Karma Flower.png",
+                "chest_opened_img": "images/gathered/Karma Flower.png",
+                "children": [
+                    {
+                        "name": "Karma Flower - WARD_R16",
+                        "sections": [
+                            {
+                                "name": "WARD_R16"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Cold_Storage",
+                                "x": 516,
+                                "y": 566,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Karma Flower - WARD_R20",
+                        "sections": [
+                            {
+                                "name": "WARD_R20"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Cold_Storage",
+                                "x": 438,
+                                "y": 814,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Karma Flower - WARD_E01",
+                        "sections": [
+                            {
+                                "name": "WARD_E01"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Cold_Storage",
+                                "x": 622,
+                                "y": 420,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Karma Flower - WARD_E15",
+                        "sections": [
+                            {
+                                "name": "WARD_E15"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Cold_Storage",
+                                "x": 661,
+                                "y": 442,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Karma Flower - WARD_E20",
+                        "sections": [
+                            {
+                                "name": "WARD_E20"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Cold_Storage",
+                                "x": 539,
+                                "y": 293,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

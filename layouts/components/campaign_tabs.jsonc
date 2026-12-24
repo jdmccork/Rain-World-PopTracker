@@ -27,10 +27,12 @@
                 }
             },
             {
-              "title": "Achievements",
-              "content": {
+                "title": "Passages",
+                "content": {
                     "type": "map",
-                    "maps": ["Achievements"]
+                    "maps": [
+                        "Passages"
+                    ]
                 }
             }
         ]

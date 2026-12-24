@@ -1,0 +1,58 @@
+[
+    {
+        "name": "Decaying Tunnels",
+        "access_rules": [
+            "[Decaying_Tunnels-access],Decaying_Tunnels-ool"
+        ],
+        "visibility_rules": [
+            "full_rotted"
+        ],
+        "children": [
+            {
+                "name": "Shelter",
+                "visibility_rules": "sheltersanity",
+                "chest_unopened_img": "images/icons/Shelter.png",
+                "chest_opened_img": "images/gathered/Shelter.png",
+                "children": [
+                    {
+                        "name": "Shelter - WDSR_S04",
+                        "sections": [
+                            {
+                                "name": "WDSR_S04"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Decaying_Tunnels",
+                                "x": 260,
+                                "y": 94
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Fixed Warp",
+                "chest_unopened_img": "images/icons/Warp.png",
+                "chest_opened_img": "images/gathered/Warp.png",
+                "children": [
+                    {
+                        "name": "Fixed Warp - WDSR_A25",
+                        "sections": [
+                            {
+                                "name": "WDSR_A25"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Decaying_Tunnels",
+                                "x": 265,
+                                "y": 199
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

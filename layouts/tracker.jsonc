@@ -5,13 +5,8 @@
     "h_alignment": "left",
     "content": [
       {
-        "type": "group",
-        "header": "Settings",
-        "dock": "bottom",
-        "content": {
-          "type": "layout",
-          "key": "popoutsettings"
-        }
+        "type": "layout",
+        "key": "popoutsettings"
       }
     ]
   },
@@ -40,7 +35,7 @@
             },
             {
               "type": "group",
-              "header": "Gates",
+              "header": "Gates/Warps",
               "dock": "left",
               "content": {
                 "type": "layout",

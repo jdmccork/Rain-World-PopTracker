@@ -1,14 +1,18 @@
 [
     {
         "name": "Sky Islands",
-        "access_rules": ["[Sky_Islands-access],Sky_Islands-ool"],
+        "access_rules": [
+            "[Sky_Islands-access],Sky_Islands-ool"
+        ],
         "children": [
             {
                 "name": "Sky Islands",
                 "sections": [
                     {
                         "name": "Echo",
-                        "access_rules": ["$echoaccess"],
+                        "access_rules": [
+                            "$echoaccess"
+                        ],
                         "chest_unopened_img": "images/icons/Echo.png",
                         "chest_opened_img": "images/gathered/Echo.png"
                     },
@@ -19,7 +23,9 @@
                     },
                     {
                         "name": "Safari Token",
-                        "visibility_rules": ["MSC,notinv"],
+                        "visibility_rules": [
+                            "MSC,notinv"
+                        ],
                         "chest_unopened_img": "images/icons/Safari Token.png",
                         "chest_opened_img": "images/gathered/Safari Token.png"
                     },
@@ -45,7 +51,9 @@
                     },
                     {
                         "name": "Vulture Mask Token",
-                        "visibility_rules": ["MSC"],
+                        "visibility_rules": [
+                            "MSC"
+                        ],
                         "chest_unopened_img": "images/icons/Vulture Mask.png",
                         "chest_opened_img": "images/gathered/Vulture Mask.png"
                     },
@@ -596,8 +604,9 @@
             },
             {
                 "name": "Safari Token",
-                "visibility_rules": ["MSC,notinv"],
-                "access_rules": ["MSC"],
+                "visibility_rules": [
+                    "MSC,notinv"
+                ],
                 "sections": [
                     {
                         "name": "Safari Token",
@@ -671,13 +680,17 @@
                     },
                     {
                         "name": "Chatlog SI0",
-                        "visibility_rules": ["spearmaster"],
+                        "visibility_rules": [
+                            "spearmaster"
+                        ],
                         "chest_unopened_img": "images/icons/Overseer.png",
                         "chest_opened_img": "images/gathered/Overseer.png"
                     },
                     {
                         "name": "Chatlog SI1",
-                        "visibility_rules": ["spearmaster"],
+                        "visibility_rules": [
+                            "spearmaster"
+                        ],
                         "chest_unopened_img": "images/icons/Overseer.png",
                         "chest_opened_img": "images/gathered/Overseer.png"
                     }
@@ -687,62 +700,62 @@
                         "map": "Vanilla_Monk_Sky_Islands",
                         "x": 698,
                         "y": 62
-                      },
-                      {
+                    },
+                    {
                         "map": "MSC_Monk_Sky_Islands",
                         "x": 729,
                         "y": 107
-                      },
-                      {
+                    },
+                    {
                         "map": "Vanilla_Survivor_Sky_Islands",
                         "x": 698,
                         "y": 62
-                      },
-                      {
+                    },
+                    {
                         "map": "MSC_Survivor_Sky_Islands",
                         "x": 729,
                         "y": 107
-                      },
-                      {
+                    },
+                    {
                         "map": "Vanilla_Hunter_Sky_Islands",
                         "x": 698,
                         "y": 62
-                      },
-                      {
+                    },
+                    {
                         "map": "MSC_Hunter_Sky_Islands",
                         "x": 729,
                         "y": 107
-                      },
-                      {
+                    },
+                    {
                         "map": "Gourmand_Sky_Islands",
                         "x": 729,
                         "y": 107
-                      },
-                      {
+                    },
+                    {
                         "map": "Arti_Sky_Islands",
                         "x": 729,
                         "y": 107
-                      },
-                      {
+                    },
+                    {
                         "map": "Riv_Sky_Islands",
                         "x": 729,
                         "y": 107
-                      },
-                      {
+                    },
+                    {
                         "map": "Spear_Sky_Islands",
                         "x": 725,
                         "y": 62
-                      },
-                      {
+                    },
+                    {
                         "map": "Saint_Sky_Islands",
                         "x": 725,
                         "y": 71
-                      },
-                      {
+                    },
+                    {
                         "map": "Inv_Sky_Islands",
                         "x": 729,
                         "y": 107
-                      }
+                    }
                 ]
             },
             {
@@ -750,7 +763,11 @@
                 "sections": [
                     {
                         "name": "Pearl",
-                        "visibility_rules": ["MSC","survivor","hunter"],
+                        "visibility_rules": [
+                            "MSC",
+                            "survivor",
+                            "hunter"
+                        ],
                         "chest_unopened_img": "images/icons/Dark Green Pearl.png",
                         "chest_opened_img": "images/gathered/Pearl.png"
                     }
@@ -820,8 +837,9 @@
             },
             {
                 "name": "Dark Purple Pearl",
-                "access_rules": ["MSC"],
-                "visibility_rules": ["MSC,notinv"],
+                "visibility_rules": [
+                    "MSC,notinv"
+                ],
                 "sections": [
                     {
                         "name": "Pearl",
@@ -874,8 +892,9 @@
             },
             {
                 "name": "Dark Magenta Pearl",
-                "access_rules": ["MSC"],
-                "visibility_rules": ["MSC,notinv"],
+                "visibility_rules": [
+                    "MSC,notinv"
+                ],
                 "sections": [
                     {
                         "name": "Pearl",
@@ -933,7 +952,9 @@
             },
             {
                 "name": "Olive Green Pearl",
-                "visibility_rules":["MSC,notinv"],
+                "visibility_rules": [
+                    "MSC,notinv"
+                ],
                 "sections": [
                     {
                         "name": "Pearl",
@@ -986,7 +1007,9 @@
             },
             {
                 "name": "Vulture Mask Token",
-                "access_rules": ["MSC"],
+                "visibility_rules": [
+                    "MSC"
+                ],
                 "sections": [
                     {
                         "name": "Level Token",
@@ -1175,7 +1198,9 @@
             },
             {
                 "name": "Dandelion Peach Token",
-                "access_rules": ["MSC"],
+                "visibility_rules": [
+                    "MSC"
+                ],
                 "sections": [
                     {
                         "name": "Arena Token",
@@ -1217,8 +1242,9 @@
             },
             {
                 "name": "Broadcast SI2",
-                "access_rules": ["spearmaster"],
-                "visibility_rules": ["spearmaster"],
+                "visibility_rules": [
+                    "spearmaster"
+                ],
                 "sections": [
                     {
                         "name": "Chatlog",
@@ -1236,8 +1262,9 @@
             },
             {
                 "name": "Broadcast SI3",
-                "access_rules": ["spearmaster"],
-                "visibility_rules": ["spearmaster"],
+                "visibility_rules": [
+                    "spearmaster"
+                ],
                 "sections": [
                     {
                         "name": "Chatlog",
@@ -1255,8 +1282,9 @@
             },
             {
                 "name": "Broadcast SI4",
-                "access_rules": ["spearmaster"],
-                "visibility_rules": ["spearmaster"],
+                "visibility_rules": [
+                    "spearmaster"
+                ],
                 "sections": [
                     {
                         "name": "Chatlog",
@@ -1277,7 +1305,9 @@
                 "sections": [
                     {
                         "name": "Chatlog",
-                        "visibility_rules": ["spearmaster"],
+                        "visibility_rules": [
+                            "spearmaster"
+                        ],
                         "chest_unopened_img": "images/icons/Overseer.png",
                         "chest_opened_img": "images/gathered/Overseer.png"
                     }
@@ -1294,8 +1324,12 @@
     },
     {
         "name": "Island Dev Tokens",
-        "access_rules": ["[Sky_Islands-access],Sky_Islands-ool,MSC"],
-        "visibility_rules": ["MSC,devchecks"],
+        "access_rules": [
+            "[Sky_Islands-access],Sky_Islands-ool,MSC"
+        ],
+        "visibility_rules": [
+            "MSC,devchecks"
+        ],
         "chest_unopened_img": "images/icons/Dev Token.png",
         "chest_opened_img": "images/gathered/Dev Token.png",
         "children": [
@@ -1411,7 +1445,9 @@
             },
             {
                 "name": "Dev Token A17",
-                "visibility_rules": ["saint"],
+                "visibility_rules": [
+                    "saint"
+                ],
                 "sections": [
                     {
                         "name": "Dev Token"
@@ -1427,7 +1463,9 @@
             },
             {
                 "name": "Dev Token A18",
-                "visibility_rules": ["saint"],
+                "visibility_rules": [
+                    "saint"
+                ],
                 "sections": [
                     {
                         "name": "Dev Token"
@@ -1555,8 +1593,12 @@
     },
     {
         "name": "Island Karma Flowers",
-        "access_rules": ["[Sky_Islands-access],Sky_Islands-ool"],
-        "visibility_rules": ["nothunter,flowerchecks"],
+        "access_rules": [
+            "[Sky_Islands-access],Sky_Islands-ool"
+        ],
+        "visibility_rules": [
+            "nothunter,flowerchecks"
+        ],
         "chest_unopened_img": "images/icons/Karma Flower.png",
         "chest_opened_img": "images/gathered/Karma Flower.png",
         "children": [
@@ -1629,9 +1671,19 @@
                 ],
                 "map_locations": [
                     {
+                        "map": "Vanilla_Monk_Sky_Islands",
+                        "x": 930,
+                        "y": 225
+                    },
+                    {
                         "map": "MSC_Monk_Sky_Islands",
                         "x": 971,
                         "y": 350
+                    },
+                    {
+                        "map": "Vanilla_Survivor_Sky_Islands",
+                        "x": 930,
+                        "y": 225
                     },
                     {
                         "map": "MSC_Survivor_Sky_Islands",
@@ -1734,8 +1786,12 @@
     },
     {
         "name": "Island Shelters",
-        "access_rules": ["[Sky_Islands-access],Sky_Islands-ool"],
-        "visibility_rules": ["sheltersanity"],
+        "access_rules": [
+            "[Sky_Islands-access],Sky_Islands-ool"
+        ],
+        "visibility_rules": [
+            "sheltersanity"
+        ],
         "chest_unopened_img": "images/icons/Shelter.png",
         "chest_opened_img": "images/gathered/Shelter.png",
         "children": [
@@ -1987,7 +2043,9 @@
             },
             {
                 "name": "Shelter S06",
-                "visibility_rules": ["MSC"],
+                "visibility_rules": [
+                    "MSC"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"

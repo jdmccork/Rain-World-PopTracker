@@ -1,14 +1,18 @@
 [
     {
         "name": "Chimney Canopy",
-        "access_rules": ["[Chimney_Canopy-access], Chimney_Canopy-ool"],
-        "children":[
+        "access_rules": [
+            "[Chimney_Canopy-access], Chimney_Canopy-ool"
+        ],
+        "children": [
             {
                 "name": "Chimney Canopy",
-                "sections":[
+                "sections": [
                     {
                         "name": "Echo",
-                        "access_rules": ["$echoaccess"],
+                        "access_rules": [
+                            "$echoaccess"
+                        ],
                         "chest_unopened_img": "images/icons/Echo.png",
                         "chest_opened_img": "images/gathered/Echo.png"
                     },
@@ -19,13 +23,17 @@
                     },
                     {
                         "name": "Gutter Token",
-                        "visibility_rules": ["MSC"],
+                        "visibility_rules": [
+                            "MSC"
+                        ],
                         "chest_unopened_img": "images/icons/Level Token.png",
                         "chest_opened_img": "images/gathered/Level Token.png"
                     },
                     {
                         "name": "Safari Token",
-                        "visibility_rules": ["MSC"],
+                        "visibility_rules": [
+                            "MSC"
+                        ],
                         "chest_unopened_img": "images/icons/Safari Token.png",
                         "chest_opened_img": "images/gathered/Safari Token.png"
                     },
@@ -44,7 +52,11 @@
                     },
                     {
                         "name": "Pearl",
-                        "visibility_rules": ["MSC","survivor","hunter"],
+                        "visibility_rules": [
+                            "MSC",
+                            "survivor",
+                            "hunter"
+                        ],
                         "chest_unopened_img": "images/icons/Gold Pearl.png",
                         "chest_opened_img": "images/gathered/Pearl.png"
                     },
@@ -93,7 +105,9 @@
                     },
                     {
                         "name": "Chatlog",
-                        "visibility_rules": ["spearmaster"],
+                        "visibility_rules": [
+                            "spearmaster"
+                        ],
                         "chest_unopened_img": "images/icons/Overseer.png",
                         "chest_opened_img": "images/gathered/Overseer.png"
                     },
@@ -630,7 +644,9 @@
             },
             {
                 "name": "Gutter Token",
-                "access_rules": ["MSC"],
+                "access_rules": [
+                    "MSC"
+                ],
                 "sections": [
                     {
                         "name": "Level Token",
@@ -687,7 +703,9 @@
             },
             {
                 "name": "Safari Token",
-                "access_rules": ["MSC"],
+                "access_rules": [
+                    "MSC"
+                ],
                 "sections": [
                     {
                         "name": "Safari Token",
@@ -959,8 +977,12 @@
     },
     {
         "name": "Chimney Dev Tokens",
-        "access_rules": ["[Chimney_Canopy-access], Chimney_Canopy-ool,MSC"],
-        "visibility_rules": ["MSC,devchecks"],
+        "access_rules": [
+            "[Chimney_Canopy-access], Chimney_Canopy-ool,MSC"
+        ],
+        "visibility_rules": [
+            "MSC,devchecks"
+        ],
         "chest_unopened_img": "images/icons/Dev Token.png",
         "chest_opened_img": "images/gathered/Dev Token.png",
         "children": [
@@ -1133,8 +1155,12 @@
     },
     {
         "name": "Chimney Flowers",
-        "access_rules": ["[Chimney_Canopy-access], Chimney_Canopy-ool"],
-        "visibility_rules": ["nothunter,flowerchecks"],
+        "access_rules": [
+            "[Chimney_Canopy-access], Chimney_Canopy-ool"
+        ],
+        "visibility_rules": [
+            "nothunter,flowerchecks"
+        ],
         "chest_unopened_img": "images/icons/Karma Flower.png",
         "chest_opened_img": "images/gathered/Karma Flower.png",
         "children": [
@@ -1200,8 +1226,12 @@
             },
             {
                 "name": "Flower Sump 5",
-                "access_rules": ["MSC"],
-                "visibility_rules": ["MSC"],
+                "access_rules": [
+                    "MSC"
+                ],
+                "visibility_rules": [
+                    "MSC"
+                ],
                 "sections": [
                     {
                         "name": "Karma Flower"
@@ -1254,8 +1284,12 @@
     },
     {
         "name": "Chimney Shelters",
-        "access_rules": ["[Chimney_Canopy-access], Chimney_Canopy-ool"],
-        "visibility_rules": ["sheltersanity"],
+        "access_rules": [
+            "[Chimney_Canopy-access], Chimney_Canopy-ool"
+        ],
+        "visibility_rules": [
+            "sheltersanity"
+        ],
         "chest_unopened_img": "images/icons/Shelter.png",
         "chest_opened_img": "images/gathered/Shelter.png",
         "children": [
@@ -1589,7 +1623,9 @@
             },
             {
                 "name": "Shelter S06",
-                "visibility_rules":["MSC"],
+                "visibility_rules": [
+                    "MSC"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -1654,7 +1690,9 @@
             },
             {
                 "name": "Shelter S07",
-                "visibility_rules":["MSC"],
+                "visibility_rules": [
+                    "MSC"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"

@@ -1,0 +1,267 @@
+[
+    {
+        "name": "Pillar Grove",
+        "access_rules": [
+            "[Pillar_Grove-access],Pillar_Grove-ool"
+        ],
+        "children": [
+            {
+                "name": "Arena Token",
+                "chest_unopened_img": "images/icons/Arena Token.png",
+                "chest_opened_img": "images/gathered/Arena Token.png",
+                "children": [
+                    {
+                        "name": "Arena Token - Frog",
+                        "access_rules": [
+                            "jump-perk",
+                            "ripple4"
+                        ],
+                        "sections": [
+                            {
+                                "name": "Frog"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Pillar_Grove",
+                                "x": 471,
+                                "y": 306,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Level Token",
+                "chest_unopened_img": "images/icons/Level Token.png",
+                "chest_opened_img": "images/gathered/Level Token.png",
+                "children": [
+                    {
+                        "name": "Level Token - WPGA",
+                        "sections": [
+                            {
+                                "name": "WPGA"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Pillar_Grove",
+                                "x": 1086,
+                                "y": 349,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Shelter",
+                "visibility_rules": "sheltersanity",
+                "chest_unopened_img": "images/icons/Shelter.png",
+                "chest_opened_img": "images/gathered/Shelter.png",
+                "children": [
+                    {
+                        "name": "Shelter - WPGA_S02",
+                        "sections": [
+                            {
+                                "name": "WPGA_S02"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Pillar_Grove",
+                                "x": 675,
+                                "y": 338,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Shelter - WPGA_S04",
+                        "sections": [
+                            {
+                                "name": "WPGA_S04"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Pillar_Grove",
+                                "x": 640,
+                                "y": 167,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Shelter - WPGA_S03",
+                        "sections": [
+                            {
+                                "name": "WPGA_S03"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Pillar_Grove",
+                                "x": 862,
+                                "y": 258,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Shelter - WPGA_S01",
+                        "sections": [
+                            {
+                                "name": "WPGA_S01"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Pillar_Grove",
+                                "x": 1636,
+                                "y": 257,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Fixed Warp",
+                "chest_unopened_img": "images/icons/Warp.png",
+                "chest_opened_img": "images/gathered/Warp.png",
+                "children": [
+                    {
+                        "name": "Fixed Warp - WPGA_E01",
+                        "sections": [
+                            {
+                                "name": "WPGA_E01"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Pillar_Grove",
+                                "x": 48,
+                                "y": 371,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Fixed Warp - WPGA_A02",
+                        "sections": [
+                            {
+                                "name": "WPGA_A02"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Pillar_Grove",
+                                "x": 1338,
+                                "y": 438,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Fixed Warp - WPGA_B08",
+                        "sections": [
+                            {
+                                "name": "WPGA_B08"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Pillar_Grove",
+                                "x": 1563,
+                                "y": 140,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Fixed Warp - WPGA_B10",
+                        "sections": [
+                            {
+                                "name": "WPGA_B10"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Pillar_Grove",
+                                "x": 995,
+                                "y": 64,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Karma Flower",
+                "visibility_rules": "flowerchecks",
+                "chest_unopened_img": "images/icons/Karma Flower.png",
+                "chest_opened_img": "images/gathered/Karma Flower.png",
+                "children": [
+                    {
+                        "name": "Karma Flower - WPGA_A16",
+                        "sections": [
+                            {
+                                "name": "WPGA_A16"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Pillar_Grove",
+                                "x": 985,
+                                "y": 254,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Karma Flower - WPGA_B12",
+                        "sections": [
+                            {
+                                "name": "WPGA_B12"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Pillar_Grove",
+                                "x": 931,
+                                "y": 156,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

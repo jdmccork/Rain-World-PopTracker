@@ -1,27 +1,43 @@
 [
     {
         "name": "Five Pebbles",
-        "visibility_rules": ["survivor", "monk", "hunter", "gourmand", "arti", "spearmaster", "inv"],
+        "visibility_rules": [
+            "survivor",
+            "monk",
+            "hunter",
+            "gourmand",
+            "arti",
+            "spearmaster",
+            "inv"
+        ],
         "children": [
             {
                 "name": "Five Pebbles",
                 "sections": [
                     {
                         "name": "Meet Five Pebbles",
-                        "access_rules": ["[Puppet_Chamber-access],Puppet_Chamber-ool"],
+                        "access_rules": [
+                            "[Puppet_Chamber-access],Puppet_Chamber-ool"
+                        ],
                         "chest_unopened_img": "images/icons/Five Pebbles.png",
                         "chest_opened_img": "images/gathered/Five Pebbles.png"
                     },
                     {
                         "name": "Safari Token",
-                        "access_rules": ["[Memory_Conflux-access],Memory_Conflux-ool"],
-                        "visibility_rules": ["MSC"],
+                        "access_rules": [
+                            "[Memory_Conflux-access],Memory_Conflux-ool"
+                        ],
+                        "visibility_rules": [
+                            "MSC"
+                        ],
                         "chest_unopened_img": "images/icons/Safari Token.png",
                         "chest_opened_img": "images/gathered/Safari Token.png"
                     },
                     {
                         "name": "Daddy Long Legs Token",
-                        "access_rules": ["[Memory_Conflux-access],Memory_Conflux-ool"],
+                        "access_rules": [
+                            "[Memory_Conflux-access],Memory_Conflux-ool"
+                        ],
                         "visibility_rules": [
                             "monk",
                             "survivor",
@@ -32,7 +48,9 @@
                     },
                     {
                         "name": "Inspector Token",
-                        "access_rules": ["[Memory_Conflux-access],Memory_Conflux-ool"],
+                        "access_rules": [
+                            "[Memory_Conflux-access],Memory_Conflux-ool"
+                        ],
                         "visibility_rules": [
                             "hunter,MSC",
                             "arti",
@@ -44,8 +62,12 @@
                     },
                     {
                         "name": "Chatlog",
-                        "access_rules": ["[Access_Tunnel-access],Access_Tunnel-ool"],
-                        "visibility_rules": ["spearmaster"],
+                        "access_rules": [
+                            "[Access_Tunnel-access],Access_Tunnel-ool"
+                        ],
+                        "visibility_rules": [
+                            "spearmaster"
+                        ],
                         "chest_unopened_img": "images/icons/Overseer.png",
                         "chest_opened_img": "images/gathered/Overseer.png"
                     },
@@ -341,7 +363,9 @@
             },
             {
                 "name": "Safari Token",
-                "access_rules": ["MSC"],
+                "access_rules": [
+                    "MSC"
+                ],
                 "sections": [
                     {
                         "name": "Safari Token",
@@ -473,8 +497,18 @@
     },
     {
         "name": "Five Pebbles Dev Tokens",
-        "access_rules": ["[Memory_Conflux-access],Memory_Conflux-ool"],
-        "visibility_rules": ["MSC,devchecks,survivor", "MSC,devchecks,monk", "MSC,devchecks,hunter", "MSC,devchecks,gourmand", "MSC,devchecks,arti", "MSC,devchecks,spearmaster", "MSC,devchecks,inv"],
+        "access_rules": [
+            "[Memory_Conflux-access],Memory_Conflux-ool"
+        ],
+        "visibility_rules": [
+            "MSC,devchecks,survivor",
+            "MSC,devchecks,monk",
+            "MSC,devchecks,hunter",
+            "MSC,devchecks,gourmand",
+            "MSC,devchecks,arti",
+            "MSC,devchecks,spearmaster",
+            "MSC,devchecks,inv"
+        ],
         "chest_unopened_img": "images/icons/Dev Token.png",
         "chest_opened_img": "images/gathered/Dev Token.png",
         "children": [
@@ -662,13 +696,23 @@
     },
     {
         "name": "Five Shelters",
-        "visibility_rules": ["sheltersanity,survivor", "sheltersanity,monk", "sheltersanity,hunter", "sheltersanity,gourmand", "sheltersanity,arti", "sheltersanity,spearmaster", "sheltersanity,inv"],
+        "visibility_rules": [
+            "sheltersanity,survivor",
+            "sheltersanity,monk",
+            "sheltersanity,hunter",
+            "sheltersanity,gourmand",
+            "sheltersanity,arti",
+            "sheltersanity,spearmaster",
+            "sheltersanity,inv"
+        ],
         "chest_unopened_img": "images/icons/Shelter.png",
         "chest_opened_img": "images/gathered/Shelter.png",
         "children": [
             {
                 "name": "Shelter S01",
-                "access_rules": ["[Memory_Conflux-access],Memory_Conflux-ool"],
+                "access_rules": [
+                    "[Memory_Conflux-access],Memory_Conflux-ool"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -739,7 +783,9 @@
             },
             {
                 "name": "Shelter S02",
-                "access_rules": ["[Memory_Conflux-access],Memory_Conflux-ool"],
+                "access_rules": [
+                    "[Memory_Conflux-access],Memory_Conflux-ool"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -810,7 +856,9 @@
             },
             {
                 "name": "Shelter S03",
-                "access_rules": ["[Memory_Conflux-access],Memory_Conflux-ool"],
+                "access_rules": [
+                    "[Memory_Conflux-access],Memory_Conflux-ool"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -881,7 +929,9 @@
             },
             {
                 "name": "Shelter S04",
-                "access_rules": ["[Access_Tunnel-access],Access_Tunnel-ool"],
+                "access_rules": [
+                    "[Access_Tunnel-access],Access_Tunnel-ool"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -952,7 +1002,9 @@
             },
             {
                 "name": "Shelter S05",
-                "access_rules": ["[Memory_Conflux-access],Memory_Conflux-ool"],
+                "access_rules": [
+                    "[Memory_Conflux-access],Memory_Conflux-ool"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"

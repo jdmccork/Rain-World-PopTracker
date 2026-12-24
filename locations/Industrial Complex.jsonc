@@ -1,7 +1,9 @@
 [
     {
         "name": "Industrial Complex",
-        "access_rules": ["[Industrial_Complex-access],Industrial_Complex-ool"],
+        "access_rules": [
+            "[Industrial_Complex-access],Industrial_Complex-ool"
+        ],
         "children": [
             {
                 "name": "Industrial Complex",
@@ -13,14 +15,19 @@
                     },
                     {
                         "name": "Safari Token",
-                        "access_rules": ["MSC"],
-                        "visibility_rules": ["MSC"],
+                        "visibility_rules": [
+                            "MSC"
+                        ],
                         "chest_unopened_img": "images/icons/Safari Token.png",
                         "chest_opened_img": "images/gathered/Safari Token.png"
                     },
                     {
                         "name": "Pearl",
-                        "visibility_rules": ["MSC","survivor","hunter"],
+                        "visibility_rules": [
+                            "MSC",
+                            "survivor",
+                            "hunter"
+                        ],
                         "chest_unopened_img": "images/icons/Bright Blue Pearl.png",
                         "chest_opened_img": "images/gathered/Pearl.png"
                     },
@@ -46,13 +53,17 @@
                     },
                     {
                         "name": "Broadcast",
-                        "visibility_rules": ["spearmaster"],
+                        "visibility_rules": [
+                            "spearmaster"
+                        ],
                         "chest_unopened_img": "images/icons/Overseer.png",
                         "chest_opened_img": "images/gathered/Overseer.png"
                     },
                     {
                         "name": "Chatlog",
-                        "visibility_rules": ["spearmaster"],
+                        "visibility_rules": [
+                            "spearmaster"
+                        ],
                         "chest_unopened_img": "images/icons/Overseer.png",
                         "chest_opened_img": "images/gathered/Overseer.png"
                     },
@@ -1082,8 +1093,12 @@
     },
     {
         "name": "Industrial Dev Tokens",
-        "access_rules": ["[Industrial_Complex-access],Industrial_Complex-ool,MSC"],
-        "visibility_rules": ["MSC,devchecks"],
+        "access_rules": [
+            "[Industrial_Complex-access],Industrial_Complex-ool"
+        ],
+        "visibility_rules": [
+            "MSC,devchecks"
+        ],
         "chest_unopened_img": "images/icons/Dev Token.png",
         "chest_opened_img": "images/gathered/Dev Token.png",
         "children": [
@@ -1366,8 +1381,12 @@
     },
     {
         "name": "Industrial Flowers",
-        "access_rules": ["[Industrial_Complex-access],Industrial_Complex-ool"],
-        "visibility_rules": ["flowerchecks,nothunter"],
+        "access_rules": [
+            "[Industrial_Complex-access],Industrial_Complex-ool"
+        ],
+        "visibility_rules": [
+            "flowerchecks,nothunter"
+        ],
         "chest_unopened_img": "images/icons/Karma Flower.png",
         "chest_opened_img": "images/gathered/Karma Flower.png",
         "children": [
@@ -1555,8 +1574,12 @@
     },
     {
         "name": "Industrial Shelters",
-        "access_rules": ["[Industrial_Complex-access],Industrial_Complex-ool"],
-        "visibility_rules": ["sheltersanity"],
+        "access_rules": [
+            "[Industrial_Complex-access],Industrial_Complex-ool"
+        ],
+        "visibility_rules": [
+            "sheltersanity"
+        ],
         "chest_unopened_img": "images/icons/Shelter.png",
         "chest_opened_img": "images/gathered/Shelter.png",
         "children": [
@@ -1726,8 +1749,18 @@
             },
             {
                 "name": "Shelter S03",
-                "access_rules": ["monk","survivor","gourmand","riv"],
-                "visibility_rules": ["monk","survivor","gourmand","riv"],
+                "access_rules": [
+                    "monk",
+                    "survivor",
+                    "gourmand",
+                    "riv"
+                ],
+                "visibility_rules": [
+                    "monk",
+                    "survivor",
+                    "gourmand",
+                    "riv"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"

@@ -4,13 +4,17 @@ SubRegion = class()
 ---@param name string : The name of the subregion
 ---@param movement table : A list of all movements
 ---@param parent table : The list of region names this subregion belongs to
-function SubRegion:init(name, movement, parents, isdark)
+---@param isdark boolean : If the region requires glow to navigate
+---@param isperma boolean : If the region is always available
+function SubRegion:init(name, movement, parents, isdark, isperma)
     self.movement = {}
     self.name = name
-    self.parents = parents
+    self.parents = parents or {}
     self.isdark = isdark or false
+    self.isperma = isperma or false
 
     self.connected_regions = {}
+    self.access = 0
 
     for _, move in pairs(movement or {}) do
         if move.region1 == name then
@@ -25,38 +29,30 @@ end
 
 -- Gets the current access level of a region. 0 = No access, 1 = Out of Logic access, 2 = Full access
 function SubRegion:get_access()
-    return Tracker:FindObjectForCode(string.format("%s", self.name)).CurrentStage
+    return self.access -- Tracker:FindObjectForCode(string.format("%s", self.name)).CurrentStage
 end
 
--- Increase the amount of access a region has. Can only upgrade to in logic. Use set_spawn to increase past this point.
+-- Upgrade the interal access a region has.
 function SubRegion:upgrade_access(access)
-    access = math.min(access, 2)
-    if self:get_access() >= access then
-        return
-    end
+    self.access = math.max(access, self.access)
+end
 
-    Tracker:FindObjectForCode(string.format("%s", self.name)).CurrentStage = access
-    for _, parent in pairs(self.parents) do
-        Tracker:FindObjectForCode(string.format("%s", parent)).CurrentStage = math.max(access, Tracker:FindObjectForCode(string.format("%s", parent)).CurrentStage)
+-- Update the item which stores the access a region has.
+function SubRegion:update_access(access)
+    local current_access = Tracker:FindObjectForCode(string.format("%s", self.name)).CurrentStage
+    if current_access ~= self.access then
+        print(string.format("Updating %s access from %s to %s", self.name, current_access, self.access))
+        Tracker:FindObjectForCode(string.format("%s", self.name)).CurrentStage = self.access
     end
 end
 
 function SubRegion:reset_region()
-    if self:get_access() ~= 3 then
-        Tracker:FindObjectForCode(string.format("%s", self.name)).CurrentStage = 0
-        for _, parent in pairs(self.parents) do
-            Tracker:FindObjectForCode(string.format("%s", parent)).CurrentStage = 0
-        end
-        return 0
+    if self.isperma or Tracker:FindObjectForCode(string.format("%s", self.name)).CurrentStage == 3 then
+        self.access = 3
+    else
+        self.access = 0
     end
-    return 3
-end
-
-function SubRegion:set_spawn()
-    Tracker:FindObjectForCode(string.format("%s", self.name)).CurrentStage = 3
-    for _, parent in pairs(self.parents) do
-        Tracker:FindObjectForCode(string.format("%s", parent)).CurrentStage = 3
-    end
+    return self.access
 end
 
 function SubRegion:get_applicable_movement()

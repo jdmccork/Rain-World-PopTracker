@@ -1,41 +1,59 @@
 [
     {
         "name": "The Exterior",
-        "children":[
+        "children": [
             {
                 "name": "The Exterior",
                 "sections": [
                     {
                         "name": "Echo",
-                        "access_rules": ["[The_Wall-access],The_Wall-ool"],
+                        "access_rules": [
+                            "[The_Wall-access],The_Wall-ool"
+                        ],
                         "chest_unopened_img": "images/icons/Echo.png",
                         "chest_opened_img": "images/gathered/Echo.png"
                     },
                     {
                         "name": "Level Token",
-                        "access_rules": ["[Underhang-access],Underhang-ool"],
-                        "visibility_rules": ["notinv"],
+                        "access_rules": [
+                            "[Underhang-access],Underhang-ool"
+                        ],
+                        "visibility_rules": [
+                            "notinv"
+                        ],
                         "chest_unopened_img": "images/icons/Level Token.png",
                         "chest_opened_img": "images/gathered/Level Token.png"
                     },
                     {
                         "name": "Safari Token",
-                        "access_rules": ["[The_Wall-access],The_Wall-ool"],
-                        "visibility_rules": ["MSC"],
+                        "access_rules": [
+                            "[The_Wall-access],The_Wall-ool"
+                        ],
+                        "visibility_rules": [
+                            "MSC"
+                        ],
                         "chest_unopened_img": "images/icons/Safari Token.png",
                         "chest_opened_img": "images/gathered/Safari Token.png"
                     },
                     {
                         "name": "Pearl",
-                        "access_rules": ["[The_Wall-access],The_Wall-ool"],
-                        "visibility_rules": ["MSC","survivor","hunter"],
+                        "access_rules": [
+                            "[The_Wall-access],The_Wall-ool"
+                        ],
+                        "visibility_rules": [
+                            "MSC",
+                            "survivor",
+                            "hunter"
+                        ],
                         "chest_unopened_img": "images/icons/Pale Green Pearl.png",
                         "chest_opened_img": "images/gathered/Pearl.png"
                     },
                     {
                         "name": "Yellow Lizard Token",
-                        "access_rules": ["[Underhang-access],Underhang-ool"],
-                        "visibility_rules":[
+                        "access_rules": [
+                            "[Underhang-access],Underhang-ool"
+                        ],
+                        "visibility_rules": [
                             "monk,vanilla",
                             "survivor",
                             "hunter",
@@ -49,7 +67,9 @@
                     },
                     {
                         "name": "SlimeMold Token",
-                        "access_rules": ["[Underhang-access],Underhang-ool"],
+                        "access_rules": [
+                            "[Underhang-access],Underhang-ool"
+                        ],
                         "visibility_rules": [
                             "survivor",
                             "hunter",
@@ -62,7 +82,9 @@
                     },
                     {
                         "name": "GrappleWorm Token",
-                        "access_rules": ["[The_Leg-access],The_Leg-ool"],
+                        "access_rules": [
+                            "[The_Leg-access],The_Leg-ool"
+                        ],
                         "visibility_rules": [
                             "monk,vanilla",
                             "survivor",
@@ -76,8 +98,12 @@
                     },
                     {
                         "name": "Broadcast",
-                        "access_rules": ["[The_Wall-access],The_Wall-ool"],
-                        "visibility_rules": ["spearmaster"],
+                        "access_rules": [
+                            "[The_Wall-access],The_Wall-ool"
+                        ],
+                        "visibility_rules": [
+                            "spearmaster"
+                        ],
                         "chest_unopened_img": "images/icons/Overseer.png",
                         "chest_opened_img": "images/gathered/Overseer.png"
                     },
@@ -867,8 +893,12 @@
             },
             {
                 "name": "Karma Flower",
-                "access_rules": ["[The_Leg-access],The_Leg-ool"],
-                "visibility_rules": ["flowerchecks,nothunter"],
+                "access_rules": [
+                    "[The_Leg-access],The_Leg-ool"
+                ],
+                "visibility_rules": [
+                    "flowerchecks,nothunter"
+                ],
                 "chest_unopened_img": "images/icons/Karma Flower.png",
                 "chest_opened_img": "images/gathered/Karma Flower.png",
                 "sections": [
@@ -928,13 +958,17 @@
     },
     {
         "name": "Exterior Dev Tokens",
-        "visibility_rules": ["MSC,devchecks"],
+        "visibility_rules": [
+            "MSC,devchecks"
+        ],
         "chest_unopened_img": "images/icons/Dev Token.png",
         "chest_opened_img": "images/gathered/Dev Token.png",
         "children": [
             {
                 "name": "Dev Token H01",
-                "access_rules": ["[The_Wall-access],The_Wall-ool"],
+                "access_rules": [
+                    "[The_Wall-access],The_Wall-ool"
+                ],
                 "sections": [
                     {
                         "name": "Dev Token"
@@ -985,8 +1019,12 @@
             },
             {
                 "name": "Dev Token F01",
-                "access_rules": ["[The_Wall-access],The_Wall-ool"],
-                "visibility_rules": ["riv"],
+                "access_rules": [
+                    "[The_Wall-access],The_Wall-ool"
+                ],
+                "visibility_rules": [
+                    "riv"
+                ],
                 "sections": [
                     {
                         "name": "Dev Token"
@@ -1004,13 +1042,17 @@
     },
     {
         "name": "Exterior Shelters",
-        "visibility_rules": ["sheltersanity"],
+        "visibility_rules": [
+            "sheltersanity"
+        ],
         "chest_unopened_img": "images/icons/Shelter.png",
         "chest_opened_img": "images/gathered/Shelter.png",
         "children": [
             {
                 "name": "Shelter S01",
-                "access_rules": ["[The_Wall-access],The_Wall-ool"],
+                "access_rules": [
+                    "[The_Wall-access],The_Wall-ool"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -1087,7 +1129,9 @@
             },
             {
                 "name": "Shelter S02",
-                "access_rules": ["[Underhang-access],Underhang-ool"],
+                "access_rules": [
+                    "[Underhang-access],Underhang-ool"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -1164,7 +1208,9 @@
             },
             {
                 "name": "Shelter S03",
-                "access_rules": ["[The_Wall-access],The_Wall-ool"],
+                "access_rules": [
+                    "[The_Wall-access],The_Wall-ool"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -1241,7 +1287,9 @@
             },
             {
                 "name": "Shelter S04",
-                "access_rules": ["[The_Wall-access],The_Wall-ool"],
+                "access_rules": [
+                    "[The_Wall-access],The_Wall-ool"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -1318,7 +1366,9 @@
             },
             {
                 "name": "Shelter S05",
-                "access_rules": ["[The_Leg-access],The_Leg-ool"],
+                "access_rules": [
+                    "[The_Leg-access],The_Leg-ool"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -1395,7 +1445,9 @@
             },
             {
                 "name": "Shelter S06",
-                "access_rules": ["[The_Leg-access],The_Leg-ool"],
+                "access_rules": [
+                    "[The_Leg-access],The_Leg-ool"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -1472,7 +1524,9 @@
             },
             {
                 "name": "Shelter S07",
-                "access_rules": ["[The_Leg-access],The_Leg-ool"],
+                "access_rules": [
+                    "[The_Leg-access],The_Leg-ool"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"

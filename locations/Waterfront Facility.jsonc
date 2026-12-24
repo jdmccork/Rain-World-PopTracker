@@ -1,8 +1,13 @@
 [
     {
         "name": "Waterfront Facility",
-        "access_rules": ["[Shore-access],Shore-ool"],
-        "visibility_rules": ["arti", "spearmaster"],
+        "access_rules": [
+            "[Shore-access],Shore-ool"
+        ],
+        "visibility_rules": [
+            "arti",
+            "spearmaster"
+        ],
         "children": [
             {
                 "name": "Waterfront Facility",
@@ -14,7 +19,9 @@
                     },
                     {
                         "name": "Safari Token",
-                        "visibility_rules": ["arti"],
+                        "visibility_rules": [
+                            "arti"
+                        ],
                         "chest_unopened_img": "images/icons/Safari Token.png",
                         "chest_opened_img": "images/gathered/Safari Token.png"
                     },
@@ -304,7 +311,9 @@
                     },
                     {
                         "name": "Chatlog",
-                        "visibility_rules": ["spearmaster"],
+                        "visibility_rules": [
+                            "spearmaster"
+                        ],
                         "chest_unopened_img": "images/icons/Overseer.png",
                         "chest_opened_img": "images/gathered/Overseer.png"
                     }
@@ -387,8 +396,9 @@
             },
             {
                 "name": "Broadcast",
-                "access_rules": ["spearmaster"],
-                "visibility_rules": ["spearmaster"],
+                "visibility_rules": [
+                    "spearmaster"
+                ],
                 "sections": [
                     {
                         "name": "Broadcast",
@@ -406,8 +416,9 @@
             },
             {
                 "name": "Broadcast LM1",
-                "access_rules": ["spearmaster"],
-                "visibility_rules": ["spearmaster"],
+                "visibility_rules": [
+                    "spearmaster"
+                ],
                 "sections": [
                     {
                         "name": "Chatlog",
@@ -427,14 +438,21 @@
     },
     {
         "name": "Waterfront Dev Tokens",
-        "access_rules": ["[Shoreline-access],Shoreline-ool"],
-        "visibility_rules": ["devchecks,arti","devchecks,spearmaster"],
+        "access_rules": [
+            "[Shoreline-access],Shoreline-ool"
+        ],
+        "visibility_rules": [
+            "devchecks,arti",
+            "devchecks,spearmaster"
+        ],
         "chest_unopened_img": "images/icons/Dev Token.png",
         "chest_opened_img": "images/gathered/Dev Token.png",
         "children": [
             {
                 "name": "Dev Token Arty Leg",
-                "visibility_rules": ["arti"],
+                "visibility_rules": [
+                    "arti"
+                ],
                 "sections": [
                     {
                         "name": "Dev Token"
@@ -450,7 +468,9 @@
             },
             {
                 "name": "Dev Token Wall 2",
-                "visibility_rules": ["spearmaster"],
+                "visibility_rules": [
+                    "spearmaster"
+                ],
                 "sections": [
                     {
                         "name": "Dev Token"
@@ -588,8 +608,13 @@
     },
     {
         "name": "Waterfront Karma Flowers",
-        "access_rules": ["[Shoreline-access],Shoreline-ool"],
-        "visibility_rules": ["flowerchecks,arti", "flowerchecks,spearmaster"],
+        "access_rules": [
+            "[Shoreline-access],Shoreline-ool"
+        ],
+        "visibility_rules": [
+            "flowerchecks,arti",
+            "flowerchecks,spearmaster"
+        ],
         "chest_unopened_img": "images/icons/Karma Flower.png",
         "chest_opened_img": "images/gathered/Karma Flower.png",
         "children": [
@@ -637,8 +662,12 @@
     },
     {
         "name": "Waterfront Shelters",
-        "access_rules": ["[Shoreline-access],Shoreline-ool"],
-        "visibility_rules": ["sheltersanity"],
+        "access_rules": [
+            "[Shoreline-access],Shoreline-ool"
+        ],
+        "visibility_rules": [
+            "sheltersanity"
+        ],
         "chest_unopened_img": "images/icons/Shelter.png",
         "chest_opened_img": "images/gathered/Shelter.png",
         "children": [
@@ -842,8 +871,9 @@
             },
             {
                 "name": "Shelter S15",
-                "access_rules": ["spearmaster"],
-                "visibility_rules": ["spearmaster"],
+                "visibility_rules": [
+                    "spearmaster"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"

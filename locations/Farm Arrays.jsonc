@@ -1,14 +1,18 @@
 [
     {
         "name": "Farm Arrays",
-        "access_rules": ["[Farm_Arrays-access],Farm_Arrays-ool"],
+        "access_rules": [
+            "[Farm_Arrays-access],Farm_Arrays-ool"
+        ],
         "children": [
             {
                 "name": "Farm Arrays",
                 "sections": [
                     {
                         "name": "Echo",
-                        "access_rules": ["$echoaccess"],
+                        "access_rules": [
+                            "$echoaccess"
+                        ],
                         "chest_unopened_img": "images/icons/Echo.png",
                         "chest_opened_img": "images/gathered/Echo.png"
                     },
@@ -19,7 +23,9 @@
                     },
                     {
                         "name": "Safari Token",
-                        "visibility_rules": ["MSC"],
+                        "visibility_rules": [
+                            "MSC"
+                        ],
                         "chest_unopened_img": "images/icons/Safari Token.png",
                         "chest_opened_img": "images/gathered/Safari Token.png"
                     },
@@ -107,7 +113,9 @@
                     },
                     {
                         "name": "Broadcast",
-                        "visibility_rules": ["spearmaster"],
+                        "visibility_rules": [
+                            "spearmaster"
+                        ],
                         "chest_unopened_img": "images/icons/Overseer.png",
                         "chest_opened_img": "images/gathered/Overseer.png"
                     },
@@ -528,7 +536,9 @@
             },
             {
                 "name": "Safari Token",
-                "access_rules": ["MSC"],
+                "access_rules": [
+                    "MSC"
+                ],
                 "sections": [
                     {
                         "name": "Safari Token",
@@ -588,7 +598,11 @@
                 "sections": [
                     {
                         "name": "Pearl",
-                        "visibility_rules": ["MSC","survivor","hunter"],
+                        "visibility_rules": [
+                            "MSC",
+                            "survivor",
+                            "hunter"
+                        ],
                         "chest_unopened_img": "images/icons/Deep Pink Pearl.png",
                         "chest_opened_img": "images/gathered/Pearl.png"
                     }
@@ -656,7 +670,11 @@
                 "sections": [
                     {
                         "name": "Pearl",
-                        "visibility_rules": ["MSC","survivor","hunter"],
+                        "visibility_rules": [
+                            "MSC",
+                            "survivor",
+                            "hunter"
+                        ],
                         "chest_unopened_img": "images/icons/Bright Red Pearl.png",
                         "chest_opened_img": "images/gathered/Pearl.png"
                     }
@@ -1177,8 +1195,12 @@
                 "sections": [
                     {
                         "name": "Karma Flower",
-                        "access_rules": ["nothunter"],
-                        "visibility_rules": ["nothunter,flowerchecks"],
+                        "access_rules": [
+                            "nothunter"
+                        ],
+                        "visibility_rules": [
+                            "nothunter,flowerchecks"
+                        ],
                         "chest_unopened_img": "images/icons/Karma Flower.png",
                         "chest_opened_img": "images/gathered/Karma Flower.png"
                     }
@@ -1240,8 +1262,12 @@
     },
     {
         "name": "Farm Dev Tokens",
-        "access_rules": ["[Farm_Arrays-access],Farm_Arrays-ool,devchecks"],
-        "visibility_rules": ["MSC,devchecks"],
+        "access_rules": [
+            "[Farm_Arrays-access],Farm_Arrays-ool,devchecks"
+        ],
+        "visibility_rules": [
+            "MSC,devchecks"
+        ],
         "chest_unopened_img": "images/icons/Dev Token.png",
         "chest_opened_img": "images/gathered/Dev Token.png",
         "children": [
@@ -1469,8 +1495,12 @@
     },
     {
         "name": "Farm Shelters",
-        "access_rules": ["[Farm_Arrays-access],Farm_Arrays-ool"],
-        "visibility_rules": ["sheltersanity"],
+        "access_rules": [
+            "[Farm_Arrays-access],Farm_Arrays-ool"
+        ],
+        "visibility_rules": [
+            "sheltersanity"
+        ],
         "chest_unopened_img": "images/icons/Shelter.png",
         "chest_opened_img": "images/gathered/Shelter.png",
         "children": [
@@ -1971,7 +2001,9 @@
                 "sections": [
                     {
                         "name": "Shelter",
-                        "visibility_rules": ["nothunter,notsaint,notarti,notspearmaster"]
+                        "visibility_rules": [
+                            "nothunter,notsaint,notarti,notspearmaster"
+                        ]
                     }
                 ],
                 "map_locations": [

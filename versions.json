@@ -1,6 +1,88 @@
 {
     "versions": [
         {
+            "package_version": "0.8.0.7",
+            "download_url": "https://github.com/jdmccork/Rain-World-PopTracker/archive/refs/tags/v0.8.0.7.zip",
+            "sha256": "02d10b2dd2dadd676e94dc6c986c0690d32bb2882b9851a59c4a4b0ed34c70c2",
+            "changelog": [
+                "Adds the item for ripple 6"
+            ]
+        },
+        {
+            "package_version": "0.8.0.6",
+            "download_url": "https://github.com/jdmccork/Rain-World-PopTracker/archive/refs/tags/v0.8.0.6.zip",
+            "sha256": "d5dcf089da03188f3a2c4318f8b67146131b3d14725d3bed3192dd4ddb96f1b3",
+            "changelog": [
+                "Allow selecting the spawn region for base game + downpour",
+                "Fix typo in Sunbaked Alley's warp icons",
+                "Fix Lilypuck and Sand Grub food quest locations",
+                "Add pasages removed by v0.8.0.4",
+                "Fix visibility of Inv basement tokens on the summary page"
+            ]
+        },
+        {
+            "package_version": "0.8.0.5",
+            "download_url": "https://github.com/jdmccork/Rain-World-PopTracker/archive/refs/tags/v0.8.0.5.zip",
+            "sha256": "cc12be0f22a8599262b951a7d704d0e3243c0811704a03b01c101a2e0111c464",
+            "changelog": [
+                "Add placeholder spawn regions for base game + downpour region spawns",
+                "Fix Aquapede/Red Centipede location and Ripplespace index issues"
+            ]
+        },
+        {
+            "package_version": "0.8.0.4",
+            "download_url": "https://github.com/jdmccork/Rain-World-PopTracker/archive/refs/tags/v0.8.0.4.zip",
+            "sha256": "5e7c93d8def45ad3e87d304814d9ced28b9ce2b0979aee736416c593b0fe5053",
+            "changelog": [
+                "Allow selecting the spawn region for the Watcher",
+                "Add images for food, warps, Weaver Checks, and rot accessibility settings",
+                "Fix for Batfly and Aquapede/Red Centipede locations",
+                "Adds the Mark to the Watcher's items",
+                "Update ordering of Passage tokens"
+            ]
+        },
+        {
+            "package_version": "0.8.0.3",
+            "download_url": "https://github.com/jdmccork/Rain-World-PopTracker/archive/refs/tags/v0.8.0.3.zip",
+            "sha256": "216ae804640d2b836fe3719fca348227be2242a1a156909f407c6a075543d0d3",
+            "changelog": [
+                "Add summary page for Watcher",
+                "Add all remaining items and locations",
+                "Update how items and creatures are located",
+                "Adds out of logic for food quest locations",
+                "Made bottom tracker bar more dynamic and aligned warps",
+                "Attempted to fix issue when switching slots",
+                "Reduce how often region items are updated when receiving an item",
+                "Renamed Splitter Spider to Mother Spider",
+                "Fix issues with warps"
+            ]
+        },
+        {
+            "package_version": "0.8.0.2",
+            "download_url": "https://github.com/jdmccork/Rain-World-PopTracker/archive/refs/tags/v0.8.0.2.zip",
+            "sha256": "09e9d66080f938fc0a5853ddf2afeca94ed75b3fa5b68528ba997529235a9f3d",
+            "changelog": [
+                "Add images for: Spinning Top Keys, Randomise Rot",
+                "Fix Passages tab"
+            ]
+        },
+        {
+            "package_version": "0.8.0.1",
+            "download_url": "https://github.com/jdmccork/Rain-World-PopTracker/archive/refs/tags/v0.8.0.1.zip",
+            "sha256": "1d9ba86c27d84ebc7b1bcf38b6f4712d63c9c4b1a7b0efdbcd69b7dbc840d1a1",
+            "changelog": [
+                "Add Daemon Keys"
+            ]
+        },
+        {
+            "package_version": "0.8.0.0",
+            "download_url": "https://github.com/jdmccork/Rain-World-PopTracker/archive/refs/tags/v0.8.0.0.zip",
+            "sha256": "95c90e17ea68649a9af792d384797b187cd74764f0121107c800f8afb5fdb9b5",
+            "changelog": [
+                "Add maps for the Watcher"
+            ]
+        },
+        {
             "package_version": "0.7.8",
             "download_url": "https://github.com/jdmccork/Rain-World-PopTracker/releases/download/v0.7.8/Rain-World-PopTracker-0.7.8.zip",
             "sha256": "f0fdfe62f03b4be6fa6f2cad639d63d4ad135159877cb194e5ad871568c34943",

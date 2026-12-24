@@ -1,0 +1,318 @@
+[
+    {
+        "name": "Desolate Tract",
+        "access_rules": [
+            "[Desolate_Tract-access],Desolate_Tract-ool"
+        ],
+        "children": [
+            {
+                "name": "Level Token",
+                "chest_unopened_img": "images/icons/Level Token.png",
+                "chest_opened_img": "images/gathered/Level Token.png",
+                "children": [
+                    {
+                        "name": "Level Token - WTDB",
+                        "sections": [
+                            {
+                                "name": "WTDB"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Desolate_Tract",
+                                "x": 1603,
+                                "y": 219,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Pearl",
+                "chest_unopened_img": "images/icons/Light Pink Pearl.png",
+                "chest_opened_img": "images/gathered/Pearl.png",
+                "children": [
+                    {
+                        "name": "Pearl - AUDIO_JAM3",
+                        "access_rules": [
+                            "jump-perk",
+                            "ripple4"
+                        ],
+                        "sections": [
+                            {
+                                "name": "AUDIO_JAM3"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Desolate_Tract",
+                                "x": 1310,
+                                "y": 262,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Arena Token",
+                "chest_unopened_img": "images/icons/Arena Token.png",
+                "chest_opened_img": "images/gathered/Arena Token.png",
+                "children": [
+                    {
+                        "name": "Arena Token - Loach",
+                        "sections": [
+                            {
+                                "name": "Loach"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Desolate_Tract",
+                                "x": 487,
+                                "y": 419,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Shelter",
+                "visibility_rules": "sheltersanity",
+                "chest_unopened_img": "images/icons/Shelter.png",
+                "chest_opened_img": "images/gathered/Shelter.png",
+                "children": [
+                    {
+                        "name": "Shelter - WTDB_S01",
+                        "sections": [
+                            {
+                                "name": "WTDB_S01"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Desolate_Tract",
+                                "x": 2083,
+                                "y": 46,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Shelter - WTDB_S02",
+                        "sections": [
+                            {
+                                "name": "WTDB_S02"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Desolate_Tract",
+                                "x": 978,
+                                "y": 412,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Shelter - WTDB_S04",
+                        "sections": [
+                            {
+                                "name": "WTDB_S04"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Desolate_Tract",
+                                "x": 616,
+                                "y": 367,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Shelter - WTDB_S03",
+                        "sections": [
+                            {
+                                "name": "WTDB_S03"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Desolate_Tract",
+                                "x": 304,
+                                "y": 388,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Fixed Warp",
+                "chest_unopened_img": "images/icons/Warp.png",
+                "chest_opened_img": "images/gathered/Warp.png",
+                "children": [
+                    {
+                        "name": "Fixed Warp - WTDB_A03",
+                        "sections": [
+                            {
+                                "name": "WTDB_A03"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Desolate_Tract",
+                                "x": 2008,
+                                "y": 50,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Fixed Warp - WTDB_A19",
+                        "sections": [
+                            {
+                                "name": "WTDB_A19"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Desolate_Tract",
+                                "x": 1084,
+                                "y": 363,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Fixed Warp - WTDB_A04",
+                        "sections": [
+                            {
+                                "name": "WTDB_A04"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Desolate_Tract",
+                                "x": 1980,
+                                "y": 150,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Fixed Warp - WTDB_A26",
+                        "chest_unopened_img": "images/icons/Warp Echo.png",
+                        "sections": [
+                            {
+                                "name": "WTDB_A26"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Desolate_Tract",
+                                "x": 90,
+                                "y": 423,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Spinning Top",
+                "chest_unopened_img": "images/icons/Spinning Top.png",
+                "chest_opened_img": "images/gathered/Spinning Top.png",
+                "children": [
+                    {
+                        "name": "Spinning Top - Desolate Tract",
+                        "sections": [
+                            {
+                                "name": "Desolate Tract"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Desolate_Tract",
+                                "x": 112,
+                                "y": 375,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Karma Flower",
+                "visibility_rules": "flowerchecks",
+                "chest_unopened_img": "images/icons/Karma Flower.png",
+                "chest_opened_img": "images/gathered/Karma Flower.png",
+                "children": [
+                    {
+                        "name": "Karma Flower - WTDB_A12",
+                        "sections": [
+                            {
+                                "name": "WTDB_A12"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Desolate_Tract",
+                                "x": 1585,
+                                "y": 219,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Karma Flower - WTDB_A40",
+                        "sections": [
+                            {
+                                "name": "WTDB_A40"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Desolate_Tract",
+                                "x": 514,
+                                "y": 488,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

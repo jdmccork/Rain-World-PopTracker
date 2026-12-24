@@ -1,8 +1,12 @@
 [
     {
         "name": "Pipeyard",
-        "access_rules": ["[Pipeyard_Center-access],Pipeyard_Center-ool"],
-        "visibility_rules": ["MSC"],
+        "access_rules": [
+            "[Pipeyard_Center-access],Pipeyard_Center-ool"
+        ],
+        "visibility_rules": [
+            "MSC"
+        ],
         "children": [
             {
                 "name": "Pipeyard",
@@ -14,7 +18,9 @@
                     },
                     {
                         "name": "Safari Token",
-                        "access_rules": ["[$is_glowing]"],
+                        "access_rules": [
+                            "[$is_glowing]"
+                        ],
                         "chest_unopened_img": "images/icons/Safari Token.png",
                         "chest_opened_img": "images/gathered/Safari Token.png"
                     },
@@ -35,13 +41,18 @@
                             "saint",
                             "inv"
                         ],
-                        "access_rules": ["[$is_glowing]"],
+                        "access_rules": [
+                            "[$is_glowing]"
+                        ],
                         "chest_unopened_img": "images/icons/Eel Lizard.png",
                         "chest_opened_img": "images/gathered/Eel Lizard.png"
                     },
                     {
                         "name": "Strawberry Lizard Token",
-                        "visibility_rules": ["saint","inv"],
+                        "visibility_rules": [
+                            "saint",
+                            "inv"
+                        ],
                         "chest_unopened_img": "images/icons/Strawberry Lizard.png",
                         "chest_opened_img": "images/gathered/Strawberry Lizard.png"
                     },
@@ -82,6 +93,14 @@
                     {
                         "name": "Dev Token F01",
                         "ref": "Pipeyard Dev Tokens/Dev Token F01/Dev Token"
+                    },
+                    {
+                        "name": "Dev Token Basement01",
+                        "ref": "Pipeyard Dev Tokens/Dev Token Andrew's Basement/Dev Token 02"
+                    },
+                    {
+                        "name": "Dev Token Basement02",
+                        "ref": "Pipeyard Dev Tokens/Dev Token Andrew's Basement/Dev Token 02"
                     },
                     {
                         "name": "Shelter S01",
@@ -743,7 +762,9 @@
                 "sections": [
                     {
                         "name": "Broadcast",
-                        "visibility_rules": ["spearmaster"],
+                        "visibility_rules": [
+                            "spearmaster"
+                        ],
                         "chest_unopened_img": "images/icons/Overseer.png",
                         "chest_opened_img": "images/gathered/Overseer.png"
                     }
@@ -761,7 +782,9 @@
                 "sections": [
                     {
                         "name": "Broadcast",
-                        "visibility_rules": ["spearmaster"],
+                        "visibility_rules": [
+                            "spearmaster"
+                        ],
                         "chest_unopened_img": "images/icons/Overseer.png",
                         "chest_opened_img": "images/gathered/Overseer.png"
                     }
@@ -778,8 +801,12 @@
     },
     {
         "name": "Pipeyard Dev Tokens",
-        "access_rules": ["[Pipeyard_Center-access],Pipeyard_Center-ool"],
-        "visibility_rules": ["devchecks,MSC"],
+        "access_rules": [
+            "[Pipeyard_Center-access],Pipeyard_Center-ool"
+        ],
+        "visibility_rules": [
+            "devchecks,MSC"
+        ],
         "chest_unopened_img": "images/icons/Dev Token.png",
         "chest_opened_img": "images/gathered/Dev Token.png",
         "children": [
@@ -1002,18 +1029,43 @@
                         "y": 654
                     }
                 ]
+            },
+            {
+                "name": "Dev Token Andrew's Basement",
+                "visibility_rules": [
+                    "inv"
+                ],
+                "sections": [
+                    {
+                        "name": "Dev Token 01"
+                    },
+                    {
+                        "name": "Dev Token 02"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Inv_Pipeyard",
+                        "x": 730,
+                        "y": 800
+                    }
+                ]
             }
         ]
     },
     {
         "name": "Pipeyard Shelters",
-        "visibility_rules": ["sheltersanity,MSC"],
+        "visibility_rules": [
+            "sheltersanity,MSC"
+        ],
         "chest_unopened_img": "images/icons/Shelter.png",
         "chest_opened_img": "images/gathered/Shelter.png",
         "children": [
             {
                 "name": "Shelter S01",
-                "access_rules": ["[Pipeyard_Center-access],Pipeyard_Center-ool"],
+                "access_rules": [
+                    "[Pipeyard_Center-access],Pipeyard_Center-ool"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -1077,9 +1129,13 @@
                 ]
             },
             {
-                "name": "Shelter S02",                
-                "access_rules": ["[Pipeyard_Center-access],Pipeyard_Center-ool"],
-                "visibility_rules": ["notspearmaster,notarti"],
+                "name": "Shelter S02",
+                "access_rules": [
+                    "[Pipeyard_Center-access],Pipeyard_Center-ool"
+                ],
+                "visibility_rules": [
+                    "notspearmaster,notarti"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -1132,7 +1188,9 @@
             },
             {
                 "name": "Shelter S03",
-                "access_rules": ["[Pipe_Filter-access],Pipe_Filter-ool"],
+                "access_rules": [
+                    "[Pipe_Filter-access],Pipe_Filter-ool"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -1197,7 +1255,9 @@
             },
             {
                 "name": "Shelter S04",
-                "access_rules": ["[Pipeyard_Center-access],Pipeyard_Center-ool"],
+                "access_rules": [
+                    "[Pipeyard_Center-access],Pipeyard_Center-ool"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -1262,7 +1322,9 @@
             },
             {
                 "name": "Shelter S05",
-                "access_rules": ["[Pipeyard_Center-access],Pipeyard_Center-ool"],
+                "access_rules": [
+                    "[Pipeyard_Center-access],Pipeyard_Center-ool"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -1327,7 +1389,9 @@
             },
             {
                 "name": "Shelter S06",
-                "access_rules": ["[Pipeyard_Center-access], Pipeyard_Center-ool"],
+                "access_rules": [
+                    "[Pipeyard_Center-access], Pipeyard_Center-ool"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -1392,7 +1456,9 @@
             },
             {
                 "name": "Shelter S07",
-                "access_rules": ["[Pipeyard_Center-access],Pipeyard_Center-ool"],
+                "access_rules": [
+                    "[Pipeyard_Center-access],Pipeyard_Center-ool"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -1457,7 +1523,9 @@
             },
             {
                 "name": "Shelter S08",
-                "access_rules": ["[Pipeyard_Center-access],Pipeyard_Center-ool"],
+                "access_rules": [
+                    "[Pipeyard_Center-access],Pipeyard_Center-ool"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -1522,7 +1590,9 @@
             },
             {
                 "name": "Shelter S09",
-                "access_rules": ["[Pipeyard_Center-access],Pipeyard_Center-ool"],
+                "access_rules": [
+                    "[Pipeyard_Center-access],Pipeyard_Center-ool"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"
@@ -1587,7 +1657,9 @@
             },
             {
                 "name": "Shelter S20",
-                "access_rules": ["[Pipeyard_Center-access],Pipeyard_Center-ool"],
+                "access_rules": [
+                    "[Pipeyard_Center-access],Pipeyard_Center-ool"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"

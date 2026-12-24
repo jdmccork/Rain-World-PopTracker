@@ -22,6 +22,7 @@ ScriptHost:LoadScript("scripts/custom_items/progressiveTogglePlusWrapper.lua")
 
 -- Items
 Tracker:AddItems("items/items.jsonc")
+Tracker:AddItems("items/items_watcher.jsonc")
 Tracker:AddItems("items/regions.jsonc")
 
 if not IS_ITEMS_ONLY then -- <--- use variant info to optimize loading
@@ -51,18 +52,65 @@ if not IS_ITEMS_ONLY then -- <--- use variant info to optimize loading
     Tracker:AddLocations("locations/The Rot.jsonc")
     Tracker:AddLocations("locations/Undergrowth.jsonc")
     Tracker:AddLocations("locations/Waterfront Facility.jsonc")
+
+    Tracker:AddLocations("locations/watcher/Summary.jsonc")
+    Tracker:AddLocations("locations/watcher/Shattered Terrace.jsonc")
+    Tracker:AddLocations("locations/watcher/Salination.jsonc")
+    Tracker:AddLocations("locations/watcher/Fetid Glen.jsonc")
+    Tracker:AddLocations("locations/watcher/Cold Storage.jsonc")
+    Tracker:AddLocations("locations/watcher/Heat Ducts.jsonc")
+    Tracker:AddLocations("locations/watcher/Aether Ridge.jsonc")
+    Tracker:AddLocations("locations/watcher/The Surface.jsonc")
+    Tracker:AddLocations("locations/watcher/Ancient Urban.jsonc")
+    Tracker:AddLocations("locations/watcher/Badlands.jsonc")
+    Tracker:AddLocations("locations/watcher/Migration Path.jsonc")
+    Tracker:AddLocations("locations/watcher/Outer Rim.jsonc")
+    Tracker:AddLocations("locations/watcher/Pillar Grove.jsonc")
+    Tracker:AddLocations("locations/watcher/Signal Spires.jsonc")
+    Tracker:AddLocations("locations/watcher/Coral Caves.jsonc")
+    Tracker:AddLocations("locations/watcher/Turbulent Pump.jsonc")
+    Tracker:AddLocations("locations/watcher/Rusted Wrecks.jsonc")
+    Tracker:AddLocations("locations/watcher/Torrential Railways.jsonc")
+    Tracker:AddLocations("locations/watcher/Sunbaked Alley.jsonc")
+    Tracker:AddLocations("locations/watcher/Stormy Coast.jsonc")
+    Tracker:AddLocations("locations/watcher/Shrouded Stacks.jsonc")
+    Tracker:AddLocations("locations/watcher/Torrid Desert.jsonc")
+    Tracker:AddLocations("locations/watcher/Desolate Tract.jsonc")
+    Tracker:AddLocations("locations/watcher/Verdant Waterways.jsonc")
+    Tracker:AddLocations("locations/watcher/Fractured Gateways.jsonc")
+    Tracker:AddLocations("locations/watcher/Decaying Tunnels.jsonc")
+    Tracker:AddLocations("locations/watcher/Infested Wastes.jsonc")
+    Tracker:AddLocations("locations/watcher/Corrupted Factories.jsonc")
+    Tracker:AddLocations("locations/watcher/Unfortunate Evolution.jsonc")
+    Tracker:AddLocations("locations/watcher/Crumbling Fringes.jsonc")
+    Tracker:AddLocations("locations/watcher/Daemon.jsonc")
+
+    Tracker:AddLocations("locations/watcher/Warps.jsonc")
 end
 
---Static mappings used in logic defaults
+-- Static mappings used in logic defaults
 ScriptHost:LoadScript("scripts/autotracking/map_switching.lua")
+ScriptHost:LoadScript("scripts/autotracking/food_table.lua")
+ScriptHost:LoadScript("scripts/autotracking/spawn_table.lua")
 
---Objects
+-- Regions
 ScriptHost:LoadScript("scripts/logic/classes/Gate.lua")
 ScriptHost:LoadScript("scripts/logic/classes/OneWay.lua")
 ScriptHost:LoadScript("scripts/logic/classes/TwoWay.lua")
 ScriptHost:LoadScript("scripts/logic/classes/SubRegion.lua")
 
-ScriptHost:LoadScript("scripts/logic/Region/General.lua")
+ScriptHost:LoadScript("scripts/logic/Populate/Regions.lua")
+
+ScriptHost:LoadScript("scripts/logic/classes/SpinningTopWarp.lua")
+ScriptHost:LoadScript("scripts/logic/classes/FixedWarp.lua")
+ScriptHost:LoadScript("scripts/logic/classes/DaemonWarp.lua")
+ScriptHost:LoadScript("scripts/logic/Populate/Regions_Watcher.lua")
+
+-- Entities
+ScriptHost:LoadScript("scripts/logic/classes/Placeable.lua")
+ScriptHost:LoadScript("scripts/logic/classes/Creature.lua")
+
+ScriptHost:LoadScript("scripts/logic/Populate/Entities.lua")
 
 -- Logic
 ScriptHost:LoadScript("scripts/logic/logic.lua")

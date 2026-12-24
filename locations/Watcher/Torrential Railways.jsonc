@@ -1,0 +1,220 @@
+[
+    {
+        "name": "Torrential Railways",
+        "access_rules": [
+            "[Torrential_Railways-access],Torrential_Railways-ool"
+        ],
+        "children": [
+            {
+                "name": "Level Token",
+                "chest_unopened_img": "images/icons/Level Token.png",
+                "chest_opened_img": "images/gathered/Level Token.png",
+                "children": [
+                    {
+                        "name": "Level Token - WSKA",
+                        "sections": [
+                            {
+                                "name": "WSKA"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Torrential_Railways",
+                                "x": 894,
+                                "y": 329,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Shelter",
+                "visibility_rules": "sheltersanity",
+                "chest_unopened_img": "images/icons/Shelter.png",
+                "chest_opened_img": "images/gathered/Shelter.png",
+                "children": [
+                    {
+                        "name": "Shelter - WSKA_S07",
+                        "sections": [
+                            {
+                                "name": "WSKA_S07"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Torrential_Railways",
+                                "x": 908,
+                                "y": 315,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Shelter - WSKA_S08",
+                        "sections": [
+                            {
+                                "name": "WSKA_S08"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Torrential_Railways",
+                                "x": 966,
+                                "y": 99,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Shelter - WSKA_S09",
+                        "sections": [
+                            {
+                                "name": "WSKA_S09"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Torrential_Railways",
+                                "x": 305,
+                                "y": 239,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Shelter - WSKA_S0N",
+                        "sections": [
+                            {
+                                "name": "WSKA_S0N"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Torrential_Railways",
+                                "x": 1534,
+                                "y": 227,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Fixed Warp",
+                "chest_unopened_img": "images/icons/Warp.png",
+                "chest_opened_img": "images/gathered/Warp.png",
+                "children": [
+                    {
+                        "name": "Fixed Warp - WSKA_D07",
+                        "sections": [
+                            {
+                                "name": "WSKA_D07"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Torrential_Railways",
+                                "x": 1033,
+                                "y": 143,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Fixed Warp - WSKA_D13",
+                        "sections": [
+                            {
+                                "name": "WSKA_D13"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Torrential_Railways",
+                                "x": 789,
+                                "y": 93,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Fixed Warp - WSKA_N04",
+                        "sections": [
+                            {
+                                "name": "WSKA_N04"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Torrential_Railways",
+                                "x": 1574,
+                                "y": 247,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Karma Flower",
+                "visibility_rules": "flowerchecks",
+                "chest_unopened_img": "images/icons/Karma Flower.png",
+                "chest_opened_img": "images/gathered/Karma Flower.png",
+                "children": [
+                    {
+                        "name": "Karma Flower - WSKA_D10",
+                        "sections": [
+                            {
+                                "name": "WSKA_D10"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Torrential_Railways",
+                                "x": 968,
+                                "y": 76,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Karma Flower - WSKA_D18",
+                        "sections": [
+                            {
+                                "name": "WSKA_D18"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Torrential_Railways",
+                                "x": 552,
+                                "y": 54,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

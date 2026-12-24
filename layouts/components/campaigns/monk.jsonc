@@ -5,116 +5,142 @@
             {
                 "title": "Chimney Canopy",
                 "content": [
-                {
-                    "type": "map",
-                    "maps": ["Vanilla_Monk_Chimney"]
-                }
+                    {
+                        "type": "map",
+                        "maps": [
+                            "Vanilla_Monk_Chimney"
+                        ]
+                    }
                 ]
             },
             {
                 "title": "Drainage System",
                 "content": [
-                {
-                    "type": "map",
-                    "maps": ["Vanilla_Monk_Drainage"]
-                }
+                    {
+                        "type": "map",
+                        "maps": [
+                            "Vanilla_Monk_Drainage"
+                        ]
+                    }
                 ]
             },
             {
                 "title": "The Exterior",
                 "content": [
-                {
-                    "type": "map",
-                    "maps": ["Vanilla_Monk_Exterior"]
-                }
+                    {
+                        "type": "map",
+                        "maps": [
+                            "Vanilla_Monk_Exterior"
+                        ]
+                    }
                 ]
             },
             {
                 "title": "Farm Arrays",
                 "content": [
-                {
-                    "type": "map",
-                    "maps": ["Vanilla_Monk_Farm_Arrays"]
-                }
+                    {
+                        "type": "map",
+                        "maps": [
+                            "Vanilla_Monk_Farm_Arrays"
+                        ]
+                    }
                 ]
             },
             {
                 "title": "Five Pebbles",
                 "content": [
-                {
-                    "type": "map",
-                    "maps": ["Vanilla_Monk_Five_Pebbles"]
-                }
+                    {
+                        "type": "map",
+                        "maps": [
+                            "Vanilla_Monk_Five_Pebbles"
+                        ]
+                    }
                 ]
             },
             {
                 "title": "Garbage Wastes",
                 "content": [
-                {
-                    "type": "map",
-                    "maps": ["Vanilla_Monk_Garbage"]
-                }
+                    {
+                        "type": "map",
+                        "maps": [
+                            "Vanilla_Monk_Garbage"
+                        ]
+                    }
                 ]
             },
             {
                 "title": "Industrial Complex",
                 "content": [
-                {
-                    "type": "map",
-                    "maps": ["Vanilla_Monk_Industrial"]
-                }
+                    {
+                        "type": "map",
+                        "maps": [
+                            "Vanilla_Monk_Industrial"
+                        ]
+                    }
                 ]
             },
             {
                 "title": "Outskirts",
                 "content": [
-                {
-                    "type": "map",
-                    "maps": ["Vanilla_Monk_Outskirts"]
-                }
+                    {
+                        "type": "map",
+                        "maps": [
+                            "Vanilla_Monk_Outskirts"
+                        ]
+                    }
                 ]
             },
             {
                 "title": "Shaded Citadel",
                 "content": [
-                {
-                    "type": "map",
-                    "maps": ["Vanilla_Monk_Shaded"]
-                }
+                    {
+                        "type": "map",
+                        "maps": [
+                            "Vanilla_Monk_Shaded"
+                        ]
+                    }
                 ]
             },
             {
                 "title": "Shoreline",
                 "content": [
-                {
-                    "type": "map",
-                    "maps": ["Vanilla_Monk_Shoreline"]
-                }
+                    {
+                        "type": "map",
+                        "maps": [
+                            "Vanilla_Monk_Shoreline"
+                        ]
+                    }
                 ]
             },
             {
                 "title": "Sky Islands",
                 "content": [
-                {
-                    "type": "map",
-                    "maps": ["Vanilla_Monk_Sky_Islands"]
-                }
+                    {
+                        "type": "map",
+                        "maps": [
+                            "Vanilla_Monk_Sky_Islands"
+                        ]
+                    }
                 ]
             },
             {
                 "title": "Subterranean",
                 "content": [
-                {
-                    "type": "map",
-                    "maps": ["Vanilla_Monk_Subterranean"]
-                }
+                    {
+                        "type": "map",
+                        "maps": [
+                            "Vanilla_Monk_Subterranean"
+                        ]
+                    }
                 ]
             }
         ]
     },
     "summary": {
         "type": "map",
-        "maps": ["Summary_vanilla"]
+        "maps": [
+            "Summary_vanilla"
+        ]
     },
     "Item-grid": {
         "type": "itemgrid",
@@ -122,7 +148,10 @@
         "h_alignment": "left",
         "rows": [
             [
-                "Karma1","scug","glow-item","speech"
+                "Karma1",
+                "scug",
+                "glow-item",
+                "speech"
             ]
         ]
     },
@@ -130,33 +159,199 @@
         "type": "array",
         "orientation": "vertical",
         "margin": "0,0",
-        "content": 
-        [
+        "content": [
             {
                 "type": "array",
                 "orientation": "horizontal",
                 "margin": "0,0",
-                "content": 
-                [
+                "content": [
                     {
                         "type": "itemgrid",
                         "item_margin": "5, 5",
                         "h_alignment": "left",
                         "rows": [
                             [
-                            "","Sky_Islands","Gate-Chimney_Canopy-Sky_Islands","Chimney_Canopy","Gate-Chimney_Canopy-The_Wall","The_Exterior","Gate-The_Wall-Five_Pebbles","Gate-Underhang-Five_Pebbles","Five_Pebbles","",""
+                                "",
+                                "Sky_Islands",
+                                "Gate-Chimney_Canopy-Sky_Islands",
+                                "Chimney_Canopy",
+                                "Gate-Chimney_Canopy-The_Wall",
+                                "The_Exterior",
+                                "Gate-The_Wall-Five_Pebbles",
+                                "Gate-Underhang-Five_Pebbles",
+                                "Five_Pebbles",
+                                "",
+                                ""
                             ],
                             [
-                                "Gate-Farm_Arrays-Sky_Islands","","","Gate-Industrial_Complex-Chimney_Canopy","","Gate-Shaded_Citadel-The_Leg","","",""
+                                "Gate-Farm_Arrays-Sky_Islands",
+                                "",
+                                "",
+                                "Gate-Industrial_Complex-Chimney_Canopy",
+                                "",
+                                "Gate-Shaded_Citadel-The_Leg",
+                                "",
+                                "",
+                                ""
                             ],
                             [
-                                "Farm_Arrays","","","Industrial_Complex","Gate-Industrial_Complex-Shaded_Citadel","Shaded_Citadel","Gate-Shaded_Citadel-Shoreline","Shoreline", "",""
+                                "Farm_Arrays",
+                                "",
+                                "",
+                                "Industrial_Complex",
+                                "Gate-Industrial_Complex-Shaded_Citadel",
+                                "Shaded_Citadel",
+                                "Gate-Shaded_Citadel-Shoreline",
+                                "Shoreline",
+                                "",
+                                ""
                             ],
                             [
-                                "Gate-Outskirts-Farm_Arrays","","Outskirts","Gate-Outskirts-Industrial_Complex","Gate-Industrial_Complex-Garbage_Wastes","Garbage_Wastes","Gate-Garbage_Wastes-Shaded_Citadel","Gate-Garbage_Wastes-Shoreline", ""
+                                "Gate-Outskirts-Farm_Arrays",
+                                "",
+                                "Outskirts",
+                                "Gate-Outskirts-Industrial_Complex",
+                                "Gate-Industrial_Complex-Garbage_Wastes",
+                                "Garbage_Wastes",
+                                "Gate-Garbage_Wastes-Shaded_Citadel",
+                                "Gate-Garbage_Wastes-Shoreline",
+                                ""
                             ],
                             [
-                                "Gate-Farm_Arrays-Subterranean","Subterranean","","","","Gate-Subterranean-Drainage_System","Gate-Outskirts-Drainage_System","Drainage_System","Gate-Drainage_System-Garbage_Wastes","Gate-Drainage_System-Chimney_Canopy","Gate-Subterranean-Shoreline"
+                                "Gate-Farm_Arrays-Subterranean",
+                                "Subterranean",
+                                "",
+                                "",
+                                "",
+                                "Gate-Subterranean-Drainage_System",
+                                "Gate-Outskirts-Drainage_System",
+                                "Drainage_System",
+                                "Gate-Drainage_System-Garbage_Wastes",
+                                "Gate-Drainage_System-Chimney_Canopy",
+                                "Gate-Subterranean-Shoreline"
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "Passages": {
+        "type": "itemgrid",
+        "item_margin": "5, 5",
+        "h_alignment": "left",
+        "rows": [
+            [
+                "chieftain",
+                "dragon",
+                "friend",
+                "the_hunter",
+                "",
+                "",
+                ""
+            ],
+            [
+                "outlaw",
+                "the_monk",
+                "the_saint",
+                "the_survivor",
+                "wanderer",
+                "",
+                ""
+            ]
+        ]
+    },
+    "spawn_grid": {
+        "type": "itemgrid",
+        "item_size": "48,48",
+        "h_alignment": "left",
+        "rows": [
+            [
+                "",
+                "",
+                "Chimney_Canopy_spawn_region",
+                "The_Wall_spawn_region",
+                "Access_Tunnel_spawn_region",
+                "Memory_Conflux_spawn_region"
+            ],
+            [
+                "",
+                "Sky_Islands_spawn_region",
+                "",
+                "",
+                "Underhang_spawn_region",
+                ""
+            ],
+            [
+                "Farm_Arrays_spawn_region",
+                "",
+                "Industrial_Complex_spawn_region",
+                "Shaded_Citadel_HI_spawn_region",
+                "Shaded_Citadel_Dark_spawn_region",
+                "The_Leg_spawn_region"
+            ],
+            [
+                "Chasm_spawn_region",
+                "Outskirts_Center_spawn_region",
+                "",
+                "Shaded_Citadel_GW_spawn_region",
+                "",
+                "Shaded_Citadel_SL_spawn_region",
+                "Shore_spawn_region"
+            ],
+            [
+                "",
+                "Subway_spawn_region",
+                "",
+                "Drainage_System_spawn_region",
+                "",
+                "Garbage_Wastes_spawn_region",
+                ""
+            ],
+            [
+                "",
+                "Filtration_System_spawn_region",
+                "Filtration_System_DS_spawn_region",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ]
+        ]
+    },
+    "option_grid": {
+        "type": "array",
+        "orientation": "vertical",
+        "margin": "0,0",
+        "content": [
+            {
+                "type": "array",
+                "orientation": "horizontal",
+                "margin": "0,0",
+                "content": [
+                    {
+                        "type": "itemgrid",
+                        "item_margin": "5, 5",
+                        "h_alignment": "left",
+                        "rows": [
+                            [
+                                "autotab",
+                                "goal"
+                            ],
+                            [
+                                "gatelogic",
+                                "glow-option",
+                                "sheltersanity",
+                                "flowerchecks",
+                                "platform_difficulty",
+                                "passage_progress"
+                            ],
+                            [
+                                "MSC"
+                            ],
+                            [
+                                "Watcher_DLC"
                             ]
                         ]
                     }

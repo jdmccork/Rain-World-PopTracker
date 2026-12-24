@@ -1,4 +1,4 @@
-All maps are sourced from the Rain World Wiki
+All Vanilla and Downpour maps are sourced from the Rain World Wiki
 All maps are licensed under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
 Most maps have been modified to create multiple versions that each have some details removed.
 Links to the source of each map are provided below.
@@ -74,6 +74,9 @@ Undergrowth
 Silent Construct
     https://rainworld.miraheze.org/wiki/File:Silent_Construct_Map.png
 
+Watcher maps were created using the Cornifer mapping tool
+    https://github.com/enchanted-sword/Cornifer
+
 Karma Flower.png is sourced from the Rain World Wiki and created by SkyJTP
 This sprite is licensed under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
 This sprite has been modified to make it greyscale
@@ -83,6 +86,24 @@ Echo.png is sourced from the Rain World Wiki and created by SpineEater69
 This sprite is licensed under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
 This sprite has been modified to make it greyscale
 https://rainworld.miraheze.org/wiki/File:Echo_icon.png
+
+Weaver icon is sourced from the Rain World Wiki and was created by Alduris
+This sprite is licensed under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+https://rainworld.miraheze.org/wiki/File:The_Weaver_icon.png
+
+The custom batfly icon and orange and purple warp icons are sourced from the Rain World Wiki and was created by LtDk
+This sprite is licensed under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+https://rainworld.miraheze.org/wiki/File:Batfly_icon_(custom).png
+https://rainworld.miraheze.org/wiki/File:Warp_icon.png
+https://rainworld.miraheze.org/wiki/File:Echo_Return_Warp_icon.png
+
+Sentient Rot icon is sourced from the Rain World Wiki and was created by Ahirix and Foliage
+This sprite is licensed under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+https://rainworld.miraheze.org/wiki/File:Sentient_Rot_icon.png
+
+Inert Rot icon is sourced from the Rain World Wiki and was created by "RW me;" and LtDk
+This sprite is licensed under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+https://rainworld.miraheze.org/wiki/File:Rot_icon.png
 
 Most pickup icons displayed on the map were created by VIDEOCULT from the game Rain World
 These sprites have been modifed to make them greyscale

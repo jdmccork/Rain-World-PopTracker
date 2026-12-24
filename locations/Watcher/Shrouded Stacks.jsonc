@@ -1,0 +1,310 @@
+[
+    {
+        "name": "Shrouded Stacks",
+        "access_rules": [
+            "[Shrouded_Stacks-access],Shrouded_Stacks-ool"
+        ],
+        "children": [
+            {
+                "name": "Pearl",
+                "chest_unopened_img": "images/icons/Light Pink Pearl.png",
+                "chest_opened_img": "images/gathered/Pearl.png",
+                "children": [
+                    {
+                        "name": "Pearl - AUDIO_JAM2",
+                        "sections": [
+                            {
+                                "name": "AUDIO_JAM2"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Shrouded_Stacks",
+                                "x": 924,
+                                "y": 895,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Arena Token",
+                "chest_unopened_img": "images/icons/Arena Token.png",
+                "chest_opened_img": "images/gathered/Arena Token.png",
+                "children": [
+                    {
+                        "name": "Arena Token - MothGrub",
+                        "sections": [
+                            {
+                                "name": "MothGrub"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Shrouded_Stacks",
+                                "x": 666,
+                                "y": 114,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Level Token",
+                "chest_unopened_img": "images/icons/Level Token.png",
+                "chest_opened_img": "images/gathered/Level Token.png",
+                "children": [
+                    {
+                        "name": "Level Token - WSKD",
+                        "sections": [
+                            {
+                                "name": "WSKD"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Shrouded_Stacks",
+                                "x": 333,
+                                "y": 600,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Shelter",
+                "visibility_rules": "sheltersanity",
+                "chest_unopened_img": "images/icons/Shelter.png",
+                "chest_opened_img": "images/gathered/Shelter.png",
+                "children": [
+                    {
+                        "name": "Shelter - WSKD_S03",
+                        "sections": [
+                            {
+                                "name": "WSKD_S03"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Shrouded_Stacks",
+                                "x": 772,
+                                "y": 217,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Shelter - WSKD_S04",
+                        "sections": [
+                            {
+                                "name": "WSKD_S04"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Shrouded_Stacks",
+                                "x": 555,
+                                "y": 908,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Shelter - WSKD_S05",
+                        "sections": [
+                            {
+                                "name": "WSKD_S05"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Shrouded_Stacks",
+                                "x": 420,
+                                "y": 718,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Fixed Warp",
+                "chest_unopened_img": "images/icons/Warp.png",
+                "chest_opened_img": "images/gathered/Warp.png",
+                "children": [
+                    {
+                        "name": "Fixed Warp - WSKD_B01",
+                        "sections": [
+                            {
+                                "name": "WSKD_B01"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Shrouded_Stacks",
+                                "x": 1132,
+                                "y": 105,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Fixed Warp - WSKD_B34",
+                        "sections": [
+                            {
+                                "name": "WSKD_B34"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Shrouded_Stacks",
+                                "x": 484,
+                                "y": 657,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Fixed Warp - WSKD_B12",
+                        "sections": [
+                            {
+                                "name": "WSKD_B12"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Shrouded_Stacks",
+                                "x": 707,
+                                "y": 189,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Fixed Warp - WSKD_B38",
+                        "sections": [
+                            {
+                                "name": "WSKD_B38"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Shrouded_Stacks",
+                                "x": 93,
+                                "y": 746,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Fixed Warp - WSKD_B42",
+                        "sections": [
+                            {
+                                "name": "WSKD_B42"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Shrouded_Stacks",
+                                "x": 808,
+                                "y": 799,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Karma Flower",
+                "visibility_rules": "flowerchecks",
+                "chest_unopened_img": "images/icons/Karma Flower.png",
+                "chest_opened_img": "images/gathered/Karma Flower.png",
+                "children": [
+                    {
+                        "name": "Karma Flower - WSKD_B27",
+                        "sections": [
+                            {
+                                "name": "WSKD_B27"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Shrouded_Stacks",
+                                "x": 764,
+                                "y": 123,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Karma Flower - WSKD_B35",
+                        "sections": [
+                            {
+                                "name": "WSKD_B35"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Shrouded_Stacks",
+                                "x": 523,
+                                "y": 579,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Karma Flower - WSKD_B40",
+                        "access_rules": [
+                            "jump-perk",
+                            "ripple4"
+                        ],
+                        "sections": [
+                            {
+                                "name": "WSKD_B40"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Shrouded_Stacks",
+                                "x": 479,
+                                "y": 836,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

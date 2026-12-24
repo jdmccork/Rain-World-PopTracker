@@ -1,5 +1,80 @@
 [
-// SECTION: Region definitions. These are used for the region indicators in the menu
+    // SECTION: Region definitions. These are used for the region indicators in the menu
+    {
+        "name": "Aether_Ridge",
+        "type": "progressive",
+        "stages": [
+            {
+                "name": "Aether_Ridge Out Of Logic",
+                "codes": "Aether_Ridge, Aether_Ridge-ool, region-ool",
+                "img": "images/items/Regions/Aether_Ridge.png",
+                "img_mods": "saturation|0.25"
+            },
+            {
+                "name": "Aether_Ridge In Logic",
+                "codes": "Aether_Ridge-access,region",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Aether_Ridge.png"
+            },
+            {
+                "name": "Aether_Ridge Spawn",
+                "codes": "Aether_Ridge-spawn",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Aether_Ridge.png",
+                "img_mods": "overlay|images/items/Regions/Start_Overlay.png"
+            }
+        ]
+    },
+    {
+        "name": "Ancient_Urban",
+        "type": "progressive",
+        "stages": [
+            {
+                "name": "Ancient_Urban Out Of Logic",
+                "codes": "Ancient_Urban, Ancient_Urban-ool, region-ool",
+                "img": "images/items/Regions/Ancient_Urban.png",
+                "img_mods": "saturation|0.25"
+            },
+            {
+                "name": "Ancient_Urban In Logic",
+                "codes": "Ancient_Urban-access,region",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Ancient_Urban.png"
+            },
+            {
+                "name": "Ancient_Urban Spawn",
+                "codes": "Ancient_Urban-spawn",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Ancient_Urban.png",
+                "img_mods": "overlay|images/items/Regions/Start_Overlay.png"
+            }
+        ]
+    },
+    {
+        "name": "Badlands",
+        "type": "progressive",
+        "stages": [
+            {
+                "name": "Badlands Out Of Logic",
+                "codes": "Badlands, Badlands-ool, region-ool",
+                "img": "images/items/Regions/Badlands.png",
+                "img_mods": "saturation|0.25"
+            },
+            {
+                "name": "Badlands In Logic",
+                "codes": "Badlands-access,region",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Badlands.png"
+            },
+            {
+                "name": "Badlands Spawn",
+                "codes": "Badlands-spawn",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Badlands.png",
+                "img_mods": "overlay|images/items/Regions/Start_Overlay.png"
+            }
+        ]
+    },
     {
         "name": "Chimney_Canopy",
         "type": "progressive",
@@ -21,6 +96,231 @@
                 "codes": "Chimney_Canopy-spawn",
                 "inherit_codes": true,
                 "img": "images/items/Regions/Chimney_Canopy.png",
+                "img_mods": "overlay|images/items/Regions/Start_Overlay.png"
+            }
+        ]
+    },
+    {
+        "name": "Cold_Storage",
+        "type": "progressive",
+        "stages": [
+            {
+                "name": "Cold_Storage Out Of Logic",
+                "codes": "Cold_Storage, Cold_Storage-ool, region-ool",
+                "img": "images/items/Regions/Cold_Storage.png",
+                "img_mods": "saturation|0.25"
+            },
+            {
+                "name": "Cold_Storage In Logic",
+                "codes": "Cold_Storage-access,region",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Cold_Storage.png"
+            },
+            {
+                "name": "Cold_Storage Spawn",
+                "codes": "Cold_Storage-spawn",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Cold_Storage.png",
+                "img_mods": "overlay|images/items/Regions/Start_Overlay.png"
+            }
+        ]
+    },
+    {
+        "name": "Coral_Caves",
+        "type": "progressive",
+        "stages": [
+            {
+                "name": "Coral_Caves Out Of Logic",
+                "codes": "Coral_Caves, Coral_Caves-ool, region-ool",
+                "img": "images/items/Regions/Coral_Caves.png",
+                "img_mods": "saturation|0.25"
+            },
+            {
+                "name": "Coral_Caves In Logic",
+                "codes": "Coral_Caves-access,region",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Coral_Caves.png"
+            },
+            {
+                "name": "Coral_Caves Spawn",
+                "codes": "Coral_Caves-spawn",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Coral_Caves.png",
+                "img_mods": "overlay|images/items/Regions/Start_Overlay.png"
+            }
+        ]
+    },
+    {
+        "name": "Coral_Caves_West",
+        "type": "progressive",
+        "stages": [
+            {
+                "name": "Coral_Caves_West Out Of Logic",
+                "codes": "Coral_Caves_West, Coral_Caves_West-ool, region-ool",
+                "img": "images/items/Regions/Coral_Caves.png",
+                "img_mods": "saturation|0.25"
+            },
+            {
+                "name": "Coral_Caves_West In Logic",
+                "codes": "Coral_Caves_West-access,region",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Coral_Caves.png"
+            },
+            {
+                "name": "Coral_Caves_West Spawn",
+                "codes": "Coral_Caves_West-spawn",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Coral_Caves.png",
+                "img_mods": "overlay|images/items/Regions/Start_Overlay.png"
+            }
+        ]
+    },
+    {
+        "name": "Coral_Caves_East",
+        "type": "progressive",
+        "stages": [
+            {
+                "name": "Coral_Caves_East Out Of Logic",
+                "codes": "Coral_Caves_East, Coral_Caves_East-ool, region-ool",
+                "img": "images/items/Regions/Coral_Caves.png",
+                "img_mods": "saturation|0.25"
+            },
+            {
+                "name": "Coral_Caves_East In Logic",
+                "codes": "Coral_Caves_East-access,region",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Coral_Caves.png"
+            },
+            {
+                "name": "Coral_Caves_East Spawn",
+                "codes": "Coral_Caves_East-spawn",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Coral_Caves.png",
+                "img_mods": "overlay|images/items/Regions/Start_Overlay.png"
+            }
+        ]
+    },
+    {
+        "name": "Corrupted_Factories",
+        "type": "progressive",
+        "stages": [
+            {
+                "name": "Corrupted_Factories Out Of Logic",
+                "codes": "Corrupted_Factories, Corrupted_Factories-ool, region-ool",
+                "img": "images/items/Regions/Corrupted_Factories.png",
+                "img_mods": "saturation|0.25"
+            },
+            {
+                "name": "Corrupted_Factories In Logic",
+                "codes": "Corrupted_Factories-access,region",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Corrupted_Factories.png"
+            },
+            {
+                "name": "Corrupted_Factories Spawn",
+                "codes": "Corrupted_Factories-spawn",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Corrupted_Factories.png",
+                "img_mods": "overlay|images/items/Regions/Start_Overlay.png"
+            }
+        ]
+    },
+    {
+        "name": "Crumbling_Fringes",
+        "type": "progressive",
+        "stages": [
+            {
+                "name": "Crumbling_Fringes Out Of Logic",
+                "codes": "Crumbling_Fringes, Crumbling_Fringes-ool, region-ool",
+                "img": "images/items/Regions/Crumbling_Fringes.png",
+                "img_mods": "saturation|0.25"
+            },
+            {
+                "name": "Crumbling_Fringes In Logic",
+                "codes": "Crumbling_Fringes-access,region",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Crumbling_Fringes.png"
+            },
+            {
+                "name": "Crumbling_Fringes Spawn",
+                "codes": "Crumbling_Fringes-spawn",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Crumbling_Fringes.png",
+                "img_mods": "overlay|images/items/Regions/Start_Overlay.png"
+            }
+        ]
+    },
+    {
+        "name": "Daemon",
+        "type": "progressive",
+        "stages": [
+            {
+                "name": "Daemon Out Of Logic",
+                "codes": "Daemon, Daemon-ool, region-ool",
+                "img": "images/items/Regions/Daemon.png",
+                "img_mods": "saturation|0.25"
+            },
+            {
+                "name": "Daemon In Logic",
+                "codes": "Daemon-access,region",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Daemon.png"
+            },
+            {
+                "name": "Daemon Spawn",
+                "codes": "Daemon-spawn",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Daemon.png",
+                "img_mods": "overlay|images/items/Regions/Start_Overlay.png"
+            }
+        ]
+    },
+    {
+        "name": "Decaying_Tunnels",
+        "type": "progressive",
+        "stages": [
+            {
+                "name": "Decaying_Tunnels Out Of Logic",
+                "codes": "Decaying_Tunnels, Decaying_Tunnels-ool, region-ool",
+                "img": "images/items/Regions/Decaying_Tunnels.png",
+                "img_mods": "saturation|0.25"
+            },
+            {
+                "name": "Decaying_Tunnels In Logic",
+                "codes": "Decaying_Tunnels-access,region",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Decaying_Tunnels.png"
+            },
+            {
+                "name": "Decaying_Tunnels Spawn",
+                "codes": "Decaying_Tunnels-spawn",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Decaying_Tunnels.png",
+                "img_mods": "overlay|images/items/Regions/Start_Overlay.png"
+            }
+        ]
+    },
+    {
+        "name": "Desolate_Tract",
+        "type": "progressive",
+        "stages": [
+            {
+                "name": "Desolate_Tract Out Of Logic",
+                "codes": "Desolate_Tract, Desolate_Tract-ool, region-ool",
+                "img": "images/items/Regions/Desolate_Tract.png",
+                "img_mods": "saturation|0.25"
+            },
+            {
+                "name": "Desolate_Tract In Logic",
+                "codes": "Desolate_Tract-access,region",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Desolate_Tract.png"
+            },
+            {
+                "name": "Desolate_Tract Spawn",
+                "codes": "Desolate_Tract-spawn",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Desolate_Tract.png",
                 "img_mods": "overlay|images/items/Regions/Start_Overlay.png"
             }
         ]
@@ -76,6 +376,31 @@
         ]
     },
     {
+        "name": "Fetid_Glen",
+        "type": "progressive",
+        "stages": [
+            {
+                "name": "Fetid_Glen Out Of Logic",
+                "codes": "Fetid_Glen, Fetid_Glen-ool, region-ool",
+                "img": "images/items/Regions/Fetid_Glen.png",
+                "img_mods": "saturation|0.25"
+            },
+            {
+                "name": "Fetid_Glen In Logic",
+                "codes": "Fetid_Glen-access,region",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Fetid_Glen.png"
+            },
+            {
+                "name": "Fetid_Glen Spawn",
+                "codes": "Fetid_Glen-spawn",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Fetid_Glen.png",
+                "img_mods": "overlay|images/items/Regions/Start_Overlay.png"
+            }
+        ]
+    },
+    {
         "name": "Five_Pebbles",
         "type": "progressive",
         "stages": [
@@ -96,6 +421,31 @@
                 "codes": "Five_Pebbles-spawn",
                 "inherit_codes": true,
                 "img": "images/items/Regions/Five_Pebbles.png",
+                "img_mods": "overlay|images/items/Regions/Start_Overlay.png"
+            }
+        ]
+    },
+    {
+        "name": "Fractured_Gateways",
+        "type": "progressive",
+        "stages": [
+            {
+                "name": "Fractured_Gateways Out Of Logic",
+                "codes": "Fractured_Gateways, Fractured_Gateways-ool, region-ool",
+                "img": "images/items/Regions/Fractured_Gateways.png",
+                "img_mods": "saturation|0.25"
+            },
+            {
+                "name": "Fractured_Gateways In Logic",
+                "codes": "Fractured_Gateways-access,region",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Fractured_Gateways.png"
+            },
+            {
+                "name": "Fractured_Gateways Spawn",
+                "codes": "Fractured_Gateways-spawn",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Fractured_Gateways.png",
                 "img_mods": "overlay|images/items/Regions/Start_Overlay.png"
             }
         ]
@@ -126,6 +476,31 @@
         ]
     },
     {
+        "name": "Heat_Ducts",
+        "type": "progressive",
+        "stages": [
+            {
+                "name": "Heat_Ducts Out Of Logic",
+                "codes": "Heat_Ducts, Heat_Ducts-ool, region-ool",
+                "img": "images/items/Regions/Heat_Ducts.png",
+                "img_mods": "saturation|0.25"
+            },
+            {
+                "name": "Heat_Ducts In Logic",
+                "codes": "Heat_Ducts-access,region",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Heat_Ducts.png"
+            },
+            {
+                "name": "Heat_Ducts Spawn",
+                "codes": "Heat_Ducts-spawn",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Heat_Ducts.png",
+                "img_mods": "overlay|images/items/Regions/Start_Overlay.png"
+            }
+        ]
+    },
+    {
         "name": "Industrial_Complex",
         "type": "progressive",
         "stages": [
@@ -146,6 +521,31 @@
                 "codes": "Industrial_Complex-spawn",
                 "inherit_codes": true,
                 "img": "images/items/Regions/Industrial_Complex.png",
+                "img_mods": "overlay|images/items/Regions/Start_Overlay.png"
+            }
+        ]
+    },
+    {
+        "name": "Infested_Wastes",
+        "type": "progressive",
+        "stages": [
+            {
+                "name": "Infested_Wastes Out Of Logic",
+                "codes": "Infested_Wastes, Infested_Wastes-ool, region-ool",
+                "img": "images/items/Regions/Infested_Wastes.png",
+                "img_mods": "saturation|0.25"
+            },
+            {
+                "name": "Infested_Wastes In Logic",
+                "codes": "Infested_Wastes-access,region",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Infested_Wastes.png"
+            },
+            {
+                "name": "Infested_Wastes Spawn",
+                "codes": "Infested_Wastes-spawn",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Infested_Wastes.png",
                 "img_mods": "overlay|images/items/Regions/Start_Overlay.png"
             }
         ]
@@ -201,6 +601,31 @@
         ]
     },
     {
+        "name": "Migration_Path",
+        "type": "progressive",
+        "stages": [
+            {
+                "name": "Migration_Path Out Of Logic",
+                "codes": "Migration_Path, Migration_Path-ool, region-ool",
+                "img": "images/items/Regions/Migration_Path.png",
+                "img_mods": "saturation|0.25"
+            },
+            {
+                "name": "Migration_Path In Logic",
+                "codes": "Migration_Path-access,region",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Migration_Path.png"
+            },
+            {
+                "name": "Migration_Path Spawn",
+                "codes": "Migration_Path-spawn",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Migration_Path.png",
+                "img_mods": "overlay|images/items/Regions/Start_Overlay.png"
+            }
+        ]
+    },
+    {
         "name": "Outer_Expanse",
         "type": "progressive",
         "stages": [
@@ -226,6 +651,31 @@
         ]
     },
     {
+        "name": "Outer_Rim",
+        "type": "progressive",
+        "stages": [
+            {
+                "name": "Outer_Rim Out Of Logic",
+                "codes": "Outer_Rim, Outer_Rim-ool, region-ool",
+                "img": "images/items/Regions/Outer_Rim.png",
+                "img_mods": "saturation|0.25"
+            },
+            {
+                "name": "Outer_Rim In Logic",
+                "codes": "Outer_Rim-access,region",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Outer_Rim.png"
+            },
+            {
+                "name": "Outer_Rim Spawn",
+                "codes": "Outer_Rim-spawn",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Outer_Rim.png",
+                "img_mods": "overlay|images/items/Regions/Start_Overlay.png"
+            }
+        ]
+    },
+    {
         "name": "Outskirts",
         "type": "progressive",
         "stages": [
@@ -246,6 +696,31 @@
                 "codes": "Outskirts-spawn",
                 "inherit_codes": true,
                 "img": "images/items/Regions/Outskirts.png",
+                "img_mods": "overlay|images/items/Regions/Start_Overlay.png"
+            }
+        ]
+    },
+    {
+        "name": "Pillar_Grove",
+        "type": "progressive",
+        "stages": [
+            {
+                "name": "Pillar_Grove Out Of Logic",
+                "codes": "Pillar_Grove, Pillar_Grove-ool, region-ool",
+                "img": "images/items/Regions/Pillar_Grove.png",
+                "img_mods": "saturation|0.25"
+            },
+            {
+                "name": "Pillar_Grove In Logic",
+                "codes": "Pillar_Grove-access,region",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Pillar_Grove.png"
+            },
+            {
+                "name": "Pillar_Grove Spawn",
+                "codes": "Pillar_Grove-spawn",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Pillar_Grove.png",
                 "img_mods": "overlay|images/items/Regions/Start_Overlay.png"
             }
         ]
@@ -301,6 +776,56 @@
         ]
     },
     {
+        "name": "Rusted_Wrecks",
+        "type": "progressive",
+        "stages": [
+            {
+                "name": "Rusted_Wrecks Out Of Logic",
+                "codes": "Rusted_Wrecks, Rusted_Wrecks-ool, region-ool",
+                "img": "images/items/Regions/Rusted_Wrecks.png",
+                "img_mods": "saturation|0.25"
+            },
+            {
+                "name": "Rusted_Wrecks In Logic",
+                "codes": "Rusted_Wrecks-access,region",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Rusted_Wrecks.png"
+            },
+            {
+                "name": "Rusted_Wrecks Spawn",
+                "codes": "Rusted_Wrecks-spawn",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Rusted_Wrecks.png",
+                "img_mods": "overlay|images/items/Regions/Start_Overlay.png"
+            }
+        ]
+    },
+    {
+        "name": "Salination",
+        "type": "progressive",
+        "stages": [
+            {
+                "name": "Salination Out Of Logic",
+                "codes": "Salination, Salination-ool, region-ool",
+                "img": "images/items/Regions/Salination.png",
+                "img_mods": "saturation|0.25"
+            },
+            {
+                "name": "Salination In Logic",
+                "codes": "Salination-access,region",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Salination.png"
+            },
+            {
+                "name": "Salination Spawn",
+                "codes": "Salination-spawn",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Salination.png",
+                "img_mods": "overlay|images/items/Regions/Start_Overlay.png"
+            }
+        ]
+    },
+    {
         "name": "Shaded_Citadel",
         "type": "progressive",
         "stages": [
@@ -321,6 +846,31 @@
                 "codes": "Shaded_Citadel-spawn",
                 "inherit_codes": true,
                 "img": "images/items/Regions/Shaded_Citadel.png",
+                "img_mods": "overlay|images/items/Regions/Start_Overlay.png"
+            }
+        ]
+    },
+    {
+        "name": "Shattered_Terrace",
+        "type": "progressive",
+        "stages": [
+            {
+                "name": "Shattered_Terrace Out Of Logic",
+                "codes": "Shattered_Terrace, Shattered_Terrace-ool, region-ool",
+                "img": "images/items/Regions/Shattered_Terrace.png",
+                "img_mods": "saturation|0.25"
+            },
+            {
+                "name": "Shattered_Terrace In Logic",
+                "codes": "Shattered_Terrace-access,region",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Shattered_Terrace.png"
+            },
+            {
+                "name": "Shattered_Terrace Spawn",
+                "codes": "Shattered_Terrace-spawn",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Shattered_Terrace.png",
                 "img_mods": "overlay|images/items/Regions/Start_Overlay.png"
             }
         ]
@@ -351,6 +901,56 @@
         ]
     },
     {
+        "name": "Shrouded_Stacks",
+        "type": "progressive",
+        "stages": [
+            {
+                "name": "Shrouded_Stacks Out Of Logic",
+                "codes": "Shrouded_Stacks, Shrouded_Stacks-ool, region-ool",
+                "img": "images/items/Regions/Shrouded_Stacks.png",
+                "img_mods": "saturation|0.25"
+            },
+            {
+                "name": "Shrouded_Stacks In Logic",
+                "codes": "Shrouded_Stacks-access,region",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Shrouded_Stacks.png"
+            },
+            {
+                "name": "Shrouded_Stacks Spawn",
+                "codes": "Shrouded_Stacks-spawn",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Shrouded_Stacks.png",
+                "img_mods": "overlay|images/items/Regions/Start_Overlay.png"
+            }
+        ]
+    },
+    {
+        "name": "Signal_Spires",
+        "type": "progressive",
+        "stages": [
+            {
+                "name": "Signal_Spires Out Of Logic",
+                "codes": "Signal_Spires, Signal_Spires-ool, region-ool",
+                "img": "images/items/Regions/Signal_Spires.png",
+                "img_mods": "saturation|0.25"
+            },
+            {
+                "name": "Signal_Spires In Logic",
+                "codes": "Signal_Spires-access,region",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Signal_Spires.png"
+            },
+            {
+                "name": "Signal_Spires Spawn",
+                "codes": "Signal_Spires-spawn",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Signal_Spires.png",
+                "img_mods": "overlay|images/items/Regions/Start_Overlay.png"
+            }
+        ]
+    },
+    {
         "name": "Sky_Islands",
         "type": "progressive",
         "stages": [
@@ -371,6 +971,31 @@
                 "codes": "Sky_Islands-spawn",
                 "inherit_codes": true,
                 "img": "images/items/Regions/Sky_Islands.png",
+                "img_mods": "overlay|images/items/Regions/Start_Overlay.png"
+            }
+        ]
+    },
+    {
+        "name": "Stormy_Coast",
+        "type": "progressive",
+        "stages": [
+            {
+                "name": "Stormy_Coast Out Of Logic",
+                "codes": "Stormy_Coast, Stormy_Coast-ool, region-ool",
+                "img": "images/items/Regions/Stormy_Coast.png",
+                "img_mods": "saturation|0.25"
+            },
+            {
+                "name": "Stormy_Coast In Logic",
+                "codes": "Stormy_Coast-access,region",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Stormy_Coast.png"
+            },
+            {
+                "name": "Stormy_Coast Spawn",
+                "codes": "Stormy_Coast-spawn",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Stormy_Coast.png",
                 "img_mods": "overlay|images/items/Regions/Start_Overlay.png"
             }
         ]
@@ -426,6 +1051,31 @@
         ]
     },
     {
+        "name": "Sunbaked_Alley",
+        "type": "progressive",
+        "stages": [
+            {
+                "name": "Sunbaked_Alley Out Of Logic",
+                "codes": "Sunbaked_Alley, Sunbaked_Alley-ool, region-ool",
+                "img": "images/items/Regions/Sunbaked_Alley.png",
+                "img_mods": "saturation|0.25"
+            },
+            {
+                "name": "Sunbaked_Alley In Logic",
+                "codes": "Sunbaked_Alley-access,region",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Sunbaked_Alley.png"
+            },
+            {
+                "name": "Sunbaked_Alley Spawn",
+                "codes": "Sunbaked_Alley-spawn",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Sunbaked_Alley.png",
+                "img_mods": "overlay|images/items/Regions/Start_Overlay.png"
+            }
+        ]
+    },
+    {
         "name": "The_Exterior",
         "type": "progressive",
         "stages": [
@@ -450,7 +1100,157 @@
             }
         ]
     },
-// SECTION: SubRegion definitions. These are used to 
+    {
+        "name": "The_Surface",
+        "type": "progressive",
+        "stages": [
+            {
+                "name": "The_Surface Out Of Logic",
+                "codes": "The_Surface, The_Surface-ool, region-ool",
+                "img": "images/items/Regions/The_Surface.png",
+                "img_mods": "saturation|0.25"
+            },
+            {
+                "name": "The_Surface In Logic",
+                "codes": "The_Surface-access,region",
+                "inherit_codes": true,
+                "img": "images/items/Regions/The_Surface.png"
+            },
+            {
+                "name": "The_Surface Spawn",
+                "codes": "The_Surface-spawn",
+                "inherit_codes": true,
+                "img": "images/items/Regions/The_Surface.png",
+                "img_mods": "overlay|images/items/Regions/Start_Overlay.png"
+            }
+        ]
+    },
+    {
+        "name": "Torrential_Railways",
+        "type": "progressive",
+        "stages": [
+            {
+                "name": "Torrential_Railways Out Of Logic",
+                "codes": "Torrential_Railways, Torrential_Railways-ool, region-ool",
+                "img": "images/items/Regions/Torrential_Railways.png",
+                "img_mods": "saturation|0.25"
+            },
+            {
+                "name": "Torrential_Railways In Logic",
+                "codes": "Torrential_Railways-access,region",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Torrential_Railways.png"
+            },
+            {
+                "name": "Torrential_Railways Spawn",
+                "codes": "Torrential_Railways-spawn",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Torrential_Railways.png",
+                "img_mods": "overlay|images/items/Regions/Start_Overlay.png"
+            }
+        ]
+    },
+    {
+        "name": "Torrid_Desert",
+        "type": "progressive",
+        "stages": [
+            {
+                "name": "Torrid_Desert Out Of Logic",
+                "codes": "Torrid_Desert, Torrid_Desert-ool, region-ool",
+                "img": "images/items/Regions/Torrid_Desert.png",
+                "img_mods": "saturation|0.25"
+            },
+            {
+                "name": "Torrid_Desert In Logic",
+                "codes": "Torrid_Desert-access,region",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Torrid_Desert.png"
+            },
+            {
+                "name": "Torrid_Desert Spawn",
+                "codes": "Torrid_Desert-spawn",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Torrid_Desert.png",
+                "img_mods": "overlay|images/items/Regions/Start_Overlay.png"
+            }
+        ]
+    },
+    {
+        "name": "Turbulent_Pump",
+        "type": "progressive",
+        "stages": [
+            {
+                "name": "Turbulent_Pump Out Of Logic",
+                "codes": "Turbulent_Pump, Turbulent_Pump-ool, region-ool",
+                "img": "images/items/Regions/Turbulent_Pump.png",
+                "img_mods": "saturation|0.25"
+            },
+            {
+                "name": "Turbulent_Pump In Logic",
+                "codes": "Turbulent_Pump-access,region",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Turbulent_Pump.png"
+            },
+            {
+                "name": "Turbulent_Pump Spawn",
+                "codes": "Turbulent_Pump-spawn",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Turbulent_Pump.png",
+                "img_mods": "overlay|images/items/Regions/Start_Overlay.png"
+            }
+        ]
+    },
+    {
+        "name": "Unfortunate_Evolution",
+        "type": "progressive",
+        "stages": [
+            {
+                "name": "Unfortunate_Evolution Out Of Logic",
+                "codes": "Unfortunate_Evolution, Unfortunate_Evolution-ool, region-ool",
+                "img": "images/items/Regions/Unfortunate_Evolution.png",
+                "img_mods": "saturation|0.25"
+            },
+            {
+                "name": "Unfortunate_Evolution In Logic",
+                "codes": "Unfortunate_Evolution-access,region",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Unfortunate_Evolution.png"
+            },
+            {
+                "name": "Unfortunate_Evolution Spawn",
+                "codes": "Unfortunate_Evolution-spawn",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Unfortunate_Evolution.png",
+                "img_mods": "overlay|images/items/Regions/Start_Overlay.png"
+            }
+        ]
+    },
+    {
+        "name": "Verdant_Waterways",
+        "type": "progressive",
+        "stages": [
+            {
+                "name": "Verdant_Waterways Out Of Logic",
+                "codes": "Verdant_Waterways, Verdant_Waterways-ool, region-ool",
+                "img": "images/items/Regions/Verdant_Waterways.png",
+                "img_mods": "saturation|0.25"
+            },
+            {
+                "name": "Verdant_Waterways In Logic",
+                "codes": "Verdant_Waterways-access,region",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Verdant_Waterways.png"
+            },
+            {
+                "name": "Verdant_Waterways Spawn",
+                "codes": "Verdant_Waterways-spawn",
+                "inherit_codes": true,
+                "img": "images/items/Regions/Verdant_Waterways.png",
+                "img_mods": "overlay|images/items/Regions/Start_Overlay.png"
+            }
+        ]
+    },
+    // SECTION: SubRegion definitions. These are used to 
     {
         "name": "Above_Moon",
         "type": "progressive",
@@ -627,6 +1427,186 @@
             {
                 "name": "Memory_Conflux Spawn",
                 "codes": "Memory_Conflux-spawn",
+                "inherit_codes": true
+            }
+        ]
+    },
+    {
+        "name": "Migration_Path_East",
+        "type": "progressive",
+        "stages": [
+            {
+                "name": "Migration_Path_East Out Of Logic",
+                "codes": "Migration_Path_East, Migration_Path_East-ool, subregion"
+            },
+            {
+                "name": "Migration_Path_East In Logic",
+                "codes": "Migration_Path_East-access",
+                "inherit_codes": true
+            },
+            {
+                "name": "Migration_Path_East Spawn",
+                "codes": "Migration_Path_East-spawn",
+                "inherit_codes": true
+            }
+        ]
+    },
+    {
+        "name": "Migration_Path_West",
+        "type": "progressive",
+        "stages": [
+            {
+                "name": "Migration_Path_West Out Of Logic",
+                "codes": "Migration_Path_West, Migration_Path_West-ool, subregion"
+            },
+            {
+                "name": "Migration_Path_West In Logic",
+                "codes": "Migration_Path_West-access",
+                "inherit_codes": true
+            },
+            {
+                "name": "Migration_Path_West Spawn",
+                "codes": "Migration_Path_West-spawn",
+                "inherit_codes": true
+            }
+        ]
+    },
+    {
+        "name": "Outer_Rim_City",
+        "type": "progressive",
+        "stages": [
+            {
+                "name": "Outer_Rim_City Out Of Logic",
+                "codes": "Outer_Rim_City, Outer_Rim_City-ool, subregion"
+            },
+            {
+                "name": "Outer_Rim_City In Logic",
+                "codes": "Outer_Rim_City-access",
+                "inherit_codes": true
+            },
+            {
+                "name": "Outer_Rim_City Spawn",
+                "codes": "Outer_Rim_City-spawn",
+                "inherit_codes": true
+            }
+        ]
+    },
+    {
+        "name": "Outer_Rim_Egg",
+        "type": "progressive",
+        "stages": [
+            {
+                "name": "Outer_Rim_Egg Out Of Logic",
+                "codes": "Outer_Rim_Egg, Outer_Rim_Egg-ool, subregion"
+            },
+            {
+                "name": "Outer_Rim_Egg In Logic",
+                "codes": "Outer_Rim_Egg-access",
+                "inherit_codes": true
+            },
+            {
+                "name": "Outer_Rim_Egg Spawn",
+                "codes": "Outer_Rim_Egg-spawn",
+                "inherit_codes": true
+            }
+        ]
+    },
+    {
+        "name": "Outer_Rim_Ripple3",
+        "type": "progressive",
+        "stages": [
+            {
+                "name": "Outer_Rim_Ripple3 Out Of Logic",
+                "codes": "Outer_Rim_Ripple3, Outer_Rim_Ripple3-ool, subregion"
+            },
+            {
+                "name": "Outer_Rim_Ripple3 In Logic",
+                "codes": "Outer_Rim_Ripple3-access",
+                "inherit_codes": true
+            },
+            {
+                "name": "Outer_Rim_Ripple3 Spawn",
+                "codes": "Outer_Rim_Ripple3-spawn",
+                "inherit_codes": true
+            }
+        ]
+    },
+    {
+        "name": "Outer_Rim_Ripple5",
+        "type": "progressive",
+        "stages": [
+            {
+                "name": "Outer_Rim_Ripple5 Out Of Logic",
+                "codes": "Outer_Rim_Ripple5, Outer_Rim_Ripple5-ool, subregion"
+            },
+            {
+                "name": "Outer_Rim_Ripple5 In Logic",
+                "codes": "Outer_Rim_Ripple5-access",
+                "inherit_codes": true
+            },
+            {
+                "name": "Outer_Rim_Ripple5 Spawn",
+                "codes": "Outer_Rim_Ripple5-spawn",
+                "inherit_codes": true
+            }
+        ]
+    },
+    {
+        "name": "Outer_Rim_Ripple7",
+        "type": "progressive",
+        "stages": [
+            {
+                "name": "Outer_Rim_Ripple7 Out Of Logic",
+                "codes": "Outer_Rim_Ripple7, Outer_Rim_Ripple7-ool, subregion"
+            },
+            {
+                "name": "Outer_Rim_Ripple7 In Logic",
+                "codes": "Outer_Rim_Ripple7-access",
+                "inherit_codes": true
+            },
+            {
+                "name": "Outer_Rim_Ripple7 Spawn",
+                "codes": "Outer_Rim_Ripple7-spawn",
+                "inherit_codes": true
+            }
+        ]
+    },
+    {
+        "name": "Outer_Rim_Ripple9",
+        "type": "progressive",
+        "stages": [
+            {
+                "name": "Outer_Rim_Ripple9 Out Of Logic",
+                "codes": "Outer_Rim_Ripple9, Outer_Rim_Ripple9-ool, subregion"
+            },
+            {
+                "name": "Outer_Rim_Ripple9 In Logic",
+                "codes": "Outer_Rim_Ripple9-access",
+                "inherit_codes": true
+            },
+            {
+                "name": "Outer_Rim_Ripple9 Spawn",
+                "codes": "Outer_Rim_Ripple9-spawn",
+                "inherit_codes": true
+            }
+        ]
+    },
+    {
+        "name": "Outer_Rim_Throne",
+        "type": "progressive",
+        "stages": [
+            {
+                "name": "Outer_Rim_Throne Out Of Logic",
+                "codes": "Outer_Rim_Throne, Outer_Rim_Throne-ool, subregion"
+            },
+            {
+                "name": "Outer_Rim_Throne In Logic",
+                "codes": "Outer_Rim_Throne-access",
+                "inherit_codes": true
+            },
+            {
+                "name": "Outer_Rim_Throne Spawn",
+                "codes": "Outer_Rim_Throne-spawn",
                 "inherit_codes": true
             }
         ]
@@ -832,6 +1812,46 @@
         ]
     },
     {
+        "name": "Shattered_Terrace_East",
+        "type": "progressive",
+        "stages": [
+            {
+                "name": "Shattered_Terrace_East Out Of Logic",
+                "codes": "Shattered_Terrace_East, Shattered_Terrace_East-ool, subregion"
+            },
+            {
+                "name": "Shattered_Terrace_East In Logic",
+                "codes": "Shattered_Terrace_East-access",
+                "inherit_codes": true
+            },
+            {
+                "name": "Shattered_Terrace_East Spawn",
+                "codes": "Shattered_Terrace_East-spawn",
+                "inherit_codes": true
+            }
+        ]
+    },
+    {
+        "name": "Shattered_Terrace_West",
+        "type": "progressive",
+        "stages": [
+            {
+                "name": "Shattered_Terrace_West Out Of Logic",
+                "codes": "Shattered_Terrace_West, Shattered_Terrace_West-ool, subregion"
+            },
+            {
+                "name": "Shattered_Terrace_West In Logic",
+                "codes": "Shattered_Terrace_West-access",
+                "inherit_codes": true
+            },
+            {
+                "name": "Shattered_Terrace_West Spawn",
+                "codes": "Shattered_Terrace_West-spawn",
+                "inherit_codes": true
+            }
+        ]
+    },
+    {
         "name": "Shore",
         "type": "progressive",
         "stages": [
@@ -852,21 +1872,21 @@
         ]
     },
     {
-        "name": "Silent_Construct",
+        "name": "Silent_Construct's Subregion",
         "type": "progressive",
         "stages": [
             {
-                "name": "Silent_Construct Out Of Logic",
-                "codes": "Silent_Construct, Silent_Construct-ool, subregion"
+                "name": "Silent_Construct's Subregion Out Of Logic",
+                "codes": "Shaded_Citadel_Saint, Shaded_Citadel_Saint-ool, subregion"
             },
             {
-                "name": "Silent_Construct In Logic",
-                "codes": "Silent_Construct-access",
+                "name": "Silent_Construct's Subregion In Logic",
+                "codes": "Shaded_Citadel_Saint-access",
                 "inherit_codes": true
             },
             {
-                "name": "Silent_Construct Spawn",
-                "codes": "Silent_Construct-spawn",
+                "name": "Silent_Construct's Subregion Spawn",
+                "codes": "Shaded_Citadel_Saint-spawn",
                 "inherit_codes": true
             }
         ]
@@ -1031,7 +2051,7 @@
             }
         ]
     },
-// SECTION: Alternate Region name definitions. These are used for the region indicators in the menu for saint/riv
+    // SECTION: Alternate Region name definitions. These are used for the region indicators in the menu for saint/riv
     {
         "name": "Barren_Conduits",
         "type": "progressive",
@@ -1356,5 +2376,483 @@
                 "img_mods": "overlay|images/items/Regions/Start_Overlay.png"
             }
         ]
+    },
+    {
+        "name": "Is Salination Spawn",
+        "type": "toggle",
+        "img": "images/items/Warps/WARB.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Warps/WARB.png",
+        "disabled_img_mods": "@disabled",
+        "codes": "spawn_region, Salination_spawn_region"
+    },
+    {
+        "name": "Is Fetid Glen Spawn",
+        "type": "toggle",
+        "img": "images/items/Warps/WARC.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Warps/WARC.png",
+        "disabled_img_mods": "@disabled",
+        "codes": "spawn_region, Fetid_Glen_spawn_region"
+    },
+    {
+        "name": "Is Cold Storage Spawn",
+        "type": "toggle",
+        "img": "images/items/Warps/WARD.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Warps/WARD.png",
+        "disabled_img_mods": "@disabled",
+        "codes": "spawn_region, Cold_Storage_spawn_region"
+    },
+    {
+        "name": "Is Heat Ducts Spawn",
+        "type": "toggle",
+        "img": "images/items/Warps/WARE.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Warps/WARE.png",
+        "disabled_img_mods": "@disabled",
+        "codes": "spawn_region, Heat_Ducts_spawn_region"
+    },
+    {
+        "name": "Is Aether Ridge Spawn",
+        "type": "toggle",
+        "img": "images/items/Warps/WARF.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Warps/WARF.png",
+        "disabled_img_mods": "@disabled",
+        "codes": "spawn_region, Aether_Ridge_spawn_region"
+    },
+    {
+        "name": "Is The Surface Spawn",
+        "type": "toggle",
+        "img": "images/items/Warps/WARG.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Warps/WARG.png",
+        "disabled_img_mods": "@disabled",
+        "codes": "spawn_region, The_Surface_spawn_region"
+    },
+    {
+        "name": "Is Badlands Spawn",
+        "type": "toggle",
+        "img": "images/items/Warps/WBLA.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Warps/WBLA.png",
+        "disabled_img_mods": "@disabled",
+        "codes": "spawn_region, Badlands_spawn_region"
+    },
+    {
+        "name": "Is Migration Path West Spawn",
+        "type": "toggle",
+        "img": "images/items/Warps/WMPA.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Warps/WMPA.png",
+        "disabled_img_mods": "@disabled",
+        "codes": "spawn_region, Migration_Path_West_spawn_region"
+    },
+    {
+        "name": "Is Migration Path East Spawn",
+        "type": "toggle",
+        "img": "images/items/Warps/WMPA.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Warps/WMPA.png",
+        "disabled_img_mods": "@disabled",
+        "codes": "spawn_region, Migration_Path_East_spawn_region"
+    },
+    {
+        "name": "Is Pillar Grove Spawn",
+        "type": "toggle",
+        "img": "images/items/Warps/WPGA.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Warps/WPGA.png",
+        "disabled_img_mods": "@disabled",
+        "codes": "spawn_region, Pillar_Grove_spawn_region"
+    },
+    {
+        "name": "Is Signal Spires Spawn",
+        "type": "toggle",
+        "img": "images/items/Warps/WPTA.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Warps/WPTA.png",
+        "disabled_img_mods": "@disabled",
+        "codes": "spawn_region, Signal_Spires_spawn_region"
+    },
+    {
+        "name": "Is Coral Caves_East Spawn",
+        "type": "toggle",
+        "img": "images/items/Warps/WRFA.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Warps/WRFA.png",
+        "disabled_img_mods": "@disabled",
+        "codes": "spawn_region, Coral_Caves_East_spawn_region"
+    },
+    {
+        "name": "Is Turbulent Pump Spawn",
+        "type": "toggle",
+        "img": "images/items/Warps/WRFB.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Warps/WRFB.png",
+        "disabled_img_mods": "@disabled",
+        "codes": "spawn_region, Turbulent_Pump_spawn_region"
+    },
+    {
+        "name": "Is Rusted Wrecks Spawn",
+        "type": "toggle",
+        "img": "images/items/Warps/WRRA.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Warps/WRRA.png",
+        "disabled_img_mods": "@disabled",
+        "codes": "spawn_region, Rusted_Wrecks_spawn_region"
+    },
+    {
+        "name": "Is Torrential Railways Spawn",
+        "type": "toggle",
+        "img": "images/items/Warps/WSKA.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Warps/WSKA.png",
+        "disabled_img_mods": "@disabled",
+        "codes": "spawn_region, Torrential_Railways_spawn_region"
+    },
+    {
+        "name": "Is Sunbaked Alley Spawn",
+        "type": "toggle",
+        "img": "images/items/Warps/WSKB.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Warps/WSKB.png",
+        "disabled_img_mods": "@disabled",
+        "codes": "spawn_region, Sunbaked_Alley_spawn_region"
+    },
+    {
+        "name": "Is Stormy Coast Spawn",
+        "type": "toggle",
+        "img": "images/items/Warps/WSKC.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Warps/WSKC.png",
+        "disabled_img_mods": "@disabled",
+        "codes": "spawn_region, Stormy_Coast_spawn_region"
+    },
+    {
+        "name": "Is Shrouded Stacks Spawn",
+        "type": "toggle",
+        "img": "images/items/Warps/WSKD.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Warps/WSKD.png",
+        "disabled_img_mods": "@disabled",
+        "codes": "spawn_region, Shrouded_Stacks_spawn_region"
+    },
+    {
+        "name": "Is Torrid Desert Spawn",
+        "type": "toggle",
+        "img": "images/items/Warps/WTDA.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Warps/WTDA.png",
+        "disabled_img_mods": "@disabled",
+        "codes": "spawn_region, Torrid_Desert_spawn_region"
+    },
+    {
+        "name": "Is Desolate_Tract Spawn",
+        "type": "toggle",
+        "img": "images/items/Warps/WTDB.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Warps/WTDB.png",
+        "disabled_img_mods": "@disabled",
+        "codes": "spawn_region, Desolate_Tract_spawn_region"
+    },
+    {
+        "name": "Is Verdant_Waterways Spawn",
+        "type": "toggle",
+        "img": "images/items/Warps/WVWA.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Warps/WVWA.png",
+        "disabled_img_mods": "@disabled",
+        "codes": "spawn_region, Verdant_Waterways_spawn_region"
+    },
+    {
+        "name": "Is Fractured_Gateways Spawn",
+        "type": "toggle",
+        "img": "images/items/Warps/WVWB.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Warps/WVWB.png",
+        "disabled_img_mods": "@disabled",
+        "codes": "spawn_region, Fractured_Gateways_spawn_region"
+    },
+    // Base game spawns
+    {
+        "name": "Is Chimney_Canopy Spawn",
+        "type": "toggle",
+        "codes": "spawn_region, Chimney_Canopy_spawn_region",
+        "img": "images/items/Regions/Chimney_Canopy.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Chimney_Canopy.png",
+        "disabled_img_mods": "@disabled"
+    },
+    {
+        "name": "Is Drainage_System Spawn",
+        "type": "toggle",
+        "codes": "spawn_region, Drainage_System_spawn_region",
+        "img": "images/items/Regions/Drainage_System.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Drainage_System.png",
+        "disabled_img_mods": "@disabled"
+    },
+    {
+        "name": "Is Garbage_Wastes Spawn",
+        "type": "toggle",
+        "codes": "spawn_region, Garbage_Wastes_spawn_region",
+        "img": "images/items/Regions/Garbage_Wastes.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Garbage_Wastes.png",
+        "disabled_img_mods": "@disabled"
+    },
+    {
+        "name": "Is Industrial_Complex Spawn",
+        "type": "toggle",
+        "codes": "spawn_region, Industrial_Complex_spawn_region",
+        "img": "images/items/Regions/Industrial_Complex.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Industrial_Complex.png",
+        "disabled_img_mods": "@disabled"
+    },
+    {
+        "name": "Is Farm_Arrays Spawn",
+        "type": "toggle",
+        "codes": "spawn_region, Farm_Arrays_spawn_region",
+        "img": "images/items/Regions/Farm_Arrays.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Farm_Arrays.png",
+        "disabled_img_mods": "@disabled"
+    },
+    {
+        "name": "Is Subway Spawn",
+        "type": "toggle",
+        "codes": "spawn_region, Subway_spawn_region",
+        "img": "images/items/Regions/Subterranean.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Subterranean.png",
+        "disabled_img_mods": "@disabled"
+    },
+    {
+        "name": "Is Filtration_System Spawn",
+        "type": "toggle",
+        "codes": "spawn_region, Filtration_System_spawn_region",
+        "img": "images/items/Regions/Subterranean.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Subterranean.png",
+        "disabled_img_mods": "@disabled"
+    },
+    {
+        "name": "Is Filtration_System_DS Spawn",
+        "type": "toggle",
+        "codes": "spawn_region, Filtration_System_DS_spawn_region",
+        "img": "images/items/Regions/Subterranean.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Subterranean.png",
+        "disabled_img_mods": "@disabled"
+    },
+    {
+        "name": "Is Chasm Spawn",
+        "type": "toggle",
+        "codes": "spawn_region, Chasm_spawn_region",
+        "img": "images/items/Regions/Subterranean.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Subterranean.png",
+        "disabled_img_mods": "@disabled"
+    },
+    {
+        "name": "Is Shaded_Citadel_Dark Spawn",
+        "type": "toggle",
+        "codes": "spawn_region, Shaded_Citadel_Dark_spawn_region",
+        "img": "images/items/Regions/Shaded_Citadel.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Shaded_Citadel.png",
+        "disabled_img_mods": "@disabled"
+    },
+    {
+        "name": "Is Shaded_Citadel_HI Spawn",
+        "type": "toggle",
+        "codes": "spawn_region, Shaded_Citadel_HI_spawn_region",
+        "img": "images/items/Regions/Shaded_Citadel.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Shaded_Citadel.png",
+        "disabled_img_mods": "@disabled"
+    },
+    {
+        "name": "Is Shaded_Citadel_SL Spawn",
+        "type": "toggle",
+        "codes": "spawn_region, Shaded_Citadel_SL_spawn_region",
+        "img": "images/items/Regions/Shaded_Citadel.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Shaded_Citadel.png",
+        "disabled_img_mods": "@disabled"
+    },
+    {
+        "name": "Is Shaded_Citadel_GW Spawn",
+        "type": "toggle",
+        "codes": "spawn_region, Shaded_Citadel_GW_spawn_region",
+        "img": "images/items/Regions/Shaded_Citadel.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Shaded_Citadel.png",
+        "disabled_img_mods": "@disabled"
+    },
+    {
+        "name": "Is Sky_Islands Spawn",
+        "type": "toggle",
+        "codes": "spawn_region, Sky_Islands_spawn_region",
+        "img": "images/items/Regions/Sky_Islands.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Sky_Islands.png",
+        "disabled_img_mods": "@disabled"
+    },
+    {
+        "name": "Is Shore Spawn",
+        "type": "toggle",
+        "codes": "spawn_region, Shore_spawn_region",
+        "img": "images/items/Regions/Shoreline.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Shoreline.png",
+        "disabled_img_mods": "@disabled"
+    },
+    {
+        "name": "Is The_Precipice Spawn",
+        "type": "toggle",
+        "codes": "spawn_region, The_Precipice_spawn_region",
+        "img": "images/items/Regions/Shoreline.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Shoreline.png",
+        "disabled_img_mods": "@disabled"
+    },
+    {
+        "name": "Is Submerged Spawn",
+        "type": "toggle",
+        "codes": "spawn_region, Submerged_spawn_region",
+        "img": "images/items/Regions/Shoreline.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Shoreline.png",
+        "disabled_img_mods": "@disabled"
+    },
+    {
+        "name": "Is Above_Moon Spawn",
+        "type": "toggle",
+        "codes": "spawn_region, Above_Moon_spawn_region",
+        "img": "images/items/Regions/Shoreline.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Shoreline.png",
+        "disabled_img_mods": "@disabled"
+    },
+    {
+        "name": "Is Memory_Conflux Spawn",
+        "type": "toggle",
+        "codes": "spawn_region, Memory_Conflux_spawn_region",
+        "img": "images/items/Regions/Five_Pebbles.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Five_Pebbles.png",
+        "disabled_img_mods": "@disabled"
+    },
+    {
+        "name": "Is Access_Tunnel Spawn",
+        "type": "toggle",
+        "codes": "spawn_region, Access_Tunnel_spawn_region",
+        "img": "images/items/Regions/Five_Pebbles.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Five_Pebbles.png",
+        "disabled_img_mods": "@disabled"
+    },
+    {
+        "name": "Is Outskirts_Center Spawn",
+        "type": "toggle",
+        "codes": "spawn_region, Outskirts_Center_spawn_region",
+        "img": "images/items/Regions/Outskirts.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Outskirts.png",
+        "disabled_img_mods": "@disabled"
+    },
+    {
+        "name": "Is Above_Spawn Spawn",
+        "type": "toggle",
+        "codes": "spawn_region, Above_Spawn_spawn_region",
+        "img": "images/items/Regions/Outskirts.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Outskirts.png",
+        "disabled_img_mods": "@disabled"
+    },
+    {
+        "name": "Is The_Wall Spawn",
+        "type": "toggle",
+        "codes": "spawn_region, The_Wall_spawn_region",
+        "img": "images/items/Regions/The_Exterior.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/The_Exterior.png",
+        "disabled_img_mods": "@disabled"
+    },
+    {
+        "name": "Is Underhang Spawn",
+        "type": "toggle",
+        "codes": "spawn_region, Underhang_spawn_region",
+        "img": "images/items/Regions/The_Exterior.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/The_Exterior.png",
+        "disabled_img_mods": "@disabled"
+    },
+    {
+        "name": "Is The_Leg Spawn",
+        "type": "toggle",
+        "codes": "spawn_region, The_Leg_spawn_region",
+        "img": "images/items/Regions/The_Exterior.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/The_Exterior.png",
+        "disabled_img_mods": "@disabled"
+    },
+    {
+        "name": "Is Looks_to_the_Moon Spawn",
+        "type": "toggle",
+        "codes": "spawn_region, Looks_to_the_Moon_spawn_region",
+        "img": "images/items/Regions/Looks_to_the_Moon.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Looks_to_the_Moon.png",
+        "disabled_img_mods": "@disabled"
+    },
+    {
+        "name": "Is Metropolis Spawn",
+        "type": "toggle",
+        "codes": "spawn_region, Metropolis_spawn_region",
+        "img": "images/items/Regions/Metropolis.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Metropolis.png",
+        "disabled_img_mods": "@disabled"
+    },
+    {
+        "name": "Is Outer_Expanse Spawn",
+        "type": "toggle",
+        "codes": "spawn_region, Outer_Expanse_spawn_region",
+        "img": "images/items/Regions/Outer_Expanse.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Outer_Expanse.png",
+        "disabled_img_mods": "@disabled"
+    },
+    {
+        "name": "Is Pipeyard_Center Spawn",
+        "type": "toggle",
+        "codes": "spawn_region, Pipeyard_Center_spawn_region",
+        "img": "images/items/Regions/Pipeyard.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Pipeyard.png",
+        "disabled_img_mods": "@disabled"
+    },
+    {
+        "name": "Is Sump_Tunnel Spawn",
+        "type": "toggle",
+        "codes": "spawn_region, Sump_Tunnel_spawn_region",
+        "img": "images/items/Regions/Pipeyard.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Pipeyard.png",
+        "disabled_img_mods": "@disabled"
+    },
+    {
+        "name": "Is Pipe_Filter Spawn",
+        "type": "toggle",
+        "codes": "spawn_region, Pipe_Filter_spawn_region",
+        "img": "images/items/Regions/Pipeyard.png",
+        "img_mods": "overlay|images/items/Regions/Start_Overlay.png",
+        "disabled_img": "images/items/Regions/Pipeyard.png",
+        "disabled_img_mods": "@disabled"
     }
 ]

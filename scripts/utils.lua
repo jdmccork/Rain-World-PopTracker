@@ -23,46 +23,52 @@ end
 
 Queue = {}
 
---Queue implementation from https://www.lua.org/pil/11.4.html
+-- Queue implementation from https://www.lua.org/pil/11.4.html
 function Queue.new()
-      return {first = 0, last = -1}
+    return {
+        first = 0,
+        last = -1
+    }
+end
+
+function Queue.pushleft(list, value)
+    local first = list.first - 1
+    list.first = first
+    list[first] = value
+end
+
+function Queue.pushright(list, value)
+    local last = list.last + 1
+    list.last = last
+    list[last] = value
+end
+
+function Queue.popleft(list)
+    local first = list.first
+    if first > list.last then
+        error("list is empty")
     end
-
-function Queue.pushleft (list, value)
-  local first = list.first - 1
-  list.first = first
-  list[first] = value
+    local value = list[first]
+    list[first] = nil -- to allow garbage collection
+    list.first = first + 1
+    return value
 end
 
-function Queue.pushright (list, value)
-  local last = list.last + 1
-  list.last = last
-  list[last] = value
-end
-
-function Queue.popleft (list)
-  local first = list.first
-  if first > list.last then error("list is empty") end
-  local value = list[first]
-  list[first] = nil        -- to allow garbage collection
-  list.first = first + 1
-  return value
-end
-
-function Queue.popright (list)
-  local last = list.last
-  if list.first > last then error("list is empty") end
-  local value = list[last]
-  list[last] = nil         -- to allow garbage collection
-  list.last = last - 1
-  return value
+function Queue.popright(list)
+    local last = list.last
+    if list.first > last then
+        error("list is empty")
+    end
+    local value = list[last]
+    list[last] = nil -- to allow garbage collection
+    list.last = last - 1
+    return value
 end
 
 function Queue.isempty(list)
     local last = list.last
     return list.first > last
 end
-
 
 function check_code_access(required_codes, optional_codes)
     local optional_access = #optional_codes == 0
@@ -79,7 +85,7 @@ function check_code_access(required_codes, optional_codes)
                     temp_access = false
                 end
             elseif json_code.Type == "progressive" then
-                if json_code.CurrentStage ~= state then
+                if (Tracker:ProviderCountForCode(code) == 0) == state then
                     temp_access = false
                 end
             end
@@ -89,7 +95,7 @@ function check_code_access(required_codes, optional_codes)
             optional_access = true
         end
     end
-    
+
     -- If there is no group of required codes present, give no logic access
     for _, codegroup in ipairs(required_codes or {}) do
         local temp_access = true
@@ -101,7 +107,7 @@ function check_code_access(required_codes, optional_codes)
                     temp_access = false
                 end
             elseif json_code.Type == "progressive" then
-                if json_code.CurrentStage ~= state then
+                if (Tracker:ProviderCountForCode(code) == 0) == state then
                     temp_access = false
                 end
             end
@@ -118,4 +124,13 @@ function check_code_access(required_codes, optional_codes)
     else
         return 0
     end
+end
+
+function contains(table, input)
+    for i, value in pairs(table or {}) do
+        if value == input then
+            return true
+        end
+    end
+    return false
 end

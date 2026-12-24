@@ -1,0 +1,278 @@
+[
+    {
+        "name": "Turbulent Pump",
+        "access_rules": [
+            "[Turbulent_Pump-access],Turbulent_Pump-ool"
+        ],
+        "children": [
+            {
+                "name": "Pearl",
+                "chest_unopened_img": "images/icons/Light Pink Pearl.png",
+                "chest_opened_img": "images/gathered/Pearl.png",
+                "children": [
+                    {
+                        "name": "Pearl - AUDIO_JAM4",
+                        "sections": [
+                            {
+                                "name": "AUDIO_JAM4"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Turbulent_Pump",
+                                "x": 467,
+                                "y": 201,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Arena Token",
+                "chest_unopened_img": "images/icons/Arena Token.png",
+                "chest_opened_img": "images/gathered/Arena Token.png",
+                "children": [
+                    {
+                        "name": "Arena Token - Barnacle",
+                        "sections": [
+                            {
+                                "name": "Barnacle"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Turbulent_Pump",
+                                "x": 358,
+                                "y": 373,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Level Token",
+                "chest_unopened_img": "images/icons/Level Token.png",
+                "chest_opened_img": "images/gathered/Level Token.png",
+                "children": [
+                    {
+                        "name": "Level Token - WRFB",
+                        "sections": [
+                            {
+                                "name": "WRFB"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Turbulent_Pump",
+                                "x": 658,
+                                "y": 130,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Shelter",
+                "chest_unopened_img": "images/icons/Shelter.png",
+                "chest_opened_img": "images/gathered/Shelter.png",
+                "visibility_rules": "sheltersanity",
+                "children": [
+                    {
+                        "name": "Shelter - WRFB_S03",
+                        "sections": [
+                            {
+                                "name": "WRFB_S03"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Turbulent_Pump",
+                                "x": 778,
+                                "y": 196,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Shelter - WRFB_S04",
+                        "sections": [
+                            {
+                                "name": "WRFB_S04"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Turbulent_Pump",
+                                "x": 170,
+                                "y": 143,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Shelter - WRFB_S06",
+                        "sections": [
+                            {
+                                "name": "WRFB_S06"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Turbulent_Pump",
+                                "x": 264,
+                                "y": 378,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Fixed Warp",
+                "chest_unopened_img": "images/icons/Warp.png",
+                "chest_opened_img": "images/gathered/Warp.png",
+                "children": [
+                    {
+                        "name": "Fixed Warp - WRFB_C07",
+                        "sections": [
+                            {
+                                "name": "WRFB_C07"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Turbulent_Pump",
+                                "x": 318,
+                                "y": 109,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Fixed Warp - WRFB_B12",
+                        "sections": [
+                            {
+                                "name": "WRFB_B12"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Turbulent_Pump",
+                                "x": 1037,
+                                "y": 347,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Fixed Warp - WRFB_A22",
+                        "chest_unopened_img": "images/icons/Warp Echo.png",
+                        "sections": [
+                            {
+                                "name": "WRFB_A22"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Turbulent_Pump",
+                                "x": 117,
+                                "y": 185,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Spinning Top",
+                "chest_unopened_img": "images/icons/Spinning Top.png",
+                "chest_opened_img": "images/gathered/Spinning Top.png",
+                "children": [
+                    {
+                        "name": "Spinning Top - Turbulent Pump",
+                        "sections": [
+                            {
+                                "name": "Turbulent Pump"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Turbulent_Pump",
+                                "x": 137,
+                                "y": 159,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Karma Flower",
+                "visibility_rules": "flowerchecks",
+                "chest_unopened_img": "images/icons/Karma Flower.png",
+                "chest_opened_img": "images/gathered/Karma Flower.png",
+                "children": [
+                    {
+                        "name": "Karma Flower - WRFB_B11",
+                        "sections": [
+                            {
+                                "name": "WRFB_B11"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Turbulent_Pump",
+                                "x": 836,
+                                "y": 188,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Karma Flower - WRFB_D10",
+                        "sections": [
+                            {
+                                "name": "WRFB_D10"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Watcher_Turbulent_Pump",
+                                "x": 643,
+                                "y": 50,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

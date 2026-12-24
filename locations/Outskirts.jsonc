@@ -1,7 +1,9 @@
 [
     {
         "name": "Outskirts",
-        "access_rules": ["Outskirts_Center-ool,[Outskirts_Center-access]"],
+        "access_rules": [
+            "Outskirts_Center-ool,[Outskirts_Center-access]"
+        ],
         "children": [
             {
                 "name": "Outskirts",
@@ -13,7 +15,9 @@
                     },
                     {
                         "name": "Safari Token",
-                        "visibility_rules": ["MSC"],
+                        "visibility_rules": [
+                            "MSC"
+                        ],
                         "chest_unopened_img": "images/icons/Safari Token.png",
                         "chest_opened_img": "images/gathered/Safari Token.png"
                     },
@@ -42,7 +46,9 @@
                     },
                     {
                         "name": "Broadcast",
-                        "visibility_rules": ["spearmaster"],
+                        "visibility_rules": [
+                            "spearmaster"
+                        ],
                         "chest_unopened_img": "images/icons/Overseer.png",
                         "chest_opened_img": "images/gathered/Overseer.png"
                     },
@@ -494,7 +500,9 @@
             },
             {
                 "name": "Safari Token",
-                "access_rules": ["MSC"],
+                "visibility_rules": [
+                    "MSC"
+                ],
                 "sections": [
                     {
                         "name": "Safari Token",
@@ -549,7 +557,11 @@
                 "sections": [
                     {
                         "name": "Pearl",
-                        "visibility_rules": ["MSC","survivor","hunter"],
+                        "visibility_rules": [
+                            "MSC",
+                            "survivor",
+                            "hunter"
+                        ],
                         "chest_unopened_img": "images/icons/Light Blue Pearl.png",
                         "chest_opened_img": "images/gathered/Pearl.png"
                     }
@@ -609,8 +621,16 @@
             },
             {
                 "name": "Light Pink Pearl",
-                "access_rules": ["[Above_Spawn-access],Above_Spawn-ool"],
-                "visibility_rules": ["MSC,monk","MSC,survivor","gourmand","spearmaster","saint"],
+                "access_rules": [
+                    "[Above_Spawn-access],Above_Spawn-ool"
+                ],
+                "visibility_rules": [
+                    "MSC,monk",
+                    "MSC,survivor",
+                    "gourmand",
+                    "spearmaster",
+                    "saint"
+                ],
                 "sections": [
                     {
                         "name": "Pearl",
@@ -846,7 +866,9 @@
             },
             {
                 "name": "Broadcast",
-                "access_rules": ["spearmaster"],
+                "visibility_rules": [
+                    "spearmaster"
+                ],
                 "sections": [
                     {
                         "name": "Broadcast",
@@ -865,8 +887,12 @@
     },
     {
         "name": "Outskirts Dev Tokens",
-        "access_rules": ["Outskirts_Center-ool,[Outskirts_Center-access]"],
-        "visibility_rules": ["MSC,devchecks"],
+        "access_rules": [
+            "Outskirts_Center-ool,[Outskirts_Center-access]"
+        ],
+        "visibility_rules": [
+            "MSC,devchecks"
+        ],
         "chest_unopened_img": "images/icons/Dev Token.png",
         "chest_opened_img": "images/gathered/Dev Token.png",
         "children": [
@@ -982,8 +1008,13 @@
             },
             {
                 "name": "Dev Token Cave 1",
-                "access_rules": ["[Above_Spawn-access],Above_Spawn-ool"],
-                "visibility_rules": ["spearmaster","inv"],
+                "access_rules": [
+                    "[Above_Spawn-access],Above_Spawn-ool"
+                ],
+                "visibility_rules": [
+                    "spearmaster",
+                    "inv"
+                ],
                 "sections": [
                     {
                         "name": "Dev Token"
@@ -1004,8 +1035,12 @@
             },
             {
                 "name": "Dev Token Pump",
-                "access_rules": ["[Above_Spawn-access],Above_Spawn-ool"],
-                "visibility_rules": ["spearmaster"],
+                "access_rules": [
+                    "[Above_Spawn-access],Above_Spawn-ool"
+                ],
+                "visibility_rules": [
+                    "spearmaster"
+                ],
                 "sections": [
                     {
                         "name": "Dev Token"
@@ -1023,8 +1058,12 @@
     },
     {
         "name": "Outskirts Karma Flowers",
-        "access_rules": ["Outskirts_Center-ool,[Outskirts_Center-access]"],
-        "visibility_rules": ["flowerchecks,nothunter"],
+        "access_rules": [
+            "Outskirts_Center-ool,[Outskirts_Center-access]"
+        ],
+        "visibility_rules": [
+            "flowerchecks,nothunter"
+        ],
         "chest_unopened_img": "images/icons/Karma Flower.png",
         "chest_opened_img": "images/gathered/Karma Flower.png",
         "children": [
@@ -1152,8 +1191,12 @@
     },
     {
         "name": "Outskirts Shelters",
-        "access_rules": ["Outskirts_Center-ool,[Outskirts_Center-access]"],
-        "visibility_rules": ["sheltersanity"],
+        "access_rules": [
+            "Outskirts_Center-ool,[Outskirts_Center-access]"
+        ],
+        "visibility_rules": [
+            "sheltersanity"
+        ],
         "chest_unopened_img": "images/icons/Shelter.png",
         "chest_opened_img": "images/gathered/Shelter.png",
         "children": [
@@ -1387,8 +1430,16 @@
             },
             {
                 "name": "Shelter S05",
-                "access_rules": ["[Above_Spawn-access],Above_Spawn-ool"],
-                "visibility_rules": ["MSC,monk","MSC,survivor","gourmand","spearmaster","saint"],
+                "access_rules": [
+                    "[Above_Spawn-access],Above_Spawn-ool"
+                ],
+                "visibility_rules": [
+                    "MSC,monk",
+                    "MSC,survivor",
+                    "gourmand",
+                    "spearmaster",
+                    "saint"
+                ],
                 "sections": [
                     {
                         "name": "Shelter"

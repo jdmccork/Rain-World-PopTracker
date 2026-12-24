@@ -1,8 +1,12 @@
 [
     {
         "name": "Metropolis",
-        "access_rules": ["[Metropolis-access],Metropolis-ool"],
-        "visibility_rules": ["arti"],
+        "access_rules": [
+            "[Metropolis-access],Metropolis-ool"
+        ],
+        "visibility_rules": [
+            "$metrovis"
+        ],
         "children": [
             {
                 "name": "Metropolis",
@@ -285,7 +289,9 @@
                         "name": "Dev Token",
                         "chest_unopened_img": "images/icons/Dev Token.png",
                         "chest_opened_img": "images/gathered/Dev Token.png",
-                        "visibility_rules": ["devchecks"]
+                        "visibility_rules": [
+                            "devchecks"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -300,8 +306,12 @@
     },
     {
         "name": "Metro Dev Tokens",
-        "access_rules": ["[Metropolis-access],Metropolis-ool"],
-        "visibility_rules": ["devchecks,arti"],
+        "access_rules": [
+            "[Metropolis-access],Metropolis-ool"
+        ],
+        "visibility_rules": [
+            "devchecks,$metrovis"
+        ],
         "chest_unopened_img": "images/icons/Dev Token.png",
         "chest_opened_img": "images/gathered/Dev Token.png",
         "children": [
@@ -429,8 +439,12 @@
     },
     {
         "name": "Metro Karma Flowers",
-        "access_rules": ["[Metropolis-access],Metropolis-ool"],
-        "visibility_rules": ["flowerchecks,arti"],
+        "access_rules": [
+            "[Metropolis-access],Metropolis-ool"
+        ],
+        "visibility_rules": [
+            "flowerchecks,$metrovis"
+        ],
         "chest_unopened_img": "images/icons/Karma Flower.png",
         "chest_opened_img": "images/gathered/Karma Flower.png",
         "children": [
@@ -453,8 +467,12 @@
     },
     {
         "name": "Metro Shelters",
-        "access_rules": ["[Metropolis-access],Metropolis-ool"],
-        "visibility_rules": ["sheltersanity,arti"],
+        "access_rules": [
+            "[Metropolis-access],Metropolis-ool"
+        ],
+        "visibility_rules": [
+            "sheltersanity,$metrovis"
+        ],
         "chest_unopened_img": "images/icons/Shelter.png",
         "chest_opened_img": "images/gathered/Shelter.png",
         "children": [
