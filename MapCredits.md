@@ -91,8 +91,9 @@ Weaver icon is sourced from the Rain World Wiki and was created by Alduris
 This sprite is licensed under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
 https://rainworld.miraheze.org/wiki/File:The_Weaver_icon.png
 
-The orange and purple warp icons is sourced from the Rain World Wiki and was created by LtDk
+The custom batfly icon and orange and purple warp icons are sourced from the Rain World Wiki and was created by LtDk
 This sprite is licensed under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+https://rainworld.miraheze.org/wiki/File:Batfly_icon_(custom).png
 https://rainworld.miraheze.org/wiki/File:Warp_icon.png
 https://rainworld.miraheze.org/wiki/File:Echo_Return_Warp_icon.png
 
@@ -100,7 +101,7 @@ Sentient Rot icon is sourced from the Rain World Wiki and was created by Ahirix 
 This sprite is licensed under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
 https://rainworld.miraheze.org/wiki/File:Sentient_Rot_icon.png
 
-Inert Rot icon is sourced from the Rain World Wiki and was created by RW me; and LtDk
+Inert Rot icon is sourced from the Rain World Wiki and was created by "RW me;" and LtDk
 This sprite is licensed under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
 https://rainworld.miraheze.org/wiki/File:Rot_icon.png
 

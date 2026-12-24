@@ -38,7 +38,9 @@
                         ],
                         "visibility_rules": [
                             "$hasFood|batfly"
-                        ]
+                        ],
+                        "chest_unopened_img": "images/icons/Batfly.png",
+                        "chest_opened_img": "images/gathered/Batfly.png"
                     },
                     {
                         "name": "Mushroom",
