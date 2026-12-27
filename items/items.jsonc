@@ -935,19 +935,19 @@
         "name": "Easy",
         "inherit_codes": true,
         "codes": "platform_difficulty,platform_easy,region_logic",
-        "img": "images/items/Karma/Karma1.png"
+        "img": "images/items/Settings/platform_easy.png"
       },
       {
         "name": "Medium",
         "inherit_codes": true,
         "codes": "platform_difficulty,platform_medium,region_logic",
-        "img": "images/items/Karma/Karma2.png"
+        "img": "images/items/Settings/platform_Medium.png"
       },
       {
         "name": "Hard",
         "inherit_codes": true,
         "codes": "platform_difficulty,platform_hard,region_logic",
-        "img": "images/items/Karma/Karma3.png"
+        "img": "images/items/Settings/platform_hard.png"
       }
     ]
   },
