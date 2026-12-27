@@ -251,6 +251,9 @@ function hasFood(food)
     if food == "redcentipede" and CAMPAIGN_NAMES[Tracker:FindObjectForCode("scug").CurrentStage] == "watcher" then
         return Tracker:FindObjectForCode("rot_logic").CurrentStage == 2
     end
+    if food == "dandelionPeach" and CAMPAIGN_NAMES[Tracker:FindObjectForCode("scug").CurrentStage] == "saint" then
+        return Tracker:FindObjectForCode("goal").CurrentStage ~= 3
+    end
     return contains(FOOD_TABLE[food], CAMPAIGN_NAMES[Tracker:FindObjectForCode("scug").CurrentStage])
 end
 
@@ -337,6 +340,28 @@ function chieftainaccess()
     else
         return AccessibilityLevel.Normal
     end
+end
+
+function getMotherAccess()
+    local in_logic = 0
+    local out_logic = false
+
+    for _, region in ipairs({"Industrial_Complex", "Drainage_System", "Garbage_Wastes", "Shaded_Citadel",
+                             "Chimney_Canopy", "Sky_Islands", "Farm_Arrays", "Subterranean", "Pipeyard"}) do
+        local region_access = Tracker:FindObjectForCode(region).CurrentStage
+        if region_access > 1 then
+            in_logic = in_logic + 1
+            out_logic = true
+        elseif region_access == 1 then
+            out_logic = true
+        end
+    end
+    if in_logic >= 2 then
+        return AccessibilityLevel.Normal
+    elseif out_logic then
+        return AccessibilityLevel.SequenceBreak
+    end
+    return AccessibilityLevel.None
 end
 
 function echoaccess()

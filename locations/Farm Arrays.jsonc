@@ -61,6 +61,22 @@
                     },
                     {
                         "name": "Batnip Token",
+                        "access_rules": [
+                            "[platform_medium]",
+                            "jump-perk",
+                            "agility-perk",
+                            "riv",
+                            "arti",
+                            "saint"
+                        ],
+                        "visibility_rules": [
+                            "platform_medium",
+                            "jump-perk-option",
+                            "agility-perk-option",
+                            "riv",
+                            "arti",
+                            "saint"
+                        ],
                         "chest_unopened_img": "images/icons/Batnip.png",
                         "chest_opened_img": "images/gathered/Batnip.png"
                     },
@@ -80,7 +96,17 @@
                         "chest_opened_img": "images/gathered/Grenade.png"
                     },
                     {
-                        "name": "SeedCob Token",
+                        "name": "Popcorn Plant Token",
+                        "access_rules": [
+                            "[platform_medium]",
+                            "arti",
+                            "jump-perk"
+                        ],
+                        "visibility_rules": [
+                            "platform_medium",
+                            "arti",
+                            "jump-perk-option"
+                        ],
                         "chest_unopened_img": "images/icons/Safari Token.png",
                         "chest_opened_img": "images/gathered/Safari Token.png"
                     },
@@ -595,13 +621,29 @@
             },
             {
                 "name": "Deep Pink Pearl",
+                "visibility_rules": [
+                    "MSC",
+                    "survivor",
+                    "hunter"
+                ],
                 "sections": [
                     {
                         "name": "Pearl",
+                        "access_rules": [
+                            "[platform_medium]",
+                            "jump-perk",
+                            "agility-perk",
+                            "saint",
+                            "arti",
+                            "riv"
+                        ],
                         "visibility_rules": [
-                            "MSC",
-                            "survivor",
-                            "hunter"
+                            "platform_medium",
+                            "jump-perk-option",
+                            "agility-perk-option",
+                            "saint",
+                            "arti",
+                            "riv"
                         ],
                         "chest_unopened_img": "images/icons/Deep Pink Pearl.png",
                         "chest_opened_img": "images/gathered/Pearl.png"
@@ -667,13 +709,23 @@
             },
             {
                 "name": "Bright Red Pearl",
+                "visibility_rules": [
+                    "MSC",
+                    "survivor",
+                    "hunter"
+                ],
                 "sections": [
                     {
                         "name": "Pearl",
+                        "access_rules": [
+                            "[platform_medium]",
+                            "arti",
+                            "jump-perk"
+                        ],
                         "visibility_rules": [
-                            "MSC",
-                            "survivor",
-                            "hunter"
+                            "platform_medium",
+                            "arti",
+                            "jump-perk-option"
                         ],
                         "chest_unopened_img": "images/icons/Bright Red Pearl.png",
                         "chest_opened_img": "images/gathered/Pearl.png"
@@ -742,7 +794,7 @@
                 "sections": [
                     {
                         "name": "Arena Token",
-                        "ref": "Farm Arrays/Farm Arrays/SeedCob Token"
+                        "ref": "Farm Arrays/Farm Arrays/Popcorn Plant Token"
                     }
                 ],
                 "map_locations": [

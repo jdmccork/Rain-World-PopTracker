@@ -738,15 +738,7 @@
             {
                 "name": "The Mother",
                 "access_rules": [
-                    "[Industrial_Complex-access],Industrial_Complex-ool",
-                    "[Drainage_System-access],Drainage_System-ool",
-                    "[Garbage_Wastes-access],Garbage_Wastes-ool",
-                    "[Shaded_Citadel-access],Shaded_Citadel-ool",
-                    "[Chimney_Canopy-access],Chimney_Canopy-ool",
-                    "[Sky_Islands-access],Sky_Islands-ool",
-                    "[Farm_Arrays-access],Farm_Arrays-ool",
-                    "[Subterranean-access],Subterranean-ool",
-                    "[Pipeyard-access],Pipeyard-ool"
+                    "^$getMotherAccess"
                 ],
                 "visibility_rules": [
                     "MSC"

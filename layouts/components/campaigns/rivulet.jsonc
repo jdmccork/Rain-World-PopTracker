@@ -175,7 +175,8 @@
                 "glow-item",
                 "speech",
                 "time",
-                "gravity"
+                "gravity",
+                "drone"
             ]
         ]
     },

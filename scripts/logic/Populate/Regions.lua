@@ -33,11 +33,11 @@ function get_regions()
                     TwoWay:new("Shaded_Citadel_Dark", "Shaded_Citadel_HI", {}, {}),
 
                     Gate:new("Shaded_Citadel_UW", "The_Leg", "Gate-Shaded_Citadel-The_Leg", 1, 1),
-                    TwoWay:new("Shaded_Citadel_UW", "The_Leg", {{{"saint", false}}}, {}),
+                    TwoWay:new("Shaded_Citadel_UW", "The_Leg", {{{"notsaint", true}}}, {}),
                     TwoWay:new("Shaded_Citadel_Dark", "Shaded_Citadel_UW", {}, {}),
 
                     Gate:new("Chimney_Canopy", "The_Wall", "Gate-Chimney_Canopy-The_Wall", 4, 1),
-                    TwoWay:new("Chimney_Canopy", "The_Wall", {{{"saint", false}}}, {}),
+                    TwoWay:new("Chimney_Canopy", "The_Wall", {{{"notsaint", true}}}, {}),
 
                     Gate:new("Shaded_Citadel_SL", "Shore", "Gate-Shaded_Citadel-Shoreline", 3, 2),
                     TwoWay:new("Shaded_Citadel_SL", "Shore", {{{"notsaint", true}}}, {}),
@@ -49,7 +49,7 @@ function get_regions()
                     TwoWay:new("Subway", "Outer_Expanse", {{{"MSC", true}}}, {}),
                     TwoWay:new("Subway", "Outer_Expanse",
         {{{"survivor", true}}, {{"monk", true}}, {{"gourmand", true}}}, {}),
-                    OneWay:new("Subway", "Outer_Expanse", {{{"speech", true}}, {{"gourmand", false}}}, {}),
+                    OneWay:new("Subway", "Outer_Expanse", {{{"speech", true}}, {{"notgourmand", true}}}, {}),
 
                     Gate:new("Roots", "Outer_Expanse", "Gate-Outer_Expanse-Outskirts", 1, 1),
                     TwoWay:new("Subway", "Outer_Expanse", {{{"MSC", true}}}, {}),
@@ -57,9 +57,8 @@ function get_regions()
         {{{"survivor", true}}, {{"monk", true}}, {{"gourmand", true}}}, {}),
 
                     Gate:new("Submerged", "Submerged_Superstructure_Center", "Gate-Shoreline-Submerged_Superstructure",
-        5, 1),
-                    TwoWay:new("Submerged", "Submerged_Superstructure_Center",
-        {{{"MSC", true}, {"arti", false}, {"spearmaster", false}}}, {}),
+        5, 1), TwoWay:new("Submerged", "Submerged_Superstructure_Center",
+        {{{"MSC", true}, {"notarti", true}, {"notspearmaster", true}}}, {}),
                     Gate:new("Above_Moon", "Bitter_Aerie", "Gate-Shoreline-Bitter_Aerie", nil, 1), -- Always available
     OneWay:new("Submerged_Superstructure_Center", "Bitter_Aerie",
         {{{"riv", true}, {"gravity", true}}, {{"saint", true}}}, {}),
@@ -91,22 +90,32 @@ function get_regions()
                                           {{"difficulty_submerged_aquatic", true}, {"aquatic-perk", true}},
                                           {{"difficulty_submerged_aquatic", true}, {"riv", true}},
                                           {{"difficulty_submerged_off", true}}}), -- Looks to the Moon
-    OneWay:new("Above_Moon", "Shore", {}, {}), OneWay:new("Shore", "Above_Moon", {}, {{{"saint", true}}}),
+    OneWay:new("Above_Moon", "Shore", {}, {}), OneWay:new("Shore", "Above_Moon", {}, {{{"saint", true}},
+                                                                                      {{"riv", true}, {"gravity", true},
+                                                                                       {"platform_medium", true}},
+                                                                                      {{"platform_hard", true}}}),
 
     -- Exterior logic
-                    OneWay:new("The_Wall", "Underhang", {}, {{{"Chimney_Canopy-access", true}}}),
-                    OneWay:new("Underhang", "The_Wall", {}, {{{"notriv", true}}}),
+                    OneWay:new("The_Wall", "Underhang", {}, {{{"MSC", true}}, {{"platform_hard", true}}}),
+                    OneWay:new("Underhang", "The_Wall", {},
+        {{{"notriv", true}}, {{"jump-perk", true}}, {{"platform_medium", true}}}),
                     TwoWay:new("The_Leg", "Underhang", {}, {}), OneWay:new("Chasm", "Subway", {}, {}), -- Falling down the pit outside the Farm Array gate
-                    OneWay:new("Subway", "Chasm", {}, {{{"saint", true}}}),
+                    OneWay:new("Subway", "Chasm", {},
+        {{{"saint", true}}, {{"agility-perk", true}, {"gravity", true}}, {"platform_medium", {"arti", true}},
+         {{"jump-perk", true}, {"platform_medium", true}}, {{"platform_hard", true}}}),
                     OneWay:new("Above_Spawn", "Outskirts_Center", {}, {}), -- Falling down the spawn hole that Surv/Monk exit
                     OneWay:new("Outskirts_Center", "Above_Spawn", {{{"MSC", true}}},
-        {{{"arti", true}}, {{"saint", true}}, {{"jump-perk", true}}}), OneWay:new("Roots", "Above_Spawn", {}, {}), -- The water pipe outside the gate from Outer Expanse
-
+        {{{"arti", true}, {"platform_medium", true}}, {{"saint", true}},
+         {{"jump-perk", true}, {"platform_medium", true}}, {{"platform_hard", true}}}),
+                    OneWay:new("Roots", "Above_Spawn", {}, {}), -- The water pipe outside the gate from Outer Expanse
     -- Passing through Five Pebbles
-                    TwoWay:new("Access_Tunnel", "Puppet_Chamber", {}, {}),
-                    OneWay:new("Memory_Conflux", "Puppet_Chamber", {}, {}),
-                    OneWay:new("Puppet_Chamber", "Memory_Conflux", {}, {{{"riv", true}}}), -- Waterfront Facility logic
-    TwoWay:new("The_Precipice", "Shore", {{{"spearmaster", true}}, {{"arti", true}}}, {}),
+    TwoWay:new("Access_Tunnel", "Puppet_Chamber", {}, {}), OneWay:new("Memory_Conflux", "Puppet_Chamber", {}, {}),
+                    OneWay:new("Puppet_Chamber", "Memory_Conflux", {},
+        {{{"riv", true}}, {{"drone", true}}, {{"platform_medium", true}, {"jump-perk", true}, {"notspearmaster", true}},
+         {{"platform_hard", true}, {"jump-perk", true}}, {{"platform_hard", true}, {"notspearmaster", true}}}),
+
+    -- Waterfront Facility logic
+                    TwoWay:new("The_Precipice", "Shore", {{{"spearmaster", true}}, {{"arti", true}}}, {}),
 
                     OneWay:new("Depth", "Rubicon", {{{"saint", true}, {"Karma8", true}}}, {})}
 

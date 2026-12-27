@@ -19,8 +19,15 @@
                     },
                     {
                         "name": "Safari Token",
+                        "access_rules": [
+                            "[platform_hard]",
+                            "arti",
+                            "jump-perk-option"
+                        ],
                         "visibility_rules": [
-                            "arti"
+                            "platform_hard",
+                            "arti",
+                            "jump-perk-option"
                         ],
                         "chest_unopened_img": "images/icons/Safari Token.png",
                         "chest_opened_img": "images/gathered/Safari Token.png"
@@ -61,8 +68,8 @@
                         "ref": "Waterfront Facility/Broadcast LM1/Chatlog"
                     },
                     {
-                        "name": "Dev Token Arty Leg",
-                        "ref": "Waterfront Dev Tokens/Dev Token Arty Leg/Dev Token"
+                        "name": "Dev Token Leg Entrance",
+                        "ref": "Waterfront Dev Tokens/Dev Token Leg Entrance/Dev Token"
                     },
                     {
                         "name": "Dev Token Bridge 1",
@@ -276,6 +283,11 @@
                         "map": "Arti_Waterfront",
                         "x": 1660,
                         "y": 634
+                    },
+                    {
+                        "map": "Spear_Waterfront",
+                        "x": 1660,
+                        "y": 960
                     }
                 ]
             },
@@ -449,10 +461,7 @@
         "chest_opened_img": "images/gathered/Dev Token.png",
         "children": [
             {
-                "name": "Dev Token Arty Leg",
-                "visibility_rules": [
-                    "arti"
-                ],
+                "name": "Dev Token Leg Entrance",
                 "sections": [
                     {
                         "name": "Dev Token"

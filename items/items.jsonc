@@ -361,6 +361,11 @@
     "img": "images/items/scug/gourmand.png"
   },
   {
+    "name": "Not Gourmand",
+    "type": "toggle",
+    "codes": "notgourmand"
+  },
+  {
     "name": "Scug-Riv",
     "type": "toggle",
     "codes": "riv,campaign,region_logic",
@@ -918,6 +923,31 @@
         "name": "True Ending",
         "inherit_codes": false,
         "codes": "goal, goal_true"
+      }
+    ]
+  },
+  {
+    "type": "progressive",
+    "name": "Platforming Difficulty",
+    "allow_disabled": false,
+    "stages": [
+      {
+        "name": "Easy",
+        "inherit_codes": true,
+        "codes": "platform_difficulty,platform_easy,region_logic",
+        "img": "images/items/Karma/Karma1.png"
+      },
+      {
+        "name": "Medium",
+        "inherit_codes": true,
+        "codes": "platform_difficulty,platform_medium,region_logic",
+        "img": "images/items/Karma/Karma2.png"
+      },
+      {
+        "name": "Hard",
+        "inherit_codes": true,
+        "codes": "platform_difficulty,platform_hard,region_logic",
+        "img": "images/items/Karma/Karma3.png"
       }
     ]
   },

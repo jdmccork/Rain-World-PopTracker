@@ -86,7 +86,9 @@ end
 
 -- apply everything needed from slot_data, called from onClear
 function apply_slot_data(slot_data)
-    Tracker:FindObjectForCode("flowerchecks").Active = slot_data["checks_flowersanity"] == 1
+    -- TODO: Remove old version once 1.7 has been out for long enough
+    Tracker:FindObjectForCode("flowerchecks").Active = slot_data["checks_flowersanity"] == 1 or
+                                                           slot_data["checks_flowers"] == 1
     Tracker:FindObjectForCode("devchecks").Active = slot_data["checks_devtokens"] == 1
     Tracker:FindObjectForCode("gatelogic").CurrentStage = slot_data["which_gate_behavior"]
 
@@ -120,7 +122,9 @@ function apply_slot_data(slot_data)
 
     Tracker:FindObjectForCode("Watcher_DLC").Active = slot_data["is_watcher_enabled"] == 1
     Tracker:FindObjectForCode("passage_progress").CurrentStage = slot_data["passage_progress_without_survivor"]
-    Tracker:FindObjectForCode("sheltersanity").Active = slot_data["checks_sheltersanity"] == 1
+    -- TODO: Remove once 1.7 has been out for long enough
+    Tracker:FindObjectForCode("sheltersanity").Active = slot_data["checks_shelters"] == 1 or
+                                                            slot_data["checks_sheltersanity"] == 1
     Tracker:FindObjectForCode("glow-option").Active = slot_data["difficulty_glow"] == 0
 
     Tracker:FindObjectForCode("scug").CurrentStage = CURRENT_CAMPAIGN
@@ -182,6 +186,10 @@ function apply_slot_data(slot_data)
     Tracker:FindObjectForCode("weaversanity").CurrentStage = slot_data["checks_weaver_encounters"]
     Tracker:FindObjectForCode("weaver_items").CurrentStage = slot_data["randomize_weaver"]
     Tracker:FindObjectForCode("rot_logic").CurrentStage = slot_data["logic_rotted_generation"]
+
+    -- TODO: randomize_passage_tokens
+    -- TODO: artificer_scavenger_karma
+
 end
 
 -- called right after an AP slot is connected

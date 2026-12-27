@@ -28,7 +28,8 @@
                         "name": "Meet Looks to the Moon",
                         "access_rules": [
                             "speech,[Shore-access],Shore-ool,nothunter",
-                            "key,speech,[Shore-access],Shore-ool,hunter"
+                            "key,speech,[Shore-access],Shore-ool,hunter",
+                            "[Shore-access],Shore-ool,saint"
                         ],
                         "visibility_rules": [
                             "monk",
@@ -109,7 +110,16 @@
                     {
                         "name": "Jellyfish Token",
                         "access_rules": [
-                            "[Shore-access],Shore-ool"
+                            "[Shore-access],Shore-ool,[platform_medium]",
+                            "[Shore-access],Shore-ool,jump-perk",
+                            "[Shore-access],Shore-ool,agility-perk",
+                            "[Shore-access],Shore-ool,riv"
+                        ],
+                        "visibility_rules": [
+                            "platform_medium",
+                            "jump-perk-option",
+                            "agility-perk-option",
+                            "riv"
                         ],
                         "chest_unopened_img": "images/icons/Jellyfish.png",
                         "chest_opened_img": "images/gathered/Jellyfish.png"
@@ -922,16 +932,30 @@
             },
             {
                 "name": "Bright Magenta Pearl",
+                "access_rules": [
+                    "[Shore-access],Shore-ool"
+                ],
+                "visibility_rules": [
+                    "MSC",
+                    "survivor",
+                    "hunter"
+                ],
                 "sections": [
                     {
                         "name": "Pearl",
                         "access_rules": [
-                            "[Shore-access],Shore-ool"
+                            "[platform_medium]",
+                            "arti",
+                            "riv",
+                            "jump-perk",
+                            "aquatic-perk"
                         ],
                         "visibility_rules": [
-                            "MSC",
-                            "survivor",
-                            "hunter"
+                            "platform_medium",
+                            "arti",
+                            "riv",
+                            "jump-perk-option",
+                            "aquatic-perk-option"
                         ],
                         "chest_unopened_img": "images/icons/Bright Magenta Pearl.png",
                         "chest_opened_img": "images/gathered/Pearl.png"
