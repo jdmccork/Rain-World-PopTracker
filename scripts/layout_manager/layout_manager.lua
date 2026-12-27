@@ -4,23 +4,29 @@ function CampaignChange()
     local scug = Tracker:FindObjectForCode("scug").CurrentStage
 
     local campagin_layout = {
-        [0] = "layouts/components/campaigns/%smonk.jsonc",
-        [1] = "layouts/components/campaigns/%ssurvivor.jsonc",
-        [2] = "layouts/components/campaigns/%shunter.jsonc",
-        [3] = "layouts/components/campaigns/gourmand.jsonc",
-        [4] = "layouts/components/campaigns/artificer.jsonc",
-        [5] = "layouts/components/campaigns/rivulet.jsonc",
-        [6] = "layouts/components/campaigns/spearmaster.jsonc",
-        [7] = "layouts/components/campaigns/saint.jsonc",
-        [8] = "layouts/components/campaigns/inv.jsonc",
-        [9] = "layouts/components/campaigns/watcher/watcher.jsonc"
+        [0] = "monk",
+        [1] = "survivor",
+        [2] = "hunter",
+        [3] = "gourmand",
+        [4] = "artificer",
+        [5] = "rivulet",
+        [6] = "spearmaster",
+        [7] = "saint",
+        [8] = "inv",
+        [9] = "watcher"
     }
 
-    if scug <= 2 then
-        Tracker:AddLayouts(
-            string.format(campagin_layout[scug], Tracker:FindObjectForCode("MSC").Active and "msc_" or ""))
-    else
-        Tracker:AddLayouts(campagin_layout[scug])
+    local slugcat_name = campagin_layout[scug]
+    local layoutBase = string.format("layouts/components/campaigns/%s", slugcat_name)
+
+    Tracker:AddLayouts(string.format("%s/%s.jsonc", layoutBase, slugcat_name))
+
+    if Tracker:FindObjectForCode("MSC").Active and scug <= 2 then
+        Tracker:AddLayouts(string.format("%s/msc.jsonc", layoutBase, slugcat_name))
+    end
+
+    if metrovis() then
+        Tracker:AddLayouts(string.format("%s/metro.jsonc", layoutBase))
     end
 
     if scug == 9 then

@@ -146,6 +146,17 @@
                 ]
             },
             {
+                "title": "Metropolis",
+                "content": [
+                    {
+                        "type": "map",
+                        "maps": [
+                            "Arti_Metropolis"
+                        ]
+                    }
+                ]
+            },
+            {
                 "title": "Pipeyard",
                 "content": [
                     {
@@ -260,31 +271,6 @@
             }
         ]
     },
-    "Passages": {
-        "type": "itemgrid",
-        "item_margin": "5, 5",
-        "h_alignment": "left",
-        "rows": [
-            [
-                "pilgrim",
-                "chieftain",
-                "nomad",
-                "friend",
-                "martyr",
-                "the_hunter",
-                "dragon"
-            ],
-            [
-                "the_monk",
-                "the_saint",
-                "the_survivor",
-                "wanderer",
-                "outlaw",
-                "scholar",
-                "mother"
-            ]
-        ]
-    },
     "spawn_grid": {
         "type": "itemgrid",
         "item_size": "48,48",
@@ -341,51 +327,6 @@
                 "",
                 "Submerged_spawn_region"
             ]
-        ]
-    },
-    "option_grid": {
-        "type": "array",
-        "orientation": "vertical",
-        "margin": "0,0",
-        "content": [
-            {
-                "type": "array",
-                "orientation": "horizontal",
-                "margin": "0,0",
-                "content": [
-                    {
-                        "type": "itemgrid",
-                        "item_margin": "5, 5",
-                        "h_alignment": "left",
-                        "rows": [
-                            [
-                                "autotab",
-                                "goal"
-                            ],
-                            [
-                                "gatelogic",
-                                "glow-option",
-                                "sheltersanity",
-                                "platform_difficulty",
-                                "passage_progress"
-                            ],
-                            [
-                                "MSC",
-                                "foodquest",
-                                "foodquest_expanded",
-                                "extreme_threats",
-                                "devchecks",
-                                "metrosanity",
-                                "subsanity",
-                                "difficulty_submerged"
-                            ],
-                            [
-                                "Watcher_DLC"
-                            ]
-                        ]
-                    }
-                ]
-            }
         ]
     }
 }

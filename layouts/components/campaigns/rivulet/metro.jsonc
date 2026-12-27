@@ -8,7 +8,7 @@
                     {
                         "type": "map",
                         "maps": [
-                            "Vanilla_Monk_Chimney"
+                            "Riv_Chimney"
                         ]
                     }
                 ]
@@ -19,7 +19,7 @@
                     {
                         "type": "map",
                         "maps": [
-                            "Vanilla_Monk_Drainage"
+                            "Riv_Drainage"
                         ]
                     }
                 ]
@@ -30,7 +30,7 @@
                     {
                         "type": "map",
                         "maps": [
-                            "Vanilla_Monk_Exterior"
+                            "Riv_Exterior"
                         ]
                     }
                 ]
@@ -41,18 +41,18 @@
                     {
                         "type": "map",
                         "maps": [
-                            "Vanilla_Monk_Farm_Arrays"
+                            "Riv_Farm_Arrays"
                         ]
                     }
                 ]
             },
             {
-                "title": "Five Pebbles",
+                "title": "The Rot",
                 "content": [
                     {
                         "type": "map",
                         "maps": [
-                            "Vanilla_Monk_Five_Pebbles"
+                            "Riv_Rot"
                         ]
                     }
                 ]
@@ -63,7 +63,7 @@
                     {
                         "type": "map",
                         "maps": [
-                            "Vanilla_Monk_Garbage"
+                            "Riv_Garbage"
                         ]
                     }
                 ]
@@ -74,7 +74,7 @@
                     {
                         "type": "map",
                         "maps": [
-                            "Vanilla_Monk_Industrial"
+                            "Riv_Industrial"
                         ]
                     }
                 ]
@@ -85,7 +85,7 @@
                     {
                         "type": "map",
                         "maps": [
-                            "Vanilla_Monk_Outskirts"
+                            "Riv_Outskirts"
                         ]
                     }
                 ]
@@ -96,7 +96,7 @@
                     {
                         "type": "map",
                         "maps": [
-                            "Vanilla_Monk_Shaded"
+                            "Riv_Shaded"
                         ]
                     }
                 ]
@@ -107,7 +107,7 @@
                     {
                         "type": "map",
                         "maps": [
-                            "Vanilla_Monk_Shoreline"
+                            "Riv_Shoreline"
                         ]
                     }
                 ]
@@ -118,7 +118,7 @@
                     {
                         "type": "map",
                         "maps": [
-                            "Vanilla_Monk_Sky_Islands"
+                            "Riv_Sky_Islands"
                         ]
                     }
                 ]
@@ -129,7 +129,40 @@
                     {
                         "type": "map",
                         "maps": [
-                            "Vanilla_Monk_Subterranean"
+                            "Riv_Subterranean"
+                        ]
+                    }
+                ]
+            },
+            {
+                "title": "Submerged Superstructure",
+                "content": [
+                    {
+                        "type": "map",
+                        "maps": [
+                            "Riv_Submerged"
+                        ]
+                    }
+                ]
+            },
+            {
+                "title": "Metropolis",
+                "content": [
+                    {
+                        "type": "map",
+                        "maps": [
+                            "Arti_Metropolis"
+                        ]
+                    }
+                ]
+            },
+            {
+                "title": "Pipeyard",
+                "content": [
+                    {
+                        "type": "map",
+                        "maps": [
+                            "Riv_Pipeyard"
                         ]
                     }
                 ]
@@ -139,7 +172,7 @@
     "summary": {
         "type": "map",
         "maps": [
-            "Summary_vanilla"
+            "Summary_riv"
         ]
     },
     "Item-grid": {
@@ -151,7 +184,10 @@
                 "Karma1",
                 "scug",
                 "glow-item",
-                "speech"
+                "speech",
+                "time",
+                "gravity",
+                "drone"
             ]
         ]
     },
@@ -185,37 +221,37 @@
                             ],
                             [
                                 "Gate-Farm_Arrays-Sky_Islands",
-                                "",
+                                "Gate-Pipeyard-Sky_Islands",
                                 "",
                                 "Gate-Industrial_Complex-Chimney_Canopy",
                                 "",
                                 "Gate-Shaded_Citadel-The_Leg",
-                                "",
-                                "",
+                                "Gate-The_Leg-The_Precipice",
+                                "Gate-Pipeyard-Shoreline",
                                 ""
                             ],
                             [
                                 "Farm_Arrays",
-                                "",
-                                "",
+                                "Pipeyard",
+                                "Gate-Industrial_Complex-Pipeyard",
                                 "Industrial_Complex",
                                 "Gate-Industrial_Complex-Shaded_Citadel",
                                 "Shaded_Citadel",
                                 "Gate-Shaded_Citadel-Shoreline",
                                 "Shoreline",
-                                "",
+                                "Gate-Shoreline-Submerged_Superstructure",
                                 ""
                             ],
                             [
                                 "Gate-Outskirts-Farm_Arrays",
-                                "",
+                                "Gate-Pipeyard-Subterranean",
                                 "Outskirts",
                                 "Gate-Outskirts-Industrial_Complex",
                                 "Gate-Industrial_Complex-Garbage_Wastes",
                                 "Garbage_Wastes",
                                 "Gate-Garbage_Wastes-Shaded_Citadel",
                                 "Gate-Garbage_Wastes-Shoreline",
-                                ""
+                                "Submerged_Superstructure"
                             ],
                             [
                                 "Gate-Farm_Arrays-Subterranean",
@@ -234,31 +270,6 @@
                     }
                 ]
             }
-        ]
-    },
-    "Passages": {
-        "type": "itemgrid",
-        "item_margin": "5, 5",
-        "h_alignment": "left",
-        "rows": [
-            [
-                "chieftain",
-                "dragon",
-                "friend",
-                "the_hunter",
-                "",
-                "",
-                ""
-            ],
-            [
-                "outlaw",
-                "the_monk",
-                "the_saint",
-                "the_survivor",
-                "wanderer",
-                "",
-                ""
-            ]
         ]
     },
     "spawn_grid": {
@@ -280,7 +291,7 @@
                 "",
                 "",
                 "Underhang_spawn_region",
-                ""
+                "The_Precipice_spawn_region"
             ],
             [
                 "Farm_Arrays_spawn_region",
@@ -288,7 +299,9 @@
                 "Industrial_Complex_spawn_region",
                 "Shaded_Citadel_HI_spawn_region",
                 "Shaded_Citadel_Dark_spawn_region",
-                "The_Leg_spawn_region"
+                "The_Leg_spawn_region",
+                "",
+                "Above_Moon_spawn_region"
             ],
             [
                 "Chasm_spawn_region",
@@ -302,61 +315,21 @@
             [
                 "",
                 "Subway_spawn_region",
-                "",
+                "Above_Spawn_spawn_region",
                 "Drainage_System_spawn_region",
                 "",
-                "Garbage_Wastes_spawn_region",
-                ""
+                "Garbage_Wastes_spawn_region"
             ],
             [
                 "",
                 "Filtration_System_spawn_region",
                 "Filtration_System_DS_spawn_region",
+                "Pipe_Filter_spawn_region",
+                "Pipeyard_Center_spawn_region",
+                "Sump_Tunnel_spawn_region",
                 "",
-                "",
-                "",
-                "",
-                ""
+                "Submerged_spawn_region"
             ]
-        ]
-    },
-    "option_grid": {
-        "type": "array",
-        "orientation": "vertical",
-        "margin": "0,0",
-        "content": [
-            {
-                "type": "array",
-                "orientation": "horizontal",
-                "margin": "0,0",
-                "content": [
-                    {
-                        "type": "itemgrid",
-                        "item_margin": "5, 5",
-                        "h_alignment": "left",
-                        "rows": [
-                            [
-                                "autotab",
-                                "goal"
-                            ],
-                            [
-                                "gatelogic",
-                                "glow-option",
-                                "sheltersanity",
-                                "flowerchecks",
-                                "platform_difficulty",
-                                "passage_progress"
-                            ],
-                            [
-                                "MSC"
-                            ],
-                            [
-                                "Watcher_DLC"
-                            ]
-                        ]
-                    }
-                ]
-            }
         ]
     }
 }
