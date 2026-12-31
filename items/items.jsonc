@@ -184,19 +184,19 @@
     "stages": [
       {
         "name": "Artificer Only",
-        "codes": "metrosanity,metrosanity_arti,region_logic",
+        "codes": "metrosanity,metrosanity_arti,region_logic,map_logic",
         "img": "images/items/Settings/metro_access_arti.png",
         "inherit_codes": false
       },
       {
         "name": "Explosive Jump Only",
-        "codes": "metrosanity,metrosanity_ejump,region_logic",
+        "codes": "metrosanity,metrosanity_ejump,region_logic,map_logic",
         "img": "images/items/Settings/metro_access_ejump.png",
         "inherit_codes": false
       },
       {
         "name": "All Slugcats",
-        "codes": "metrosanity,metrosanity_all,region_logic",
+        "codes": "metrosanity,metrosanity_all,region_logic,map_logic",
         "img": "images/items/Settings/metro_access_all.png",
         "inherit_codes": false
       }
@@ -209,20 +209,20 @@
     "stages": [
       {
         "name": "None",
-        "codes": "subsanity,none_submerged,region_logic",
+        "codes": "subsanity,none_submerged,region_logic,map_logic",
         "img": "images/icons/Rivulet.png",
         "img_mods": "@disabled",
         "inherit_codes": false
       },
       {
         "name": "Only Aquatic",
-        "codes": "subsanity,aquatic_submerged,region_logic",
+        "codes": "subsanity,aquatic_submerged,region_logic,map_logic",
         "img": "images/icons/Rivulet.png",
         "inherit_codes": false
       },
       {
         "name": "All Slugcats",
-        "codes": "subsanity,all_submerged,region_logic",
+        "codes": "subsanity,all_submerged,region_logic,map_logic",
         "inherit_codes": false,
         "img": "images/icons/Bubble Weed.png"
       }
@@ -250,7 +250,7 @@
     "name": "Aquatic Perk",
     "type": "toggle",
     "img": "images/items/perks/aquatic.png",
-    "codes": "aquatic-perk-option,perk-option,region_logic"
+    "codes": "aquatic-perk-option,perk-option,region_logic,map_logic"
   },
   {
     "name": "Back Spear Perk",
@@ -310,7 +310,7 @@
     "name": "Explosive Jump Perk",
     "type": "toggle",
     "img": "images/items/perks/jump.png",
-    "codes": "jump-perk-option,perk-option"
+    "codes": "jump-perk-option,perk-option,region_logic,map_logic"
   },
   {
     "name": "Explosive Parry Perk",
