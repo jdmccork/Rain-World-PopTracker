@@ -182,7 +182,7 @@
                     {
                         "size": 20,
                         "shape": "rect",
-                        "map": "Summary_saint",
+                        "map": "Summary",
                         "x": 546,
                         "y": 165
                     }

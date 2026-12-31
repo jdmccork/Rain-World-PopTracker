@@ -1,6 +1,9 @@
 [
     {
         "name": "The Exterior",
+        "visibility_rules": [
+            "notwatcher"
+        ],
         "children": [
             {
                 "name": "The Exterior",
@@ -474,42 +477,11 @@
                     {
                         "size": 20,
                         "shape": "rect",
-                        "map": "Summary_vanilla",
-                        "x": 500,
-                        "y": 100
-                    },
-                    {
-                        "size": 20,
-                        "shape": "rect",
-                        "map": "Summary_msc",
-                        "x": 500,
-                        "y": 100
-                    },
-                    {
-                        "size": 20,
-                        "shape": "rect",
-                        "map": "Summary_msc_alt",
-                        "x": 500,
-                        "y": 100
-                    },
-                    {
-                        "size": 20,
-                        "shape": "rect",
-                        "map": "Summary_arti",
-                        "x": 500,
-                        "y": 100
-                    },
-                    {
-                        "size": 20,
-                        "shape": "rect",
-                        "map": "Summary_riv",
-                        "x": 500,
-                        "y": 100
-                    },
-                    {
-                        "size": 20,
-                        "shape": "rect",
-                        "map": "Summary_spearmaster",
+                        "map": "Summary",
+                        "force_invisibility_rules": [
+                            "saint",
+                            "watcher"
+                        ],
                         "x": 500,
                         "y": 100
                     }
@@ -897,7 +869,7 @@
                     "[The_Leg-access],The_Leg-ool"
                 ],
                 "visibility_rules": [
-                    "flowerchecks,nothunter"
+                    "flowerchecks,nothunter,notwatcher"
                 ],
                 "chest_unopened_img": "images/icons/Karma Flower.png",
                 "chest_opened_img": "images/gathered/Karma Flower.png",
@@ -959,7 +931,7 @@
     {
         "name": "Exterior Dev Tokens",
         "visibility_rules": [
-            "MSC,devchecks"
+            "MSC,devchecks,notwatcher"
         ],
         "chest_unopened_img": "images/icons/Dev Token.png",
         "chest_opened_img": "images/gathered/Dev Token.png",
@@ -1043,7 +1015,7 @@
     {
         "name": "Exterior Shelters",
         "visibility_rules": [
-            "sheltersanity"
+            "sheltersanity,notwatcher"
         ],
         "chest_unopened_img": "images/icons/Shelter.png",
         "chest_opened_img": "images/gathered/Shelter.png",

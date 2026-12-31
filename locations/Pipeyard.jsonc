@@ -5,7 +5,7 @@
             "[Pipeyard_Center-access],Pipeyard_Center-ool"
         ],
         "visibility_rules": [
-            "MSC"
+            "MSC,notwatcher"
         ],
         "children": [
             {
@@ -399,42 +399,20 @@
                     {
                         "size": 20,
                         "shape": "rect",
-                        "map": "Summary_msc",
-                        "x": 545,
-                        "y": 380
-                    },
-                    {
-                        "size": 20,
-                        "shape": "rect",
-                        "map": "Summary_msc_alt",
-                        "x": 545,
-                        "y": 380
-                    },
-                    {
-                        "size": 20,
-                        "shape": "rect",
-                        "map": "Summary_arti",
-                        "x": 545,
-                        "y": 380
-                    },
-                    {
-                        "size": 20,
-                        "shape": "rect",
-                        "map": "Summary_riv",
-                        "x": 545,
-                        "y": 380
-                    },
-                    {
-                        "size": 20,
-                        "shape": "rect",
-                        "map": "Summary_saint",
+                        "map": "Summary",
+                        "restrict_visibility_rules": [
+                            "saint"
+                        ],
                         "x": 555,
                         "y": 340
                     },
                     {
                         "size": 20,
                         "shape": "rect",
-                        "map": "Summary_spearmaster",
+                        "map": "Summary",
+                        "restrict_visibility_rules": [
+                            "notsaint"
+                        ],
                         "x": 545,
                         "y": 380
                     }
@@ -805,7 +783,7 @@
             "[Pipeyard_Center-access],Pipeyard_Center-ool"
         ],
         "visibility_rules": [
-            "devchecks,MSC"
+            "devchecks,MSC,notwatcher"
         ],
         "chest_unopened_img": "images/icons/Dev Token.png",
         "chest_opened_img": "images/gathered/Dev Token.png",
@@ -1056,7 +1034,7 @@
     {
         "name": "Pipeyard Shelters",
         "visibility_rules": [
-            "sheltersanity,MSC"
+            "sheltersanity,MSC,notwatcher"
         ],
         "chest_unopened_img": "images/icons/Shelter.png",
         "chest_opened_img": "images/gathered/Shelter.png",

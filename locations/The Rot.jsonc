@@ -155,9 +155,9 @@
                     {
                         "size": 20,
                         "shape": "rect",
-                        "map": "Summary_riv",
-                        "x": 678,
-                        "y": 72
+                        "map": "Summary",
+                        "x": 633,
+                        "y": 123
                     }
                 ]
             },

@@ -142,7 +142,7 @@
                     {
                         "size": 20,
                         "shape": "rect",
-                        "map": "Summary_arti",
+                        "map": "Summary",
                         "x": 730,
                         "y": 55
                     }
@@ -443,7 +443,7 @@
             "[Metropolis-access],Metropolis-ool"
         ],
         "visibility_rules": [
-            "flowerchecks,$metrovis"
+            "flowerchecks,nothunter,$metrovis"
         ],
         "chest_unopened_img": "images/icons/Karma Flower.png",
         "chest_opened_img": "images/gathered/Karma Flower.png",

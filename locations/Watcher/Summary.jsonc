@@ -101,7 +101,10 @@
         ],
         "map_locations": [
             {
-                "map": "Summary_watcher",
+                "map": "Summary",
+                "restrict_visibility_rules": [
+                    "watcher"
+                ],
                 "x": 1443,
                 "y": 124,
                 "size": 24,
@@ -152,7 +155,10 @@
         ],
         "map_locations": [
             {
-                "map": "Summary_watcher",
+                "map": "Summary",
+                "restrict_visibility_rules": [
+                    "watcher"
+                ],
                 "x": 1760,
                 "y": 975,
                 "size": 24,
@@ -219,7 +225,10 @@
         ],
         "map_locations": [
             {
-                "map": "Summary_watcher",
+                "map": "Summary",
+                "restrict_visibility_rules": [
+                    "watcher"
+                ],
                 "x": 1445,
                 "y": 980,
                 "size": 24,
@@ -310,7 +319,10 @@
         ],
         "map_locations": [
             {
-                "map": "Summary_watcher",
+                "map": "Summary",
+                "restrict_visibility_rules": [
+                    "watcher"
+                ],
                 "x": 1120,
                 "y": 769,
                 "size": 24,
@@ -381,7 +393,10 @@
         ],
         "map_locations": [
             {
-                "map": "Summary_watcher",
+                "map": "Summary",
+                "restrict_visibility_rules": [
+                    "watcher"
+                ],
                 "x": 465,
                 "y": 332,
                 "size": 24,
@@ -432,7 +447,10 @@
         ],
         "map_locations": [
             {
-                "map": "Summary_watcher",
+                "map": "Summary",
+                "restrict_visibility_rules": [
+                    "watcher"
+                ],
                 "x": 1755,
                 "y": 338,
                 "size": 24,
@@ -459,7 +477,10 @@
         ],
         "map_locations": [
             {
-                "map": "Summary_watcher",
+                "map": "Summary",
+                "restrict_visibility_rules": [
+                    "watcher"
+                ],
                 "x": 1762,
                 "y": 124,
                 "size": 24,
@@ -490,7 +511,10 @@
         ],
         "map_locations": [
             {
-                "map": "Summary_watcher",
+                "map": "Summary",
+                "restrict_visibility_rules": [
+                    "watcher"
+                ],
                 "x": 1768,
                 "y": 1196,
                 "size": 24,
@@ -513,7 +537,10 @@
         ],
         "map_locations": [
             {
-                "map": "Summary_watcher",
+                "map": "Summary",
+                "restrict_visibility_rules": [
+                    "watcher"
+                ],
                 "x": 2090,
                 "y": 119,
                 "size": 24,
@@ -584,7 +611,10 @@
         ],
         "map_locations": [
             {
-                "map": "Summary_watcher",
+                "map": "Summary",
+                "restrict_visibility_rules": [
+                    "watcher"
+                ],
                 "x": 468,
                 "y": 564,
                 "size": 24,
@@ -663,7 +693,10 @@
         ],
         "map_locations": [
             {
-                "map": "Summary_watcher",
+                "map": "Summary",
+                "restrict_visibility_rules": [
+                    "watcher"
+                ],
                 "x": 2407,
                 "y": 972,
                 "size": 24,
@@ -671,7 +704,10 @@
                 "orientation": "north"
             },
             {
-                "map": "Summary_watcher",
+                "map": "Summary",
+                "restrict_visibility_rules": [
+                    "watcher"
+                ],
                 "x": 798,
                 "y": 1196,
                 "size": 24,
@@ -726,7 +762,10 @@
         ],
         "map_locations": [
             {
-                "map": "Summary_watcher",
+                "map": "Summary",
+                "restrict_visibility_rules": [
+                    "watcher"
+                ],
                 "x": 793,
                 "y": 980,
                 "size": 24,
@@ -797,7 +836,10 @@
         ],
         "map_locations": [
             {
-                "map": "Summary_watcher",
+                "map": "Summary",
+                "restrict_visibility_rules": [
+                    "watcher"
+                ],
                 "x": 468,
                 "y": 988,
                 "size": 24,
@@ -832,7 +874,10 @@
         ],
         "map_locations": [
             {
-                "map": "Summary_watcher",
+                "map": "Summary",
+                "restrict_visibility_rules": [
+                    "watcher"
+                ],
                 "x": 2093,
                 "y": 338,
                 "size": 24,
@@ -895,7 +940,10 @@
         ],
         "map_locations": [
             {
-                "map": "Summary_watcher",
+                "map": "Summary",
+                "restrict_visibility_rules": [
+                    "watcher"
+                ],
                 "x": 1453,
                 "y": 764,
                 "size": 24,
@@ -990,7 +1038,10 @@
         ],
         "map_locations": [
             {
-                "map": "Summary_watcher",
+                "map": "Summary",
+                "restrict_visibility_rules": [
+                    "watcher"
+                ],
                 "x": 1440,
                 "y": 1201,
                 "size": 24,
@@ -1053,7 +1104,10 @@
         ],
         "map_locations": [
             {
-                "map": "Summary_watcher",
+                "map": "Summary",
+                "restrict_visibility_rules": [
+                    "watcher"
+                ],
                 "x": 795,
                 "y": 340,
                 "size": 24,
@@ -1128,7 +1182,10 @@
         ],
         "map_locations": [
             {
-                "map": "Summary_watcher",
+                "map": "Summary",
+                "restrict_visibility_rules": [
+                    "watcher"
+                ],
                 "x": 143,
                 "y": 335,
                 "size": 24,
@@ -1211,7 +1268,10 @@
         ],
         "map_locations": [
             {
-                "map": "Summary_watcher",
+                "map": "Summary",
+                "restrict_visibility_rules": [
+                    "watcher"
+                ],
                 "x": 2407,
                 "y": 1196,
                 "size": 24,
@@ -1219,7 +1279,10 @@
                 "orientation": "north"
             },
             {
-                "map": "Summary_watcher",
+                "map": "Summary",
+                "restrict_visibility_rules": [
+                    "watcher"
+                ],
                 "x": 468,
                 "y": 1196,
                 "size": 24,
@@ -1278,7 +1341,10 @@
         ],
         "map_locations": [
             {
-                "map": "Summary_watcher",
+                "map": "Summary",
+                "restrict_visibility_rules": [
+                    "watcher"
+                ],
                 "x": 2085,
                 "y": 1193,
                 "size": 24,
@@ -1349,7 +1415,10 @@
         ],
         "map_locations": [
             {
-                "map": "Summary_watcher",
+                "map": "Summary",
+                "restrict_visibility_rules": [
+                    "watcher"
+                ],
                 "x": 1120,
                 "y": 551,
                 "size": 24,
@@ -1412,7 +1481,10 @@
         ],
         "map_locations": [
             {
-                "map": "Summary_watcher",
+                "map": "Summary",
+                "restrict_visibility_rules": [
+                    "watcher"
+                ],
                 "x": 2090,
                 "y": 993,
                 "size": 24,
@@ -1463,7 +1535,10 @@
         ],
         "map_locations": [
             {
-                "map": "Summary_watcher",
+                "map": "Summary",
+                "restrict_visibility_rules": [
+                    "watcher"
+                ],
                 "x": 2085,
                 "y": 764,
                 "size": 24,
@@ -1471,7 +1546,10 @@
                 "orientation": "north"
             },
             {
-                "map": "Summary_watcher",
+                "map": "Summary",
+                "restrict_visibility_rules": [
+                    "watcher"
+                ],
                 "x": 795,
                 "y": 770,
                 "size": 24,
@@ -1522,7 +1600,10 @@
         ],
         "map_locations": [
             {
-                "map": "Summary_watcher",
+                "map": "Summary",
+                "restrict_visibility_rules": [
+                    "watcher"
+                ],
                 "x": 478,
                 "y": 117,
                 "size": 24,
@@ -1609,7 +1690,10 @@
         ],
         "map_locations": [
             {
-                "map": "Summary_watcher",
+                "map": "Summary",
+                "restrict_visibility_rules": [
+                    "watcher"
+                ],
                 "x": 790,
                 "y": 551,
                 "size": 24,
@@ -1664,7 +1748,10 @@
         ],
         "map_locations": [
             {
-                "map": "Summary_watcher",
+                "map": "Summary",
+                "restrict_visibility_rules": [
+                    "watcher"
+                ],
                 "x": 1128,
                 "y": 338,
                 "size": 24,
@@ -1735,7 +1822,10 @@
         ],
         "map_locations": [
             {
-                "map": "Summary_watcher",
+                "map": "Summary",
+                "restrict_visibility_rules": [
+                    "watcher"
+                ],
                 "x": 1765,
                 "y": 767,
                 "size": 24,
@@ -1743,7 +1833,10 @@
                 "orientation": "north"
             },
             {
-                "map": "Summary_watcher",
+                "map": "Summary",
+                "restrict_visibility_rules": [
+                    "watcher"
+                ],
                 "x": 468,
                 "y": 770,
                 "size": 24,
@@ -1806,7 +1899,10 @@
         ],
         "map_locations": [
             {
-                "map": "Summary_watcher",
+                "map": "Summary",
+                "restrict_visibility_rules": [
+                    "watcher"
+                ],
                 "x": 145,
                 "y": 772,
                 "size": 24,
@@ -1829,7 +1925,10 @@
         ],
         "map_locations": [
             {
-                "map": "Summary_watcher",
+                "map": "Summary",
+                "restrict_visibility_rules": [
+                    "watcher"
+                ],
                 "x": 1120,
                 "y": 1193,
                 "size": 24,
@@ -1896,7 +1995,10 @@
         ],
         "map_locations": [
             {
-                "map": "Summary_watcher",
+                "map": "Summary",
+                "restrict_visibility_rules": [
+                    "watcher"
+                ],
                 "x": 148,
                 "y": 551,
                 "size": 24,
@@ -1904,7 +2006,10 @@
                 "orientation": "north"
             },
             {
-                "map": "Summary_watcher",
+                "map": "Summary",
+                "restrict_visibility_rules": [
+                    "watcher"
+                ],
                 "x": 2400,
                 "y": 770,
                 "size": 24,

@@ -4,6 +4,9 @@
         "access_rules": [
             "[Farm_Arrays-access],Farm_Arrays-ool"
         ],
+        "visibility_rules": [
+            "notwatcher"
+        ],
         "children": [
             {
                 "name": "Farm Arrays",
@@ -366,49 +369,20 @@
                     {
                         "size": 20,
                         "shape": "rect",
-                        "map": "Summary_vanilla",
-                        "x": 157,
-                        "y": 250
-                    },
-                    {
-                        "size": 20,
-                        "shape": "rect",
-                        "map": "Summary_msc",
-                        "x": 157,
-                        "y": 250
-                    },
-                    {
-                        "size": 20,
-                        "shape": "rect",
-                        "map": "Summary_msc_alt",
-                        "x": 157,
-                        "y": 250
-                    },
-                    {
-                        "size": 20,
-                        "shape": "rect",
-                        "map": "Summary_arti",
-                        "x": 157,
-                        "y": 250
-                    },
-                    {
-                        "size": 20,
-                        "shape": "rect",
-                        "map": "Summary_riv",
-                        "x": 157,
-                        "y": 250
-                    },
-                    {
-                        "size": 20,
-                        "shape": "rect",
-                        "map": "Summary_saint",
+                        "map": "Summary",
+                        "restrict_visibility_rules": [
+                            "saint"
+                        ],
                         "x": 167,
                         "y": 210
                     },
                     {
                         "size": 20,
                         "shape": "rect",
-                        "map": "Summary_spearmaster",
+                        "map": "Summary",
+                        "restrict_visibility_rules": [
+                            "notsaint"
+                        ],
                         "x": 157,
                         "y": 250
                     }
@@ -1318,7 +1292,7 @@
             "[Farm_Arrays-access],Farm_Arrays-ool,devchecks"
         ],
         "visibility_rules": [
-            "MSC,devchecks"
+            "MSC,devchecks,notwatcher"
         ],
         "chest_unopened_img": "images/icons/Dev Token.png",
         "chest_opened_img": "images/gathered/Dev Token.png",
@@ -1551,7 +1525,7 @@
             "[Farm_Arrays-access],Farm_Arrays-ool"
         ],
         "visibility_rules": [
-            "sheltersanity"
+            "sheltersanity,notwatcher"
         ],
         "chest_unopened_img": "images/icons/Shelter.png",
         "chest_opened_img": "images/gathered/Shelter.png",

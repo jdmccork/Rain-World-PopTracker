@@ -101,7 +101,7 @@
                     {
                         "size": 20,
                         "shape": "rect",
-                        "map": "Summary_saint",
+                        "map": "Summary",
                         "x": 314,
                         "y": 374
                     }
@@ -110,7 +110,7 @@
             {
                 "name": "Shelter S01",
                 "visibility_rules": [
-                    "sheltersanity"
+                    "sheltersanity,notwatcher"
                 ],
                 "sections": [
                     {
@@ -128,7 +128,7 @@
             {
                 "name": "Shelter S02",
                 "visibility_rules": [
-                    "sheltersanity"
+                    "sheltersanity,notwatcher"
                 ],
                 "sections": [
                     {
@@ -146,7 +146,7 @@
             {
                 "name": "Shelter S03",
                 "visibility_rules": [
-                    "sheltersanity"
+                    "sheltersanity,notwatcher"
                 ],
                 "sections": [
                     {
@@ -164,7 +164,7 @@
             {
                 "name": "Shelter S04",
                 "visibility_rules": [
-                    "sheltersanity"
+                    "sheltersanity,notwatcher"
                 ],
                 "sections": [
                     {
@@ -182,7 +182,7 @@
             {
                 "name": "Shelter S05",
                 "visibility_rules": [
-                    "sheltersanity"
+                    "sheltersanity,notwatcher"
                 ],
                 "sections": [
                     {
@@ -200,7 +200,7 @@
             {
                 "name": "Shelter S06",
                 "visibility_rules": [
-                    "sheltersanity"
+                    "sheltersanity,notwatcher"
                 ],
                 "sections": [
                     {
@@ -218,7 +218,7 @@
             {
                 "name": "Shelter S10",
                 "visibility_rules": [
-                    "sheltersanity"
+                    "sheltersanity,notwatcher"
                 ],
                 "sections": [
                     {
@@ -236,7 +236,7 @@
             {
                 "name": "Shelter S11",
                 "visibility_rules": [
-                    "sheltersanity"
+                    "sheltersanity,notwatcher"
                 ],
                 "sections": [
                     {
@@ -254,7 +254,7 @@
             {
                 "name": "Shelter S12",
                 "visibility_rules": [
-                    "sheltersanity"
+                    "sheltersanity,notwatcher"
                 ],
                 "sections": [
                     {
@@ -272,7 +272,7 @@
             {
                 "name": "Shelter S1R",
                 "visibility_rules": [
-                    "sheltersanity"
+                    "sheltersanity,notwatcher"
                 ],
                 "sections": [
                     {
@@ -290,7 +290,7 @@
             {
                 "name": "Shelter SHR",
                 "visibility_rules": [
-                    "sheltersanity"
+                    "sheltersanity,notwatcher"
                 ],
                 "sections": [
                     {

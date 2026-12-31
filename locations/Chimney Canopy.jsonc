@@ -1,6 +1,7 @@
 [
     {
         "name": "Chimney Canopy",
+        "visibility_rules": "notwatcher",
         "access_rules": [
             "[Chimney_Canopy-access], Chimney_Canopy-ool"
         ],
@@ -448,51 +449,22 @@
                     {
                         "size": 20,
                         "shape": "rect",
-                        "map": "Summary_vanilla",
+                        "map": "Summary",
+                        "restrict_visibility_rules": [
+                            "notsaint"
+                        ],
                         "x": 321,
                         "y": 95
                     },
                     {
                         "size": 20,
                         "shape": "rect",
-                        "map": "Summary_msc",
-                        "x": 321,
-                        "y": 95
-                    },
-                    {
-                        "size": 20,
-                        "shape": "rect",
-                        "map": "Summary_msc_alt",
-                        "x": 321,
-                        "y": 95
-                    },
-                    {
-                        "size": 20,
-                        "shape": "rect",
-                        "map": "Summary_arti",
-                        "x": 321,
-                        "y": 95
-                    },
-                    {
-                        "size": 20,
-                        "shape": "rect",
-                        "map": "Summary_riv",
-                        "x": 321,
-                        "y": 95
-                    },
-                    {
-                        "size": 20,
-                        "shape": "rect",
-                        "map": "Summary_saint",
+                        "map": "Summary",
+                        "restrict_visibility_rules": [
+                            "saint"
+                        ],
                         "x": 332,
                         "y": 65
-                    },
-                    {
-                        "size": 20,
-                        "shape": "rect",
-                        "map": "Summary_spearmaster",
-                        "x": 321,
-                        "y": 95
                     }
                 ]
             },
@@ -981,7 +953,7 @@
             "[Chimney_Canopy-access], Chimney_Canopy-ool,MSC"
         ],
         "visibility_rules": [
-            "MSC,devchecks"
+            "MSC,devchecks,notwatcher"
         ],
         "chest_unopened_img": "images/icons/Dev Token.png",
         "chest_opened_img": "images/gathered/Dev Token.png",
@@ -1159,7 +1131,7 @@
             "[Chimney_Canopy-access], Chimney_Canopy-ool"
         ],
         "visibility_rules": [
-            "nothunter,flowerchecks"
+            "nothunter,flowerchecks,notwatcher"
         ],
         "chest_unopened_img": "images/icons/Karma Flower.png",
         "chest_opened_img": "images/gathered/Karma Flower.png",
@@ -1288,7 +1260,7 @@
             "[Chimney_Canopy-access], Chimney_Canopy-ool"
         ],
         "visibility_rules": [
-            "sheltersanity"
+            "sheltersanity,notwatcher"
         ],
         "chest_unopened_img": "images/icons/Shelter.png",
         "chest_opened_img": "images/gathered/Shelter.png",

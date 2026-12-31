@@ -125,7 +125,7 @@
                     {
                         "size": 20,
                         "shape": "rect",
-                        "map": "Summary_saint",
+                        "map": "Summary",
                         "x": 411,
                         "y": 300
                     }

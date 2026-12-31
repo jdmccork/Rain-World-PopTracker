@@ -5,7 +5,7 @@
             "[Drainage_System-access], Drainage_System-ool"
         ],
         "visibility_rules": [
-            "notsaint"
+            "notsaint,notwatcher"
         ],
         "children": [
             {
@@ -432,42 +432,10 @@
                     {
                         "size": 20,
                         "shape": "rect",
-                        "map": "Summary_vanilla",
-                        "x": 397,
-                        "y": 340
-                    },
-                    {
-                        "size": 20,
-                        "shape": "rect",
-                        "map": "Summary_msc",
-                        "x": 397,
-                        "y": 340
-                    },
-                    {
-                        "size": 20,
-                        "shape": "rect",
-                        "map": "Summary_msc_alt",
-                        "x": 397,
-                        "y": 340
-                    },
-                    {
-                        "size": 20,
-                        "shape": "rect",
-                        "map": "Summary_arti",
-                        "x": 397,
-                        "y": 340
-                    },
-                    {
-                        "size": 20,
-                        "shape": "rect",
-                        "map": "Summary_riv",
-                        "x": 397,
-                        "y": 340
-                    },
-                    {
-                        "size": 20,
-                        "shape": "rect",
-                        "map": "Summary_spearmaster",
+                        "map": "Summary",
+                        "force_invisibility_rules": [
+                            "watcher"
+                        ],
                         "x": 397,
                         "y": 340
                     }
@@ -1015,7 +983,7 @@
             "[Drainage_System-access],Drainage_System-ool"
         ],
         "visibility_rules": [
-            "devchecks,notsaint,MSC"
+            "devchecks,notsaint,MSC,notwatcher"
         ],
         "chest_unopened_img": "images/icons/Dev Token.png",
         "chest_opened_img": "images/gathered/Dev Token.png",
@@ -1228,7 +1196,7 @@
             "[Drainage_System-access],Drainage_System-ool"
         ],
         "visibility_rules": [
-            "flowerchecks,nothunter,notsaint"
+            "flowerchecks,nothunter,notsaint,notwatcher"
         ],
         "chest_unopened_img": "images/icons/Karma Flower.png",
         "chest_opened_img": "images/gathered/Karma Flower.png",
@@ -1457,7 +1425,7 @@
             "[Drainage_System-access],Drainage_System-ool"
         ],
         "visibility_rules": [
-            "sheltersanity,notsaint"
+            "sheltersanity,notsaint,notwatcher"
         ],
         "chest_unopened_img": "images/icons/Shelter.png",
         "chest_opened_img": "images/gathered/Shelter.png",

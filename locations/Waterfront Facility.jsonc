@@ -236,14 +236,7 @@
                     {
                         "size": 20,
                         "shape": "rect",
-                        "map": "Summary_arti",
-                        "x": 730,
-                        "y": 228
-                    },
-                    {
-                        "size": 20,
-                        "shape": "rect",
-                        "map": "Summary_spearmaster",
+                        "map": "Summary",
                         "x": 692,
                         "y": 280
                     }
@@ -675,7 +668,8 @@
             "[Shoreline-access],Shoreline-ool"
         ],
         "visibility_rules": [
-            "sheltersanity"
+            "sheltersanity,arti",
+            "sheltersanity,spearmaster"
         ],
         "chest_unopened_img": "images/icons/Shelter.png",
         "chest_opened_img": "images/gathered/Shelter.png",

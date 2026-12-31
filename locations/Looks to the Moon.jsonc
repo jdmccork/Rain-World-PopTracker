@@ -5,7 +5,7 @@
             "[Looks_to_the_Moon-access],Looks_to_the_Moon-ool"
         ],
         "visibility_rules": [
-            "spearmaster"
+            "$lttmvis"
         ],
         "children": [
             {
@@ -167,7 +167,7 @@
                     {
                         "size": 20,
                         "shape": "rect",
-                        "map": "Summary_spearmaster",
+                        "map": "Summary",
                         "x": 742,
                         "y": 147
                     }
@@ -311,7 +311,7 @@
             "[Looks_to_the_Moon-access],Looks_to_the_Moon-ool"
         ],
         "visibility_rules": [
-            "devchecks,spearmaster"
+            "devchecks,$lttmvis"
         ],
         "chest_unopened_img": "images/icons/Dev Token.png",
         "chest_opened_img": "images/gathered/Dev Token.png",
@@ -489,7 +489,7 @@
             "[Looks_to_the_Moon-access],Looks_to_the_Moon-ool"
         ],
         "visibility_rules": [
-            "flowerchecks,spearmaster"
+            "flowerchecks,$lttmvis"
         ],
         "chest_unopened_img": "images/icons/Karma Flower.png",
         "chest_opened_img": "images/gathered/Karma Flower.png",
@@ -517,7 +517,7 @@
             "[Looks_to_the_Moon-access],Looks_to_the_Moon-ool"
         ],
         "visibility_rules": [
-            "sheltersanity,spearmaster"
+            "sheltersanity,$lttmvis"
         ],
         "chest_unopened_img": "images/icons/Shelter.png",
         "chest_opened_img": "images/gathered/Shelter.png",

@@ -5,9 +5,7 @@
             "[Outer_Expanse-access],Outer_Expanse-ool"
         ],
         "visibility_rules": [
-            "MSC,survivor",
-            "MSC,monk",
-            "MSC,gourmand"
+            "$outervis"
         ],
         "children": [
             {
@@ -190,7 +188,7 @@
                     {
                         "size": 20,
                         "shape": "rect",
-                        "map": "Summary_msc",
+                        "map": "Summary",
                         "x": 52,
                         "y": 290
                     }
@@ -429,9 +427,7 @@
             "[Outer_Expanse-access],Outer_Expanse-ool"
         ],
         "visibility_rules": [
-            "MSC,survivor,devchecks",
-            "MSC,monk,devchecks",
-            "MSC,gourmand,devchecks"
+            "$outervis,devchecks"
         ],
         "chest_unopened_img": "images/icons/Dev Token.png",
         "chest_opened_img": "images/gathered/Dev Token.png",
@@ -794,9 +790,7 @@
             "[Outer_Expanse-access],Outer_Expanse-ool"
         ],
         "visibility_rules": [
-            "MSC,survivor,flowerchecks",
-            "MSC,monk,flowerchecks",
-            "MSC,gourmand,flowerchecks"
+            "$outervis,nothunter,flowerchecks"
         ],
         "chest_unopened_img": "images/icons/Karma Flower.png",
         "chest_opened_img": "images/gathered/Karma Flower.png",
@@ -834,9 +828,7 @@
             "[Outer_Expanse-access],Outer_Expanse-ool"
         ],
         "visibility_rules": [
-            "MSC,survivor,sheltersanity",
-            "MSC,monk,sheltersanity",
-            "MSC,gourmand,sheltersanity"
+            "$outervis,sheltersanity"
         ],
         "chest_unopened_img": "images/icons/Shelter.png",
         "chest_opened_img": "images/gathered/Shelter.png",

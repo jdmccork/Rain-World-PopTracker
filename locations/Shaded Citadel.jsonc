@@ -1,6 +1,9 @@
 [
     {
         "name": "Shaded Citadel",
+        "visibility_rules": [
+            "notwatcher,notsaint"
+        ],
         "children": [
             {
                 "name": "Shaded Citadel",
@@ -481,42 +484,7 @@
                     {
                         "size": 20,
                         "shape": "rect",
-                        "map": "Summary_vanilla",
-                        "x": 497,
-                        "y": 220
-                    },
-                    {
-                        "size": 20,
-                        "shape": "rect",
-                        "map": "Summary_msc",
-                        "x": 497,
-                        "y": 220
-                    },
-                    {
-                        "size": 20,
-                        "shape": "rect",
-                        "map": "Summary_arti",
-                        "x": 497,
-                        "y": 220
-                    },
-                    {
-                        "size": 20,
-                        "shape": "rect",
-                        "map": "Summary_riv",
-                        "x": 497,
-                        "y": 220
-                    },
-                    {
-                        "size": 20,
-                        "shape": "rect",
-                        "map": "Summary_msc_alt",
-                        "x": 497,
-                        "y": 220
-                    },
-                    {
-                        "size": 20,
-                        "shape": "rect",
-                        "map": "Summary_spearmaster",
+                        "map": "Summary",
                         "x": 497,
                         "y": 220
                     }
@@ -1201,7 +1169,7 @@
     {
         "name": "Shaded Dev Tokens",
         "visibility_rules": [
-            "MSC,devchecks"
+            "MSC,devchecks,notwatcher,notsaint"
         ],
         "chest_unopened_img": "images/icons/Dev Token.png",
         "chest_opened_img": "images/gathered/Dev Token.png",
@@ -1431,7 +1399,7 @@
     {
         "name": "Shaded Karma Flowers",
         "visibility_rules": [
-            "flowerchecks,nothunter"
+            "flowerchecks,nothunter,notwatcher,notsaint"
         ],
         "chest_unopened_img": "images/icons/Karma Flower.png",
         "chest_opened_img": "images/gathered/Karma Flower.png",
@@ -1615,7 +1583,7 @@
     {
         "name": "Shaded Shelters",
         "visibility_rules": [
-            "sheltersanity"
+            "sheltersanity,notwatcher,notsaint"
         ],
         "chest_unopened_img": "images/icons/Shelter.png",
         "chest_opened_img": "images/gathered/Shelter.png",
