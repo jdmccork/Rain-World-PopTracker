@@ -137,21 +137,9 @@
         ]
     },
     "summary": {
-        "type": "array",
-        "orientation": "horizontal",
-        "content": [
-            {
-                "type": "map",
-                "maps": [
-                    "Top_left"
-                ]
-            },
-            {
-                "type": "map",
-                "maps": [
-                    "Top_right"
-                ]
-            }
+        "type": "map",
+        "maps": [
+            "Summary"
         ]
     },
     "Item-grid": {

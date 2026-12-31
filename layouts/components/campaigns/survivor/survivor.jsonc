@@ -139,7 +139,7 @@
     "summary": {
         "type": "map",
         "maps": [
-            "Summary_vanilla"
+            "Summary"
         ]
     },
     "Item-grid": {

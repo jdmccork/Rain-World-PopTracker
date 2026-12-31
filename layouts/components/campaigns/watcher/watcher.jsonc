@@ -1061,7 +1061,7 @@
     "summary": {
         "type": "map",
         "maps": [
-            "Summary_watcher"
+            "Summary"
         ]
     },
     "Item-grid": {
