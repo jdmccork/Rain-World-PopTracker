@@ -379,8 +379,12 @@ function echoaccess()
 end
 
 function submergedvis()
-    -- Riv has checks in submerged forced for story goal
-    if Tracker:FindObjectForCode("riv").Active and Tracker:FindObjectForCode("goal").CurrentStage == 1 then
+    -- Submerged doesn't exist for scugs with Waterfront Facility
+    if Tracker:FindObjectForCode("arti").Active or Tracker:FindObjectForCode("spearmaster").Active or
+        Tracker:FindObjectForCode("watcher").Active then
+        return false
+        -- Riv has checks in submerged forced for story goal
+    elseif Tracker:FindObjectForCode("riv").Active and Tracker:FindObjectForCode("goal").CurrentStage == 1 then
         return true
     elseif (Tracker:FindObjectForCode("aquatic-perk-option").Active or Tracker:FindObjectForCode("riv").Active) and
         Tracker:FindObjectForCode("subsanity").CurrentStage == 1 then
@@ -392,7 +396,9 @@ function submergedvis()
 end
 
 function metrovis()
-    if Tracker:FindObjectForCode("arti").Active then
+    if Tracker:FindObjectForCode("watcher").Active or Tracker:FindObjectForCode("saint").Active then
+        return false
+    elseif Tracker:FindObjectForCode("arti").Active then
         return true
     elseif Tracker:FindObjectForCode("jump-perk-option").Active and
         Tracker:FindObjectForCode("metrosanity").CurrentStage == 1 then
@@ -401,6 +407,20 @@ function metrovis()
         return true
     end
     return false
+end
+
+function outervis()
+    if Tracker:FindObjectForCode("MSC").Active then
+        if Tracker:FindObjectForCode("monk").Active or Tracker:FindObjectForCode("survivor").Active or
+            Tracker:FindObjectForCode("gourmand").Active then
+            return true
+        end
+    end
+    return false
+end
+
+function lttmvis()
+    return Tracker:FindObjectForCode("spearmaster").Active
 end
 
 function is_glowing()

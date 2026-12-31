@@ -21,20 +21,47 @@ function CampaignChange()
 
     Tracker:AddLayouts(string.format("%s/%s.jsonc", layoutBase, slugcat_name))
 
-    if Tracker:FindObjectForCode("MSC").Active and scug <= 2 then
-        Tracker:AddLayouts(string.format("%s/msc.jsonc", layoutBase, slugcat_name))
+    local layout_file = ""
+
+    if outervis() then
+        layout_file = string.format("%s_%s", layout_file, "outer")
     end
 
     if metrovis() then
-        Tracker:AddLayouts(string.format("%s/metro.jsonc", layoutBase))
+        layout_file = string.format("%s_%s", layout_file, "metro")
     end
 
-    if scug == 9 then
-        Tracker:AddLayouts("layouts/components/campaign_tabs_watcher.jsonc")
-        keychange()
-    else
-        Tracker:AddLayouts("layouts/components/campaign_tabs.jsonc")
+    if submergedvis() then
+        layout_file = string.format("%s_%s", layout_file, "sub")
     end
+
+    if lttmvis() then
+        layout_file = string.format("%s_%s", layout_file, "lttm")
+    end
+
+    if layout_file ~= "" then
+        Tracker:AddLayouts(string.format("%s/%s%s.jsonc", layoutBase, slugcat_name, layout_file))
+    elseif Tracker:FindObjectForCode("MSC").Active and scug <= 2 then
+        Tracker:AddLayouts(string.format("%s/msc.jsonc", layoutBase, slugcat_name))
+    end
+
+    if slugcat_name == "watcher" then
+        layout_file = string.format("%s_%s", "watcher", layout_file)
+        Tracker:AddLayouts("layouts/components/campaign_tabs_watcher.jsonc")
+        Tracker:AddMaps("maps/Summary_watcher.jsonc")
+        keychange()
+        return
+    end
+
+    if slugcat_name == "spearmaster" or slugcat_name == "artificer" then
+        layout_file = string.format("_%s%s", "past", layout_file)
+    elseif slugcat_name == "rivulet" or slugcat_name == "saint" then
+        layout_file = string.format("_%s%s", slugcat_name, layout_file)
+    elseif layout_file == "" and Tracker:FindObjectForCode("MSC").Active then
+        layout_file = "_MSC"
+    end
+    Tracker:AddLayouts("layouts/components/campaign_tabs.jsonc")
+    Tracker:AddMaps(string.format("maps/summary/Summary%s.jsonc", layout_file))
 end
 
 function keychange()
@@ -57,5 +84,6 @@ keychange()
 
 ScriptHost:AddWatchForCode('campaignchange_scug', 'scug', CampaignChange)
 ScriptHost:AddWatchForCode('campaignchange_MSC', 'MSC', CampaignChange)
+ScriptHost:AddWatchForCode('Visibility of regions updated', 'map_logic', CampaignChange)
 
 ScriptHost:AddWatchForCode('Key types updated', 'keys', keychange)
