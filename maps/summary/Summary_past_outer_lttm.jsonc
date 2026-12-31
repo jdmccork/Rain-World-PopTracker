@@ -1,0 +1,9 @@
+[
+  // This should not be possible to hit currently
+  {
+    "name": "Summary",
+    "location_size": 25,
+    "location_border_thickness": 4,
+    "img": "images/maps/Summary_past_lttm.png"
+  }
+]
