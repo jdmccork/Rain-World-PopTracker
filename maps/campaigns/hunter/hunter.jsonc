@@ -1,0 +1,86 @@
+[
+    {
+        "name": "Chimney",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Vanilla/Hunter/Chimney.png"
+    },
+    {
+        "name": "Drainage",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Vanilla/Hunter/Drainage.png"
+    },
+    {
+        "name": "Exterior",
+        "location_size": 25,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Vanilla/Hunter/Exterior.png"
+    },
+    {
+        "name": "Farm_Arrays",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Vanilla/Hunter/Farm_Arrays.png"
+    },
+    {
+        "name": "Five_Pebbles",
+        "location_size": 25,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Vanilla/Hunter/Five_Pebbles.png"
+    },
+    {
+        "name": "Garbage",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Vanilla/Hunter/Garbage.png"
+    },
+    {
+        "name": "Industrial",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Vanilla/Hunter/Industrial.png"
+    },
+    {
+        "name": "Outskirts",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Vanilla/Hunter/Outskirts.png"
+    },
+    {
+        "name": "Shaded",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Vanilla/Hunter/Shaded.png"
+    },
+    {
+        "name": "Shoreline",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Vanilla/Hunter/Shoreline.png"
+    },
+    {
+        "name": "Sky_Islands",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Vanilla/Hunter/Sky_Islands.png"
+    },
+    {
+        "name": "Subterranean",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Vanilla/Hunter/Subterranean.png"
+    }
+]

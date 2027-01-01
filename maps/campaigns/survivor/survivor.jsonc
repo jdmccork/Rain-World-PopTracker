@@ -1,0 +1,86 @@
+[
+    {
+        "name": "Chimney",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Vanilla/Survivor/Chimney.png"
+    },
+    {
+        "name": "Drainage",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Vanilla/Survivor/Drainage.png"
+    },
+    {
+        "name": "Exterior",
+        "location_size": 25,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Vanilla/Survivor/Exterior.png"
+    },
+    {
+        "name": "Farm_Arrays",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Vanilla/Survivor/Farm_Arrays.png"
+    },
+    {
+        "name": "Five_Pebbles",
+        "location_size": 25,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Vanilla/Survivor/Five_Pebbles.png"
+    },
+    {
+        "name": "Garbage",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Vanilla/Survivor/Garbage.png"
+    },
+    {
+        "name": "Industrial",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Vanilla/Survivor/Industrial.png"
+    },
+    {
+        "name": "Outskirts",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Vanilla/Survivor/Outskirts.png"
+    },
+    {
+        "name": "Shaded",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Vanilla/Survivor/Shaded.png"
+    },
+    {
+        "name": "Shoreline",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Vanilla/Survivor/Shoreline.png"
+    },
+    {
+        "name": "Sky_Islands",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Vanilla/Survivor/Sky_Islands.png"
+    },
+    {
+        "name": "Subterranean",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Vanilla/Survivor/Subterranean.png"
+    }
+]

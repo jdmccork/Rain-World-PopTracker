@@ -8,7 +8,7 @@
                     {
                         "type": "map",
                         "maps": [
-                            "Saint_Pipeyard"
+                            "Pipeyard"
                         ]
                     }
                 ]
@@ -19,7 +19,7 @@
                     {
                         "type": "map",
                         "maps": [
-                            "Saint_Farm_Arrays"
+                            "Farm_Arrays"
                         ]
                     }
                 ]
@@ -30,7 +30,7 @@
                     {
                         "type": "map",
                         "maps": [
-                            "Saint_Shoreline"
+                            "Shoreline"
                         ]
                     }
                 ]
@@ -41,7 +41,7 @@
                     {
                         "type": "map",
                         "maps": [
-                            "Saint_Garbage"
+                            "Garbage"
                         ]
                     }
                 ]
@@ -52,7 +52,7 @@
                     {
                         "type": "map",
                         "maps": [
-                            "Saint_Industrial"
+                            "Industrial"
                         ]
                     }
                 ]
@@ -63,7 +63,7 @@
                     {
                         "type": "map",
                         "maps": [
-                            "Saint_Subterranean"
+                            "Subterranean"
                         ]
                     }
                 ]
@@ -74,7 +74,7 @@
                     {
                         "type": "map",
                         "maps": [
-                            "Saint_Silent_Construct"
+                            "Silent_Construct"
                         ]
                     }
                 ]
@@ -85,7 +85,7 @@
                     {
                         "type": "map",
                         "maps": [
-                            "Saint_Chimney"
+                            "Chimney"
                         ]
                     }
                 ]
@@ -96,7 +96,7 @@
                     {
                         "type": "map",
                         "maps": [
-                            "Saint_Submerged"
+                            "Submerged"
                         ]
                     }
                 ]
@@ -107,7 +107,7 @@
                     {
                         "type": "map",
                         "maps": [
-                            "Saint_Outskirts"
+                            "Outskirts"
                         ]
                     }
                 ]
@@ -118,7 +118,7 @@
                     {
                         "type": "map",
                         "maps": [
-                            "Saint_Undergrowth"
+                            "Undergrowth"
                         ]
                     }
                 ]
@@ -129,7 +129,7 @@
                     {
                         "type": "map",
                         "maps": [
-                            "Saint_Sky_Islands"
+                            "Sky_Islands"
                         ]
                     }
                 ]
@@ -140,7 +140,7 @@
                     {
                         "type": "map",
                         "maps": [
-                            "Saint_Rubicon"
+                            "Rubicon"
                         ]
                     }
                 ]

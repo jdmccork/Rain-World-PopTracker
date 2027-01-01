@@ -72,6 +72,7 @@
   {
     "name": "Vanilla",
     "type": "toggle",
+    "initial_active_state": true,
     "codes": "vanilla"
   },
   {

@@ -1,0 +1,100 @@
+[
+    {
+        "name": "Chimney",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Downpour/Spearmaster/Chimney.png"
+    },
+    {
+        "name": "Drainage",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Downpour/Spearmaster/Drainage.png"
+    },
+    {
+        "name": "Exterior",
+        "location_size": 25,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Downpour/Spearmaster/Exterior.png"
+    },
+    {
+        "name": "Farm_Arrays",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Downpour/Spearmaster/Farm_Arrays.png"
+    },
+    {
+        "name": "Industrial",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Downpour/Spearmaster/Industrial.png"
+    },
+    {
+        "name": "Five_Pebbles",
+        "location_size": 25,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Downpour/Spearmaster/Five_Pebbles.png"
+    },
+    {
+        "name": "Garbage",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Downpour/Spearmaster/Garbage_Wastes.png"
+    },
+    {
+        "name": "Moon",
+        "location_size": 25,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Downpour/Spearmaster/LTTM.png"
+    },
+    {
+        "name": "Outskirts",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Downpour/Spearmaster/Outskirts.png"
+    },
+    {
+        "name": "Pipeyard",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Downpour/Spearmaster/Pipe_Yard.png"
+    },
+    {
+        "name": "Shaded",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Downpour/Spearmaster/Shaded.png"
+    },
+    {
+        "name": "Sky_Islands",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Downpour/Spearmaster/Sky_Islands.png"
+    },
+    {
+        "name": "Subterranean",
+        "location_size": 25,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Downpour/Spearmaster/Subterranean.png"
+    },
+    {
+        "name": "Waterfront",
+        "location_size": 25,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Downpour/Spearmaster/Waterfront_Facility.png"
+    }
+]

@@ -141,308 +141,71 @@
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Industrial",
+                        "map": "Industrial",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 740,
                         "y": 80
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Vanilla_Survivor_Industrial",
-                        "x": 740,
-                        "y": 80
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Industrial",
-                        "x": 740,
-                        "y": 80
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Monk_Industrial",
+                        "map": "Industrial",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
                         "x": 785,
                         "y": 80
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "MSC_Survivor_Industrial",
-                        "x": 785,
-                        "y": 80
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Industrial",
-                        "x": 785,
-                        "y": 80
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Gourmand_Industrial",
-                        "x": 785,
-                        "y": 80
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Arti_Industrial",
-                        "x": 785,
-                        "y": 80
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Riv_Industrial",
-                        "x": 785,
-                        "y": 80
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Spear_Industrial",
-                        "x": 785,
-                        "y": 80
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Saint_Industrial",
-                        "x": 785,
-                        "y": 80
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Inv_Industrial",
-                        "x": 785,
-                        "y": 80
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Monk_Drainage",
+                        "map": "Drainage",
                         "x": 615,
                         "y": 80
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "MSC_Survivor_Drainage",
-                        "x": 615,
-                        "y": 80
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Drainage",
-                        "x": 615,
-                        "y": 80
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Gourmand_Drainage",
-                        "x": 615,
-                        "y": 80
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Arti_Drainage",
-                        "x": 615,
-                        "y": 80
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Riv_Drainage",
-                        "x": 615,
-                        "y": 80
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Spear_Drainage",
-                        "x": 615,
-                        "y": 80
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Saint_UnderGrowth",
+                        "map": "UnderGrowth",
                         "x": 842,
                         "y": 80
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Inv_Drainage",
-                        "x": 615,
-                        "y": 80
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Vanilla_Monk_Sky_Islands",
+                        "map": "Sky_Islands",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 1165,
                         "y": 203
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Vanilla_Survivor_Sky_Islands",
-                        "x": 1165,
-                        "y": 203
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Sky_Islands",
-                        "x": 1165,
-                        "y": 203
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Monk_Sky_Islands",
+                        "map": "Sky_Islands",
+                        "restrict_visibility_rules": [
+                            "MSC,notsaint"
+                        ],
                         "x": 1195,
                         "y": 249
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "MSC_Survivor_Sky_Islands",
-                        "x": 1195,
-                        "y": 249
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Sky_Islands",
-                        "x": 1195,
-                        "y": 249
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Gourmand_Sky_Islands",
-                        "x": 1195,
-                        "y": 249
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Arti_Sky_Islands",
-                        "x": 1195,
-                        "y": 249
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Riv_Sky_Islands",
-                        "x": 1195,
-                        "y": 249
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Spear_Sky_Islands",
+                        "map": "Sky_Islands",
+                        "restrict_visibility_rules": [
+                            "saint"
+                        ],
                         "x": 1195,
                         "y": 213
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Saint_Sky_Islands",
-                        "x": 1195,
-                        "y": 249
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Inv_Sky_Islands",
-                        "x": 1195,
-                        "y": 249
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Vanilla_Monk_Exterior",
-                        "x": 350,
-                        "y": 880
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Vanilla_Survivor_Exterior",
-                        "x": 350,
-                        "y": 880
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Exterior",
-                        "x": 350,
-                        "y": 880
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Monk_Exterior",
-                        "x": 350,
-                        "y": 880
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Exterior",
-                        "x": 350,
-                        "y": 880
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Exterior",
-                        "x": 350,
-                        "y": 880
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Gourmand_Exterior",
-                        "x": 350,
-                        "y": 880
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Arti_Exterior",
-                        "x": 350,
-                        "y": 880
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Spear_Exterior",
-                        "x": 350,
-                        "y": 880
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Riv_Exterior",
-                        "x": 350,
-                        "y": 880
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Inv_Exterior",
+                        "map": "Exterior",
                         "x": 350,
                         "y": 880
                     },
@@ -478,62 +241,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Chimney",
-                        "x": 311,
-                        "y": 60
-                    },
-                    {
-                        "map": "MSC_Monk_Chimney",
-                        "x": 311,
-                        "y": 60
-                    },
-                    {
-                        "map": "Vanilla_Survivor_Chimney",
-                        "x": 311,
-                        "y": 60
-                    },
-                    {
-                        "map": "MSC_Survivor_Chimney",
-                        "x": 311,
-                        "y": 60
-                    },
-                    {
-                        "map": "Vanilla_Hunter_Chimney",
-                        "x": 311,
-                        "y": 60
-                    },
-                    {
-                        "map": "MSC_Hunter_Chimney",
-                        "x": 311,
-                        "y": 60
-                    },
-                    {
-                        "map": "Gourmand_Chimney",
-                        "x": 311,
-                        "y": 60
-                    },
-                    {
-                        "map": "Arti_Chimney",
-                        "x": 311,
-                        "y": 60
-                    },
-                    {
-                        "map": "Riv_Chimney",
-                        "x": 311,
-                        "y": 60
-                    },
-                    {
-                        "map": "Spear_Chimney",
-                        "x": 311,
-                        "y": 60
-                    },
-                    {
-                        "map": "Saint_Chimney",
-                        "x": 311,
-                        "y": 60
-                    },
-                    {
-                        "map": "Inv_Chimney",
+                        "map": "Chimney",
                         "x": 311,
                         "y": 60
                     }
@@ -553,62 +261,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Chimney",
-                        "x": 435,
-                        "y": 392
-                    },
-                    {
-                        "map": "MSC_Monk_Chimney",
-                        "x": 435,
-                        "y": 392
-                    },
-                    {
-                        "map": "Vanilla_Survivor_Chimney",
-                        "x": 435,
-                        "y": 392
-                    },
-                    {
-                        "map": "MSC_Survivor_Chimney",
-                        "x": 435,
-                        "y": 392
-                    },
-                    {
-                        "map": "Vanilla_Hunter_Chimney",
-                        "x": 435,
-                        "y": 392
-                    },
-                    {
-                        "map": "MSC_Hunter_Chimney",
-                        "x": 435,
-                        "y": 392
-                    },
-                    {
-                        "map": "Gourmand_Chimney",
-                        "x": 435,
-                        "y": 392
-                    },
-                    {
-                        "map": "Arti_Chimney",
-                        "x": 435,
-                        "y": 392
-                    },
-                    {
-                        "map": "Riv_Chimney",
-                        "x": 435,
-                        "y": 392
-                    },
-                    {
-                        "map": "Spear_Chimney",
-                        "x": 435,
-                        "y": 392
-                    },
-                    {
-                        "map": "Saint_Chimney",
-                        "x": 435,
-                        "y": 392
-                    },
-                    {
-                        "map": "Inv_Chimney",
+                        "map": "Chimney",
                         "x": 435,
                         "y": 392
                     }
@@ -616,7 +269,7 @@
             },
             {
                 "name": "Gutter Token",
-                "access_rules": [
+                "visibility_rules": [
                     "MSC"
                 ],
                 "sections": [
@@ -627,47 +280,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Chimney",
-                        "x": 465,
-                        "y": 910
-                    },
-                    {
-                        "map": "MSC_Survivor_Chimney",
-                        "x": 465,
-                        "y": 910
-                    },
-                    {
-                        "map": "MSC_Hunter_Chimney",
-                        "x": 465,
-                        "y": 910
-                    },
-                    {
-                        "map": "Gourmand_Chimney",
-                        "x": 465,
-                        "y": 910
-                    },
-                    {
-                        "map": "Arti_Chimney",
-                        "x": 465,
-                        "y": 910
-                    },
-                    {
-                        "map": "Riv_Chimney",
-                        "x": 465,
-                        "y": 910
-                    },
-                    {
-                        "map": "Spear_Chimney",
-                        "x": 465,
-                        "y": 910
-                    },
-                    {
-                        "map": "Saint_Chimney",
-                        "x": 465,
-                        "y": 910
-                    },
-                    {
-                        "map": "Inv_Chimney",
+                        "map": "Chimney",
                         "x": 465,
                         "y": 910
                     }
@@ -675,7 +288,7 @@
             },
             {
                 "name": "Safari Token",
-                "access_rules": [
+                "visibility_rules": [
                     "MSC"
                 ],
                 "sections": [
@@ -686,47 +299,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Chimney",
-                        "x": 576,
-                        "y": 1042
-                    },
-                    {
-                        "map": "MSC_Survivor_Chimney",
-                        "x": 576,
-                        "y": 1042
-                    },
-                    {
-                        "map": "MSC_Hunter_Chimney",
-                        "x": 576,
-                        "y": 1042
-                    },
-                    {
-                        "map": "Gourmand_Chimney",
-                        "x": 576,
-                        "y": 1042
-                    },
-                    {
-                        "map": "Arti_Chimney",
-                        "x": 576,
-                        "y": 1042
-                    },
-                    {
-                        "map": "Riv_Chimney",
-                        "x": 576,
-                        "y": 1042
-                    },
-                    {
-                        "map": "Spear_Chimney",
-                        "x": 576,
-                        "y": 1042
-                    },
-                    {
-                        "map": "Saint_Chimney",
-                        "x": 576,
-                        "y": 1042
-                    },
-                    {
-                        "map": "Inv_Chimney",
+                        "map": "Chimney",
                         "x": 576,
                         "y": 1042
                     }
@@ -746,62 +319,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Chimney",
-                        "x": 232,
-                        "y": 470
-                    },
-                    {
-                        "map": "MSC_Monk_Chimney",
-                        "x": 232,
-                        "y": 470
-                    },
-                    {
-                        "map": "Vanilla_Survivor_Chimney",
-                        "x": 232,
-                        "y": 470
-                    },
-                    {
-                        "map": "MSC_Survivor_Chimney",
-                        "x": 232,
-                        "y": 470
-                    },
-                    {
-                        "map": "Vanilla_Hunter_Chimney",
-                        "x": 232,
-                        "y": 470
-                    },
-                    {
-                        "map": "MSC_Hunter_Chimney",
-                        "x": 232,
-                        "y": 470
-                    },
-                    {
-                        "map": "Gourmand_Chimney",
-                        "x": 232,
-                        "y": 470
-                    },
-                    {
-                        "map": "Arti_Chimney",
-                        "x": 232,
-                        "y": 470
-                    },
-                    {
-                        "map": "Riv_Chimney",
-                        "x": 232,
-                        "y": 470
-                    },
-                    {
-                        "map": "Spear_Chimney",
-                        "x": 232,
-                        "y": 470
-                    },
-                    {
-                        "map": "Saint_Chimney",
-                        "x": 232,
-                        "y": 470
-                    },
-                    {
-                        "map": "Inv_Chimney",
+                        "map": "Chimney",
                         "x": 232,
                         "y": 470
                     }
@@ -817,63 +335,8 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Chimney",
+                        "map": "Chimney",
                         "x": 606,
-                        "y": 297
-                    },
-                    {
-                        "map": "MSC_Monk_Chimney",
-                        "x": 608,
-                        "y": 297
-                    },
-                    {
-                        "map": "Vanilla_Survivor_Chimney",
-                        "x": 606,
-                        "y": 297
-                    },
-                    {
-                        "map": "MSC_Survivor_Chimney",
-                        "x": 608,
-                        "y": 297
-                    },
-                    {
-                        "map": "Vanilla_Hunter_Chimney",
-                        "x": 606,
-                        "y": 297
-                    },
-                    {
-                        "map": "MSC_Hunter_Chimney",
-                        "x": 608,
-                        "y": 297
-                    },
-                    {
-                        "map": "Gourmand_Chimney",
-                        "x": 608,
-                        "y": 297
-                    },
-                    {
-                        "map": "Arti_Chimney",
-                        "x": 608,
-                        "y": 297
-                    },
-                    {
-                        "map": "Riv_Chimney",
-                        "x": 608,
-                        "y": 297
-                    },
-                    {
-                        "map": "Spear_Chimney",
-                        "x": 608,
-                        "y": 297
-                    },
-                    {
-                        "map": "Saint_Chimney",
-                        "x": 608,
-                        "y": 297
-                    },
-                    {
-                        "map": "Inv_Chimney",
-                        "x": 608,
                         "y": 297
                     }
                 ]
@@ -888,42 +351,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Survivor_Chimney",
-                        "x": 570,
-                        "y": 591
-                    },
-                    {
-                        "map": "Vanilla_Hunter_Chimney",
-                        "x": 570,
-                        "y": 591
-                    },
-                    {
-                        "map": "MSC_Survivor_Chimney",
-                        "x": 570,
-                        "y": 591
-                    },
-                    {
-                        "map": "MSC_Hunter_Chimney",
-                        "x": 570,
-                        "y": 591
-                    },
-                    {
-                        "map": "Gourmand_Chimney",
-                        "x": 570,
-                        "y": 591
-                    },
-                    {
-                        "map": "Arti_Chimney",
-                        "x": 570,
-                        "y": 591
-                    },
-                    {
-                        "map": "Spear_Chimney",
-                        "x": 570,
-                        "y": 591
-                    },
-                    {
-                        "map": "Inv_Chimney",
+                        "map": "Chimney",
                         "x": 570,
                         "y": 591
                     }
@@ -939,7 +367,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Spear_Chimney",
+                        "map": "Chimney",
                         "x": 356,
                         "y": 675
                     }
@@ -967,47 +395,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Chimney",
-                        "x": 652,
-                        "y": 952
-                    },
-                    {
-                        "map": "MSC_Survivor_Chimney",
-                        "x": 652,
-                        "y": 952
-                    },
-                    {
-                        "map": "MSC_Hunter_Chimney",
-                        "x": 652,
-                        "y": 952
-                    },
-                    {
-                        "map": "Gourmand_Chimney",
-                        "x": 652,
-                        "y": 952
-                    },
-                    {
-                        "map": "Arti_Chimney",
-                        "x": 652,
-                        "y": 952
-                    },
-                    {
-                        "map": "Riv_Chimney",
-                        "x": 652,
-                        "y": 952
-                    },
-                    {
-                        "map": "Spear_Chimney",
-                        "x": 652,
-                        "y": 952
-                    },
-                    {
-                        "map": "Saint_Chimney",
-                        "x": 652,
-                        "y": 952
-                    },
-                    {
-                        "map": "Inv_Chimney",
+                        "map": "Chimney",
                         "x": 652,
                         "y": 952
                     }
@@ -1022,47 +410,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Chimney",
-                        "x": 338,
-                        "y": 980
-                    },
-                    {
-                        "map": "MSC_Survivor_Chimney",
-                        "x": 338,
-                        "y": 980
-                    },
-                    {
-                        "map": "MSC_Hunter_Chimney",
-                        "x": 338,
-                        "y": 980
-                    },
-                    {
-                        "map": "Gourmand_Chimney",
-                        "x": 338,
-                        "y": 980
-                    },
-                    {
-                        "map": "Arti_Chimney",
-                        "x": 338,
-                        "y": 980
-                    },
-                    {
-                        "map": "Riv_Chimney",
-                        "x": 338,
-                        "y": 980
-                    },
-                    {
-                        "map": "Spear_Chimney",
-                        "x": 338,
-                        "y": 980
-                    },
-                    {
-                        "map": "Saint_Chimney",
-                        "x": 338,
-                        "y": 980
-                    },
-                    {
-                        "map": "Inv_Chimney",
+                        "map": "Chimney",
                         "x": 338,
                         "y": 980
                     }
@@ -1077,47 +425,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Chimney",
-                        "x": 316,
-                        "y": 1021
-                    },
-                    {
-                        "map": "MSC_Survivor_Chimney",
-                        "x": 316,
-                        "y": 1021
-                    },
-                    {
-                        "map": "MSC_Hunter_Chimney",
-                        "x": 316,
-                        "y": 1021
-                    },
-                    {
-                        "map": "Gourmand_Chimney",
-                        "x": 316,
-                        "y": 1021
-                    },
-                    {
-                        "map": "Arti_Chimney",
-                        "x": 316,
-                        "y": 1021
-                    },
-                    {
-                        "map": "Riv_Chimney",
-                        "x": 316,
-                        "y": 1021
-                    },
-                    {
-                        "map": "Spear_Chimney",
-                        "x": 316,
-                        "y": 1021
-                    },
-                    {
-                        "map": "Saint_Chimney",
-                        "x": 316,
-                        "y": 1021
-                    },
-                    {
-                        "map": "Inv_Chimney",
+                        "map": "Chimney",
                         "x": 316,
                         "y": 1021
                     }
@@ -1145,52 +453,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Chimney",
-                        "x": 231,
-                        "y": 648
-                    },
-                    {
-                        "map": "Vanilla_Survivor_Chimney",
-                        "x": 231,
-                        "y": 648
-                    },
-                    {
-                        "map": "MSC_Monk_Chimney",
-                        "x": 231,
-                        "y": 648
-                    },
-                    {
-                        "map": "MSC_Survivor_Chimney",
-                        "x": 231,
-                        "y": 648
-                    },
-                    {
-                        "map": "Gourmand_Chimney",
-                        "x": 231,
-                        "y": 648
-                    },
-                    {
-                        "map": "Arti_Chimney",
-                        "x": 231,
-                        "y": 648
-                    },
-                    {
-                        "map": "Riv_Chimney",
-                        "x": 231,
-                        "y": 648
-                    },
-                    {
-                        "map": "Spear_Chimney",
-                        "x": 231,
-                        "y": 648
-                    },
-                    {
-                        "map": "Saint_Chimney",
-                        "x": 231,
-                        "y": 648
-                    },
-                    {
-                        "map": "Inv_Chimney",
+                        "map": "Chimney",
                         "x": 231,
                         "y": 648
                     }
@@ -1198,9 +461,6 @@
             },
             {
                 "name": "Flower Sump 5",
-                "access_rules": [
-                    "MSC"
-                ],
                 "visibility_rules": [
                     "MSC"
                 ],
@@ -1211,42 +471,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Chimney",
-                        "x": 818,
-                        "y": 998
-                    },
-                    {
-                        "map": "MSC_Survivor_Chimney",
-                        "x": 818,
-                        "y": 998
-                    },
-                    {
-                        "map": "Gourmand_Chimney",
-                        "x": 818,
-                        "y": 998
-                    },
-                    {
-                        "map": "Arti_Chimney",
-                        "x": 818,
-                        "y": 998
-                    },
-                    {
-                        "map": "Riv_Chimney",
-                        "x": 818,
-                        "y": 998
-                    },
-                    {
-                        "map": "Spear_Chimney",
-                        "x": 818,
-                        "y": 998
-                    },
-                    {
-                        "map": "Saint_Chimney",
-                        "x": 818,
-                        "y": 998
-                    },
-                    {
-                        "map": "Inv_Chimney",
+                        "map": "Chimney",
                         "x": 818,
                         "y": 998
                     }
@@ -1275,73 +500,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Chimney",
-                        "x": 44,
-                        "y": 732
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Monk_Chimney",
-                        "x": 44,
-                        "y": 732
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Survivor_Chimney",
-                        "x": 44,
-                        "y": 732
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Chimney",
-                        "x": 44,
-                        "y": 732
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Chimney",
-                        "x": 44,
-                        "y": 732
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Chimney",
-                        "x": 44,
-                        "y": 732
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Chimney",
-                        "x": 44,
-                        "y": 732
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Chimney",
-                        "x": 44,
-                        "y": 732
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Chimney",
-                        "x": 44,
-                        "y": 732
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Chimney",
-                        "x": 44,
-                        "y": 732
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Saint_Chimney",
-                        "x": 44,
-                        "y": 732
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Chimney",
+                        "map": "Chimney",
                         "x": 44,
                         "y": 732
                     }
@@ -1357,73 +516,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Chimney",
-                        "x": 551,
-                        "y": 702
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Monk_Chimney",
-                        "x": 551,
-                        "y": 702
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Survivor_Chimney",
-                        "x": 551,
-                        "y": 702
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Chimney",
-                        "x": 551,
-                        "y": 702
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Chimney",
-                        "x": 551,
-                        "y": 702
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Chimney",
-                        "x": 551,
-                        "y": 702
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Chimney",
-                        "x": 551,
-                        "y": 702
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Chimney",
-                        "x": 551,
-                        "y": 702
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Chimney",
-                        "x": 551,
-                        "y": 702
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Chimney",
-                        "x": 551,
-                        "y": 702
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Saint_Chimney",
-                        "x": 551,
-                        "y": 702
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Chimney",
+                        "map": "Chimney",
                         "x": 551,
                         "y": 702
                     }
@@ -1439,73 +532,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Chimney",
-                        "x": 109,
-                        "y": 204
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Monk_Chimney",
-                        "x": 109,
-                        "y": 204
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Survivor_Chimney",
-                        "x": 109,
-                        "y": 204
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Chimney",
-                        "x": 109,
-                        "y": 204
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Chimney",
-                        "x": 109,
-                        "y": 204
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Chimney",
-                        "x": 109,
-                        "y": 204
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Chimney",
-                        "x": 109,
-                        "y": 204
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Chimney",
-                        "x": 109,
-                        "y": 204
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Chimney",
-                        "x": 109,
-                        "y": 204
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Chimney",
-                        "x": 109,
-                        "y": 204
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Saint_Chimney",
-                        "x": 109,
-                        "y": 204
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Chimney",
+                        "map": "Chimney",
                         "x": 109,
                         "y": 204
                     }
@@ -1521,73 +548,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Chimney",
-                        "x": 508,
-                        "y": 238
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Monk_Chimney",
-                        "x": 508,
-                        "y": 238
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Survivor_Chimney",
-                        "x": 508,
-                        "y": 238
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Chimney",
-                        "x": 508,
-                        "y": 238
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Chimney",
-                        "x": 508,
-                        "y": 238
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Chimney",
-                        "x": 508,
-                        "y": 238
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Chimney",
-                        "x": 508,
-                        "y": 238
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Chimney",
-                        "x": 508,
-                        "y": 238
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Chimney",
-                        "x": 508,
-                        "y": 238
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Chimney",
-                        "x": 508,
-                        "y": 238
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Saint_Chimney",
-                        "x": 508,
-                        "y": 238
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Chimney",
+                        "map": "Chimney",
                         "x": 508,
                         "y": 238
                     }
@@ -1606,55 +567,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Chimney",
-                        "x": 295,
-                        "y": 960
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Chimney",
-                        "x": 295,
-                        "y": 960
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Chimney",
-                        "x": 295,
-                        "y": 960
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Chimney",
-                        "x": 295,
-                        "y": 960
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Chimney",
-                        "x": 295,
-                        "y": 960
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Chimney",
-                        "x": 295,
-                        "y": 960
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Chimney",
-                        "x": 295,
-                        "y": 960
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Saint_Chimney",
-                        "x": 295,
-                        "y": 960
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Chimney",
+                        "map": "Chimney",
                         "x": 295,
                         "y": 960
                     }
@@ -1673,55 +586,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Chimney",
-                        "x": 425,
-                        "y": 1050
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Chimney",
-                        "x": 425,
-                        "y": 1050
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Chimney",
-                        "x": 425,
-                        "y": 1050
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Chimney",
-                        "x": 425,
-                        "y": 1050
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Chimney",
-                        "x": 425,
-                        "y": 1050
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Chimney",
-                        "x": 425,
-                        "y": 1050
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Chimney",
-                        "x": 425,
-                        "y": 1050
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Saint_Chimney",
-                        "x": 425,
-                        "y": 1050
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Chimney",
+                        "map": "Chimney",
                         "x": 425,
                         "y": 1050
                     }

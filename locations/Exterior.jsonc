@@ -155,323 +155,88 @@
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Five_Pebbles",
+                        "map": "Five_Pebbles",
+                        "restrict_visibility_rules": [
+                            "notriv"
+                        ],
                         "x": 335,
                         "y": 55
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Vanilla_Survivor_Five_Pebbles",
-                        "x": 335,
-                        "y": 55
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Five_Pebbles",
-                        "x": 335,
-                        "y": 55
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Monk_Five_Pebbles",
-                        "x": 335,
-                        "y": 55
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Five_Pebbles",
-                        "x": 335,
-                        "y": 55
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Five_Pebbles",
-                        "x": 335,
-                        "y": 55
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Gourmand_Five_Pebbles",
-                        "x": 335,
-                        "y": 55
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Arti_Five_Pebbles",
-                        "x": 335,
-                        "y": 55
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Spear_Five_Pebbles",
-                        "x": 335,
-                        "y": 55
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Riv_Rot",
+                        "map": "Five_Pebbles",
+                        "restrict_visibility_rules": [
+                            "riv"
+                        ],
                         "x": 545,
                         "y": 55
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Inv_Five_Pebbles",
-                        "x": 335,
-                        "y": 55
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Vanilla_Monk_Five_Pebbles",
+                        "map": "Five_Pebbles",
+                        "restrict_visibility_rules": [
+                            "notriv"
+                        ],
                         "x": 440,
                         "y": 1470
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Vanilla_Survivor_Five_Pebbles",
-                        "x": 440,
-                        "y": 1470
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Five_Pebbles",
-                        "x": 440,
-                        "y": 1470
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Monk_Five_Pebbles",
-                        "x": 440,
-                        "y": 1470
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Five_Pebbles",
-                        "x": 440,
-                        "y": 1470
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Five_Pebbles",
-                        "x": 440,
-                        "y": 1470
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Gourmand_Five_Pebbles",
-                        "x": 440,
-                        "y": 1470
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Arti_Five_Pebbles",
-                        "x": 440,
-                        "y": 1470
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Spear_Five_Pebbles",
-                        "x": 440,
-                        "y": 1470
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Riv_Rot",
+                        "map": "Five_Pebbles",
+                        "restrict_visibility_rules": [
+                            "riv"
+                        ],
                         "x": 840,
                         "y": 1550
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Inv_Five_Pebbles",
-                        "x": 440,
-                        "y": 1470
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Spear_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "spearmaster"
+                        ],
                         "x": 330,
                         "y": 390
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Arti_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "artificer"
+                        ],
                         "x": 335,
                         "y": 60
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Shaded",
+                        "map": "Shaded",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 2307,
                         "y": 345
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Vanilla_Survivor_Shaded",
-                        "x": 2307,
-                        "y": 345
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Shaded",
-                        "x": 2307,
-                        "y": 345
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Monk_Shaded",
+                        "map": "Shaded",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
                         "x": 2325,
                         "y": 345
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "MSC_Survivor_Shaded",
-                        "x": 2325,
-                        "y": 345
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Shaded",
-                        "x": 2325,
-                        "y": 345
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Gourmand_Shaded",
-                        "x": 2325,
-                        "y": 345
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Arti_Shaded",
-                        "x": 2325,
-                        "y": 345
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Riv_Shaded",
-                        "x": 2325,
-                        "y": 345
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Spear_Shaded",
-                        "x": 2325,
-                        "y": 345
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Inv_Shaded",
-                        "x": 2325,
-                        "y": 345
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Vanilla_Monk_Chimney",
+                        "map": "Chimney",
                         "x": 710,
-                        "y": 90
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Vanilla_Survivor_Chimney",
-                        "x": 710,
-                        "y": 90
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Chimney",
-                        "x": 710,
-                        "y": 90
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Monk_Chimney",
-                        "x": 700,
-                        "y": 90
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Chimney",
-                        "x": 700,
-                        "y": 90
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Chimney",
-                        "x": 700,
-                        "y": 90
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Gourmand_Chimney",
-                        "x": 700,
-                        "y": 90
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Arti_Chimney",
-                        "x": 700,
-                        "y": 90
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Riv_Chimney",
-                        "x": 700,
-                        "y": 90
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Spear_Chimney",
-                        "x": 700,
-                        "y": 90
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Inv_Chimney",
-                        "x": 700,
                         "y": 90
                     },
                     {
@@ -497,57 +262,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Exterior",
-                        "x": 246,
-                        "y": 59
-                    },
-                    {
-                        "map": "MSC_Monk_Exterior",
-                        "x": 246,
-                        "y": 59
-                    },
-                    {
-                        "map": "Vanilla_Survivor_Exterior",
-                        "x": 246,
-                        "y": 59
-                    },
-                    {
-                        "map": "MSC_Survivor_Exterior",
-                        "x": 246,
-                        "y": 59
-                    },
-                    {
-                        "map": "Vanilla_Hunter_Exterior",
-                        "x": 246,
-                        "y": 59
-                    },
-                    {
-                        "map": "MSC_Hunter_Exterior",
-                        "x": 246,
-                        "y": 59
-                    },
-                    {
-                        "map": "Gourmand_Exterior",
-                        "x": 246,
-                        "y": 59
-                    },
-                    {
-                        "map": "Arti_Exterior",
-                        "x": 246,
-                        "y": 59
-                    },
-                    {
-                        "map": "Riv_Exterior",
-                        "x": 246,
-                        "y": 59
-                    },
-                    {
-                        "map": "Spear_Exterior",
-                        "x": 246,
-                        "y": 59
-                    },
-                    {
-                        "map": "Inv_Exterior",
+                        "map": "Exterior",
                         "x": 246,
                         "y": 59
                     }
@@ -567,57 +282,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Exterior",
-                        "x": 951,
-                        "y": 979
-                    },
-                    {
-                        "map": "MSC_Monk_Exterior",
-                        "x": 951,
-                        "y": 979
-                    },
-                    {
-                        "map": "Vanilla_Survivor_Exterior",
-                        "x": 951,
-                        "y": 979
-                    },
-                    {
-                        "map": "MSC_Survivor_Exterior",
-                        "x": 951,
-                        "y": 979
-                    },
-                    {
-                        "map": "Vanilla_Hunter_Exterior",
-                        "x": 951,
-                        "y": 979
-                    },
-                    {
-                        "map": "MSC_Hunter_Exterior",
-                        "x": 951,
-                        "y": 979
-                    },
-                    {
-                        "map": "Gourmand_Exterior",
-                        "x": 951,
-                        "y": 979
-                    },
-                    {
-                        "map": "Arti_Exterior",
-                        "x": 951,
-                        "y": 979
-                    },
-                    {
-                        "map": "Riv_Exterior",
-                        "x": 951,
-                        "y": 979
-                    },
-                    {
-                        "map": "Spear_Exterior",
-                        "x": 951,
-                        "y": 979
-                    },
-                    {
-                        "map": "Inv_Exterior",
+                        "map": "Exterior",
                         "x": 951,
                         "y": 979
                     }
@@ -633,42 +298,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Exterior",
-                        "x": 416,
-                        "y": 1007
-                    },
-                    {
-                        "map": "MSC_Survivor_Exterior",
-                        "x": 416,
-                        "y": 1007
-                    },
-                    {
-                        "map": "MSC_Hunter_Exterior",
-                        "x": 416,
-                        "y": 1007
-                    },
-                    {
-                        "map": "Gourmand_Exterior",
-                        "x": 416,
-                        "y": 1007
-                    },
-                    {
-                        "map": "Arti_Exterior",
-                        "x": 416,
-                        "y": 1007
-                    },
-                    {
-                        "map": "Riv_Exterior",
-                        "x": 416,
-                        "y": 1007
-                    },
-                    {
-                        "map": "Spear_Exterior",
-                        "x": 416,
-                        "y": 1007
-                    },
-                    {
-                        "map": "Inv_Exterior",
+                        "map": "Exterior",
                         "x": 416,
                         "y": 1007
                     }
@@ -684,57 +314,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Exterior",
-                        "x": 439,
-                        "y": 82
-                    },
-                    {
-                        "map": "MSC_Monk_Exterior",
-                        "x": 439,
-                        "y": 82
-                    },
-                    {
-                        "map": "Vanilla_Survivor_Exterior",
-                        "x": 439,
-                        "y": 82
-                    },
-                    {
-                        "map": "MSC_Survivor_Exterior",
-                        "x": 439,
-                        "y": 82
-                    },
-                    {
-                        "map": "Vanilla_Hunter_Exterior",
-                        "x": 439,
-                        "y": 82
-                    },
-                    {
-                        "map": "MSC_Hunter_Exterior",
-                        "x": 439,
-                        "y": 82
-                    },
-                    {
-                        "map": "Gourmand_Exterior",
-                        "x": 439,
-                        "y": 82
-                    },
-                    {
-                        "map": "Arti_Exterior",
-                        "x": 439,
-                        "y": 82
-                    },
-                    {
-                        "map": "Riv_Exterior",
-                        "x": 439,
-                        "y": 82
-                    },
-                    {
-                        "map": "Spear_Exterior",
-                        "x": 439,
-                        "y": 82
-                    },
-                    {
-                        "map": "Inv_Exterior",
+                        "map": "Exterior",
                         "x": 439,
                         "y": 82
                     }
@@ -750,42 +330,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Survivor_Exterior",
-                        "x": 1305,
-                        "y": 865
-                    },
-                    {
-                        "map": "MSC_Survivor_Exterior",
-                        "x": 1305,
-                        "y": 865
-                    },
-                    {
-                        "map": "Vanilla_Hunter_Exterior",
-                        "x": 1305,
-                        "y": 865
-                    },
-                    {
-                        "map": "MSC_Hunter_Exterior",
-                        "x": 1305,
-                        "y": 865
-                    },
-                    {
-                        "map": "Gourmand_Exterior",
-                        "x": 1305,
-                        "y": 865
-                    },
-                    {
-                        "map": "Arti_Exterior",
-                        "x": 1305,
-                        "y": 865
-                    },
-                    {
-                        "map": "Spear_Exterior",
-                        "x": 1305,
-                        "y": 865
-                    },
-                    {
-                        "map": "Inv_Exterior",
+                        "map": "Exterior",
                         "x": 1305,
                         "y": 865
                     }
@@ -801,47 +346,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Exterior",
-                        "x": 2071,
-                        "y": 969
-                    },
-                    {
-                        "map": "Vanilla_Survivor_Exterior",
-                        "x": 2071,
-                        "y": 969
-                    },
-                    {
-                        "map": "MSC_Survivor_Exterior",
-                        "x": 2071,
-                        "y": 969
-                    },
-                    {
-                        "map": "Vanilla_Hunter_Exterior",
-                        "x": 2071,
-                        "y": 969
-                    },
-                    {
-                        "map": "MSC_Hunter_Exterior",
-                        "x": 2071,
-                        "y": 969
-                    },
-                    {
-                        "map": "Gourmand_Exterior",
-                        "x": 2071,
-                        "y": 969
-                    },
-                    {
-                        "map": "Arti_Exterior",
-                        "x": 2071,
-                        "y": 969
-                    },
-                    {
-                        "map": "Spear_Exterior",
-                        "x": 2071,
-                        "y": 969
-                    },
-                    {
-                        "map": "Inv_Exterior",
+                        "map": "Exterior",
                         "x": 2071,
                         "y": 969
                     }
@@ -857,7 +362,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Spear_Exterior",
+                        "map": "Exterior",
                         "x": 129,
                         "y": 588
                     }
@@ -880,47 +385,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Exterior",
-                        "x": 1982,
-                        "y": 1265
-                    },
-                    {
-                        "map": "Vanilla_Survivor_Exterior",
-                        "x": 1982,
-                        "y": 1265
-                    },
-                    {
-                        "map": "MSC_Monk_Exterior",
-                        "x": 1982,
-                        "y": 1265
-                    },
-                    {
-                        "map": "MSC_Survivor_Exterior",
-                        "x": 1982,
-                        "y": 1265
-                    },
-                    {
-                        "map": "Gourmand_Exterior",
-                        "x": 1982,
-                        "y": 1265
-                    },
-                    {
-                        "map": "Arti_Exterior",
-                        "x": 1982,
-                        "y": 1265
-                    },
-                    {
-                        "map": "Riv_Exterior",
-                        "x": 1982,
-                        "y": 1265
-                    },
-                    {
-                        "map": "Spear_Exterior",
-                        "x": 1982,
-                        "y": 1265
-                    },
-                    {
-                        "map": "Inv_Exterior",
+                        "map": "Exterior",
                         "x": 1982,
                         "y": 1265
                     }
@@ -948,42 +413,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Exterior",
-                        "x": 339,
-                        "y": 79
-                    },
-                    {
-                        "map": "MSC_Survivor_Exterior",
-                        "x": 339,
-                        "y": 79
-                    },
-                    {
-                        "map": "MSC_Hunter_Exterior",
-                        "x": 339,
-                        "y": 79
-                    },
-                    {
-                        "map": "Gourmand_Exterior",
-                        "x": 339,
-                        "y": 79
-                    },
-                    {
-                        "map": "Arti_Exterior",
-                        "x": 339,
-                        "y": 79
-                    },
-                    {
-                        "map": "Riv_Exterior",
-                        "x": 339,
-                        "y": 79
-                    },
-                    {
-                        "map": "Spear_Exterior",
-                        "x": 339,
-                        "y": 79
-                    },
-                    {
-                        "map": "Inv_Exterior",
+                        "map": "Exterior",
                         "x": 339,
                         "y": 79
                     }
@@ -1004,7 +434,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Riv_Exterior",
+                        "map": "Exterior",
                         "x": 202,
                         "y": 104
                     }
@@ -1033,67 +463,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Exterior",
-                        "x": 519,
-                        "y": 1008
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Monk_Exterior",
-                        "x": 519,
-                        "y": 1008
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Survivor_Exterior",
-                        "x": 519,
-                        "y": 1008
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Exterior",
-                        "x": 519,
-                        "y": 1008
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Exterior",
-                        "x": 519,
-                        "y": 1008
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Exterior",
-                        "x": 519,
-                        "y": 1008
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Exterior",
-                        "x": 519,
-                        "y": 1008
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Exterior",
-                        "x": 519,
-                        "y": 1008
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Exterior",
-                        "x": 519,
-                        "y": 1008
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Exterior",
-                        "x": 519,
-                        "y": 1008
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Exterior",
+                        "map": "Exterior",
                         "x": 519,
                         "y": 1008
                     }
@@ -1112,69 +482,21 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Exterior",
+                        "map": "Exterior",
+                        "restrict_visibility_rules": [
+                            "notriv"
+                        ],
                         "x": 1400,
                         "y": 914
                     },
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Exterior",
-                        "x": 1400,
-                        "y": 914
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Survivor_Exterior",
-                        "x": 1400,
-                        "y": 914
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Exterior",
-                        "x": 1400,
-                        "y": 914
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Exterior",
-                        "x": 1400,
-                        "y": 914
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Exterior",
-                        "x": 1400,
-                        "y": 914
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Exterior",
-                        "x": 1400,
-                        "y": 914
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Exterior",
-                        "x": 1400,
-                        "y": 914
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Exterior",
+                        "map": "Exterior",
+                        "restrict_visibility_rules": [
+                            "riv"
+                        ],
                         "x": 1416,
                         "y": 930
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Exterior",
-                        "x": 1400,
-                        "y": 914
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Exterior",
-                        "x": 1400,
-                        "y": 914
                     }
                 ]
             },
@@ -1191,67 +513,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Exterior",
-                        "x": 283,
-                        "y": 298
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Monk_Exterior",
-                        "x": 283,
-                        "y": 298
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Survivor_Exterior",
-                        "x": 283,
-                        "y": 298
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Exterior",
-                        "x": 283,
-                        "y": 298
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Exterior",
-                        "x": 283,
-                        "y": 298
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Exterior",
-                        "x": 283,
-                        "y": 298
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Exterior",
-                        "x": 283,
-                        "y": 298
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Exterior",
-                        "x": 283,
-                        "y": 298
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Exterior",
-                        "x": 283,
-                        "y": 298
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Exterior",
-                        "x": 283,
-                        "y": 298
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Exterior",
+                        "map": "Exterior",
                         "x": 283,
                         "y": 298
                     }
@@ -1270,67 +532,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Exterior",
-                        "x": 214,
-                        "y": 945
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Monk_Exterior",
-                        "x": 214,
-                        "y": 945
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Survivor_Exterior",
-                        "x": 214,
-                        "y": 945
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Exterior",
-                        "x": 214,
-                        "y": 945
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Exterior",
-                        "x": 214,
-                        "y": 945
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Exterior",
-                        "x": 214,
-                        "y": 945
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Exterior",
-                        "x": 214,
-                        "y": 945
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Exterior",
-                        "x": 214,
-                        "y": 945
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Exterior",
-                        "x": 214,
-                        "y": 945
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Exterior",
-                        "x": 214,
-                        "y": 945
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Exterior",
+                        "map": "Exterior",
                         "x": 214,
                         "y": 945
                     }
@@ -1349,67 +551,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Exterior",
-                        "x": 1974,
-                        "y": 1643
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Monk_Exterior",
-                        "x": 1974,
-                        "y": 1643
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Survivor_Exterior",
-                        "x": 1974,
-                        "y": 1643
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Exterior",
-                        "x": 1974,
-                        "y": 1643
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Exterior",
-                        "x": 1974,
-                        "y": 1643
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Exterior",
-                        "x": 1974,
-                        "y": 1643
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Exterior",
-                        "x": 1974,
-                        "y": 1643
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Exterior",
-                        "x": 1974,
-                        "y": 1643
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Exterior",
-                        "x": 1974,
-                        "y": 1643
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Exterior",
-                        "x": 1974,
-                        "y": 1643
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Exterior",
+                        "map": "Exterior",
                         "x": 1974,
                         "y": 1643
                     }
@@ -1428,67 +570,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Exterior",
-                        "x": 1967,
-                        "y": 1300
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Monk_Exterior",
-                        "x": 1967,
-                        "y": 1300
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Survivor_Exterior",
-                        "x": 1967,
-                        "y": 1300
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Exterior",
-                        "x": 1967,
-                        "y": 1300
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Exterior",
-                        "x": 1967,
-                        "y": 1300
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Exterior",
-                        "x": 1967,
-                        "y": 1300
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Exterior",
-                        "x": 1967,
-                        "y": 1300
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Exterior",
-                        "x": 1967,
-                        "y": 1300
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Exterior",
-                        "x": 1967,
-                        "y": 1300
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Exterior",
-                        "x": 1967,
-                        "y": 1300
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Exterior",
+                        "map": "Exterior",
                         "x": 1967,
                         "y": 1300
                     }
@@ -1507,67 +589,19 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Exterior",
+                        "map": "Exterior",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 2090,
                         "y": 938
                     },
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Exterior",
-                        "x": 2041,
-                        "y": 951
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Survivor_Exterior",
-                        "x": 2090,
-                        "y": 938
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Exterior",
-                        "x": 2041,
-                        "y": 951
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Exterior",
-                        "x": 2090,
-                        "y": 938
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Exterior",
-                        "x": 2041,
-                        "y": 951
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Exterior",
-                        "x": 2041,
-                        "y": 951
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Exterior",
-                        "x": 2041,
-                        "y": 951
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Exterior",
-                        "x": 2041,
-                        "y": 951
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Exterior",
-                        "x": 2041,
-                        "y": 951
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Exterior",
+                        "map": "Exterior",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
                         "x": 2041,
                         "y": 951
                     }

@@ -1,0 +1,86 @@
+[
+    {
+        "name": "Chimney",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Vanilla/Monk/Chimney.png"
+    },
+    {
+        "name": "Drainage",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Vanilla/Monk/Drainage.png"
+    },
+    {
+        "name": "Exterior",
+        "location_size": 25,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Vanilla/Monk/Exterior.png"
+    },
+    {
+        "name": "Farm_Arrays",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Vanilla/Monk/Farm_Arrays.png"
+    },
+    {
+        "name": "Five_Pebbles",
+        "location_size": 25,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Vanilla/Monk/Five_Pebbles.png"
+    },
+    {
+        "name": "Garbage",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Vanilla/Monk/Garbage.png"
+    },
+    {
+        "name": "Industrial",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Vanilla/Monk/Industrial.png"
+    },
+    {
+        "name": "Shaded",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Vanilla/Monk/Shaded.png"
+    },
+    {
+        "name": "Shoreline",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Vanilla/Monk/Shoreline.png"
+    },
+    {
+        "name": "Sky_Islands",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Vanilla/Monk/Sky_Islands.png"
+    },
+    {
+        "name": "Subterranean",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Vanilla/Monk/Subterranean.png"
+    },
+    {
+        "name": "Outskirts",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Vanilla/Monk/Outskirts.png"
+    }
+]

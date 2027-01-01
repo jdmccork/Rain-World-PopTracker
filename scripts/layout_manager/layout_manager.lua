@@ -17,9 +17,9 @@ function CampaignChange()
     }
 
     local slugcat_name = campagin_layout[scug]
-    local layoutBase = string.format("layouts/components/campaigns/%s", slugcat_name)
 
-    Tracker:AddLayouts(string.format("%s/%s.jsonc", layoutBase, slugcat_name))
+    Tracker:AddLayouts(string.format("layouts/components/campaigns/%s/%s.jsonc", slugcat_name, slugcat_name))
+    Tracker:AddMaps(string.format("maps/campaigns/%s/%s.jsonc", slugcat_name, slugcat_name))
 
     local layout_file = ""
 
@@ -39,10 +39,12 @@ function CampaignChange()
         layout_file = string.format("%s_%s", layout_file, "lttm")
     end
 
-    if layout_file ~= "" then
-        Tracker:AddLayouts(string.format("%s/%s%s.jsonc", layoutBase, slugcat_name, layout_file))
-    elseif Tracker:FindObjectForCode("MSC").Active and scug <= 2 then
-        Tracker:AddLayouts(string.format("%s/msc.jsonc", layoutBase, slugcat_name))
+    -- if Tracker:FindObjectForCode("MSC").Active and scug <= 2 then
+    --     Tracker:AddLayouts(string.format("layouts/components/campaigns/%s/%s_MSC.jsonc", slugcat_name, slugcat_name))
+    -- end
+
+    if Tracker:FindObjectForCode("MSC").Active and scug <= 2 then
+        Tracker:AddMaps(string.format("maps/campaigns/%s/%s_MSC.jsonc", slugcat_name, slugcat_name))
     end
 
     if slugcat_name == "watcher" then

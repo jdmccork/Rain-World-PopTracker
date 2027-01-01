@@ -112,140 +112,14 @@
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Exterior",
+                        "map": "Exterior",
                         "x": 950,
                         "y": 125
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Vanilla_Survivor_Exterior",
-                        "x": 950,
-                        "y": 125
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Exterior",
-                        "x": 950,
-                        "y": 125
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Monk_Exterior",
-                        "x": 950,
-                        "y": 125
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Exterior",
-                        "x": 950,
-                        "y": 125
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Exterior",
-                        "x": 950,
-                        "y": 125
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Gourmand_Exterior",
-                        "x": 950,
-                        "y": 125
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Arti_Exterior",
-                        "x": 950,
-                        "y": 125
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Spear_Exterior",
-                        "x": 950,
-                        "y": 125
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Inv_Exterior",
-                        "x": 950,
-                        "y": 125
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Vanilla_Monk_Exterior",
-                        "x": 1650,
-                        "y": 800
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Vanilla_Survivor_Exterior",
-                        "x": 1650,
-                        "y": 800
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Exterior",
-                        "x": 1650,
-                        "y": 800
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Monk_Exterior",
-                        "x": 1650,
-                        "y": 800
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Exterior",
-                        "x": 1650,
-                        "y": 800
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Exterior",
-                        "x": 1650,
-                        "y": 800
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Gourmand_Exterior",
-                        "x": 1650,
-                        "y": 800
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Arti_Exterior",
-                        "x": 1650,
-                        "y": 800
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Spear_Exterior",
-                        "x": 1650,
-                        "y": 800
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Inv_Exterior",
+                        "map": "Exterior",
                         "x": 1650,
                         "y": 800
                     },
@@ -268,52 +142,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Five_Pebbles",
-                        "x": 607,
-                        "y": 339
-                    },
-                    {
-                        "map": "MSC_Monk_Five_Pebbles",
-                        "x": 607,
-                        "y": 339
-                    },
-                    {
-                        "map": "Vanilla_Survivor_Five_Pebbles",
-                        "x": 607,
-                        "y": 339
-                    },
-                    {
-                        "map": "MSC_Survivor_Five_Pebbles",
-                        "x": 607,
-                        "y": 339
-                    },
-                    {
-                        "map": "Vanilla_Hunter_Five_Pebbles",
-                        "x": 607,
-                        "y": 339
-                    },
-                    {
-                        "map": "MSC_Hunter_Five_Pebbles",
-                        "x": 607,
-                        "y": 339
-                    },
-                    {
-                        "map": "Gourmand_Five_Pebbles",
-                        "x": 607,
-                        "y": 339
-                    },
-                    {
-                        "map": "Arti_Five_Pebbles",
-                        "x": 607,
-                        "y": 339
-                    },
-                    {
-                        "map": "Spear_Five_Pebbles",
-                        "x": 607,
-                        "y": 339
-                    },
-                    {
-                        "map": "Inv_Five_Pebbles",
+                        "map": "Five_Pebbles",
                         "x": 607,
                         "y": 339
                     }
@@ -332,37 +161,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Five_Pebbles",
-                        "x": 611,
-                        "y": 630
-                    },
-                    {
-                        "map": "MSC_Survivor_Five_Pebbles",
-                        "x": 611,
-                        "y": 630
-                    },
-                    {
-                        "map": "MSC_Hunter_Five_Pebbles",
-                        "x": 611,
-                        "y": 630
-                    },
-                    {
-                        "map": "Gourmand_Five_Pebbles",
-                        "x": 611,
-                        "y": 630
-                    },
-                    {
-                        "map": "Arti_Five_Pebbles",
-                        "x": 611,
-                        "y": 630
-                    },
-                    {
-                        "map": "Spear_Five_Pebbles",
-                        "x": 611,
-                        "y": 630
-                    },
-                    {
-                        "map": "Inv_Five_Pebbles",
+                        "map": "Five_Pebbles",
                         "x": 611,
                         "y": 630
                     }
@@ -378,27 +177,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Five_Pebbles",
-                        "x": 982,
-                        "y": 788
-                    },
-                    {
-                        "map": "MSC_Monk_Five_Pebbles",
-                        "x": 982,
-                        "y": 788
-                    },
-                    {
-                        "map": "Vanilla_Survivor_Five_Pebbles",
-                        "x": 982,
-                        "y": 788
-                    },
-                    {
-                        "map": "MSC_Survivor_Five_Pebbles",
-                        "x": 982,
-                        "y": 788
-                    },
-                    {
-                        "map": "Inv_Five_Pebbles",
+                        "map": "Five_Pebbles",
                         "x": 982,
                         "y": 788
                     }
@@ -414,24 +193,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Hunter_Five_Pebbles",
+                        "map": "Five_Pebbles",
                         "x": 54,
                         "y": 671
-                    },
-                    {
-                        "map": "Arti_Five_Pebbles",
-                        "x": 54,
-                        "y": 671
-                    },
-                    {
-                        "map": "Spear_Five_Pebbles",
-                        "x": 54,
-                        "y": 671
-                    },
-                    {
-                        "map": "Inv_Five_Pebbles",
-                        "x": 611,
-                        "y": 630
                     }
                 ]
             },
@@ -445,7 +209,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Spear_Five_Pebbles",
+                        "map": "Five_Pebbles",
                         "x": 446,
                         "y": 59
                     }
@@ -479,37 +243,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Five_Pebbles",
-                        "x": 539,
-                        "y": 1277
-                    },
-                    {
-                        "map": "MSC_Survivor_Five_Pebbles",
-                        "x": 539,
-                        "y": 1277
-                    },
-                    {
-                        "map": "MSC_Hunter_Five_Pebbles",
-                        "x": 539,
-                        "y": 1277
-                    },
-                    {
-                        "map": "Gourmand_Five_Pebbles",
-                        "x": 539,
-                        "y": 1277
-                    },
-                    {
-                        "map": "Arti_Five_Pebbles",
-                        "x": 539,
-                        "y": 1277
-                    },
-                    {
-                        "map": "Spear_Five_Pebbles",
-                        "x": 539,
-                        "y": 1277
-                    },
-                    {
-                        "map": "Inv_Five_Pebbles",
+                        "map": "Five_Pebbles",
                         "x": 539,
                         "y": 1277
                     }
@@ -524,37 +258,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Five_Pebbles",
-                        "x": 56,
-                        "y": 675
-                    },
-                    {
-                        "map": "MSC_Survivor_Five_Pebbles",
-                        "x": 56,
-                        "y": 675
-                    },
-                    {
-                        "map": "MSC_Hunter_Five_Pebbles",
-                        "x": 56,
-                        "y": 675
-                    },
-                    {
-                        "map": "Gourmand_Five_Pebbles",
-                        "x": 56,
-                        "y": 675
-                    },
-                    {
-                        "map": "Arti_Five_Pebbles",
-                        "x": 56,
-                        "y": 675
-                    },
-                    {
-                        "map": "Spear_Five_Pebbles",
-                        "x": 56,
-                        "y": 675
-                    },
-                    {
-                        "map": "Inv_Five_Pebbles",
+                        "map": "Five_Pebbles",
                         "x": 56,
                         "y": 675
                     }
@@ -569,37 +273,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Five_Pebbles",
-                        "x": 796,
-                        "y": 633
-                    },
-                    {
-                        "map": "MSC_Survivor_Five_Pebbles",
-                        "x": 796,
-                        "y": 633
-                    },
-                    {
-                        "map": "MSC_Hunter_Five_Pebbles",
-                        "x": 796,
-                        "y": 633
-                    },
-                    {
-                        "map": "Gourmand_Five_Pebbles",
-                        "x": 796,
-                        "y": 633
-                    },
-                    {
-                        "map": "Arti_Five_Pebbles",
-                        "x": 796,
-                        "y": 633
-                    },
-                    {
-                        "map": "Spear_Five_Pebbles",
-                        "x": 796,
-                        "y": 633
-                    },
-                    {
-                        "map": "Inv_Five_Pebbles",
+                        "map": "Five_Pebbles",
                         "x": 796,
                         "y": 633
                     }
@@ -614,37 +288,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Five_Pebbles",
-                        "x": 704,
-                        "y": 645
-                    },
-                    {
-                        "map": "MSC_Survivor_Five_Pebbles",
-                        "x": 704,
-                        "y": 645
-                    },
-                    {
-                        "map": "MSC_Hunter_Five_Pebbles",
-                        "x": 704,
-                        "y": 645
-                    },
-                    {
-                        "map": "Gourmand_Five_Pebbles",
-                        "x": 704,
-                        "y": 645
-                    },
-                    {
-                        "map": "Arti_Five_Pebbles",
-                        "x": 704,
-                        "y": 645
-                    },
-                    {
-                        "map": "Spear_Five_Pebbles",
-                        "x": 704,
-                        "y": 645
-                    },
-                    {
-                        "map": "Inv_Five_Pebbles",
+                        "map": "Five_Pebbles",
                         "x": 704,
                         "y": 645
                     }
@@ -679,61 +323,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Five_Pebbles",
-                        "x": 632,
-                        "y": 1378
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Monk_Five_Pebbles",
-                        "x": 632,
-                        "y": 1378
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Survivor_Five_Pebbles",
-                        "x": 632,
-                        "y": 1378
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Five_Pebbles",
-                        "x": 632,
-                        "y": 1378
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Five_Pebbles",
-                        "x": 632,
-                        "y": 1378
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Five_Pebbles",
-                        "x": 632,
-                        "y": 1378
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Five_Pebbles",
-                        "x": 632,
-                        "y": 1378
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Five_Pebbles",
-                        "x": 632,
-                        "y": 1378
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Five_Pebbles",
-                        "x": 632,
-                        "y": 1378
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Five_Pebbles",
+                        "map": "Five_Pebbles",
                         "x": 632,
                         "y": 1378
                     }
@@ -752,61 +342,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Five_Pebbles",
-                        "x": 279,
-                        "y": 1066
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Monk_Five_Pebbles",
-                        "x": 279,
-                        "y": 1066
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Survivor_Five_Pebbles",
-                        "x": 279,
-                        "y": 1066
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Five_Pebbles",
-                        "x": 279,
-                        "y": 1066
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Five_Pebbles",
-                        "x": 279,
-                        "y": 1066
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Five_Pebbles",
-                        "x": 279,
-                        "y": 1066
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Five_Pebbles",
-                        "x": 279,
-                        "y": 1066
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Five_Pebbles",
-                        "x": 279,
-                        "y": 1066
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Five_Pebbles",
-                        "x": 279,
-                        "y": 1066
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Five_Pebbles",
+                        "map": "Five_Pebbles",
                         "x": 279,
                         "y": 1066
                     }
@@ -825,61 +361,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Five_Pebbles",
-                        "x": 870,
-                        "y": 960
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Monk_Five_Pebbles",
-                        "x": 870,
-                        "y": 960
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Survivor_Five_Pebbles",
-                        "x": 870,
-                        "y": 960
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Five_Pebbles",
-                        "x": 870,
-                        "y": 960
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Five_Pebbles",
-                        "x": 870,
-                        "y": 960
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Five_Pebbles",
-                        "x": 870,
-                        "y": 960
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Five_Pebbles",
-                        "x": 870,
-                        "y": 960
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Five_Pebbles",
-                        "x": 870,
-                        "y": 960
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Five_Pebbles",
-                        "x": 870,
-                        "y": 960
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Five_Pebbles",
+                        "map": "Five_Pebbles",
                         "x": 870,
                         "y": 960
                     }
@@ -898,61 +380,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Five_Pebbles",
-                        "x": 411,
-                        "y": 115
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Monk_Five_Pebbles",
-                        "x": 411,
-                        "y": 115
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Survivor_Five_Pebbles",
-                        "x": 411,
-                        "y": 115
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Five_Pebbles",
-                        "x": 411,
-                        "y": 115
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Five_Pebbles",
-                        "x": 411,
-                        "y": 115
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Five_Pebbles",
-                        "x": 411,
-                        "y": 115
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Five_Pebbles",
-                        "x": 411,
-                        "y": 115
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Five_Pebbles",
-                        "x": 411,
-                        "y": 115
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Five_Pebbles",
-                        "x": 411,
-                        "y": 115
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Five_Pebbles",
+                        "map": "Five_Pebbles",
                         "x": 411,
                         "y": 115
                     }
@@ -971,61 +399,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Five_Pebbles",
-                        "x": 274,
-                        "y": 722
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Monk_Five_Pebbles",
-                        "x": 274,
-                        "y": 722
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Survivor_Five_Pebbles",
-                        "x": 274,
-                        "y": 722
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Five_Pebbles",
-                        "x": 274,
-                        "y": 722
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Five_Pebbles",
-                        "x": 274,
-                        "y": 722
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Five_Pebbles",
-                        "x": 274,
-                        "y": 722
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Five_Pebbles",
-                        "x": 274,
-                        "y": 722
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Five_Pebbles",
-                        "x": 274,
-                        "y": 722
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Five_Pebbles",
-                        "x": 274,
-                        "y": 722
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Five_Pebbles",
+                        "map": "Five_Pebbles",
                         "x": 274,
                         "y": 722
                     }

@@ -8,7 +8,7 @@
                     {
                         "type": "map",
                         "maps": [
-                            "Riv_Chimney"
+                            "Chimney"
                         ]
                     }
                 ]
@@ -19,7 +19,7 @@
                     {
                         "type": "map",
                         "maps": [
-                            "Riv_Drainage"
+                            "Drainage"
                         ]
                     }
                 ]
@@ -30,7 +30,7 @@
                     {
                         "type": "map",
                         "maps": [
-                            "Riv_Exterior"
+                            "Exterior"
                         ]
                     }
                 ]
@@ -41,7 +41,7 @@
                     {
                         "type": "map",
                         "maps": [
-                            "Riv_Farm_Arrays"
+                            "Farm_Arrays"
                         ]
                     }
                 ]
@@ -52,7 +52,7 @@
                     {
                         "type": "map",
                         "maps": [
-                            "Riv_Rot"
+                            "Five_Pebbles"
                         ]
                     }
                 ]
@@ -63,7 +63,7 @@
                     {
                         "type": "map",
                         "maps": [
-                            "Riv_Garbage"
+                            "Garbage"
                         ]
                     }
                 ]
@@ -74,7 +74,7 @@
                     {
                         "type": "map",
                         "maps": [
-                            "Riv_Industrial"
+                            "Industrial"
                         ]
                     }
                 ]
@@ -85,7 +85,7 @@
                     {
                         "type": "map",
                         "maps": [
-                            "Riv_Outskirts"
+                            "Outskirts"
                         ]
                     }
                 ]
@@ -96,7 +96,7 @@
                     {
                         "type": "map",
                         "maps": [
-                            "Riv_Shaded"
+                            "Shaded"
                         ]
                     }
                 ]
@@ -107,7 +107,7 @@
                     {
                         "type": "map",
                         "maps": [
-                            "Riv_Shoreline"
+                            "Shoreline"
                         ]
                     }
                 ]
@@ -118,7 +118,7 @@
                     {
                         "type": "map",
                         "maps": [
-                            "Riv_Sky_Islands"
+                            "Sky_Islands"
                         ]
                     }
                 ]
@@ -129,7 +129,7 @@
                     {
                         "type": "map",
                         "maps": [
-                            "Riv_Subterranean"
+                            "Subterranean"
                         ]
                     }
                 ]
@@ -140,7 +140,7 @@
                     {
                         "type": "map",
                         "maps": [
-                            "Riv_Submerged"
+                            "Submerged"
                         ]
                     }
                 ]
@@ -151,7 +151,7 @@
                     {
                         "type": "map",
                         "maps": [
-                            "Arti_Metropolis"
+                            "Metropolis"
                         ]
                     }
                 ]
@@ -162,7 +162,7 @@
                     {
                         "type": "map",
                         "maps": [
-                            "Riv_Pipeyard"
+                            "Pipeyard"
                         ]
                     }
                 ]

@@ -201,168 +201,56 @@
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Outskirts",
+                        "map": "Outskirts",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
+                        "force_invisibility_rules": [
+                            "inv"
+                        ],
                         "x": 87,
                         "y": 115
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Vanilla_Survivor_Outskirts",
-                        "x": 87,
-                        "y": 115
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Outskirts",
-                        "x": 87,
-                        "y": 115
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Monk_Outskirts",
+                        "map": "Outskirts",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
+                        "force_invisibility_rules": [
+                            "inv"
+                        ],
                         "x": 180,
                         "y": 170
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "MSC_Survivor_Outskirts",
-                        "x": 180,
-                        "y": 170
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Outskirts",
-                        "x": 180,
-                        "y": 170
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Gourmand_Outskirts",
-                        "x": 180,
-                        "y": 170
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Arti_Outskirts",
-                        "x": 180,
-                        "y": 170
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Riv_Outskirts",
-                        "x": 180,
-                        "y": 170
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Spear_Outskirts",
-                        "x": 180,
-                        "y": 170
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Saint_Outskirts",
-                        "x": 170,
-                        "y": 170
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Inv_Outskirts",
+                        "map": "Outskirts",
+                        "restrict_visibility_rules": [
+                            "inv"
+                        ],
                         "x": 40,
                         "y": 310
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Sky_Islands",
+                        "map": "Sky_Islands",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 525,
                         "y": 550
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Vanilla_Survivor_Sky_Islands",
-                        "x": 525,
-                        "y": 550
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Sky_Islands",
-                        "x": 525,
-                        "y": 550
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Monk_Sky_Islands",
-                        "x": 570,
-                        "y": 675
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Sky_Islands",
-                        "x": 570,
-                        "y": 675
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Sky_Islands",
-                        "x": 570,
-                        "y": 675
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Gourmand_Sky_Islands",
-                        "x": 570,
-                        "y": 675
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Arti_Sky_Islands",
-                        "x": 570,
-                        "y": 675
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Riv_Sky_Islands",
-                        "x": 570,
-                        "y": 675
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Spear_Sky_Islands",
-                        "x": 570,
-                        "y": 635
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Saint_Sky_Islands",
-                        "x": 535,
-                        "y": 575
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Inv_Sky_Islands",
+                        "map": "Sky_Islands",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
                         "x": 570,
                         "y": 675
                     },
@@ -398,62 +286,18 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Farm_Arrays",
+                        "map": "Farm_Arrays",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 1064,
                         "y": 715
                     },
                     {
-                        "map": "MSC_Monk_Farm_Arrays",
-                        "x": 1094,
-                        "y": 721
-                    },
-                    {
-                        "map": "Vanilla_Survivor_Farm_Arrays",
-                        "x": 1064,
-                        "y": 715
-                    },
-                    {
-                        "map": "MSC_Survivor_Farm_Arrays",
-                        "x": 1094,
-                        "y": 721
-                    },
-                    {
-                        "map": "Vanilla_Hunter_Farm_Arrays",
-                        "x": 1064,
-                        "y": 715
-                    },
-                    {
-                        "map": "MSC_Hunter_Farm_Arrays",
-                        "x": 1094,
-                        "y": 721
-                    },
-                    {
-                        "map": "Gourmand_Farm_Arrays",
-                        "x": 1094,
-                        "y": 721
-                    },
-                    {
-                        "map": "Arti_Farm_Arrays",
-                        "x": 1094,
-                        "y": 721
-                    },
-                    {
-                        "map": "Riv_Farm_Arrays",
-                        "x": 1094,
-                        "y": 721
-                    },
-                    {
-                        "map": "Spear_Farm_Arrays",
-                        "x": 1094,
-                        "y": 721
-                    },
-                    {
-                        "map": "Saint_Farm_Arrays",
-                        "x": 1094,
-                        "y": 721
-                    },
-                    {
-                        "map": "Inv_Farm_Arrays",
+                        "map": "Farm_Arrays",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
                         "x": 1094,
                         "y": 721
                     }
@@ -473,62 +317,18 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Farm_Arrays",
+                        "map": "Farm_Arrays",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 353,
                         "y": 550
                     },
                     {
-                        "map": "MSC_Monk_Farm_Arrays",
-                        "x": 371,
-                        "y": 578
-                    },
-                    {
-                        "map": "Vanilla_Survivor_Farm_Arrays",
-                        "x": 353,
-                        "y": 550
-                    },
-                    {
-                        "map": "MSC_Survivor_Farm_Arrays",
-                        "x": 371,
-                        "y": 578
-                    },
-                    {
-                        "map": "Vanilla_Hunter_Farm_Arrays",
-                        "x": 353,
-                        "y": 550
-                    },
-                    {
-                        "map": "MSC_Hunter_Farm_Arrays",
-                        "x": 371,
-                        "y": 578
-                    },
-                    {
-                        "map": "Gourmand_Farm_Arrays",
-                        "x": 371,
-                        "y": 578
-                    },
-                    {
-                        "map": "Arti_Farm_Arrays",
-                        "x": 371,
-                        "y": 578
-                    },
-                    {
-                        "map": "Riv_Farm_Arrays",
-                        "x": 371,
-                        "y": 578
-                    },
-                    {
-                        "map": "Spear_Farm_Arrays",
-                        "x": 371,
-                        "y": 578
-                    },
-                    {
-                        "map": "Saint_Farm_Arrays",
-                        "x": 371,
-                        "y": 578
-                    },
-                    {
-                        "map": "Inv_Farm_Arrays",
+                        "map": "Farm_Arrays",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
                         "x": 371,
                         "y": 578
                     }
@@ -536,7 +336,7 @@
             },
             {
                 "name": "Safari Token",
-                "access_rules": [
+                "visibility_rules": [
                     "MSC"
                 ],
                 "sections": [
@@ -547,47 +347,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Farm_Arrays",
-                        "x": 655,
-                        "y": 768
-                    },
-                    {
-                        "map": "MSC_Survivor_Farm_Arrays",
-                        "x": 655,
-                        "y": 768
-                    },
-                    {
-                        "map": "MSC_Hunter_Farm_Arrays",
-                        "x": 655,
-                        "y": 768
-                    },
-                    {
-                        "map": "Gourmand_Farm_Arrays",
-                        "x": 655,
-                        "y": 768
-                    },
-                    {
-                        "map": "Arti_Farm_Arrays",
-                        "x": 655,
-                        "y": 768
-                    },
-                    {
-                        "map": "Riv_Farm_Arrays",
-                        "x": 655,
-                        "y": 768
-                    },
-                    {
-                        "map": "Spear_Farm_Arrays",
-                        "x": 655,
-                        "y": 768
-                    },
-                    {
-                        "map": "Saint_Farm_Arrays",
-                        "x": 655,
-                        "y": 768
-                    },
-                    {
-                        "map": "Inv_Farm_Arrays",
+                        "map": "Farm_Arrays",
                         "x": 655,
                         "y": 768
                     }
@@ -625,59 +385,20 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Farm_Arrays",
+                        "map": "Farm_Arrays",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
                         "x": 701,
                         "y": 550
                     },
                     {
-                        "map": "Vanilla_Survivor_Farm_Arrays",
+                        "map": "Farm_Arrays",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 683,
                         "y": 544
-                    },
-                    {
-                        "map": "MSC_Survivor_Farm_Arrays",
-                        "x": 701,
-                        "y": 550
-                    },
-                    {
-                        "map": "Vanilla_Hunter_Farm_Arrays",
-                        "x": 683,
-                        "y": 544
-                    },
-                    {
-                        "map": "MSC_Hunter_Farm_Arrays",
-                        "x": 701,
-                        "y": 550
-                    },
-                    {
-                        "map": "Gourmand_Farm_Arrays",
-                        "x": 701,
-                        "y": 550
-                    },
-                    {
-                        "map": "Arti_Farm_Arrays",
-                        "x": 701,
-                        "y": 550
-                    },
-                    {
-                        "map": "Riv_Farm_Arrays",
-                        "x": 701,
-                        "y": 550
-                    },
-                    {
-                        "map": "Spear_Farm_Arrays",
-                        "x": 701,
-                        "y": 550
-                    },
-                    {
-                        "map": "Saint_Farm_Arrays",
-                        "x": 701,
-                        "y": 550
-                    },
-                    {
-                        "map": "Inv_Farm_Arrays",
-                        "x": 701,
-                        "y": 550
                     }
                 ]
             },
@@ -707,59 +428,20 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Farm_Arrays",
+                        "map": "Farm_Arrays",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
                         "x": 873,
                         "y": 760
                     },
                     {
-                        "map": "Vanilla_Survivor_Farm_Arrays",
+                        "map": "Farm_Arrays",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 843,
                         "y": 754
-                    },
-                    {
-                        "map": "MSC_Survivor_Farm_Arrays",
-                        "x": 873,
-                        "y": 760
-                    },
-                    {
-                        "map": "Vanilla_Hunter_Farm_Arrays",
-                        "x": 843,
-                        "y": 754
-                    },
-                    {
-                        "map": "MSC_Hunter_Farm_Arrays",
-                        "x": 873,
-                        "y": 760
-                    },
-                    {
-                        "map": "Gourmand_Farm_Arrays",
-                        "x": 873,
-                        "y": 760
-                    },
-                    {
-                        "map": "Arti_Farm_Arrays",
-                        "x": 873,
-                        "y": 760
-                    },
-                    {
-                        "map": "Riv_Farm_Arrays",
-                        "x": 873,
-                        "y": 760
-                    },
-                    {
-                        "map": "Spear_Farm_Arrays",
-                        "x": 873,
-                        "y": 760
-                    },
-                    {
-                        "map": "Saint_Farm_Arrays",
-                        "x": 873,
-                        "y": 760
-                    },
-                    {
-                        "map": "Inv_Farm_Arrays",
-                        "x": 873,
-                        "y": 760
                     }
                 ]
             },
@@ -773,57 +455,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Farm_Arrays",
-                        "x": 920,
-                        "y": 775
-                    },
-                    {
-                        "map": "Vanilla_Survivor_Farm_Arrays",
-                        "x": 920,
-                        "y": 775
-                    },
-                    {
-                        "map": "MSC_Survivor_Farm_Arrays",
-                        "x": 920,
-                        "y": 775
-                    },
-                    {
-                        "map": "Vanilla_Hunter_Farm_Arrays",
-                        "x": 920,
-                        "y": 775
-                    },
-                    {
-                        "map": "MSC_Hunter_Farm_Arrays",
-                        "x": 920,
-                        "y": 775
-                    },
-                    {
-                        "map": "Gourmand_Farm_Arrays",
-                        "x": 920,
-                        "y": 775
-                    },
-                    {
-                        "map": "Arti_Farm_Arrays",
-                        "x": 920,
-                        "y": 775
-                    },
-                    {
-                        "map": "Riv_Farm_Arrays",
-                        "x": 920,
-                        "y": 775
-                    },
-                    {
-                        "map": "Spear_Farm_Arrays",
-                        "x": 920,
-                        "y": 775
-                    },
-                    {
-                        "map": "Saint_Farm_Arrays",
-                        "x": 920,
-                        "y": 775
-                    },
-                    {
-                        "map": "Inv_Farm_Arrays",
+                        "map": "Farm_Arrays",
                         "x": 920,
                         "y": 775
                     }
@@ -839,63 +471,8 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Farm_Arrays",
+                        "map": "Farm_Arrays",
                         "x": 1305,
-                        "y": 332
-                    },
-                    {
-                        "map": "MSC_Monk_Farm_Arrays",
-                        "x": 1335,
-                        "y": 332
-                    },
-                    {
-                        "map": "Vanilla_Survivor_Farm_Arrays",
-                        "x": 1305,
-                        "y": 332
-                    },
-                    {
-                        "map": "MSC_Survivor_Farm_Arrays",
-                        "x": 1335,
-                        "y": 332
-                    },
-                    {
-                        "map": "Vanilla_Hunter_Farm_Arrays",
-                        "x": 1305,
-                        "y": 332
-                    },
-                    {
-                        "map": "MSC_Hunter_Farm_Arrays",
-                        "x": 1335,
-                        "y": 332
-                    },
-                    {
-                        "map": "Gourmand_Farm_Arrays",
-                        "x": 1335,
-                        "y": 332
-                    },
-                    {
-                        "map": "Arti_Farm_Arrays",
-                        "x": 1335,
-                        "y": 332
-                    },
-                    {
-                        "map": "Riv_Farm_Arrays",
-                        "x": 1335,
-                        "y": 332
-                    },
-                    {
-                        "map": "Spear_Farm_Arrays",
-                        "x": 1335,
-                        "y": 332
-                    },
-                    {
-                        "map": "Saint_Farm_Arrays",
-                        "x": 1335,
-                        "y": 332
-                    },
-                    {
-                        "map": "Inv_Farm_Arrays",
-                        "x": 1335,
                         "y": 332
                     }
                 ]
@@ -910,32 +487,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Hunter_Farm_Arrays",
-                        "x": 128,
-                        "y": 387
-                    },
-                    {
-                        "map": "MSC_Hunter_Farm_Arrays",
-                        "x": 128,
-                        "y": 387
-                    },
-                    {
-                        "map": "Gourmand_Farm_Arrays",
-                        "x": 128,
-                        "y": 387
-                    },
-                    {
-                        "map": "Arti_Farm_Arrays",
-                        "x": 128,
-                        "y": 387
-                    },
-                    {
-                        "map": "Spear_Farm_Arrays",
-                        "x": 128,
-                        "y": 387
-                    },
-                    {
-                        "map": "Inv_Farm_Arrays",
+                        "map": "Farm_Arrays",
                         "x": 128,
                         "y": 387
                     }
@@ -951,62 +503,18 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Farm_Arrays",
+                        "map": "Farm_Arrays",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 783,
                         "y": 466
                     },
                     {
-                        "map": "MSC_Monk_Farm_Arrays",
-                        "x": 839,
-                        "y": 472
-                    },
-                    {
-                        "map": "Vanilla_Survivor_Farm_Arrays",
-                        "x": 783,
-                        "y": 466
-                    },
-                    {
-                        "map": "MSC_Survivor_Farm_Arrays",
-                        "x": 839,
-                        "y": 472
-                    },
-                    {
-                        "map": "Vanilla_Hunter_Farm_Arrays",
-                        "x": 783,
-                        "y": 466
-                    },
-                    {
-                        "map": "MSC_Hunter_Farm_Arrays",
-                        "x": 839,
-                        "y": 472
-                    },
-                    {
-                        "map": "Gourmand_Farm_Arrays",
-                        "x": 839,
-                        "y": 472
-                    },
-                    {
-                        "map": "Arti_Farm_Arrays",
-                        "x": 839,
-                        "y": 472
-                    },
-                    {
-                        "map": "Riv_Farm_Arrays",
-                        "x": 839,
-                        "y": 472
-                    },
-                    {
-                        "map": "Spear_Farm_Arrays",
-                        "x": 839,
-                        "y": 472
-                    },
-                    {
-                        "map": "Saint_Farm_Arrays",
-                        "x": 839,
-                        "y": 472
-                    },
-                    {
-                        "map": "Inv_Farm_Arrays",
+                        "map": "Farm_Arrays",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
                         "x": 839,
                         "y": 472
                     }
@@ -1022,62 +530,18 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Farm_Arrays",
+                        "map": "Farm_Arrays",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 644,
                         "y": 542
                     },
                     {
-                        "map": "MSC_Monk_Farm_Arrays",
-                        "x": 662,
-                        "y": 548
-                    },
-                    {
-                        "map": "Vanilla_Survivor_Farm_Arrays",
-                        "x": 644,
-                        "y": 542
-                    },
-                    {
-                        "map": "MSC_Survivor_Farm_Arrays",
-                        "x": 662,
-                        "y": 548
-                    },
-                    {
-                        "map": "Vanilla_Hunter_Farm_Arrays",
-                        "x": 644,
-                        "y": 542
-                    },
-                    {
-                        "map": "MSC_Hunter_Farm_Arrays",
-                        "x": 662,
-                        "y": 548
-                    },
-                    {
-                        "map": "Gourmand_Farm_Arrays",
-                        "x": 662,
-                        "y": 548
-                    },
-                    {
-                        "map": "Arti_Farm_Arrays",
-                        "x": 662,
-                        "y": 548
-                    },
-                    {
-                        "map": "Riv_Farm_Arrays",
-                        "x": 662,
-                        "y": 548
-                    },
-                    {
-                        "map": "Spear_Farm_Arrays",
-                        "x": 662,
-                        "y": 548
-                    },
-                    {
-                        "map": "Saint_Farm_Arrays",
-                        "x": 662,
-                        "y": 548
-                    },
-                    {
-                        "map": "Inv_Farm_Arrays",
+                        "map": "Farm_Arrays",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
                         "x": 662,
                         "y": 548
                     }
@@ -1093,52 +557,18 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Survivor_Farm_Arrays",
+                        "map": "Farm_Arrays",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 1363,
                         "y": 535
                     },
                     {
-                        "map": "MSC_Survivor_Farm_Arrays",
-                        "x": 1393,
-                        "y": 541
-                    },
-                    {
-                        "map": "Vanilla_Hunter_Farm_Arrays",
-                        "x": 1363,
-                        "y": 535
-                    },
-                    {
-                        "map": "MSC_Hunter_Farm_Arrays",
-                        "x": 1393,
-                        "y": 541
-                    },
-                    {
-                        "map": "Gourmand_Farm_Arrays",
-                        "x": 1393,
-                        "y": 541
-                    },
-                    {
-                        "map": "Arti_Farm_Arrays",
-                        "x": 1393,
-                        "y": 541
-                    },
-                    {
-                        "map": "Riv_Farm_Arrays",
-                        "x": 1393,
-                        "y": 541
-                    },
-                    {
-                        "map": "Spear_Farm_Arrays",
-                        "x": 1393,
-                        "y": 541
-                    },
-                    {
-                        "map": "Saint_Farm_Arrays",
-                        "x": 1393,
-                        "y": 541
-                    },
-                    {
-                        "map": "Inv_Farm_Arrays",
+                        "map": "Farm_Arrays",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
                         "x": 1393,
                         "y": 541
                     }
@@ -1154,47 +584,18 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Farm_Arrays",
+                        "map": "Farm_Arrays",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 989,
                         "y": 653
                     },
                     {
-                        "map": "Vanilla_Survivor_Farm_Arrays",
-                        "x": 989,
-                        "y": 653
-                    },
-                    {
-                        "map": "MSC_Survivor_Farm_Arrays",
-                        "x": 1019,
-                        "y": 659
-                    },
-                    {
-                        "map": "Vanilla_Hunter_Farm_Arrays",
-                        "x": 989,
-                        "y": 653
-                    },
-                    {
-                        "map": "MSC_Hunter_Farm_Arrays",
-                        "x": 1019,
-                        "y": 659
-                    },
-                    {
-                        "map": "Gourmand_Farm_Arrays",
-                        "x": 1019,
-                        "y": 659
-                    },
-                    {
-                        "map": "Arti_Farm_Arrays",
-                        "x": 1019,
-                        "y": 659
-                    },
-                    {
-                        "map": "Spear_Farm_Arrays",
-                        "x": 1019,
-                        "y": 659
-                    },
-                    {
-                        "map": "Inv_Farm_Arrays",
+                        "map": "Farm_Arrays",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
                         "x": 1019,
                         "y": 659
                     }
@@ -1210,7 +611,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Spear_Farm_Arrays",
+                        "map": "Farm_Arrays",
                         "x": 1269,
                         "y": 485
                     }
@@ -1233,52 +634,18 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Farm_Arrays",
+                        "map": "Farm_Arrays",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 980,
                         "y": 670
                     },
                     {
-                        "map": "Vanilla_Survivor_Farm_Arrays",
-                        "x": 980,
-                        "y": 670
-                    },
-                    {
-                        "map": "MSC_Monk_Farm_Arrays",
-                        "x": 1010,
-                        "y": 676
-                    },
-                    {
-                        "map": "MSC_Survivor_Farm_Arrays",
-                        "x": 1010,
-                        "y": 676
-                    },
-                    {
-                        "map": "Gourmand_Farm_Arrays",
-                        "x": 1010,
-                        "y": 676
-                    },
-                    {
-                        "map": "Arti_Farm_Arrays",
-                        "x": 1010,
-                        "y": 676
-                    },
-                    {
-                        "map": "Riv_Farm_Arrays",
-                        "x": 1010,
-                        "y": 676
-                    },
-                    {
-                        "map": "Spear_Farm_Arrays",
-                        "x": 1010,
-                        "y": 676
-                    },
-                    {
-                        "map": "Saint_Farm_Arrays",
-                        "x": 1010,
-                        "y": 676
-                    },
-                    {
-                        "map": "Inv_Farm_Arrays",
+                        "map": "Farm_Arrays",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
                         "x": 1010,
                         "y": 676
                     }
@@ -1306,47 +673,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Farm_Arrays",
-                        "x": 977,
-                        "y": 383
-                    },
-                    {
-                        "map": "MSC_Survivor_Farm_Arrays",
-                        "x": 977,
-                        "y": 383
-                    },
-                    {
-                        "map": "MSC_Hunter_Farm_Arrays",
-                        "x": 977,
-                        "y": 383
-                    },
-                    {
-                        "map": "Gourmand_Farm_Arrays",
-                        "x": 977,
-                        "y": 383
-                    },
-                    {
-                        "map": "Arti_Farm_Arrays",
-                        "x": 977,
-                        "y": 383
-                    },
-                    {
-                        "map": "Riv_Farm_Arrays",
-                        "x": 977,
-                        "y": 383
-                    },
-                    {
-                        "map": "Spear_Farm_Arrays",
-                        "x": 977,
-                        "y": 383
-                    },
-                    {
-                        "map": "Saint_Farm_Arrays",
-                        "x": 977,
-                        "y": 383
-                    },
-                    {
-                        "map": "Inv_Farm_Arrays",
+                        "map": "Farm_Arrays",
                         "x": 977,
                         "y": 383
                     }
@@ -1361,47 +688,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Farm_Arrays",
-                        "x": 295,
-                        "y": 391
-                    },
-                    {
-                        "map": "MSC_Survivor_Farm_Arrays",
-                        "x": 295,
-                        "y": 391
-                    },
-                    {
-                        "map": "MSC_Hunter_Farm_Arrays",
-                        "x": 295,
-                        "y": 391
-                    },
-                    {
-                        "map": "Gourmand_Farm_Arrays",
-                        "x": 295,
-                        "y": 391
-                    },
-                    {
-                        "map": "Arti_Farm_Arrays",
-                        "x": 295,
-                        "y": 391
-                    },
-                    {
-                        "map": "Riv_Farm_Arrays",
-                        "x": 295,
-                        "y": 391
-                    },
-                    {
-                        "map": "Spear_Farm_Arrays",
-                        "x": 295,
-                        "y": 391
-                    },
-                    {
-                        "map": "Saint_Farm_Arrays",
-                        "x": 295,
-                        "y": 391
-                    },
-                    {
-                        "map": "Inv_Farm_Arrays",
+                        "map": "Farm_Arrays",
                         "x": 295,
                         "y": 391
                     }
@@ -1416,47 +703,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Farm_Arrays",
-                        "x": 1490,
-                        "y": 395
-                    },
-                    {
-                        "map": "MSC_Survivor_Farm_Arrays",
-                        "x": 1490,
-                        "y": 395
-                    },
-                    {
-                        "map": "MSC_Hunter_Farm_Arrays",
-                        "x": 1490,
-                        "y": 395
-                    },
-                    {
-                        "map": "Gourmand_Farm_Arrays",
-                        "x": 1490,
-                        "y": 395
-                    },
-                    {
-                        "map": "Arti_Farm_Arrays",
-                        "x": 1490,
-                        "y": 395
-                    },
-                    {
-                        "map": "Riv_Farm_Arrays",
-                        "x": 1490,
-                        "y": 395
-                    },
-                    {
-                        "map": "Spear_Farm_Arrays",
-                        "x": 1490,
-                        "y": 395
-                    },
-                    {
-                        "map": "Saint_Farm_Arrays",
-                        "x": 1490,
-                        "y": 395
-                    },
-                    {
-                        "map": "Inv_Farm_Arrays",
+                        "map": "Farm_Arrays",
                         "x": 1490,
                         "y": 395
                     }
@@ -1471,47 +718,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Farm_Arrays",
-                        "x": 934,
-                        "y": 396
-                    },
-                    {
-                        "map": "MSC_Survivor_Farm_Arrays",
-                        "x": 934,
-                        "y": 396
-                    },
-                    {
-                        "map": "MSC_Hunter_Farm_Arrays",
-                        "x": 934,
-                        "y": 396
-                    },
-                    {
-                        "map": "Gourmand_Farm_Arrays",
-                        "x": 934,
-                        "y": 396
-                    },
-                    {
-                        "map": "Arti_Farm_Arrays",
-                        "x": 934,
-                        "y": 396
-                    },
-                    {
-                        "map": "Riv_Farm_Arrays",
-                        "x": 934,
-                        "y": 396
-                    },
-                    {
-                        "map": "Spear_Farm_Arrays",
-                        "x": 934,
-                        "y": 396
-                    },
-                    {
-                        "map": "Saint_Farm_Arrays",
-                        "x": 934,
-                        "y": 396
-                    },
-                    {
-                        "map": "Inv_Farm_Arrays",
+                        "map": "Farm_Arrays",
                         "x": 934,
                         "y": 396
                     }
@@ -1540,73 +747,19 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Farm_Arrays",
+                        "map": "Farm_Arrays",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 618,
                         "y": 492
                     },
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Farm_Arrays",
-                        "x": 636,
-                        "y": 498
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Survivor_Farm_Arrays",
-                        "x": 618,
-                        "y": 492
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Farm_Arrays",
-                        "x": 636,
-                        "y": 498
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Farm_Arrays",
-                        "x": 618,
-                        "y": 492
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Farm_Arrays",
-                        "x": 636,
-                        "y": 498
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Farm_Arrays",
-                        "x": 636,
-                        "y": 498
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Farm_Arrays",
-                        "x": 636,
-                        "y": 498
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Farm_Arrays",
-                        "x": 636,
-                        "y": 498
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Farm_Arrays",
-                        "x": 636,
-                        "y": 498
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Saint_Farm_Arrays",
-                        "x": 636,
-                        "y": 498
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Farm_Arrays",
+                        "map": "Farm_Arrays",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
                         "x": 636,
                         "y": 498
                     }
@@ -1622,73 +775,19 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Farm_Arrays",
+                        "map": "Farm_Arrays",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 1319,
                         "y": 392
                     },
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Farm_Arrays",
-                        "x": 1365,
-                        "y": 408
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Survivor_Farm_Arrays",
-                        "x": 1319,
-                        "y": 392
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Farm_Arrays",
-                        "x": 1365,
-                        "y": 408
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Farm_Arrays",
-                        "x": 1319,
-                        "y": 392
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Farm_Arrays",
-                        "x": 1365,
-                        "y": 408
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Farm_Arrays",
-                        "x": 1365,
-                        "y": 408
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Farm_Arrays",
-                        "x": 1365,
-                        "y": 408
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Farm_Arrays",
-                        "x": 1365,
-                        "y": 408
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Farm_Arrays",
-                        "x": 1365,
-                        "y": 408
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Saint_Farm_Arrays",
-                        "x": 1365,
-                        "y": 408
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Farm_Arrays",
+                        "map": "Farm_Arrays",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
                         "x": 1365,
                         "y": 408
                     }
@@ -1704,73 +803,19 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Farm_Arrays",
+                        "map": "Farm_Arrays",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 247,
                         "y": 550
                     },
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Farm_Arrays",
-                        "x": 265,
-                        "y": 578
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Survivor_Farm_Arrays",
-                        "x": 247,
-                        "y": 550
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Farm_Arrays",
-                        "x": 265,
-                        "y": 578
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Farm_Arrays",
-                        "x": 247,
-                        "y": 550
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Farm_Arrays",
-                        "x": 265,
-                        "y": 578
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Farm_Arrays",
-                        "x": 265,
-                        "y": 578
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Farm_Arrays",
-                        "x": 265,
-                        "y": 578
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Farm_Arrays",
-                        "x": 265,
-                        "y": 578
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Farm_Arrays",
-                        "x": 265,
-                        "y": 578
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Saint_Farm_Arrays",
-                        "x": 265,
-                        "y": 578
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Farm_Arrays",
+                        "map": "Farm_Arrays",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
                         "x": 265,
                         "y": 578
                     }
@@ -1786,73 +831,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Farm_Arrays",
-                        "x": 112,
-                        "y": 424
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Monk_Farm_Arrays",
-                        "x": 112,
-                        "y": 424
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Survivor_Farm_Arrays",
-                        "x": 112,
-                        "y": 424
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Farm_Arrays",
-                        "x": 112,
-                        "y": 424
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Farm_Arrays",
-                        "x": 112,
-                        "y": 424
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Farm_Arrays",
-                        "x": 112,
-                        "y": 424
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Farm_Arrays",
-                        "x": 112,
-                        "y": 424
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Farm_Arrays",
-                        "x": 112,
-                        "y": 424
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Farm_Arrays",
-                        "x": 112,
-                        "y": 424
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Farm_Arrays",
-                        "x": 112,
-                        "y": 424
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Saint_Farm_Arrays",
-                        "x": 112,
-                        "y": 424
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Farm_Arrays",
+                        "map": "Farm_Arrays",
                         "x": 112,
                         "y": 424
                     }
@@ -1868,73 +847,19 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Farm_Arrays",
+                        "map": "Farm_Arrays",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 1363,
                         "y": 768
                     },
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Farm_Arrays",
-                        "x": 1393,
-                        "y": 774
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Survivor_Farm_Arrays",
-                        "x": 1363,
-                        "y": 768
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Farm_Arrays",
-                        "x": 1393,
-                        "y": 774
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Farm_Arrays",
-                        "x": 1363,
-                        "y": 768
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Farm_Arrays",
-                        "x": 1393,
-                        "y": 774
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Farm_Arrays",
-                        "x": 1393,
-                        "y": 774
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Farm_Arrays",
-                        "x": 1393,
-                        "y": 774
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Farm_Arrays",
-                        "x": 1393,
-                        "y": 774
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Farm_Arrays",
-                        "x": 1393,
-                        "y": 774
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Saint_Farm_Arrays",
-                        "x": 1393,
-                        "y": 774
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Farm_Arrays",
+                        "map": "Farm_Arrays",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
                         "x": 1393,
                         "y": 774
                     }
@@ -1950,73 +875,19 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Farm_Arrays",
+                        "map": "Farm_Arrays",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 685,
                         "y": 398
                     },
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Farm_Arrays",
-                        "x": 715,
-                        "y": 396
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Survivor_Farm_Arrays",
-                        "x": 685,
-                        "y": 398
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Farm_Arrays",
-                        "x": 715,
-                        "y": 396
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Farm_Arrays",
-                        "x": 685,
-                        "y": 398
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Farm_Arrays",
-                        "x": 715,
-                        "y": 396
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Farm_Arrays",
-                        "x": 715,
-                        "y": 396
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Farm_Arrays",
-                        "x": 715,
-                        "y": 396
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Farm_Arrays",
-                        "x": 715,
-                        "y": 396
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Farm_Arrays",
-                        "x": 715,
-                        "y": 396
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Saint_Farm_Arrays",
-                        "x": 715,
-                        "y": 396
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Farm_Arrays",
+                        "map": "Farm_Arrays",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
                         "x": 715,
                         "y": 396
                     }
@@ -2035,49 +906,19 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Farm_Arrays",
+                        "map": "Farm_Arrays",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 1472,
                         "y": 522
                     },
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Farm_Arrays",
-                        "x": 1502,
-                        "y": 528
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Survivor_Farm_Arrays",
-                        "x": 1472,
-                        "y": 522
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Farm_Arrays",
-                        "x": 1502,
-                        "y": 528
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Farm_Arrays",
-                        "x": 1502,
-                        "y": 528
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Farm_Arrays",
-                        "x": 1502,
-                        "y": 528
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Saint_Farm_Arrays",
-                        "x": 1502,
-                        "y": 528
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Farm_Arrays",
+                        "map": "Farm_Arrays",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
                         "x": 1502,
                         "y": 528
                     }

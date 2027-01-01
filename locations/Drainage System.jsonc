@@ -145,289 +145,84 @@
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Outskirts",
+                        "map": "Outskirts",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 650,
                         "y": 475
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Vanilla_Survivor_Outskirts",
-                        "x": 650,
-                        "y": 475
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Outskirts",
-                        "x": 650,
-                        "y": 475
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Monk_Outskirts",
+                        "map": "Outskirts",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
+                        "force_invisibility_rules": [
+                            "inv"
+                        ],
                         "x": 280,
                         "y": 510
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "MSC_Survivor_Outskirts",
-                        "x": 280,
-                        "y": 510
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Outskirts",
-                        "x": 280,
-                        "y": 510
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Gourmand_Outskirts",
-                        "x": 280,
-                        "y": 510
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Arti_Outskirts",
-                        "x": 280,
-                        "y": 510
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Riv_Outskirts",
-                        "x": 280,
-                        "y": 510
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Spear_Outskirts",
-                        "x": 280,
-                        "y": 510
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Inv_Outskirts",
+                        "map": "Outskirts",
+                        "restrict_visibility_rules": [
+                            "inv"
+                        ],
                         "x": 620,
                         "y": 165
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "MSC_Monk_Chimney",
+                        "map": "Chimney",
                         "x": 585,
                         "y": 1155
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "MSC_Survivor_Chimney",
-                        "x": 585,
-                        "y": 1155
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Chimney",
-                        "x": 585,
-                        "y": 1155
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Gourmand_Chimney",
-                        "x": 585,
-                        "y": 1155
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Arti_Chimney",
-                        "x": 585,
-                        "y": 1155
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Riv_Chimney",
-                        "x": 585,
-                        "y": 1155
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Spear_Chimney",
-                        "x": 585,
-                        "y": 1155
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Inv_Chimney",
-                        "x": 585,
-                        "y": 1155
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Vanilla_Monk_Subterranean",
+                        "map": "Subterranean",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 1420,
                         "y": 450
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Vanilla_Survivor_Subterranean",
-                        "x": 1420,
-                        "y": 450
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Subterranean",
-                        "x": 1420,
-                        "y": 450
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Monk_Subterranean",
+                        "map": "Subterranean",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
                         "x": 1420,
                         "y": 420
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "MSC_Survivor_Subterranean",
-                        "x": 1420,
-                        "y": 420
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Subterranean",
-                        "x": 1420,
-                        "y": 420
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Gourmand_Subterranean",
-                        "x": 1420,
-                        "y": 420
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Arti_Subterranean",
-                        "x": 1420,
-                        "y": 420
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Riv_Subterranean",
-                        "x": 1420,
-                        "y": 420
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Spear_Subterranean",
-                        "x": 1420,
-                        "y": 420
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Inv_Subterranean",
-                        "x": 1420,
-                        "y": 420
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Vanilla_Monk_Garbage",
+                        "map": "Garbage",
+                        "force_invisibility_rules": [
+                            "arti",
+                            "spearmaster"
+                        ],
                         "x": 110,
                         "y": 325
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Vanilla_Survivor_Garbage",
-                        "x": 110,
-                        "y": 325
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Garbage",
-                        "x": 110,
-                        "y": 325
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Monk_Garbage",
-                        "x": 110,
-                        "y": 330
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Garbage",
-                        "x": 110,
-                        "y": 330
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Garbage",
-                        "x": 110,
-                        "y": 330
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Gourmand_Garbage",
-                        "x": 110,
-                        "y": 330
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Riv_Garbage",
-                        "x": 110,
-                        "y": 330
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Arti_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "arti",
+                            "spearmaster"
+                        ],
                         "x": 85,
                         "y": 420
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Spear_Garbage",
-                        "x": 85,
-                        "y": 420
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Inv_Garbage",
-                        "x": 110,
-                        "y": 330
                     },
                     {
                         "size": 20,
@@ -451,57 +246,18 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Drainage",
+                        "map": "Drainage",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 969,
                         "y": 213
                     },
                     {
-                        "map": "MSC_Monk_Drainage",
-                        "x": 1019,
-                        "y": 414
-                    },
-                    {
-                        "map": "Vanilla_Survivor_Drainage",
-                        "x": 969,
-                        "y": 213
-                    },
-                    {
-                        "map": "MSC_Survivor_Drainage",
-                        "x": 1019,
-                        "y": 414
-                    },
-                    {
-                        "map": "Vanilla_Hunter_Drainage",
-                        "x": 969,
-                        "y": 213
-                    },
-                    {
-                        "map": "MSC_Hunter_Drainage",
-                        "x": 1019,
-                        "y": 414
-                    },
-                    {
-                        "map": "Gourmand_Drainage",
-                        "x": 1019,
-                        "y": 414
-                    },
-                    {
-                        "map": "Arti_Drainage",
-                        "x": 1019,
-                        "y": 414
-                    },
-                    {
-                        "map": "Riv_Drainage",
-                        "x": 1019,
-                        "y": 414
-                    },
-                    {
-                        "map": "Spear_Drainage",
-                        "x": 1019,
-                        "y": 414
-                    },
-                    {
-                        "map": "Inv_Drainage",
+                        "map": "Drainage",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
                         "x": 1019,
                         "y": 414
                     }
@@ -509,7 +265,7 @@
             },
             {
                 "name": "Safari Token",
-                "access_rules": [
+                "visibility_rules": [
                     "MSC"
                 ],
                 "sections": [
@@ -520,42 +276,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Drainage",
-                        "x": 303,
-                        "y": 389
-                    },
-                    {
-                        "map": "MSC_Survivor_Drainage",
-                        "x": 303,
-                        "y": 389
-                    },
-                    {
-                        "map": "MSC_Hunter_Drainage",
-                        "x": 303,
-                        "y": 389
-                    },
-                    {
-                        "map": "Gourmand_Drainage",
-                        "x": 303,
-                        "y": 389
-                    },
-                    {
-                        "map": "Arti_Drainage",
-                        "x": 303,
-                        "y": 389
-                    },
-                    {
-                        "map": "Riv_Drainage",
-                        "x": 303,
-                        "y": 389
-                    },
-                    {
-                        "map": "Spear_Drainage",
-                        "x": 303,
-                        "y": 389
-                    },
-                    {
-                        "map": "Inv_Drainage",
+                        "map": "Drainage",
                         "x": 303,
                         "y": 389
                     }
@@ -571,57 +292,18 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Drainage",
+                        "map": "Drainage",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 574,
                         "y": 325
                     },
                     {
-                        "map": "MSC_Monk_Drainage",
-                        "x": 574,
-                        "y": 526
-                    },
-                    {
-                        "map": "Vanilla_Survivor_Drainage",
-                        "x": 574,
-                        "y": 325
-                    },
-                    {
-                        "map": "MSC_Survivor_Drainage",
-                        "x": 574,
-                        "y": 526
-                    },
-                    {
-                        "map": "Vanilla_Hunter_Drainage",
-                        "x": 574,
-                        "y": 325
-                    },
-                    {
-                        "map": "MSC_Hunter_Drainage",
-                        "x": 574,
-                        "y": 526
-                    },
-                    {
-                        "map": "Gourmand_Drainage",
-                        "x": 574,
-                        "y": 526
-                    },
-                    {
-                        "map": "Arti_Drainage",
-                        "x": 574,
-                        "y": 526
-                    },
-                    {
-                        "map": "Riv_Drainage",
-                        "x": 574,
-                        "y": 526
-                    },
-                    {
-                        "map": "Spear_Drainage",
-                        "x": 574,
-                        "y": 526
-                    },
-                    {
-                        "map": "Inv_Drainage",
+                        "map": "Drainage",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
                         "x": 574,
                         "y": 526
                     }
@@ -637,57 +319,18 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Drainage",
+                        "map": "Drainage",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 475,
                         "y": 109
                     },
                     {
-                        "map": "MSC_Monk_Drainage",
-                        "x": 475,
-                        "y": 310
-                    },
-                    {
-                        "map": "Vanilla_Survivor_Drainage",
-                        "x": 475,
-                        "y": 109
-                    },
-                    {
-                        "map": "MSC_Survivor_Drainage",
-                        "x": 475,
-                        "y": 310
-                    },
-                    {
-                        "map": "Vanilla_Hunter_Drainage",
-                        "x": 475,
-                        "y": 109
-                    },
-                    {
-                        "map": "MSC_Hunter_Drainage",
-                        "x": 475,
-                        "y": 310
-                    },
-                    {
-                        "map": "Gourmand_Drainage",
-                        "x": 475,
-                        "y": 310
-                    },
-                    {
-                        "map": "Arti_Drainage",
-                        "x": 475,
-                        "y": 310
-                    },
-                    {
-                        "map": "Riv_Drainage",
-                        "x": 475,
-                        "y": 310
-                    },
-                    {
-                        "map": "Spear_Drainage",
-                        "x": 475,
-                        "y": 310
-                    },
-                    {
-                        "map": "Inv_Drainage",
+                        "map": "Drainage",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
                         "x": 475,
                         "y": 310
                     }
@@ -703,47 +346,18 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Survivor_Drainage",
+                        "map": "Drainage",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 643,
                         "y": 223
                     },
                     {
-                        "map": "MSC_Survivor_Drainage",
-                        "x": 643,
-                        "y": 424
-                    },
-                    {
-                        "map": "Vanilla_Hunter_Drainage",
-                        "x": 643,
-                        "y": 223
-                    },
-                    {
-                        "map": "MSC_Hunter_Drainage",
-                        "x": 643,
-                        "y": 424
-                    },
-                    {
-                        "map": "Gourmand_Drainage",
-                        "x": 643,
-                        "y": 424
-                    },
-                    {
-                        "map": "Arti_Drainage",
-                        "x": 643,
-                        "y": 424
-                    },
-                    {
-                        "map": "Riv_Drainage",
-                        "x": 643,
-                        "y": 424
-                    },
-                    {
-                        "map": "Spear_Drainage",
-                        "x": 643,
-                        "y": 424
-                    },
-                    {
-                        "map": "Inv_Drainage",
+                        "map": "Drainage",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
                         "x": 643,
                         "y": 424
                     }
@@ -759,57 +373,18 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Drainage",
+                        "map": "Drainage",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 814,
                         "y": 149
                     },
                     {
-                        "map": "MSC_Monk_Drainage",
-                        "x": 864,
-                        "y": 350
-                    },
-                    {
-                        "map": "Vanilla_Survivor_Drainage",
-                        "x": 814,
-                        "y": 149
-                    },
-                    {
-                        "map": "MSC_Survivor_Drainage",
-                        "x": 864,
-                        "y": 350
-                    },
-                    {
-                        "map": "Vanilla_Hunter_Drainage",
-                        "x": 814,
-                        "y": 149
-                    },
-                    {
-                        "map": "MSC_Hunter_Drainage",
-                        "x": 864,
-                        "y": 350
-                    },
-                    {
-                        "map": "Gourmand_Drainage",
-                        "x": 864,
-                        "y": 350
-                    },
-                    {
-                        "map": "Arti_Drainage",
-                        "x": 864,
-                        "y": 350
-                    },
-                    {
-                        "map": "Riv_Drainage",
-                        "x": 864,
-                        "y": 350
-                    },
-                    {
-                        "map": "Spear_Drainage",
-                        "x": 864,
-                        "y": 350
-                    },
-                    {
-                        "map": "Inv_Drainage",
+                        "map": "Drainage",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
                         "x": 864,
                         "y": 350
                     }
@@ -825,57 +400,18 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Drainage",
+                        "map": "Drainage",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 448,
                         "y": 322
                     },
                     {
-                        "map": "MSC_Monk_Drainage",
-                        "x": 448,
-                        "y": 523
-                    },
-                    {
-                        "map": "Vanilla_Survivor_Drainage",
-                        "x": 448,
-                        "y": 322
-                    },
-                    {
-                        "map": "MSC_Survivor_Drainage",
-                        "x": 448,
-                        "y": 523
-                    },
-                    {
-                        "map": "Vanilla_Hunter_Drainage",
-                        "x": 448,
-                        "y": 322
-                    },
-                    {
-                        "map": "MSC_Hunter_Drainage",
-                        "x": 448,
-                        "y": 523
-                    },
-                    {
-                        "map": "Gourmand_Drainage",
-                        "x": 448,
-                        "y": 523
-                    },
-                    {
-                        "map": "Arti_Drainage",
-                        "x": 448,
-                        "y": 523
-                    },
-                    {
-                        "map": "Riv_Drainage",
-                        "x": 448,
-                        "y": 523
-                    },
-                    {
-                        "map": "Spear_Drainage",
-                        "x": 448,
-                        "y": 523
-                    },
-                    {
-                        "map": "Inv_Drainage",
+                        "map": "Drainage",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
                         "x": 448,
                         "y": 523
                     }
@@ -891,47 +427,18 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Drainage",
+                        "map": "Drainage",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 320,
                         "y": 274
                     },
                     {
-                        "map": "MSC_Monk_Drainage",
-                        "x": 320,
-                        "y": 475
-                    },
-                    {
-                        "map": "Vanilla_Survivor_Drainage",
-                        "x": 320,
-                        "y": 274
-                    },
-                    {
-                        "map": "MSC_Survivor_Drainage",
-                        "x": 320,
-                        "y": 475
-                    },
-                    {
-                        "map": "Vanilla_Hunter_Drainage",
-                        "x": 320,
-                        "y": 274
-                    },
-                    {
-                        "map": "MSC_Hunter_Drainage",
-                        "x": 320,
-                        "y": 475
-                    },
-                    {
-                        "map": "Arti_Drainage",
-                        "x": 320,
-                        "y": 475
-                    },
-                    {
-                        "map": "Spear_Drainage",
-                        "x": 320,
-                        "y": 475
-                    },
-                    {
-                        "map": "Inv_Drainage",
+                        "map": "Drainage",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
                         "x": 320,
                         "y": 475
                     }
@@ -939,7 +446,7 @@
             },
             {
                 "name": "Chatlog",
-                "access_rules": [
+                "visibility_rules": [
                     "spearmaster"
                 ],
                 "sections": [
@@ -950,7 +457,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Spear_Drainage",
+                        "map": "Drainage",
                         "x": 364,
                         "y": 275
                     }
@@ -958,7 +465,7 @@
             },
             {
                 "name": "Broadcast",
-                "access_rules": [
+                "visibility_rules": [
                     "spearmaster"
                 ],
                 "sections": [
@@ -969,7 +476,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Spear_Drainage",
+                        "map": "Drainage",
                         "x": 686,
                         "y": 350
                     }
@@ -997,42 +504,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Drainage",
-                        "x": 435,
-                        "y": 352
-                    },
-                    {
-                        "map": "MSC_Survivor_Drainage",
-                        "x": 435,
-                        "y": 352
-                    },
-                    {
-                        "map": "MSC_Hunter_Drainage",
-                        "x": 435,
-                        "y": 352
-                    },
-                    {
-                        "map": "Gourmand_Drainage",
-                        "x": 435,
-                        "y": 352
-                    },
-                    {
-                        "map": "Arti_Drainage",
-                        "x": 435,
-                        "y": 352
-                    },
-                    {
-                        "map": "Riv_Drainage",
-                        "x": 435,
-                        "y": 352
-                    },
-                    {
-                        "map": "Spear_Drainage",
-                        "x": 435,
-                        "y": 352
-                    },
-                    {
-                        "map": "Inv_Drainage",
+                        "map": "Drainage",
                         "x": 435,
                         "y": 352
                     }
@@ -1047,42 +519,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Drainage",
-                        "x": 483,
-                        "y": 523
-                    },
-                    {
-                        "map": "MSC_Survivor_Drainage",
-                        "x": 483,
-                        "y": 523
-                    },
-                    {
-                        "map": "MSC_Hunter_Drainage",
-                        "x": 483,
-                        "y": 523
-                    },
-                    {
-                        "map": "Gourmand_Drainage",
-                        "x": 483,
-                        "y": 523
-                    },
-                    {
-                        "map": "Arti_Drainage",
-                        "x": 483,
-                        "y": 523
-                    },
-                    {
-                        "map": "Riv_Drainage",
-                        "x": 483,
-                        "y": 523
-                    },
-                    {
-                        "map": "Spear_Drainage",
-                        "x": 483,
-                        "y": 523
-                    },
-                    {
-                        "map": "Inv_Drainage",
+                        "map": "Drainage",
                         "x": 483,
                         "y": 523
                     }
@@ -1097,42 +534,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Drainage",
-                        "x": 190,
-                        "y": 406
-                    },
-                    {
-                        "map": "MSC_Survivor_Drainage",
-                        "x": 190,
-                        "y": 406
-                    },
-                    {
-                        "map": "MSC_Hunter_Drainage",
-                        "x": 190,
-                        "y": 406
-                    },
-                    {
-                        "map": "Gourmand_Drainage",
-                        "x": 190,
-                        "y": 406
-                    },
-                    {
-                        "map": "Arti_Drainage",
-                        "x": 190,
-                        "y": 406
-                    },
-                    {
-                        "map": "Riv_Drainage",
-                        "x": 190,
-                        "y": 406
-                    },
-                    {
-                        "map": "Spear_Drainage",
-                        "x": 190,
-                        "y": 406
-                    },
-                    {
-                        "map": "Inv_Drainage",
+                        "map": "Drainage",
                         "x": 190,
                         "y": 406
                     }
@@ -1147,42 +549,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Drainage",
-                        "x": 641,
-                        "y": 276
-                    },
-                    {
-                        "map": "MSC_Survivor_Drainage",
-                        "x": 641,
-                        "y": 276
-                    },
-                    {
-                        "map": "MSC_Hunter_Drainage",
-                        "x": 641,
-                        "y": 276
-                    },
-                    {
-                        "map": "Gourmand_Drainage",
-                        "x": 641,
-                        "y": 276
-                    },
-                    {
-                        "map": "Arti_Drainage",
-                        "x": 641,
-                        "y": 276
-                    },
-                    {
-                        "map": "Riv_Drainage",
-                        "x": 641,
-                        "y": 276
-                    },
-                    {
-                        "map": "Spear_Drainage",
-                        "x": 641,
-                        "y": 276
-                    },
-                    {
-                        "map": "Inv_Drainage",
+                        "map": "Drainage",
                         "x": 641,
                         "y": 276
                     }
@@ -1210,47 +577,18 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Drainage",
+                        "map": "Drainage",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 398,
                         "y": 186
                     },
                     {
-                        "map": "Vanilla_Survivor_Drainage",
-                        "x": 398,
-                        "y": 186
-                    },
-                    {
-                        "map": "MSC_Monk_Drainage",
-                        "x": 398,
-                        "y": 387
-                    },
-                    {
-                        "map": "MSC_Survivor_Drainage",
-                        "x": 398,
-                        "y": 387
-                    },
-                    {
-                        "map": "Gourmand_Drainage",
-                        "x": 398,
-                        "y": 387
-                    },
-                    {
-                        "map": "Arti_Drainage",
-                        "x": 398,
-                        "y": 387
-                    },
-                    {
-                        "map": "Riv_Drainage",
-                        "x": 398,
-                        "y": 387
-                    },
-                    {
-                        "map": "Spear_Drainage",
-                        "x": 398,
-                        "y": 387
-                    },
-                    {
-                        "map": "Inv_Drainage",
+                        "map": "Drainage",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
                         "x": 398,
                         "y": 387
                     }
@@ -1265,47 +603,18 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Drainage",
+                        "map": "Drainage",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 294,
                         "y": 124
                     },
                     {
-                        "map": "Vanilla_Survivor_Drainage",
-                        "x": 294,
-                        "y": 124
-                    },
-                    {
-                        "map": "MSC_Monk_Drainage",
-                        "x": 294,
-                        "y": 327
-                    },
-                    {
-                        "map": "MSC_Survivor_Drainage",
-                        "x": 294,
-                        "y": 327
-                    },
-                    {
-                        "map": "Gourmand_Drainage",
-                        "x": 294,
-                        "y": 327
-                    },
-                    {
-                        "map": "Arti_Drainage",
-                        "x": 294,
-                        "y": 327
-                    },
-                    {
-                        "map": "Riv_Drainage",
-                        "x": 294,
-                        "y": 327
-                    },
-                    {
-                        "map": "Spear_Drainage",
-                        "x": 294,
-                        "y": 327
-                    },
-                    {
-                        "map": "Inv_Drainage",
+                        "map": "Drainage",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
                         "x": 294,
                         "y": 327
                     }
@@ -1320,47 +629,18 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Drainage",
+                        "map": "Drainage",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 650,
                         "y": 144
                     },
                     {
-                        "map": "Vanilla_Survivor_Drainage",
-                        "x": 650,
-                        "y": 144
-                    },
-                    {
-                        "map": "MSC_Monk_Drainage",
-                        "x": 650,
-                        "y": 345
-                    },
-                    {
-                        "map": "MSC_Survivor_Drainage",
-                        "x": 650,
-                        "y": 345
-                    },
-                    {
-                        "map": "Gourmand_Drainage",
-                        "x": 650,
-                        "y": 345
-                    },
-                    {
-                        "map": "Arti_Drainage",
-                        "x": 650,
-                        "y": 345
-                    },
-                    {
-                        "map": "Riv_Drainage",
-                        "x": 650,
-                        "y": 345
-                    },
-                    {
-                        "map": "Spear_Drainage",
-                        "x": 650,
-                        "y": 345
-                    },
-                    {
-                        "map": "Inv_Drainage",
+                        "map": "Drainage",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
                         "x": 650,
                         "y": 345
                     }
@@ -1368,9 +648,6 @@
             },
             {
                 "name": "Riv Start Flower",
-                "access_rules": [
-                    "MSC"
-                ],
                 "visibility_rules": [
                     "MSC"
                 ],
@@ -1381,37 +658,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Drainage",
-                        "x": 626,
-                        "y": 279
-                    },
-                    {
-                        "map": "MSC_Survivor_Drainage",
-                        "x": 626,
-                        "y": 279
-                    },
-                    {
-                        "map": "Gourmand_Drainage",
-                        "x": 626,
-                        "y": 279
-                    },
-                    {
-                        "map": "Arti_Drainage",
-                        "x": 626,
-                        "y": 279
-                    },
-                    {
-                        "map": "Riv_Drainage",
-                        "x": 626,
-                        "y": 279
-                    },
-                    {
-                        "map": "Spear_Drainage",
-                        "x": 626,
-                        "y": 279
-                    },
-                    {
-                        "map": "Inv_Drainage",
+                        "map": "Drainage",
                         "x": 626,
                         "y": 279
                     }
@@ -1440,67 +687,19 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Drainage",
+                        "map": "Drainage",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 368,
                         "y": 201
                     },
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Drainage",
-                        "x": 368,
-                        "y": 402
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Survivor_Drainage",
-                        "x": 368,
-                        "y": 201
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Drainage",
-                        "x": 368,
-                        "y": 402
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Drainage",
-                        "x": 368,
-                        "y": 201
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Drainage",
-                        "x": 368,
-                        "y": 402
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Drainage",
-                        "x": 368,
-                        "y": 402
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Drainage",
-                        "x": 368,
-                        "y": 402
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Drainage",
-                        "x": 368,
-                        "y": 402
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Drainage",
-                        "x": 368,
-                        "y": 402
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Drainage",
+                        "map": "Drainage",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
                         "x": 368,
                         "y": 402
                     }
@@ -1516,67 +715,19 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Drainage",
+                        "map": "Drainage",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 799,
                         "y": 199
                     },
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Drainage",
-                        "x": 849,
-                        "y": 400
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Survivor_Drainage",
-                        "x": 799,
-                        "y": 199
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Drainage",
-                        "x": 849,
-                        "y": 400
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Drainage",
-                        "x": 799,
-                        "y": 199
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Drainage",
-                        "x": 849,
-                        "y": 400
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Drainage",
-                        "x": 849,
-                        "y": 400
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Drainage",
-                        "x": 849,
-                        "y": 400
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Drainage",
-                        "x": 849,
-                        "y": 400
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Drainage",
-                        "x": 849,
-                        "y": 400
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Drainage",
+                        "map": "Drainage",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
                         "x": 849,
                         "y": 400
                     }
@@ -1592,67 +743,19 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Drainage",
+                        "map": "Drainage",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 152,
                         "y": 377
                     },
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Drainage",
-                        "x": 152,
-                        "y": 578
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Survivor_Drainage",
-                        "x": 152,
-                        "y": 377
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Drainage",
-                        "x": 152,
-                        "y": 578
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Drainage",
-                        "x": 152,
-                        "y": 377
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Drainage",
-                        "x": 152,
-                        "y": 578
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Drainage",
-                        "x": 152,
-                        "y": 578
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Drainage",
-                        "x": 152,
-                        "y": 578
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Drainage",
-                        "x": 152,
-                        "y": 578
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Drainage",
-                        "x": 152,
-                        "y": 578
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Drainage",
+                        "map": "Drainage",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
                         "x": 152,
                         "y": 578
                     }
@@ -1668,67 +771,19 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Drainage",
+                        "map": "Drainage",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 559,
                         "y": 148
                     },
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Drainage",
-                        "x": 559,
-                        "y": 349
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Survivor_Drainage",
-                        "x": 559,
-                        "y": 148
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Drainage",
-                        "x": 559,
-                        "y": 349
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Drainage",
-                        "x": 559,
-                        "y": 148
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Drainage",
-                        "x": 559,
-                        "y": 349
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Drainage",
-                        "x": 559,
-                        "y": 349
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Drainage",
-                        "x": 559,
-                        "y": 349
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Drainage",
-                        "x": 559,
-                        "y": 349
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Drainage",
-                        "x": 559,
-                        "y": 349
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Drainage",
+                        "map": "Drainage",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
                         "x": 559,
                         "y": 349
                     }

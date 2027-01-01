@@ -1,0 +1,92 @@
+[
+    {
+        "name": "Farm_Arrays",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Downpour/Saint/Desolate_Fields.png"
+    },
+    {
+        "name": "Pipeyard",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Downpour/Saint/Barren_Conduits.png"
+    },
+    {
+        "name": "Shoreline",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Downpour/Saint/Frigid_Coast.png"
+    },
+    {
+        "name": "Garbage",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Downpour/Saint/Glacial_Wasteland.png"
+    },
+    {
+        "name": "Industrial",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Downpour/Saint/Icy_Monument.png"
+    },
+    {
+        "name": "Subterranean",
+        "location_size": 25,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Downpour/Saint/Primordial_Underground.png"
+    },
+    {
+        "name": "Rubicon",
+        "location_size": 25,
+        "location_border_thickness": 4,
+        "img": "images/maps/Downpour/Saint/Rubicon.png"
+    },
+    {
+        "name": "Silent_Construct",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Downpour/Saint/Silent_Construct.png"
+    },
+    {
+        "name": "Chimney",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Downpour/Saint/Solitary_Towers.png"
+    },
+    {
+        "name": "Submerged",
+        "location_size": 25,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Downpour/Saint/Submerged_Superstructure.png"
+    },
+    {
+        "name": "Outskirts",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Downpour/Saint/Suburban_Drifts.png"
+    },
+    {
+        "name": "Undergrowth",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Downpour/Saint/Undergrowth.png"
+    },
+    {
+        "name": "Sky_Islands",
+        "location_size": 20,
+        "location_border_thickness": 4,
+        "location_shape": "diamond",
+        "img": "images/maps/Downpour/Saint/Windswept_Spires.png"
+    }
+]
