@@ -160,28 +160,7 @@
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "MSC_Monk_Subterranean",
-                        "x": 275,
-                        "y": 325
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Subterranean",
-                        "x": 275,
-                        "y": 325
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Subterranean",
-                        "x": 275,
-                        "y": 325
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Gourmand_Subterranean",
+                        "map": "Subterranean",
                         "x": 275,
                         "y": 325
                     },
@@ -204,17 +183,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Outer_Expanse",
-                        "x": 1102,
-                        "y": 479
-                    },
-                    {
-                        "map": "MSC_Survivor_Outer_Expanse",
-                        "x": 1102,
-                        "y": 479
-                    },
-                    {
-                        "map": "Gourmand_Outer_Expanse",
+                        "map": "Outer_Expanse",
                         "x": 1102,
                         "y": 479
                     }
@@ -230,17 +199,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Outer_Expanse",
-                        "x": 613,
-                        "y": 182
-                    },
-                    {
-                        "map": "MSC_Survivor_Outer_Expanse",
-                        "x": 613,
-                        "y": 182
-                    },
-                    {
-                        "map": "Gourmand_Outer_Expanse",
+                        "map": "Outer_Expanse",
                         "x": 613,
                         "y": 182
                     }
@@ -259,7 +218,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Gourmand_Outer_Expanse",
+                        "map": "Outer_Expanse",
                         "x": 543,
                         "y": 492
                     }
@@ -275,17 +234,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Outer_Expanse",
-                        "x": 2719,
-                        "y": 75
-                    },
-                    {
-                        "map": "MSC_Survivor_Outer_Expanse",
-                        "x": 2719,
-                        "y": 75
-                    },
-                    {
-                        "map": "Gourmand_Outer_Expanse",
+                        "map": "Outer_Expanse",
                         "x": 2719,
                         "y": 75
                     }
@@ -301,17 +250,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Outer_Expanse",
-                        "x": 2238,
-                        "y": 309
-                    },
-                    {
-                        "map": "MSC_Survivor_Outer_Expanse",
-                        "x": 2238,
-                        "y": 309
-                    },
-                    {
-                        "map": "Gourmand_Outer_Expanse",
+                        "map": "Outer_Expanse",
                         "x": 2238,
                         "y": 309
                     }
@@ -327,17 +266,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Outer_Expanse",
-                        "x": 1914,
-                        "y": 360
-                    },
-                    {
-                        "map": "MSC_Survivor_Outer_Expanse",
-                        "x": 1914,
-                        "y": 360
-                    },
-                    {
-                        "map": "Gourmand_Outer_Expanse",
+                        "map": "Outer_Expanse",
                         "x": 1914,
                         "y": 360
                     }
@@ -345,7 +274,7 @@
             },
             {
                 "name": "JungleLeech Token",
-                "access_rules": [
+                "visibility_rules": [
                     "survivor",
                     "gourmand"
                 ],
@@ -357,12 +286,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Survivor_Outer_Expanse",
-                        "x": 1193,
-                        "y": 426
-                    },
-                    {
-                        "map": "Gourmand_Outer_Expanse",
+                        "map": "Outer_Expanse",
                         "x": 1193,
                         "y": 426
                     }
@@ -378,17 +302,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Outer_Expanse",
-                        "x": 1396,
-                        "y": 550
-                    },
-                    {
-                        "map": "MSC_Survivor_Outer_Expanse",
-                        "x": 1396,
-                        "y": 550
-                    },
-                    {
-                        "map": "Gourmand_Outer_Expanse",
+                        "map": "Outer_Expanse",
                         "x": 1396,
                         "y": 550
                     }
@@ -396,7 +310,7 @@
             },
             {
                 "name": "Slugpup Token",
-                "access_rules": [
+                "visibility_rules": [
                     "survivor",
                     "monk"
                 ],
@@ -408,12 +322,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Outer_Expanse",
-                        "x": 2812,
-                        "y": 619
-                    },
-                    {
-                        "map": "MSC_Survivor_Outer_Expanse",
+                        "map": "Outer_Expanse",
                         "x": 2812,
                         "y": 619
                     }
@@ -441,17 +350,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Outer_Expanse",
-                        "x": 3514,
-                        "y": 175
-                    },
-                    {
-                        "map": "MSC_Survivor_Outer_Expanse",
-                        "x": 3514,
-                        "y": 175
-                    },
-                    {
-                        "map": "Gourmand_Outer_Expanse",
+                        "map": "Outer_Expanse",
                         "x": 3514,
                         "y": 175
                     }
@@ -466,17 +365,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Outer_Expanse",
-                        "x": 3392,
-                        "y": 258
-                    },
-                    {
-                        "map": "MSC_Survivor_Outer_Expanse",
-                        "x": 3392,
-                        "y": 258
-                    },
-                    {
-                        "map": "Gourmand_Outer_Expanse",
+                        "map": "Outer_Expanse",
                         "x": 3392,
                         "y": 258
                     }
@@ -491,17 +380,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Outer_Expanse",
-                        "x": 3014,
-                        "y": 130
-                    },
-                    {
-                        "map": "MSC_Survivor_Outer_Expanse",
-                        "x": 3014,
-                        "y": 130
-                    },
-                    {
-                        "map": "Gourmand_Outer_Expanse",
+                        "map": "Outer_Expanse",
                         "x": 3014,
                         "y": 130
                     }
@@ -516,17 +395,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Outer_Expanse",
-                        "x": 3213,
-                        "y": 433
-                    },
-                    {
-                        "map": "MSC_Survivor_Outer_Expanse",
-                        "x": 3213,
-                        "y": 433
-                    },
-                    {
-                        "map": "Gourmand_Outer_Expanse",
+                        "map": "Outer_Expanse",
                         "x": 3213,
                         "y": 433
                     }
@@ -541,17 +410,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Outer_Expanse",
-                        "x": 2577,
-                        "y": 496
-                    },
-                    {
-                        "map": "MSC_Survivor_Outer_Expanse",
-                        "x": 2577,
-                        "y": 496
-                    },
-                    {
-                        "map": "Gourmand_Outer_Expanse",
+                        "map": "Outer_Expanse",
                         "x": 2577,
                         "y": 496
                     }
@@ -566,17 +425,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Outer_Expanse",
-                        "x": 2544,
-                        "y": 351
-                    },
-                    {
-                        "map": "MSC_Survivor_Outer_Expanse",
-                        "x": 2544,
-                        "y": 351
-                    },
-                    {
-                        "map": "Gourmand_Outer_Expanse",
+                        "map": "Outer_Expanse",
                         "x": 2544,
                         "y": 351
                     }
@@ -591,17 +440,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Outer_Expanse",
-                        "x": 2484,
-                        "y": 172
-                    },
-                    {
-                        "map": "MSC_Survivor_Outer_Expanse",
-                        "x": 2484,
-                        "y": 172
-                    },
-                    {
-                        "map": "Gourmand_Outer_Expanse",
+                        "map": "Outer_Expanse",
                         "x": 2484,
                         "y": 172
                     }
@@ -616,17 +455,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Outer_Expanse",
-                        "x": 2588,
-                        "y": 521
-                    },
-                    {
-                        "map": "MSC_Survivor_Outer_Expanse",
-                        "x": 2588,
-                        "y": 521
-                    },
-                    {
-                        "map": "Gourmand_Outer_Expanse",
+                        "map": "Outer_Expanse",
                         "x": 2588,
                         "y": 521
                     }
@@ -641,17 +470,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Outer_Expanse",
-                        "x": 2013,
-                        "y": 494
-                    },
-                    {
-                        "map": "MSC_Survivor_Outer_Expanse",
-                        "x": 2013,
-                        "y": 494
-                    },
-                    {
-                        "map": "Gourmand_Outer_Expanse",
+                        "map": "Outer_Expanse",
                         "x": 2013,
                         "y": 494
                     }
@@ -666,17 +485,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Outer_Expanse",
-                        "x": 2144,
-                        "y": 399
-                    },
-                    {
-                        "map": "MSC_Survivor_Outer_Expanse",
-                        "x": 2144,
-                        "y": 399
-                    },
-                    {
-                        "map": "Gourmand_Outer_Expanse",
+                        "map": "Outer_Expanse",
                         "x": 2144,
                         "y": 399
                     }
@@ -691,17 +500,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Outer_Expanse",
-                        "x": 1811,
-                        "y": 357
-                    },
-                    {
-                        "map": "MSC_Survivor_Outer_Expanse",
-                        "x": 1811,
-                        "y": 357
-                    },
-                    {
-                        "map": "Gourmand_Outer_Expanse",
+                        "map": "Outer_Expanse",
                         "x": 1811,
                         "y": 357
                     }
@@ -716,17 +515,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Outer_Expanse",
-                        "x": 1276,
-                        "y": 534
-                    },
-                    {
-                        "map": "MSC_Survivor_Outer_Expanse",
-                        "x": 1276,
-                        "y": 534
-                    },
-                    {
-                        "map": "Gourmand_Outer_Expanse",
+                        "map": "Outer_Expanse",
                         "x": 1276,
                         "y": 534
                     }
@@ -741,17 +530,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Outer_Expanse",
-                        "x": 524,
-                        "y": 339
-                    },
-                    {
-                        "map": "MSC_Survivor_Outer_Expanse",
-                        "x": 524,
-                        "y": 339
-                    },
-                    {
-                        "map": "Gourmand_Outer_Expanse",
+                        "map": "Outer_Expanse",
                         "x": 524,
                         "y": 339
                     }
@@ -766,17 +545,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Outer_Expanse",
-                        "x": 2845,
-                        "y": 668
-                    },
-                    {
-                        "map": "MSC_Survivor_Outer_Expanse",
-                        "x": 2845,
-                        "y": 668
-                    },
-                    {
-                        "map": "Gourmand_Outer_Expanse",
+                        "map": "Outer_Expanse",
                         "x": 2845,
                         "y": 668
                     }
@@ -804,17 +573,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Outer_Expanse",
-                        "x": 2412,
-                        "y": 587
-                    },
-                    {
-                        "map": "MSC_Survivor_Outer_Expanse",
-                        "x": 2412,
-                        "y": 587
-                    },
-                    {
-                        "map": "Gourmand_Outer_Expanse",
+                        "map": "Outer_Expanse",
                         "x": 2412,
                         "y": 587
                     }
@@ -843,19 +602,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Outer_Expanse",
-                        "x": 3494,
-                        "y": 196
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Outer_Expanse",
-                        "x": 3494,
-                        "y": 196
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Outer_Expanse",
+                        "map": "Outer_Expanse",
                         "x": 3494,
                         "y": 196
                     }
@@ -871,19 +618,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Outer_Expanse",
-                        "x": 2727,
-                        "y": 604
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Outer_Expanse",
-                        "x": 2727,
-                        "y": 604
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Outer_Expanse",
+                        "map": "Outer_Expanse",
                         "x": 2727,
                         "y": 604
                     }
@@ -899,19 +634,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Outer_Expanse",
-                        "x": 2682,
-                        "y": 86
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Outer_Expanse",
-                        "x": 2682,
-                        "y": 86
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Outer_Expanse",
+                        "map": "Outer_Expanse",
                         "x": 2682,
                         "y": 86
                     }
@@ -931,13 +654,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "MSC_Survivor_Outer_Expanse",
-                        "x": 1389,
-                        "y": 584
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Outer_Expanse",
+                        "map": "Outer_Expanse",
                         "x": 1389,
                         "y": 584
                     }
@@ -953,19 +670,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Outer_Expanse",
-                        "x": 2005,
-                        "y": 616
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Outer_Expanse",
-                        "x": 2005,
-                        "y": 616
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Outer_Expanse",
+                        "map": "Outer_Expanse",
                         "x": 2005,
                         "y": 616
                     }
@@ -981,19 +686,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Outer_Expanse",
-                        "x": 2024,
-                        "y": 396
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Outer_Expanse",
-                        "x": 2024,
-                        "y": 396
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Outer_Expanse",
+                        "map": "Outer_Expanse",
                         "x": 2024,
                         "y": 396
                     }
@@ -1009,19 +702,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Outer_Expanse",
-                        "x": 546,
-                        "y": 286
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Outer_Expanse",
-                        "x": 546,
-                        "y": 286
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Outer_Expanse",
+                        "map": "Outer_Expanse",
                         "x": 546,
                         "y": 286
                     }

@@ -135,7 +135,7 @@
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Arti_Exterior",
+                        "map": "Exterior",
                         "x": 261,
                         "y": 171
                     },
@@ -158,7 +158,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Arti_Metropolis",
+                        "map": "Metropolis",
                         "x": 1400,
                         "y": 60
                     }
@@ -174,7 +174,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Arti_Metropolis",
+                        "map": "Metropolis",
                         "x": 1498,
                         "y": 986
                     }
@@ -190,7 +190,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Arti_Metropolis",
+                        "map": "Metropolis",
                         "x": 1277,
                         "y": 1151
                     }
@@ -206,7 +206,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Arti_Metropolis",
+                        "map": "Metropolis",
                         "x": 2406,
                         "y": 1186
                     }
@@ -223,7 +223,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Arti_Metropolis",
+                        "map": "Metropolis",
                         "x": 1123,
                         "y": 1108
                     }
@@ -240,7 +240,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Arti_Metropolis",
+                        "map": "Metropolis",
                         "x": 1720,
                         "y": 982
                     }
@@ -256,7 +256,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Arti_Metropolis",
+                        "map": "Metropolis",
                         "x": 819,
                         "y": 1011
                     }
@@ -272,7 +272,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Arti_Metropolis",
+                        "map": "Metropolis",
                         "x": 2419,
                         "y": 727
                     }
@@ -296,7 +296,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Arti_Metropolis",
+                        "map": "Metropolis",
                         "x": 2151,
                         "y": 525
                     }
@@ -324,7 +324,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Arti_Metropolis",
+                        "map": "Metropolis",
                         "x": 536,
                         "y": 1058
                     }
@@ -339,7 +339,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Arti_Metropolis",
+                        "map": "Metropolis",
                         "x": 1057,
                         "y": 952
                     }
@@ -354,7 +354,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Arti_Metropolis",
+                        "map": "Metropolis",
                         "x": 1419,
                         "y": 523
                     }
@@ -369,7 +369,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Arti_Metropolis",
+                        "map": "Metropolis",
                         "x": 1381,
                         "y": 324
                     }
@@ -384,7 +384,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Arti_Metropolis",
+                        "map": "Metropolis",
                         "x": 1493,
                         "y": 1023
                     }
@@ -399,7 +399,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Arti_Metropolis",
+                        "map": "Metropolis",
                         "x": 1588,
                         "y": 1039
                     }
@@ -414,7 +414,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Arti_Metropolis",
+                        "map": "Metropolis",
                         "x": 1625,
                         "y": 1116
                     }
@@ -429,7 +429,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Arti_Metropolis",
+                        "map": "Metropolis",
                         "x": 2686,
                         "y": 907
                     }
@@ -457,7 +457,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Arti_Metropolis",
+                        "map": "Metropolis",
                         "x": 1371,
                         "y": 913
                     }
@@ -486,7 +486,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Arti_Metropolis",
+                        "map": "Metropolis",
                         "x": 1497,
                         "y": 1063
                     }
@@ -502,7 +502,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Arti_Metropolis",
+                        "map": "Metropolis",
                         "x": 2120,
                         "y": 734
                     }
@@ -518,7 +518,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Arti_Metropolis",
+                        "map": "Metropolis",
                         "x": 2923,
                         "y": 598
                     }
@@ -534,7 +534,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Arti_Metropolis",
+                        "map": "Metropolis",
                         "x": 2265,
                         "y": 1082
                     }
@@ -550,7 +550,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Arti_Metropolis",
+                        "map": "Metropolis",
                         "x": 1915,
                         "y": 1240
                     }
@@ -566,7 +566,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Arti_Metropolis",
+                        "map": "Metropolis",
                         "x": 1241,
                         "y": 1030
                     }
@@ -582,7 +582,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Arti_Metropolis",
+                        "map": "Metropolis",
                         "x": 394,
                         "y": 995
                     }
@@ -598,7 +598,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Arti_Metropolis",
+                        "map": "Metropolis",
                         "x": 1098,
                         "y": 1248
                     }
@@ -614,7 +614,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Arti_Metropolis",
+                        "map": "Metropolis",
                         "x": 1093,
                         "y": 999
                     }

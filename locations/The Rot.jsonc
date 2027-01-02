@@ -141,14 +141,14 @@
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Riv_Exterior",
+                        "map": "Exterior",
                         "x": 950,
                         "y": 125
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Riv_Exterior",
+                        "map": "Exterior",
                         "x": 1650,
                         "y": 800
                     },
@@ -171,7 +171,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Riv_Rot",
+                        "map": "Five_Pebbles",
                         "x": 379,
                         "y": 876
                     }
@@ -187,7 +187,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Riv_Rot",
+                        "map": "Five_Pebbles",
                         "x": 254,
                         "y": 953
                     }
@@ -203,7 +203,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Riv_Rot",
+                        "map": "Five_Pebbles",
                         "x": 1128,
                         "y": 511
                     }
@@ -219,7 +219,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Riv_Rot",
+                        "map": "Five_Pebbles",
                         "x": 816,
                         "y": 355
                     }
@@ -235,7 +235,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Riv_Rot",
+                        "map": "Five_Pebbles",
                         "x": 120,
                         "y": 1076
                     }
@@ -251,7 +251,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Riv_Rot",
+                        "map": "Five_Pebbles",
                         "x": 1251,
                         "y": 904
                     }
@@ -279,7 +279,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Riv_Rot",
+                        "map": "Five_Pebbles",
                         "x": 260,
                         "y": 974
                     }
@@ -294,7 +294,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Riv_Rot",
+                        "map": "Five_Pebbles",
                         "x": 829,
                         "y": 1387
                     }
@@ -309,7 +309,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Riv_Rot",
+                        "map": "Five_Pebbles",
                         "x": 1196,
                         "y": 1152
                     }
@@ -324,7 +324,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Riv_Rot",
+                        "map": "Five_Pebbles",
                         "x": 689,
                         "y": 1157
                     }
@@ -339,7 +339,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Riv_Rot",
+                        "map": "Five_Pebbles",
                         "x": 846,
                         "y": 1062
                     }
@@ -354,7 +354,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Riv_Rot",
+                        "map": "Five_Pebbles",
                         "x": 694,
                         "y": 792
                     }
@@ -369,7 +369,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Riv_Rot",
+                        "map": "Five_Pebbles",
                         "x": 439,
                         "y": 896
                     }
@@ -384,7 +384,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Riv_Rot",
+                        "map": "Five_Pebbles",
                         "x": 1062,
                         "y": 838
                     }
@@ -399,7 +399,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Riv_Rot",
+                        "map": "Five_Pebbles",
                         "x": 1171,
                         "y": 791
                     }
@@ -414,7 +414,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Riv_Rot",
+                        "map": "Five_Pebbles",
                         "x": 1239,
                         "y": 1162
                     }
@@ -429,7 +429,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Riv_Rot",
+                        "map": "Five_Pebbles",
                         "x": 835,
                         "y": 600
                     }
@@ -458,7 +458,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Riv_Rot",
+                        "map": "Five_Pebbles",
                         "x": 871,
                         "y": 1464
                     }
@@ -477,7 +477,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Riv_Rot",
+                        "map": "Five_Pebbles",
                         "x": 291,
                         "y": 1148
                     }
@@ -496,7 +496,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Riv_Rot",
+                        "map": "Five_Pebbles",
                         "x": 1137,
                         "y": 1157
                     }
@@ -515,7 +515,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Riv_Rot",
+                        "map": "Five_Pebbles",
                         "x": 625,
                         "y": 116
                     }
@@ -534,7 +534,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Riv_Rot",
+                        "map": "Five_Pebbles",
                         "x": 254,
                         "y": 690
                     }
@@ -553,7 +553,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Riv_Rot",
+                        "map": "Five_Pebbles",
                         "x": 646,
                         "y": 1061
                     }
@@ -572,7 +572,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Riv_Rot",
+                        "map": "Five_Pebbles",
                         "x": 704,
                         "y": 961
                     }
@@ -591,7 +591,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Riv_Rot",
+                        "map": "Five_Pebbles",
                         "x": 1016,
                         "y": 886
                     }
@@ -610,7 +610,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Riv_Rot",
+                        "map": "Five_Pebbles",
                         "x": 853,
                         "y": 672
                     }

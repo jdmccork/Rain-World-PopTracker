@@ -94,7 +94,7 @@
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Saint_Subterranean",
+                        "map": "Subterranean",
                         "x": 915,
                         "y": 960
                     },
@@ -119,7 +119,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Rubicon",
+                        "map": "Rubicon",
                         "x": 1416,
                         "y": 648
                     }
@@ -137,7 +137,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Rubicon",
+                        "map": "Rubicon",
                         "x": 836,
                         "y": 1360
                     }
@@ -155,7 +155,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Rubicon",
+                        "map": "Rubicon",
                         "x": 1487,
                         "y": 884
                     }
@@ -173,7 +173,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Rubicon",
+                        "map": "Rubicon",
                         "x": 182,
                         "y": 839
                     }
@@ -191,7 +191,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Rubicon",
+                        "map": "Rubicon",
                         "x": 827,
                         "y": 646
                     }
@@ -209,7 +209,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Rubicon",
+                        "map": "Rubicon",
                         "x": 99,
                         "y": 564
                     }
@@ -227,7 +227,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Rubicon",
+                        "map": "Rubicon",
                         "x": 1059,
                         "y": 473
                     }
@@ -245,7 +245,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Rubicon",
+                        "map": "Rubicon",
                         "x": 736,
                         "y": 853
                     }
@@ -263,7 +263,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Rubicon",
+                        "map": "Rubicon",
                         "x": 251,
                         "y": 478
                     }
@@ -281,7 +281,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Rubicon",
+                        "map": "Rubicon",
                         "x": 586,
                         "y": 1181
                     }
@@ -299,7 +299,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Rubicon",
+                        "map": "Rubicon",
                         "x": 635,
                         "y": 1052
                     }
@@ -327,7 +327,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Rubicon",
+                        "map": "Rubicon",
                         "x": 765,
                         "y": 1399
                     }
@@ -342,7 +342,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Rubicon",
+                        "map": "Rubicon",
                         "x": 722,
                         "y": 1046
                     }
@@ -357,7 +357,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Rubicon",
+                        "map": "Rubicon",
                         "x": 728,
                         "y": 948
                     }
@@ -372,7 +372,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Rubicon",
+                        "map": "Rubicon",
                         "x": 62,
                         "y": 818
                     }
@@ -387,7 +387,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Rubicon",
+                        "map": "Rubicon",
                         "x": 71,
                         "y": 456
                     }
@@ -402,7 +402,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Rubicon",
+                        "map": "Rubicon",
                         "x": 798,
                         "y": 546
                     }
@@ -417,7 +417,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Rubicon",
+                        "map": "Rubicon",
                         "x": 832,
                         "y": 499
                     }
@@ -432,7 +432,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Rubicon",
+                        "map": "Rubicon",
                         "x": 802,
                         "y": 244
                     }

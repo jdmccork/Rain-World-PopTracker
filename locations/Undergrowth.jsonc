@@ -97,28 +97,28 @@
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Saint_Outskirts",
+                        "map": "Outskirts",
                         "x": 290,
                         "y": 505
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Saint_Subterranean",
+                        "map": "Subterranean",
                         "x": 1055,
                         "y": 418
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Saint_Chimney",
+                        "map": "Chimney",
                         "x": 415,
                         "y": 1140
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Saint_Garbage",
+                        "map": "Garbage",
                         "x": 80,
                         "y": 330
                     },
@@ -141,7 +141,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Undergrowth",
+                        "map": "Undergrowth",
                         "x": 114,
                         "y": 408
                     }
@@ -157,12 +157,12 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Undergrowth",
+                        "map": "Undergrowth",
                         "x": 271,
                         "y": 561
                     },
                     {
-                        "map": "Saint_Undergrowth",
+                        "map": "Undergrowth",
                         "x": 1086,
                         "y": 472
                     }
@@ -178,7 +178,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Undergrowth",
+                        "map": "Undergrowth",
                         "x": 125,
                         "y": 369
                     }
@@ -194,7 +194,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Undergrowth",
+                        "map": "Undergrowth",
                         "x": 490,
                         "y": 491
                     }
@@ -210,7 +210,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Undergrowth",
+                        "map": "Undergrowth",
                         "x": 589,
                         "y": 316
                     }
@@ -226,7 +226,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Undergrowth",
+                        "map": "Undergrowth",
                         "x": 573,
                         "y": 403
                     }
@@ -242,7 +242,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Undergrowth",
+                        "map": "Undergrowth",
                         "x": 605,
                         "y": 461
                     }
@@ -258,7 +258,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Undergrowth",
+                        "map": "Undergrowth",
                         "x": 935,
                         "y": 356
                     }
@@ -274,7 +274,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Undergrowth",
+                        "map": "Undergrowth",
                         "x": 236,
                         "y": 446
                     }
@@ -302,7 +302,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Undergrowth",
+                        "map": "Undergrowth",
                         "x": 241,
                         "y": 373
                     }
@@ -317,7 +317,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Undergrowth",
+                        "map": "Undergrowth",
                         "x": 566,
                         "y": 317
                     }
@@ -332,7 +332,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Undergrowth",
+                        "map": "Undergrowth",
                         "x": 887,
                         "y": 357
                     }
@@ -360,7 +360,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Undergrowth",
+                        "map": "Undergrowth",
                         "x": 471,
                         "y": 408
                     }
@@ -375,7 +375,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Undergrowth",
+                        "map": "Undergrowth",
                         "x": 789,
                         "y": 364
                     }
@@ -404,7 +404,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Saint_Undergrowth",
+                        "map": "Undergrowth",
                         "x": 444,
                         "y": 432
                     }
@@ -420,7 +420,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Saint_Undergrowth",
+                        "map": "Undergrowth",
                         "x": 912,
                         "y": 420
                     }
@@ -436,7 +436,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Saint_Undergrowth",
+                        "map": "Undergrowth",
                         "x": 120,
                         "y": 534
                     }
@@ -452,7 +452,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Saint_Undergrowth",
+                        "map": "Undergrowth",
                         "x": 657,
                         "y": 356
                     }

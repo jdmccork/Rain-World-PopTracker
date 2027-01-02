@@ -153,14 +153,14 @@
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Spear_Waterfront",
+                        "map": "Waterfront",
                         "x": 1800,
                         "y": 1075
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Spear_Waterfront",
+                        "map": "Waterfront",
                         "x": 1700,
                         "y": 110
                     },
@@ -183,7 +183,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Spear_Moon",
+                        "map": "Moon",
                         "x": 592,
                         "y": 474
                     }
@@ -199,7 +199,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Spear_Moon",
+                        "map": "Moon",
                         "x": 1013,
                         "y": 746
                     }
@@ -215,7 +215,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Spear_Moon",
+                        "map": "Moon",
                         "x": 450,
                         "y": 461
                     }
@@ -231,7 +231,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Spear_Moon",
+                        "map": "Moon",
                         "x": 151,
                         "y": 1044
                     }
@@ -247,7 +247,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Spear_Moon",
+                        "map": "Moon",
                         "x": 1009,
                         "y": 397
                     }
@@ -263,7 +263,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Spear_Moon",
+                        "map": "Moon",
                         "x": 1234,
                         "y": 991
                     }
@@ -280,7 +280,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Spear_Moon",
+                        "map": "Moon",
                         "x": 75,
                         "y": 195
                     }
@@ -297,7 +297,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Spear_Moon",
+                        "map": "Moon",
                         "x": 911,
                         "y": 1085
                     }
@@ -325,7 +325,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Spear_Moon",
+                        "map": "Moon",
                         "x": 394,
                         "y": 849
                     }
@@ -340,7 +340,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Spear_Moon",
+                        "map": "Moon",
                         "x": 343,
                         "y": 902
                     }
@@ -355,7 +355,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Spear_Moon",
+                        "map": "Moon",
                         "x": 612,
                         "y": 674
                     }
@@ -370,7 +370,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Spear_Moon",
+                        "map": "Moon",
                         "x": 957,
                         "y": 940
                     }
@@ -385,7 +385,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Spear_Moon",
+                        "map": "Moon",
                         "x": 115,
                         "y": 474
                     }
@@ -400,7 +400,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Spear_Moon",
+                        "map": "Moon",
                         "x": 776,
                         "y": 158
                     }
@@ -415,7 +415,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Spear_Moon",
+                        "map": "Moon",
                         "x": 1000,
                         "y": 401
                     }
@@ -430,7 +430,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Spear_Moon",
+                        "map": "Moon",
                         "x": 980,
                         "y": 1095
                     }
@@ -445,7 +445,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Spear_Moon",
+                        "map": "Moon",
                         "x": 266,
                         "y": 1624
                     }
@@ -460,7 +460,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Spear_Moon",
+                        "map": "Moon",
                         "x": 265,
                         "y": 1286
                     }
@@ -475,7 +475,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Spear_Moon",
+                        "map": "Moon",
                         "x": 298,
                         "y": 1130
                     }
@@ -503,7 +503,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Spear_Moon",
+                        "map": "Moon",
                         "x": 233,
                         "y": 1374
                     }
@@ -532,7 +532,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Spear_Moon",
+                        "map": "Moon",
                         "x": 462,
                         "y": 841
                     }
@@ -548,7 +548,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Spear_Moon",
+                        "map": "Moon",
                         "x": 691,
                         "y": 960
                     }
@@ -564,7 +564,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Spear_Moon",
+                        "map": "Moon",
                         "x": 960,
                         "y": 775
                     }
@@ -580,7 +580,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Spear_Moon",
+                        "map": "Moon",
                         "x": 648,
                         "y": 724
                     }
@@ -596,7 +596,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Spear_Moon",
+                        "map": "Moon",
                         "x": 853,
                         "y": 818
                     }
@@ -612,7 +612,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Spear_Moon",
+                        "map": "Moon",
                         "x": 483,
                         "y": 414
                     }
@@ -628,7 +628,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Spear_Moon",
+                        "map": "Moon",
                         "x": 243,
                         "y": 427
                     }
@@ -644,7 +644,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Spear_Moon",
+                        "map": "Moon",
                         "x": 189,
                         "y": 1289
                     }
@@ -660,7 +660,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Spear_Moon",
+                        "map": "Moon",
                         "x": 218,
                         "y": 1102
                     }
@@ -676,7 +676,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Spear_Moon",
+                        "map": "Moon",
                         "x": 304,
                         "y": 1610
                     }
@@ -692,7 +692,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Spear_Moon",
+                        "map": "Moon",
                         "x": 955,
                         "y": 452
                     }
@@ -708,7 +708,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Spear_Moon",
+                        "map": "Moon",
                         "x": 462,
                         "y": 192
                     }

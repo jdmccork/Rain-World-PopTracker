@@ -131,401 +131,91 @@
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Outskirts",
+                        "map": "Outskirts",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 860,
                         "y": 70
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Vanilla_Survivor_Outskirts",
-                        "x": 860,
-                        "y": 70
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Outskirts",
-                        "x": 860,
-                        "y": 70
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Monk_Outskirts",
+                        "map": "Outskirts",
+                        "restrict_visibility_rules": [
+                            "MSC,notinv"
+                        ],
                         "x": 910,
                         "y": 70
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "MSC_Survivor_Outskirts",
-                        "x": 910,
-                        "y": 70
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Outskirts",
-                        "x": 910,
-                        "y": 70
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Gourmand_Outskirts",
-                        "x": 910,
-                        "y": 70
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Arti_Outskirts",
-                        "x": 910,
-                        "y": 70
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Riv_Outskirts",
-                        "x": 910,
-                        "y": 70
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Spear_Outskirts",
-                        "x": 910,
-                        "y": 70
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Saint_Outskirts",
-                        "x": 910,
-                        "y": 70
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Inv_Outskirts",
+                        "map": "Outskirts",
+                        "restrict_visibility_rules": [
+                            "inv"
+                        ],
                         "x": 840,
                         "y": 290
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "MSC_Monk_Pipeyard",
+                        "map": "Pipeyard",
                         "x": 320,
                         "y": 170
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "MSC_Survivor_Pipeyard",
-                        "x": 320,
-                        "y": 170
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Pipeyard",
-                        "x": 320,
-                        "y": 170
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Gourmand_Pipeyard",
-                        "x": 320,
-                        "y": 170
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Arti_Pipeyard",
-                        "x": 320,
-                        "y": 170
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Riv_Pipeyard",
-                        "x": 320,
-                        "y": 170
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Spear_Pipeyard",
-                        "x": 320,
-                        "y": 170
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Saint_Pipeyard",
-                        "x": 320,
-                        "y": 170
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Inv_Pipeyard",
-                        "x": 320,
-                        "y": 170
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Vanilla_Monk_Chimney",
+                        "map": "Chimney",
                         "x": 220,
                         "y": 860
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Vanilla_Survivor_Chimney",
-                        "x": 220,
-                        "y": 860
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Chimney",
-                        "x": 220,
-                        "y": 860
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Monk_Chimney",
-                        "x": 220,
-                        "y": 860
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Chimney",
-                        "x": 220,
-                        "y": 860
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Chimney",
-                        "x": 220,
-                        "y": 860
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Gourmand_Chimney",
-                        "x": 220,
-                        "y": 860
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Arti_Chimney",
-                        "x": 220,
-                        "y": 860
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Riv_Chimney",
-                        "x": 220,
-                        "y": 860
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Spear_Chimney",
-                        "x": 220,
-                        "y": 860
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Saint_Chimney",
-                        "x": 220,
-                        "y": 850
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Inv_Chimney",
-                        "x": 220,
-                        "y": 860
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Vanilla_Monk_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 170,
                         "y": 110
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Vanilla_Survivor_Garbage",
-                        "x": 170,
-                        "y": 110
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Garbage",
-                        "x": 170,
-                        "y": 110
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Monk_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "MSC,notarti,notspearmaster"
+                        ],
                         "x": 170,
                         "y": 120
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "MSC_Survivor_Garbage",
-                        "x": 170,
-                        "y": 120
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Garbage",
-                        "x": 170,
-                        "y": 120
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Gourmand_Garbage",
-                        "x": 170,
-                        "y": 120
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Riv_Garbage",
-                        "x": 170,
-                        "y": 120
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Arti_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "arti",
+                            "spearmaster"
+                        ],
                         "x": 85,
                         "y": 140
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Spear_Garbage",
-                        "x": 85,
-                        "y": 140
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Saint_Garbage",
-                        "x": 170,
-                        "y": 120
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Inv_Garbage",
-                        "x": 170,
-                        "y": 120
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Vanilla_Monk_Shaded",
+                        "map": "Shaded",
                         "x": 170,
                         "y": 55
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Vanilla_Survivor_Shaded",
-                        "x": 170,
-                        "y": 55
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Shaded",
-                        "x": 170,
-                        "y": 55
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Monk_Shaded",
-                        "x": 170,
-                        "y": 55
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Shaded",
-                        "x": 170,
-                        "y": 55
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Shaded",
-                        "x": 170,
-                        "y": 55
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Gourmand_Shaded",
-                        "x": 170,
-                        "y": 55
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Arti_Shaded",
-                        "x": 170,
-                        "y": 55
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Riv_Shaded",
-                        "x": 170,
-                        "y": 55
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Spear_Shaded",
-                        "x": 170,
-                        "y": 55
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Saint_Silent_Construct",
+                        "map": "Silent_Construct",
                         "x": 70,
                         "y": 390
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Inv_Shaded",
-                        "x": 170,
-                        "y": 55
                     },
                     {
                         "size": 20,
@@ -559,63 +249,19 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Industrial",
+                        "map": "Industrial",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 1124,
                         "y": 354
                     },
                     {
-                        "map": "MSC_Monk_Industrial",
-                        "x": 1172,
-                        "y": 354
-                    },
-                    {
-                        "map": "Vanilla_Survivor_Industrial",
-                        "x": 1124,
-                        "y": 354
-                    },
-                    {
-                        "map": "MSC_Survivor_Industrial",
-                        "x": 1172,
-                        "y": 354
-                    },
-                    {
-                        "map": "Vanilla_Hunter_Industrial",
-                        "x": 1124,
-                        "y": 354
-                    },
-                    {
-                        "map": "MSC_Hunter_Industrial",
-                        "x": 1172,
-                        "y": 354
-                    },
-                    {
-                        "map": "Gourmand_Industrial",
-                        "x": 1172,
-                        "y": 354
-                    },
-                    {
-                        "map": "Arti_Industrial",
-                        "x": 1172,
-                        "y": 354
-                    },
-                    {
-                        "map": "Riv_Industrial",
-                        "x": 1172,
-                        "y": 354
-                    },
-                    {
-                        "map": "Spear_Industrial",
-                        "x": 1172,
-                        "y": 354
-                    },
-                    {
-                        "map": "Saint_Industrial",
-                        "x": 1168,
-                        "y": 354
-                    },
-                    {
-                        "map": "Inv_Industrial",
-                        "x": 1172,
+                        "map": "Industrial",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
+                        "x": 1170,
                         "y": 354
                     }
                 ]
@@ -630,48 +276,8 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Industrial",
-                        "x": 629,
-                        "y": 509
-                    },
-                    {
-                        "map": "MSC_Survivor_Industrial",
-                        "x": 629,
-                        "y": 509
-                    },
-                    {
-                        "map": "MSC_Hunter_Industrial",
-                        "x": 629,
-                        "y": 509
-                    },
-                    {
-                        "map": "Gourmand_Industrial",
-                        "x": 629,
-                        "y": 509
-                    },
-                    {
-                        "map": "Arti_Industrial",
-                        "x": 629,
-                        "y": 509
-                    },
-                    {
-                        "map": "Riv_Industrial",
-                        "x": 629,
-                        "y": 509
-                    },
-                    {
-                        "map": "Spear_Industrial",
-                        "x": 629,
-                        "y": 509
-                    },
-                    {
-                        "map": "Saint_Industrial",
-                        "x": 625,
-                        "y": 509
-                    },
-                    {
-                        "map": "Inv_Industrial",
-                        "x": 629,
+                        "map": "Industrial",
+                        "x": 627,
                         "y": 509
                     }
                 ]
@@ -686,63 +292,19 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Industrial",
+                        "map": "Industrial",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 480,
                         "y": 328
                     },
                     {
-                        "map": "MSC_Monk_Industrial",
-                        "x": 528,
-                        "y": 328
-                    },
-                    {
-                        "map": "Vanilla_Survivor_Industrial",
-                        "x": 480,
-                        "y": 328
-                    },
-                    {
-                        "map": "MSC_Survivor_Industrial",
-                        "x": 528,
-                        "y": 328
-                    },
-                    {
-                        "map": "Vanilla_Hunter_Industrial",
-                        "x": 480,
-                        "y": 328
-                    },
-                    {
-                        "map": "MSC_Hunter_Industrial",
-                        "x": 528,
-                        "y": 328
-                    },
-                    {
-                        "map": "Gourmand_Industrial",
-                        "x": 528,
-                        "y": 328
-                    },
-                    {
-                        "map": "Arti_Industrial",
-                        "x": 528,
-                        "y": 328
-                    },
-                    {
-                        "map": "Riv_Industrial",
-                        "x": 528,
-                        "y": 328
-                    },
-                    {
-                        "map": "Spear_Industrial",
-                        "x": 528,
-                        "y": 328
-                    },
-                    {
-                        "map": "Saint_Industrial",
-                        "x": 524,
-                        "y": 328
-                    },
-                    {
-                        "map": "Inv_Industrial",
-                        "x": 528,
+                        "map": "Industrial",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
+                        "x": 526,
                         "y": 328
                     }
                 ]
@@ -757,63 +319,19 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Industrial",
+                        "map": "Industrial",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 1104,
                         "y": 354
                     },
                     {
-                        "map": "MSC_Monk_Industrial",
-                        "x": 1152,
-                        "y": 354
-                    },
-                    {
-                        "map": "Vanilla_Survivor_Industrial",
-                        "x": 1104,
-                        "y": 354
-                    },
-                    {
-                        "map": "MSC_Survivor_Industrial",
-                        "x": 1152,
-                        "y": 354
-                    },
-                    {
-                        "map": "Vanilla_Hunter_Industrial",
-                        "x": 1104,
-                        "y": 354
-                    },
-                    {
-                        "map": "MSC_Hunter_Industrial",
-                        "x": 1152,
-                        "y": 354
-                    },
-                    {
-                        "map": "Gourmand_Industrial",
-                        "x": 1152,
-                        "y": 354
-                    },
-                    {
-                        "map": "Arti_Industrial",
-                        "x": 1152,
-                        "y": 354
-                    },
-                    {
-                        "map": "Riv_Industrial",
-                        "x": 1152,
-                        "y": 354
-                    },
-                    {
-                        "map": "Spear_Industrial",
-                        "x": 1152,
-                        "y": 354
-                    },
-                    {
-                        "map": "Saint_Industrial",
-                        "x": 1148,
-                        "y": 354
-                    },
-                    {
-                        "map": "Inv_Industrial",
-                        "x": 1152,
+                        "map": "Industrial",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
+                        "x": 1150,
                         "y": 354
                     }
                 ]
@@ -828,63 +346,19 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Industrial",
+                        "map": "Industrial",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 365,
                         "y": 168
                     },
                     {
-                        "map": "MSC_Monk_Industrial",
-                        "x": 409,
-                        "y": 168
-                    },
-                    {
-                        "map": "Vanilla_Survivor_Industrial",
-                        "x": 365,
-                        "y": 168
-                    },
-                    {
-                        "map": "MSC_Survivor_Industrial",
-                        "x": 409,
-                        "y": 168
-                    },
-                    {
-                        "map": "Vanilla_Hunter_Industrial",
-                        "x": 365,
-                        "y": 168
-                    },
-                    {
-                        "map": "MSC_Hunter_Industrial",
-                        "x": 409,
-                        "y": 168
-                    },
-                    {
-                        "map": "Gourmand_Industrial",
-                        "x": 409,
-                        "y": 168
-                    },
-                    {
-                        "map": "Arti_Industrial",
-                        "x": 409,
-                        "y": 168
-                    },
-                    {
-                        "map": "Riv_Industrial",
-                        "x": 409,
-                        "y": 168
-                    },
-                    {
-                        "map": "Spear_Industrial",
-                        "x": 409,
-                        "y": 168
-                    },
-                    {
-                        "map": "Saint_Industrial",
-                        "x": 405,
-                        "y": 168
-                    },
-                    {
-                        "map": "Inv_Industrial",
-                        "x": 409,
+                        "map": "Industrial",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
+                        "x": 407,
                         "y": 168
                     }
                 ]
@@ -899,63 +373,19 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Industrial",
+                        "map": "Industrial",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 690,
                         "y": 204
                     },
                     {
-                        "map": "MSC_Monk_Industrial",
-                        "x": 738,
-                        "y": 204
-                    },
-                    {
-                        "map": "Vanilla_Survivor_Industrial",
-                        "x": 690,
-                        "y": 204
-                    },
-                    {
-                        "map": "MSC_Survivor_Industrial",
-                        "x": 738,
-                        "y": 204
-                    },
-                    {
-                        "map": "Vanilla_Hunter_Industrial",
-                        "x": 690,
-                        "y": 204
-                    },
-                    {
-                        "map": "MSC_Hunter_Industrial",
-                        "x": 738,
-                        "y": 204
-                    },
-                    {
-                        "map": "Gourmand_Industrial",
-                        "x": 738,
-                        "y": 204
-                    },
-                    {
-                        "map": "Arti_Industrial",
-                        "x": 738,
-                        "y": 204
-                    },
-                    {
-                        "map": "Riv_Industrial",
-                        "x": 738,
-                        "y": 204
-                    },
-                    {
-                        "map": "Spear_Industrial",
-                        "x": 738,
-                        "y": 204
-                    },
-                    {
-                        "map": "Saint_Industrial",
-                        "x": 734,
-                        "y": 204
-                    },
-                    {
-                        "map": "Inv_Industrial",
-                        "x": 738,
+                        "map": "Industrial",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
+                        "x": 736,
                         "y": 204
                     }
                 ]
@@ -970,63 +400,19 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Industrial",
+                        "map": "Industrial",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 745,
                         "y": 392
                     },
                     {
-                        "map": "MSC_Monk_Industrial",
-                        "x": 793,
-                        "y": 392
-                    },
-                    {
-                        "map": "Vanilla_Survivor_Industrial",
-                        "x": 745,
-                        "y": 392
-                    },
-                    {
-                        "map": "MSC_Survivor_Industrial",
-                        "x": 793,
-                        "y": 392
-                    },
-                    {
-                        "map": "Vanilla_Hunter_Industrial",
-                        "x": 745,
-                        "y": 392
-                    },
-                    {
-                        "map": "MSC_Hunter_Industrial",
-                        "x": 793,
-                        "y": 392
-                    },
-                    {
-                        "map": "Gourmand_Industrial",
-                        "x": 793,
-                        "y": 392
-                    },
-                    {
-                        "map": "Arti_Industrial",
-                        "x": 793,
-                        "y": 392
-                    },
-                    {
-                        "map": "Riv_Industrial",
-                        "x": 793,
-                        "y": 392
-                    },
-                    {
-                        "map": "Spear_Industrial",
-                        "x": 793,
-                        "y": 392
-                    },
-                    {
-                        "map": "Saint_Industrial",
-                        "x": 789,
-                        "y": 392
-                    },
-                    {
-                        "map": "Inv_Industrial",
-                        "x": 793,
+                        "map": "Industrial",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
+                        "x": 791,
                         "y": 392
                     }
                 ]
@@ -1041,7 +427,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Spear_Industrial",
+                        "map": "Industrial",
                         "x": 495,
                         "y": 183
                     }
@@ -1057,7 +443,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Spear_Industrial",
+                        "map": "Industrial",
                         "x": 417,
                         "y": 500
                     }
@@ -1085,48 +471,8 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Industrial",
-                        "x": 1208,
-                        "y": 354
-                    },
-                    {
-                        "map": "MSC_Survivor_Industrial",
-                        "x": 1208,
-                        "y": 354
-                    },
-                    {
-                        "map": "MSC_Hunter_Industrial",
-                        "x": 1208,
-                        "y": 354
-                    },
-                    {
-                        "map": "Gourmand_Industrial",
-                        "x": 1208,
-                        "y": 354
-                    },
-                    {
-                        "map": "Arti_Industrial",
-                        "x": 1208,
-                        "y": 354
-                    },
-                    {
-                        "map": "Riv_Industrial",
-                        "x": 1208,
-                        "y": 354
-                    },
-                    {
-                        "map": "Spear_Industrial",
-                        "x": 1208,
-                        "y": 354
-                    },
-                    {
-                        "map": "Saint_Industrial",
-                        "x": 1204,
-                        "y": 354
-                    },
-                    {
-                        "map": "Inv_Industrial",
-                        "x": 1208,
+                        "map": "Industrial",
+                        "x": 1206,
                         "y": 354
                     }
                 ]
@@ -1140,48 +486,8 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Industrial",
-                        "x": 438,
-                        "y": 262
-                    },
-                    {
-                        "map": "MSC_Survivor_Industrial",
-                        "x": 438,
-                        "y": 262
-                    },
-                    {
-                        "map": "MSC_Hunter_Industrial",
-                        "x": 438,
-                        "y": 262
-                    },
-                    {
-                        "map": "Gourmand_Industrial",
-                        "x": 438,
-                        "y": 262
-                    },
-                    {
-                        "map": "Arti_Industrial",
-                        "x": 438,
-                        "y": 262
-                    },
-                    {
-                        "map": "Riv_Industrial",
-                        "x": 438,
-                        "y": 262
-                    },
-                    {
-                        "map": "Spear_Industrial",
-                        "x": 438,
-                        "y": 262
-                    },
-                    {
-                        "map": "Saint_Industrial",
-                        "x": 434,
-                        "y": 262
-                    },
-                    {
-                        "map": "Inv_Industrial",
-                        "x": 438,
+                        "map": "Industrial",
+                        "x": 436,
                         "y": 262
                     }
                 ]
@@ -1195,48 +501,8 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Industrial",
-                        "x": 565,
-                        "y": 311
-                    },
-                    {
-                        "map": "MSC_Survivor_Industrial",
-                        "x": 565,
-                        "y": 311
-                    },
-                    {
-                        "map": "MSC_Hunter_Industrial",
-                        "x": 565,
-                        "y": 311
-                    },
-                    {
-                        "map": "Gourmand_Industrial",
-                        "x": 565,
-                        "y": 311
-                    },
-                    {
-                        "map": "Arti_Industrial",
-                        "x": 565,
-                        "y": 311
-                    },
-                    {
-                        "map": "Riv_Industrial",
-                        "x": 565,
-                        "y": 311
-                    },
-                    {
-                        "map": "Spear_Industrial",
-                        "x": 565,
-                        "y": 311
-                    },
-                    {
-                        "map": "Saint_Industrial",
-                        "x": 561,
-                        "y": 311
-                    },
-                    {
-                        "map": "Inv_Industrial",
-                        "x": 565,
+                        "map": "Industrial",
+                        "x": 563,
                         "y": 311
                     }
                 ]
@@ -1250,48 +516,8 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Industrial",
-                        "x": 396,
-                        "y": 450
-                    },
-                    {
-                        "map": "MSC_Survivor_Industrial",
-                        "x": 396,
-                        "y": 450
-                    },
-                    {
-                        "map": "MSC_Hunter_Industrial",
-                        "x": 396,
-                        "y": 450
-                    },
-                    {
-                        "map": "Gourmand_Industrial",
-                        "x": 396,
-                        "y": 450
-                    },
-                    {
-                        "map": "Arti_Industrial",
-                        "x": 396,
-                        "y": 450
-                    },
-                    {
-                        "map": "Riv_Industrial",
-                        "x": 396,
-                        "y": 450
-                    },
-                    {
-                        "map": "Spear_Industrial",
-                        "x": 396,
-                        "y": 450
-                    },
-                    {
-                        "map": "Saint_Industrial",
-                        "x": 392,
-                        "y": 450
-                    },
-                    {
-                        "map": "Inv_Industrial",
-                        "x": 396,
+                        "map": "Industrial",
+                        "x": 394,
                         "y": 450
                     }
                 ]
@@ -1305,48 +531,8 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Industrial",
-                        "x": 717,
-                        "y": 510
-                    },
-                    {
-                        "map": "MSC_Survivor_Industrial",
-                        "x": 717,
-                        "y": 510
-                    },
-                    {
-                        "map": "MSC_Hunter_Industrial",
-                        "x": 717,
-                        "y": 510
-                    },
-                    {
-                        "map": "Gourmand_Industrial",
-                        "x": 717,
-                        "y": 510
-                    },
-                    {
-                        "map": "Arti_Industrial",
-                        "x": 717,
-                        "y": 510
-                    },
-                    {
-                        "map": "Riv_Industrial",
-                        "x": 717,
-                        "y": 510
-                    },
-                    {
-                        "map": "Spear_Industrial",
-                        "x": 717,
-                        "y": 510
-                    },
-                    {
-                        "map": "Saint_Industrial",
-                        "x": 717,
-                        "y": 510
-                    },
-                    {
-                        "map": "Inv_Industrial",
-                        "x": 717,
+                        "map": "Industrial",
+                        "x": 715,
                         "y": 510
                     }
                 ]
@@ -1373,54 +559,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Industrial",
+                        "map": "Industrial",
                         "x": 228,
                         "y": 324
-                    },
-                    {
-                        "map": "Vanilla_Survivor_Industrial",
-                        "x": 228,
-                        "y": 324
-                    },
-                    {
-                        "map": "MSC_Monk_Industrial",
-                        "x": 228,
-                        "y": 322
-                    },
-                    {
-                        "map": "MSC_Survivor_Industrial",
-                        "x": 228,
-                        "y": 322
-                    },
-                    {
-                        "map": "Gourmand_Industrial",
-                        "x": 228,
-                        "y": 322
-                    },
-                    {
-                        "map": "Arti_Industrial",
-                        "x": 228,
-                        "y": 322
-                    },
-                    {
-                        "map": "Riv_Industrial",
-                        "x": 228,
-                        "y": 322
-                    },
-                    {
-                        "map": "Spear_Industrial",
-                        "x": 228,
-                        "y": 322
-                    },
-                    {
-                        "map": "Saint_Industrial",
-                        "x": 224,
-                        "y": 322
-                    },
-                    {
-                        "map": "Inv_Industrial",
-                        "x": 228,
-                        "y": 322
                     }
                 ]
             },
@@ -1433,53 +574,19 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Industrial",
+                        "map": "Industrial",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 312,
                         "y": 291
                     },
                     {
-                        "map": "Vanilla_Survivor_Industrial",
-                        "x": 312,
-                        "y": 291
-                    },
-                    {
-                        "map": "MSC_Monk_Industrial",
-                        "x": 312,
-                        "y": 259
-                    },
-                    {
-                        "map": "MSC_Survivor_Industrial",
-                        "x": 312,
-                        "y": 259
-                    },
-                    {
-                        "map": "Gourmand_Industrial",
-                        "x": 312,
-                        "y": 259
-                    },
-                    {
-                        "map": "Arti_Industrial",
-                        "x": 312,
-                        "y": 259
-                    },
-                    {
-                        "map": "Riv_Industrial",
-                        "x": 312,
-                        "y": 259
-                    },
-                    {
-                        "map": "Spear_Industrial",
-                        "x": 312,
-                        "y": 259
-                    },
-                    {
-                        "map": "Saint_Industrial",
-                        "x": 308,
-                        "y": 259
-                    },
-                    {
-                        "map": "Inv_Industrial",
-                        "x": 312,
+                        "map": "Industrial",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
+                        "x": 310,
                         "y": 259
                     }
                 ]
@@ -1493,52 +600,18 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Industrial",
+                        "map": "Industrial",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 568,
                         "y": 400
                     },
                     {
-                        "map": "Vanilla_Survivor_Industrial",
-                        "x": 568,
-                        "y": 400
-                    },
-                    {
-                        "map": "MSC_Monk_Industrial",
-                        "x": 616,
-                        "y": 400
-                    },
-                    {
-                        "map": "MSC_Survivor_Industrial",
-                        "x": 616,
-                        "y": 400
-                    },
-                    {
-                        "map": "Gourmand_Industrial",
-                        "x": 616,
-                        "y": 400
-                    },
-                    {
-                        "map": "Arti_Industrial",
-                        "x": 616,
-                        "y": 400
-                    },
-                    {
-                        "map": "Riv_Industrial",
-                        "x": 616,
-                        "y": 400
-                    },
-                    {
-                        "map": "Spear_Industrial",
-                        "x": 616,
-                        "y": 400
-                    },
-                    {
-                        "map": "Saint_Industrial",
-                        "x": 616,
-                        "y": 400
-                    },
-                    {
-                        "map": "Inv_Industrial",
+                        "map": "Industrial",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
                         "x": 616,
                         "y": 400
                     }
@@ -1567,74 +640,20 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Industrial",
+                        "map": "Industrial",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 312,
                         "y": 244
                     },
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Industrial",
-                        "x": 312,
-                        "y": 212
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Survivor_Industrial",
-                        "x": 312,
-                        "y": 244
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Industrial",
-                        "x": 312,
-                        "y": 212
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Industrial",
-                        "x": 312,
-                        "y": 244
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Industrial",
-                        "x": 312,
-                        "y": 212
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Industrial",
-                        "x": 312,
-                        "y": 212
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Industrial",
-                        "x": 312,
-                        "y": 212
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Industrial",
-                        "x": 312,
-                        "y": 212
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Industrial",
-                        "x": 312,
-                        "y": 212
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Saint_Industrial",
-                        "x": 308,
-                        "y": 212
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Industrial",
-                        "x": 312,
+                        "map": "Industrial",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
+                        "x": 310,
                         "y": 212
                     }
                 ]
@@ -1649,86 +668,26 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Industrial",
+                        "map": "Industrial",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 584,
                         "y": 406
                     },
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Industrial",
-                        "x": 632,
-                        "y": 406
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Survivor_Industrial",
-                        "x": 584,
-                        "y": 406
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Industrial",
-                        "x": 632,
-                        "y": 406
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Industrial",
-                        "x": 584,
-                        "y": 406
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Industrial",
-                        "x": 632,
-                        "y": 406
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Industrial",
-                        "x": 632,
-                        "y": 406
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Industrial",
-                        "x": 632,
-                        "y": 406
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Industrial",
-                        "x": 632,
-                        "y": 406
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Industrial",
-                        "x": 632,
-                        "y": 406
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Saint_Industrial",
-                        "x": 628,
-                        "y": 406
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Industrial",
-                        "x": 632,
+                        "map": "Industrial",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
+                        "x": 630,
                         "y": 406
                     }
                 ]
             },
             {
                 "name": "Shelter S03",
-                "access_rules": [
-                    "monk",
-                    "survivor",
-                    "gourmand",
-                    "riv"
-                ],
                 "visibility_rules": [
                     "monk",
                     "survivor",
@@ -1743,43 +702,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Industrial",
-                        "x": 208,
-                        "y": 438
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Monk_Industrial",
-                        "x": 208,
-                        "y": 438
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Survivor_Industrial",
-                        "x": 208,
-                        "y": 438
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Industrial",
-                        "x": 208,
-                        "y": 438
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Industrial",
-                        "x": 208,
-                        "y": 438
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Industrial",
-                        "x": 208,
-                        "y": 438
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Industrial",
+                        "map": "Industrial",
                         "x": 208,
                         "y": 438
                     }
@@ -1795,74 +718,20 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Industrial",
+                        "map": "Industrial",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 623,
                         "y": 520
                     },
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Industrial",
-                        "x": 667,
-                        "y": 520
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Survivor_Industrial",
-                        "x": 623,
-                        "y": 520
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Industrial",
-                        "x": 667,
-                        "y": 520
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Industrial",
-                        "x": 623,
-                        "y": 520
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Industrial",
-                        "x": 667,
-                        "y": 520
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Industrial",
-                        "x": 667,
-                        "y": 520
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Industrial",
-                        "x": 667,
-                        "y": 520
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Industrial",
-                        "x": 667,
-                        "y": 520
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Industrial",
-                        "x": 667,
-                        "y": 520
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Saint_Industrial",
-                        "x": 663,
-                        "y": 520
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Industrial",
-                        "x": 667,
+                        "map": "Industrial",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
+                        "x": 665,
                         "y": 520
                     }
                 ]
@@ -1877,74 +746,20 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Industrial",
+                        "map": "Industrial",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 684,
                         "y": 278
                     },
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Industrial",
-                        "x": 732,
-                        "y": 278
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Survivor_Industrial",
-                        "x": 684,
-                        "y": 278
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Industrial",
-                        "x": 732,
-                        "y": 278
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Industrial",
-                        "x": 684,
-                        "y": 278
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Industrial",
-                        "x": 732,
-                        "y": 278
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Industrial",
-                        "x": 732,
-                        "y": 278
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Industrial",
-                        "x": 732,
-                        "y": 278
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Industrial",
-                        "x": 732,
-                        "y": 278
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Industrial",
-                        "x": 732,
-                        "y": 278
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Saint_Industrial",
-                        "x": 728,
-                        "y": 278
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Industrial",
-                        "x": 732,
+                        "map": "Industrial",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
+                        "x": 730,
                         "y": 278
                     }
                 ]
@@ -1959,73 +774,19 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Industrial",
+                        "map": "Industrial",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 1112,
                         "y": 388
                     },
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Industrial",
-                        "x": 1160,
-                        "y": 388
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Survivor_Industrial",
-                        "x": 1112,
-                        "y": 388
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Industrial",
-                        "x": 1160,
-                        "y": 388
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Industrial",
-                        "x": 1112,
-                        "y": 388
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Industrial",
-                        "x": 1160,
-                        "y": 388
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Industrial",
-                        "x": 1160,
-                        "y": 388
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Industrial",
-                        "x": 1160,
-                        "y": 388
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Industrial",
-                        "x": 1160,
-                        "y": 388
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Industrial",
-                        "x": 1160,
-                        "y": 388
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Saint_Industrial",
-                        "x": 1156,
-                        "y": 388
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Industrial",
+                        "map": "Industrial",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
                         "x": 1160,
                         "y": 388
                     }

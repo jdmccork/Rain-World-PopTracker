@@ -152,70 +152,35 @@
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Arti_Subterranean",
+                        "map": "Subterranean",
                         "x": 2390,
                         "y": 410
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Spear_Subterranean",
-                        "x": 2390,
-                        "y": 410
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Arti_Pipeyard",
+                        "map": "Pipeyard",
                         "x": 2250,
                         "y": 650
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Spear_Pipeyard",
-                        "x": 2250,
-                        "y": 650
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Arti_Garbage",
+                        "map": "Garbage",
                         "x": 1690,
                         "y": 370
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Spear_Garbage",
-                        "x": 1690,
-                        "y": 370
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Arti_Exterior",
+                        "map": "Exterior",
                         "x": 2220,
                         "y": 1060
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Spear_Exterior",
-                        "x": 2220,
-                        "y": 1060
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Arti_Shaded",
-                        "x": 1900,
-                        "y": 190
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Spear_Shaded",
+                        "map": "Shaded",
                         "x": 1900,
                         "y": 190
                     },
@@ -252,12 +217,18 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Arti_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "arti"
+                        ],
                         "x": 948,
                         "y": 742
                     },
                     {
-                        "map": "Spear_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "spearmaster"
+                        ],
                         "x": 948,
                         "y": 1069
                     }
@@ -273,12 +244,18 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Arti_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "arti"
+                        ],
                         "x": 1660,
                         "y": 634
                     },
                     {
-                        "map": "Spear_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "spearmaster"
+                        ],
                         "x": 1660,
                         "y": 960
                     }
@@ -295,12 +272,18 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Arti_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "arti"
+                        ],
                         "x": 963,
                         "y": 632
                     },
                     {
-                        "map": "Spear_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "spearmaster"
+                        ],
                         "x": 963,
                         "y": 959
                     }
@@ -325,12 +308,18 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Arti_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "arti"
+                        ],
                         "x": 1140,
                         "y": 557
                     },
                     {
-                        "map": "Spear_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "spearmaster"
+                        ],
                         "x": 1140,
                         "y": 884
                     }
@@ -346,12 +335,18 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Arti_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "arti"
+                        ],
                         "x": 1023,
                         "y": 634
                     },
                     {
-                        "map": "Spear_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "spearmaster"
+                        ],
                         "x": 1023,
                         "y": 961
                     }
@@ -367,12 +362,18 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Arti_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "arti"
+                        ],
                         "x": 1153,
                         "y": 983
                     },
                     {
-                        "map": "Spear_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "spearmaster"
+                        ],
                         "x": 1153,
                         "y": 1310
                     }
@@ -388,12 +389,18 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Arti_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "arti"
+                        ],
                         "x": 680,
                         "y": 1063
                     },
                     {
-                        "map": "Spear_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "spearmaster"
+                        ],
                         "x": 680,
                         "y": 1392
                     }
@@ -413,7 +420,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Spear_Waterfront",
+                        "map": "Waterfront",
                         "x": 597,
                         "y": 473
                     }
@@ -433,7 +440,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Spear_Waterfront",
+                        "map": "Waterfront",
                         "x": 952,
                         "y": 797
                     }
@@ -447,7 +454,6 @@
             "[Shoreline-access],Shoreline-ool"
         ],
         "visibility_rules": [
-            "devchecks,arti",
             "devchecks,spearmaster"
         ],
         "chest_unopened_img": "images/icons/Dev Token.png",
@@ -462,7 +468,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Arti_Waterfront",
+                        "map": "Waterfront",
                         "x": 1630,
                         "y": 661
                     }
@@ -480,7 +486,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Spear_Waterfront",
+                        "map": "Waterfront",
                         "x": 1450,
                         "y": 287
                     }
@@ -495,12 +501,18 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Arti_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "arti"
+                        ],
                         "x": 563,
                         "y": 665
                     },
                     {
-                        "map": "Spear_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "spearmaster"
+                        ],
                         "x": 563,
                         "y": 992
                     }
@@ -515,12 +527,18 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Arti_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "arti"
+                        ],
                         "x": 863,
                         "y": 732
                     },
                     {
-                        "map": "Spear_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "spearmaster"
+                        ],
                         "x": 863,
                         "y": 1059
                     }
@@ -535,12 +553,18 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Arti_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "arti"
+                        ],
                         "x": 1303,
                         "y": 734
                     },
                     {
-                        "map": "Spear_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "spearmaster"
+                        ],
                         "x": 1301,
                         "y": 1061
                     }
@@ -555,12 +579,18 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Arti_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "arti"
+                        ],
                         "x": 660,
                         "y": 58
                     },
                     {
-                        "map": "Spear_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "spearmaster"
+                        ],
                         "x": 660,
                         "y": 385
                     }
@@ -575,12 +605,18 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Arti_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "arti"
+                        ],
                         "x": 692,
                         "y": 89
                     },
                     {
-                        "map": "Spear_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "spearmaster"
+                        ],
                         "x": 692,
                         "y": 416
                     }
@@ -595,12 +631,18 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Arti_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "arti"
+                        ],
                         "x": 1016,
                         "y": 243
                     },
                     {
-                        "map": "Spear_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "spearmaster"
+                        ],
                         "x": 1016,
                         "y": 570
                     }
@@ -629,12 +671,18 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Arti_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "arti"
+                        ],
                         "x": 187,
                         "y": 640
                     },
                     {
-                        "map": "Spear_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "spearmaster"
+                        ],
                         "x": 187,
                         "y": 967
                     }
@@ -649,12 +697,18 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Arti_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "arti"
+                        ],
                         "x": 1052,
                         "y": 631
                     },
                     {
-                        "map": "Spear_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "spearmaster"
+                        ],
                         "x": 1052,
                         "y": 958
                     }
@@ -684,13 +738,19 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Arti_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "arti"
+                        ],
                         "x": 1328,
                         "y": 575
                     },
                     {
                         "shape": "rect",
-                        "map": "Spear_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "spearmaster"
+                        ],
                         "x": 1328,
                         "y": 902
                     }
@@ -706,13 +766,19 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Arti_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "arti"
+                        ],
                         "x": 993,
                         "y": 886
                     },
                     {
                         "shape": "rect",
-                        "map": "Spear_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "spearmaster"
+                        ],
                         "x": 993,
                         "y": 1213
                     }
@@ -728,13 +794,19 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Arti_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "arti"
+                        ],
                         "x": 787,
                         "y": 1038
                     },
                     {
                         "shape": "rect",
-                        "map": "Spear_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "spearmaster"
+                        ],
                         "x": 787,
                         "y": 1365
                     }
@@ -750,13 +822,19 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Arti_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "arti"
+                        ],
                         "x": 821,
                         "y": 746
                     },
                     {
                         "shape": "rect",
-                        "map": "Spear_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "spearmaster"
+                        ],
                         "x": 821,
                         "y": 1073
                     }
@@ -772,13 +850,19 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Arti_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "arti"
+                        ],
                         "x": 997,
                         "y": 206
                     },
                     {
                         "shape": "rect",
-                        "map": "Spear_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "spearmaster"
+                        ],
                         "x": 997,
                         "y": 533
                     }
@@ -794,13 +878,19 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Arti_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "arti"
+                        ],
                         "x": 125,
                         "y": 641
                     },
                     {
                         "shape": "rect",
-                        "map": "Spear_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "spearmaster"
+                        ],
                         "x": 125,
                         "y": 968
                     }
@@ -816,13 +906,19 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Arti_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "arti"
+                        ],
                         "x": 726,
                         "y": 915
                     },
                     {
                         "shape": "rect",
-                        "map": "Spear_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "spearmaster"
+                        ],
                         "x": 726,
                         "y": 1242
                     }
@@ -838,13 +934,19 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Arti_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "arti"
+                        ],
                         "x": 1402,
                         "y": 748
                     },
                     {
                         "shape": "rect",
-                        "map": "Spear_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "spearmaster"
+                        ],
                         "x": 1402,
                         "y": 1075
                     }
@@ -860,13 +962,19 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Arti_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "arti"
+                        ],
                         "x": 468,
                         "y": 113
                     },
                     {
                         "shape": "rect",
-                        "map": "Spear_Waterfront",
+                        "map": "Waterfront",
+                        "restrict_visibility_rules": [
+                            "spearmaster"
+                        ],
                         "x": 468,
                         "y": 440
                     }
@@ -885,7 +993,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Spear_Waterfront",
+                        "map": "Waterfront",
                         "x": 1603,
                         "y": 207
                     }

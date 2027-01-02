@@ -147,252 +147,252 @@
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "MSC_Monk_Subterranean",
+                        "map": "Subterranean",
                         "x": 1710,
                         "y": 680
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "MSC_Survivor_Subterranean",
+                        "map": "Subterranean",
                         "x": 1710,
                         "y": 680
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "MSC_Hunter_Subterranean",
+                        "map": "Subterranean",
                         "x": 1710,
                         "y": 680
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Gourmand_Subterranean",
+                        "map": "Subterranean",
                         "x": 1710,
                         "y": 680
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Riv_Subterranean",
+                        "map": "Subterranean",
                         "x": 1710,
                         "y": 680
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Arti_Subterranean",
+                        "map": "Subterranean",
                         "x": 1710,
                         "y": 680
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Spear_Subterranean",
+                        "map": "Subterranean",
                         "x": 1710,
                         "y": 680
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Saint_Subterranean",
+                        "map": "Subterranean",
                         "x": 1390,
                         "y": 680
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Inv_Subterranean",
+                        "map": "Subterranean",
                         "x": 1710,
                         "y": 680
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "MSC_Monk_Industrial",
+                        "map": "Industrial",
                         "x": 330,
                         "y": 600
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "MSC_Survivor_Industrial",
+                        "map": "Industrial",
                         "x": 330,
                         "y": 600
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "MSC_Hunter_Industrial",
+                        "map": "Industrial",
                         "x": 330,
                         "y": 600
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Gourmand_Industrial",
+                        "map": "Industrial",
                         "x": 330,
                         "y": 600
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Arti_Industrial",
+                        "map": "Industrial",
                         "x": 330,
                         "y": 600
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Riv_Industrial",
+                        "map": "Industrial",
                         "x": 330,
                         "y": 600
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Spear_Industrial",
+                        "map": "Industrial",
                         "x": 330,
                         "y": 600
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Saint_Industrial",
+                        "map": "Industrial",
                         "x": 325,
                         "y": 600
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Inv_Industrial",
+                        "map": "Industrial",
                         "x": 330,
                         "y": 600
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "MSC_Monk_Sky_Islands",
+                        "map": "Sky_Islands",
                         "x": 1020,
                         "y": 720
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "MSC_Survivor_Sky_Islands",
+                        "map": "Sky_Islands",
                         "x": 1020,
                         "y": 720
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "MSC_Hunter_Sky_Islands",
+                        "map": "Sky_Islands",
                         "x": 1020,
                         "y": 720
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Gourmand_Sky_Islands",
+                        "map": "Sky_Islands",
                         "x": 1020,
                         "y": 720
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Arti_Sky_Islands",
+                        "map": "Sky_Islands",
                         "x": 1020,
                         "y": 720
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Riv_Sky_Islands",
+                        "map": "Sky_Islands",
                         "x": 1020,
                         "y": 720
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Spear_Sky_Islands",
+                        "map": "Sky_Islands",
                         "x": 1020,
                         "y": 690
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Saint_Sky_Islands",
+                        "map": "Sky_Islands",
                         "x": 1020,
                         "y": 690
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Inv_Sky_Islands",
+                        "map": "Sky_Islands",
                         "x": 1020,
                         "y": 720
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "MSC_Monk_Shoreline",
+                        "map": "Shoreline",
                         "x": 300,
                         "y": 645
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "MSC_Survivor_Shoreline",
+                        "map": "Shoreline",
                         "x": 300,
                         "y": 645
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "MSC_Hunter_Shoreline",
+                        "map": "Shoreline",
                         "x": 300,
                         "y": 645
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Gourmand_Shoreline",
+                        "map": "Shoreline",
                         "x": 300,
                         "y": 645
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Riv_Shoreline",
+                        "map": "Shoreline",
                         "x": 300,
                         "y": 645
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Saint_Shoreline",
+                        "map": "Shoreline",
                         "x": 300,
                         "y": 645
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Inv_Shoreline",
+                        "map": "Shoreline",
                         "x": 300,
                         "y": 645
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Arti_Waterfront",
+                        "map": "Waterfront",
                         "x": 340,
                         "y": 935
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Spear_Waterfront",
+                        "map": "Waterfront",
                         "x": 330,
                         "y": 1260
                     },
@@ -428,47 +428,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Pipeyard",
-                        "x": 496,
-                        "y": 297
-                    },
-                    {
-                        "map": "MSC_Survivor_Pipeyard",
-                        "x": 496,
-                        "y": 297
-                    },
-                    {
-                        "map": "MSC_Hunter_Pipeyard",
-                        "x": 496,
-                        "y": 297
-                    },
-                    {
-                        "map": "Gourmand_Pipeyard",
-                        "x": 496,
-                        "y": 297
-                    },
-                    {
-                        "map": "Arti_Pipeyard",
-                        "x": 496,
-                        "y": 297
-                    },
-                    {
-                        "map": "Riv_Pipeyard",
-                        "x": 496,
-                        "y": 297
-                    },
-                    {
-                        "map": "Spear_Pipeyard",
-                        "x": 496,
-                        "y": 297
-                    },
-                    {
-                        "map": "Saint_Pipeyard",
-                        "x": 496,
-                        "y": 297
-                    },
-                    {
-                        "map": "Inv_Pipeyard",
+                        "map": "Pipeyard",
                         "x": 496,
                         "y": 297
                     }
@@ -484,47 +444,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Pipeyard",
-                        "x": 535,
-                        "y": 696
-                    },
-                    {
-                        "map": "MSC_Survivor_Pipeyard",
-                        "x": 535,
-                        "y": 696
-                    },
-                    {
-                        "map": "MSC_Hunter_Pipeyard",
-                        "x": 535,
-                        "y": 696
-                    },
-                    {
-                        "map": "Gourmand_Pipeyard",
-                        "x": 535,
-                        "y": 696
-                    },
-                    {
-                        "map": "Arti_Pipeyard",
-                        "x": 535,
-                        "y": 696
-                    },
-                    {
-                        "map": "Riv_Pipeyard",
-                        "x": 535,
-                        "y": 696
-                    },
-                    {
-                        "map": "Spear_Pipeyard",
-                        "x": 535,
-                        "y": 696
-                    },
-                    {
-                        "map": "Saint_Pipeyard",
-                        "x": 535,
-                        "y": 696
-                    },
-                    {
-                        "map": "Inv_Pipeyard",
+                        "map": "Pipeyard",
                         "x": 535,
                         "y": 696
                     }
@@ -540,47 +460,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Pipeyard",
-                        "x": 638,
-                        "y": 425
-                    },
-                    {
-                        "map": "MSC_Survivor_Pipeyard",
-                        "x": 638,
-                        "y": 425
-                    },
-                    {
-                        "map": "MSC_Hunter_Pipeyard",
-                        "x": 638,
-                        "y": 425
-                    },
-                    {
-                        "map": "Gourmand_Pipeyard",
-                        "x": 638,
-                        "y": 425
-                    },
-                    {
-                        "map": "Arti_Pipeyard",
-                        "x": 638,
-                        "y": 425
-                    },
-                    {
-                        "map": "Riv_Pipeyard",
-                        "x": 638,
-                        "y": 425
-                    },
-                    {
-                        "map": "Spear_Pipeyard",
-                        "x": 638,
-                        "y": 425
-                    },
-                    {
-                        "map": "Saint_Pipeyard",
-                        "x": 638,
-                        "y": 425
-                    },
-                    {
-                        "map": "Inv_Pipeyard",
+                        "map": "Pipeyard",
                         "x": 638,
                         "y": 425
                     }
@@ -596,47 +476,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Pipeyard",
-                        "x": 384,
-                        "y": 327
-                    },
-                    {
-                        "map": "MSC_Survivor_Pipeyard",
-                        "x": 384,
-                        "y": 327
-                    },
-                    {
-                        "map": "MSC_Hunter_Pipeyard",
-                        "x": 384,
-                        "y": 327
-                    },
-                    {
-                        "map": "Gourmand_Pipeyard",
-                        "x": 384,
-                        "y": 327
-                    },
-                    {
-                        "map": "Arti_Pipeyard",
-                        "x": 384,
-                        "y": 327
-                    },
-                    {
-                        "map": "Riv_Pipeyard",
-                        "x": 384,
-                        "y": 327
-                    },
-                    {
-                        "map": "Spear_Pipeyard",
-                        "x": 384,
-                        "y": 327
-                    },
-                    {
-                        "map": "Saint_Pipeyard",
-                        "x": 384,
-                        "y": 327
-                    },
-                    {
-                        "map": "Inv_Pipeyard",
+                        "map": "Pipeyard",
                         "x": 384,
                         "y": 327
                     }
@@ -652,17 +492,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Riv_Pipeyard",
-                        "x": 422,
-                        "y": 628
-                    },
-                    {
-                        "map": "Saint_Pipeyard",
-                        "x": 422,
-                        "y": 628
-                    },
-                    {
-                        "map": "Inv_Pipeyard",
+                        "map": "Pipeyard",
                         "x": 422,
                         "y": 628
                     }
@@ -678,12 +508,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Pipeyard",
-                        "x": 752,
-                        "y": 380
-                    },
-                    {
-                        "map": "Inv_Pipeyard",
+                        "map": "Pipeyard",
                         "x": 752,
                         "y": 380
                     }
@@ -699,37 +524,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Pipeyard",
-                        "x": 648,
-                        "y": 473
-                    },
-                    {
-                        "map": "MSC_Survivor_Pipeyard",
-                        "x": 648,
-                        "y": 473
-                    },
-                    {
-                        "map": "MSC_Hunter_Pipeyard",
-                        "x": 648,
-                        "y": 473
-                    },
-                    {
-                        "map": "Gourmand_Pipeyard",
-                        "x": 648,
-                        "y": 473
-                    },
-                    {
-                        "map": "Arti_Pipeyard",
-                        "x": 648,
-                        "y": 473
-                    },
-                    {
-                        "map": "Spear_Pipeyard",
-                        "x": 648,
-                        "y": 473
-                    },
-                    {
-                        "map": "Inv_Pipeyard",
+                        "map": "Pipeyard",
                         "x": 648,
                         "y": 473
                     }
@@ -749,7 +544,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Spear_Pipeyard",
+                        "map": "Pipeyard",
                         "x": 1139,
                         "y": 267
                     }
@@ -769,7 +564,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Spear_Pipeyard",
+                        "map": "Pipeyard",
                         "x": 449,
                         "y": 330
                     }
@@ -797,47 +592,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Pipeyard",
-                        "x": 278,
-                        "y": 327
-                    },
-                    {
-                        "map": "MSC_Survivor_Pipeyard",
-                        "x": 278,
-                        "y": 327
-                    },
-                    {
-                        "map": "MSC_Hunter_Pipeyard",
-                        "x": 278,
-                        "y": 327
-                    },
-                    {
-                        "map": "Gourmand_Pipeyard",
-                        "x": 278,
-                        "y": 327
-                    },
-                    {
-                        "map": "Arti_Pipeyard",
-                        "x": 278,
-                        "y": 327
-                    },
-                    {
-                        "map": "Riv_Pipeyard",
-                        "x": 278,
-                        "y": 327
-                    },
-                    {
-                        "map": "Spear_Pipeyard",
-                        "x": 278,
-                        "y": 327
-                    },
-                    {
-                        "map": "Saint_Pipeyard",
-                        "x": 278,
-                        "y": 327
-                    },
-                    {
-                        "map": "Inv_Pipeyard",
+                        "map": "Pipeyard",
                         "x": 278,
                         "y": 327
                     }
@@ -852,47 +607,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Pipeyard",
-                        "x": 858,
-                        "y": 344
-                    },
-                    {
-                        "map": "MSC_Survivor_Pipeyard",
-                        "x": 858,
-                        "y": 344
-                    },
-                    {
-                        "map": "MSC_Hunter_Pipeyard",
-                        "x": 858,
-                        "y": 344
-                    },
-                    {
-                        "map": "Gourmand_Pipeyard",
-                        "x": 858,
-                        "y": 344
-                    },
-                    {
-                        "map": "Arti_Pipeyard",
-                        "x": 858,
-                        "y": 344
-                    },
-                    {
-                        "map": "Riv_Pipeyard",
-                        "x": 858,
-                        "y": 344
-                    },
-                    {
-                        "map": "Spear_Pipeyard",
-                        "x": 858,
-                        "y": 344
-                    },
-                    {
-                        "map": "Saint_Pipeyard",
-                        "x": 858,
-                        "y": 344
-                    },
-                    {
-                        "map": "Inv_Pipeyard",
+                        "map": "Pipeyard",
                         "x": 858,
                         "y": 344
                     }
@@ -907,47 +622,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Pipeyard",
-                        "x": 928,
-                        "y": 300
-                    },
-                    {
-                        "map": "MSC_Survivor_Pipeyard",
-                        "x": 928,
-                        "y": 300
-                    },
-                    {
-                        "map": "MSC_Hunter_Pipeyard",
-                        "x": 928,
-                        "y": 300
-                    },
-                    {
-                        "map": "Gourmand_Pipeyard",
-                        "x": 928,
-                        "y": 300
-                    },
-                    {
-                        "map": "Arti_Pipeyard",
-                        "x": 928,
-                        "y": 300
-                    },
-                    {
-                        "map": "Riv_Pipeyard",
-                        "x": 928,
-                        "y": 300
-                    },
-                    {
-                        "map": "Spear_Pipeyard",
-                        "x": 928,
-                        "y": 300
-                    },
-                    {
-                        "map": "Saint_Pipeyard",
-                        "x": 928,
-                        "y": 300
-                    },
-                    {
-                        "map": "Inv_Pipeyard",
+                        "map": "Pipeyard",
                         "x": 928,
                         "y": 300
                     }
@@ -962,47 +637,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Pipeyard",
-                        "x": 707,
-                        "y": 654
-                    },
-                    {
-                        "map": "MSC_Survivor_Pipeyard",
-                        "x": 707,
-                        "y": 654
-                    },
-                    {
-                        "map": "MSC_Hunter_Pipeyard",
-                        "x": 707,
-                        "y": 654
-                    },
-                    {
-                        "map": "Gourmand_Pipeyard",
-                        "x": 707,
-                        "y": 654
-                    },
-                    {
-                        "map": "Arti_Pipeyard",
-                        "x": 707,
-                        "y": 654
-                    },
-                    {
-                        "map": "Riv_Pipeyard",
-                        "x": 707,
-                        "y": 654
-                    },
-                    {
-                        "map": "Spear_Pipeyard",
-                        "x": 707,
-                        "y": 654
-                    },
-                    {
-                        "map": "Saint_Pipeyard",
-                        "x": 707,
-                        "y": 654
-                    },
-                    {
-                        "map": "Inv_Pipeyard",
+                        "map": "Pipeyard",
                         "x": 707,
                         "y": 654
                     }
@@ -1023,7 +658,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Inv_Pipeyard",
+                        "map": "Pipeyard",
                         "x": 730,
                         "y": 800
                     }
@@ -1052,55 +687,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Pipeyard",
-                        "x": 331,
-                        "y": 354
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Pipeyard",
-                        "x": 331,
-                        "y": 354
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Pipeyard",
-                        "x": 331,
-                        "y": 354
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Pipeyard",
-                        "x": 331,
-                        "y": 354
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Pipeyard",
-                        "x": 331,
-                        "y": 354
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Pipeyard",
-                        "x": 331,
-                        "y": 354
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Pipeyard",
-                        "x": 331,
-                        "y": 354
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Saint_Pipeyard",
-                        "x": 331,
-                        "y": 354
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Pipeyard",
+                        "map": "Pipeyard",
                         "x": 331,
                         "y": 354
                     }
@@ -1122,43 +709,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Pipeyard",
-                        "x": 2137,
-                        "y": 740
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Pipeyard",
-                        "x": 2137,
-                        "y": 740
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Pipeyard",
-                        "x": 2137,
-                        "y": 740
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Pipeyard",
-                        "x": 2137,
-                        "y": 740
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Pipeyard",
-                        "x": 2137,
-                        "y": 740
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Saint_Pipeyard",
-                        "x": 2137,
-                        "y": 740
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Pipeyard",
+                        "map": "Pipeyard",
                         "x": 2137,
                         "y": 740
                     }
@@ -1177,55 +728,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Pipeyard",
-                        "x": 501,
-                        "y": 784
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Pipeyard",
-                        "x": 501,
-                        "y": 784
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Pipeyard",
-                        "x": 501,
-                        "y": 784
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Pipeyard",
-                        "x": 501,
-                        "y": 784
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Pipeyard",
-                        "x": 501,
-                        "y": 784
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Pipeyard",
-                        "x": 501,
-                        "y": 784
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Pipeyard",
-                        "x": 501,
-                        "y": 784
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Saint_Pipeyard",
-                        "x": 501,
-                        "y": 784
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Pipeyard",
+                        "map": "Pipeyard",
                         "x": 501,
                         "y": 784
                     }
@@ -1244,55 +747,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Pipeyard",
-                        "x": 661,
-                        "y": 312
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Pipeyard",
-                        "x": 661,
-                        "y": 312
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Pipeyard",
-                        "x": 661,
-                        "y": 312
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Pipeyard",
-                        "x": 661,
-                        "y": 312
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Pipeyard",
-                        "x": 661,
-                        "y": 312
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Pipeyard",
-                        "x": 661,
-                        "y": 312
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Pipeyard",
-                        "x": 661,
-                        "y": 312
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Saint_Pipeyard",
-                        "x": 661,
-                        "y": 312
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Pipeyard",
+                        "map": "Pipeyard",
                         "x": 661,
                         "y": 312
                     }
@@ -1311,55 +766,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Pipeyard",
-                        "x": 1214,
-                        "y": 324
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Pipeyard",
-                        "x": 1214,
-                        "y": 324
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Pipeyard",
-                        "x": 1214,
-                        "y": 324
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Pipeyard",
-                        "x": 1214,
-                        "y": 324
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Pipeyard",
-                        "x": 1214,
-                        "y": 324
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Pipeyard",
-                        "x": 1214,
-                        "y": 324
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Pipeyard",
-                        "x": 1214,
-                        "y": 324
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Saint_Pipeyard",
-                        "x": 1214,
-                        "y": 324
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Pipeyard",
+                        "map": "Pipeyard",
                         "x": 1214,
                         "y": 324
                     }
@@ -1378,55 +785,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Pipeyard",
-                        "x": 1186,
-                        "y": 740
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Pipeyard",
-                        "x": 1186,
-                        "y": 740
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Pipeyard",
-                        "x": 1186,
-                        "y": 740
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Pipeyard",
-                        "x": 1186,
-                        "y": 740
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Pipeyard",
-                        "x": 1186,
-                        "y": 740
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Pipeyard",
-                        "x": 1186,
-                        "y": 740
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Pipeyard",
-                        "x": 1186,
-                        "y": 740
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Saint_Pipeyard",
-                        "x": 1186,
-                        "y": 740
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Pipeyard",
+                        "map": "Pipeyard",
                         "x": 1186,
                         "y": 740
                     }
@@ -1445,55 +804,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Pipeyard",
-                        "x": 928,
-                        "y": 542
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Pipeyard",
-                        "x": 928,
-                        "y": 542
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Pipeyard",
-                        "x": 928,
-                        "y": 542
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Pipeyard",
-                        "x": 928,
-                        "y": 542
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Pipeyard",
-                        "x": 928,
-                        "y": 542
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Pipeyard",
-                        "x": 928,
-                        "y": 542
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Pipeyard",
-                        "x": 928,
-                        "y": 542
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Saint_Pipeyard",
-                        "x": 928,
-                        "y": 542
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Pipeyard",
+                        "map": "Pipeyard",
                         "x": 928,
                         "y": 542
                     }
@@ -1512,55 +823,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Pipeyard",
-                        "x": 356,
-                        "y": 624
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Pipeyard",
-                        "x": 356,
-                        "y": 624
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Pipeyard",
-                        "x": 356,
-                        "y": 624
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Pipeyard",
-                        "x": 356,
-                        "y": 624
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Pipeyard",
-                        "x": 356,
-                        "y": 624
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Pipeyard",
-                        "x": 356,
-                        "y": 624
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Pipeyard",
-                        "x": 356,
-                        "y": 624
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Saint_Pipeyard",
-                        "x": 356,
-                        "y": 624
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Pipeyard",
+                        "map": "Pipeyard",
                         "x": 356,
                         "y": 624
                     }
@@ -1579,55 +842,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Pipeyard",
-                        "x": 832,
-                        "y": 128
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Pipeyard",
-                        "x": 832,
-                        "y": 128
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Pipeyard",
-                        "x": 832,
-                        "y": 128
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Pipeyard",
-                        "x": 832,
-                        "y": 128
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Pipeyard",
-                        "x": 832,
-                        "y": 128
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Pipeyard",
-                        "x": 832,
-                        "y": 128
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Pipeyard",
-                        "x": 832,
-                        "y": 128
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Saint_Pipeyard",
-                        "x": 832,
-                        "y": 128
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Pipeyard",
+                        "map": "Pipeyard",
                         "x": 832,
                         "y": 128
                     }
@@ -1646,55 +861,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Pipeyard",
-                        "x": 745,
-                        "y": 384
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Pipeyard",
-                        "x": 745,
-                        "y": 384
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Pipeyard",
-                        "x": 745,
-                        "y": 384
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Pipeyard",
-                        "x": 745,
-                        "y": 384
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Pipeyard",
-                        "x": 745,
-                        "y": 384
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Pipeyard",
-                        "x": 745,
-                        "y": 384
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Pipeyard",
-                        "x": 745,
-                        "y": 384
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Saint_Pipeyard",
-                        "x": 745,
-                        "y": 384
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Pipeyard",
+                        "map": "Pipeyard",
                         "x": 745,
                         "y": 384
                     }

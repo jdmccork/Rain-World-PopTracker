@@ -161,21 +161,21 @@
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Saint_Shoreline",
+                        "map": "Shoreline",
                         "x": 1430,
                         "y": 130
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Saint_Industrial",
+                        "map": "Industrial",
                         "x": 1170,
                         "y": 275
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Saint_Garbage",
+                        "map": "Garbage",
                         "x": 1930,
                         "y": 100
                     },
@@ -198,7 +198,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Silent_Construct",
+                        "map": "Silent_Construct",
                         "x": 2220,
                         "y": 280
                     }
@@ -218,7 +218,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Silent_Construct",
+                        "map": "Silent_Construct",
                         "x": 1905,
                         "y": 257
                     }
@@ -234,7 +234,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Silent_Construct",
+                        "map": "Silent_Construct",
                         "x": 756,
                         "y": 129
                     }
@@ -250,7 +250,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Silent_Construct",
+                        "map": "Silent_Construct",
                         "x": 998,
                         "y": 129
                     }
@@ -266,7 +266,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Silent_Construct",
+                        "map": "Silent_Construct",
                         "x": 1156,
                         "y": 677
                     }
@@ -282,7 +282,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Silent_Construct",
+                        "map": "Silent_Construct",
                         "x": 411,
                         "y": 528
                     }
@@ -298,7 +298,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Silent_Construct",
+                        "map": "Silent_Construct",
                         "x": 885,
                         "y": 155
                     }
@@ -314,7 +314,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Silent_Construct",
+                        "map": "Silent_Construct",
                         "x": 1133,
                         "y": 897
                     }
@@ -330,7 +330,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Silent_Construct",
+                        "map": "Silent_Construct",
                         "x": 1476,
                         "y": 692
                     }
@@ -358,7 +358,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Silent_Construct",
+                        "map": "Silent_Construct",
                         "x": 677,
                         "y": 515
                     }
@@ -373,7 +373,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Silent_Construct",
+                        "map": "Silent_Construct",
                         "x": 701,
                         "y": 134
                     }
@@ -388,7 +388,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Silent_Construct",
+                        "map": "Silent_Construct",
                         "x": 920,
                         "y": 676
                     }
@@ -403,7 +403,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Silent_Construct",
+                        "map": "Silent_Construct",
                         "x": 1102,
                         "y": 685
                     }
@@ -418,7 +418,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Silent_Construct",
+                        "map": "Silent_Construct",
                         "x": 1130,
                         "y": 607
                     }
@@ -433,7 +433,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Silent_Construct",
+                        "map": "Silent_Construct",
                         "x": 1713,
                         "y": 219
                     }
@@ -448,7 +448,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Silent_Construct",
+                        "map": "Silent_Construct",
                         "x": 1092,
                         "y": 904
                     }
@@ -476,7 +476,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Silent_Construct",
+                        "map": "Silent_Construct",
                         "x": 485,
                         "y": 695
                     }
@@ -491,7 +491,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Saint_Silent_Construct",
+                        "map": "Silent_Construct",
                         "x": 2215,
                         "y": 556
                     }
@@ -520,7 +520,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Saint_Silent_Construct",
+                        "map": "Silent_Construct",
                         "x": 383,
                         "y": 708
                     }
@@ -536,7 +536,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Saint_Silent_Construct",
+                        "map": "Silent_Construct",
                         "x": 2200,
                         "y": 595
                     }
@@ -552,7 +552,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Saint_Silent_Construct",
+                        "map": "Silent_Construct",
                         "x": 79,
                         "y": 514
                     }
@@ -568,7 +568,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Saint_Silent_Construct",
+                        "map": "Silent_Construct",
                         "x": 1169,
                         "y": 524
                     }
@@ -584,7 +584,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Saint_Silent_Construct",
+                        "map": "Silent_Construct",
                         "x": 1641,
                         "y": 182
                     }
@@ -600,7 +600,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Saint_Silent_Construct",
+                        "map": "Silent_Construct",
                         "x": 719,
                         "y": 494
                     }
@@ -616,7 +616,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Saint_Silent_Construct",
+                        "map": "Silent_Construct",
                         "x": 383,
                         "y": 998
                     }
@@ -632,7 +632,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Saint_Silent_Construct",
+                        "map": "Silent_Construct",
                         "x": 774,
                         "y": 623
                     }
@@ -648,7 +648,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Saint_Silent_Construct",
+                        "map": "Silent_Construct",
                         "x": 1561,
                         "y": 783
                     }
@@ -664,7 +664,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Saint_Silent_Construct",
+                        "map": "Silent_Construct",
                         "x": 1099,
                         "y": 448
                     }
@@ -680,7 +680,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Saint_Silent_Construct",
+                        "map": "Silent_Construct",
                         "x": 900,
                         "y": 933
                     }
@@ -696,7 +696,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Saint_Silent_Construct",
+                        "map": "Silent_Construct",
                         "x": 715,
                         "y": 228
                     }
@@ -712,7 +712,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Saint_Silent_Construct",
+                        "map": "Silent_Construct",
                         "x": 1297,
                         "y": 551
                     }
@@ -728,7 +728,7 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Saint_Silent_Construct",
+                        "map": "Silent_Construct",
                         "x": 1228,
                         "y": 716
                     }

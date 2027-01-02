@@ -37,16 +37,16 @@
                         "access_rules": [
                             "hunter,aquatic-perk",
                             "saint,aquatic-perk",
-                            "hunter,platform_mendium",
-                            "saint,platform_mendium",
+                            "hunter,platform_medium",
+                            "saint,platform_medium",
                             "arti",
                             "spearmaster"
                         ],
                         "visibility_rules": [
                             "hunter,aquatic-perk-option",
                             "saint,aquatic-perk-option",
-                            "hunter,platform_mendium",
-                            "saint,platform_mendium",
+                            "hunter,platform_medium",
+                            "saint,platform_medium",
                             "arti",
                             "spearmaster"
                         ],
@@ -223,317 +223,91 @@
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Industrial",
+                        "map": "Industrial",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 774,
                         "y": 504
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Vanilla_Survivor_Industrial",
-                        "x": 774,
-                        "y": 504
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Industrial",
-                        "x": 774,
-                        "y": 504
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Monk_Industrial",
-                        "x": 1056,
-                        "y": 508
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Industrial",
-                        "x": 1056,
-                        "y": 508
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Industrial",
-                        "x": 1056,
-                        "y": 508
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Gourmand_Industrial",
-                        "x": 1056,
-                        "y": 508
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Arti_Industrial",
-                        "x": 1056,
-                        "y": 508
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Riv_Industrial",
-                        "x": 1056,
-                        "y": 508
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Spear_Industrial",
-                        "x": 1056,
-                        "y": 508
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Saint_Industrial",
+                        "map": "Industrial",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
                         "x": 1086,
                         "y": 508
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Inv_Industrial",
-                        "x": 1056,
-                        "y": 508
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Vanilla_Monk_Drainage",
+                        "map": "Drainage",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 1040,
                         "y": 214
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Vanilla_Survivor_Drainage",
-                        "x": 1040,
-                        "y": 214
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Drainage",
-                        "x": 1040,
-                        "y": 214
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Monk_Drainage",
+                        "map": "Drainage",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
                         "x": 1088,
                         "y": 415
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "MSC_Survivor_Drainage",
-                        "x": 1088,
-                        "y": 415
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Drainage",
-                        "x": 1088,
-                        "y": 415
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Gourmand_Drainage",
-                        "x": 1088,
-                        "y": 415
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Arti_Drainage",
-                        "x": 1088,
-                        "y": 415
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Riv_Drainage",
-                        "x": 1088,
-                        "y": 415
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Spear_Drainage",
-                        "x": 1088,
-                        "y": 415
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Saint_UnderGrowth",
+                        "map": "UnderGrowth",
                         "x": 1158,
                         "y": 473
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Inv_Drainage",
-                        "x": 1088,
-                        "y": 415
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Monk_Shaded",
+                        "map": "Shaded",
                         "x": 165,
                         "y": 413
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "MSC_Survivor_Shaded",
+                        "map": "Shaded",
                         "x": 165,
                         "y": 413
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "MSC_Hunter_Shaded",
-                        "x": 165,
-                        "y": 413
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Gourmand_Shaded",
-                        "x": 165,
-                        "y": 413
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Arti_Shaded",
-                        "x": 165,
-                        "y": 413
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Riv_Shaded",
-                        "x": 165,
-                        "y": 413
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Spear_Shaded",
-                        "x": 165,
-                        "y": 413
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Saint_Silent_Construct",
+                        "map": "Silent_Construct",
                         "x": 225,
                         "y": 976
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Inv_Shaded",
-                        "x": 165,
-                        "y": 413
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Vanilla_Monk_Shoreline",
+                        "map": "Shoreline",
                         "x": 165,
                         "y": 380
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Vanilla_Survivor_Shoreline",
-                        "x": 165,
-                        "y": 380
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Shoreline",
-                        "x": 165,
-                        "y": 380
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Monk_Shoreline",
-                        "x": 170,
-                        "y": 380
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Shoreline",
-                        "x": 170,
-                        "y": 380
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Shoreline",
-                        "x": 170,
-                        "y": 380
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Gourmand_Shoreline",
-                        "x": 170,
-                        "y": 380
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Riv_Shoreline",
-                        "x": 170,
-                        "y": 380
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Arti_Waterfront",
+                        "map": "Waterfront",
                         "x": 150,
                         "y": 450
                     },
                     {
                         "size": 48,
                         "shape": "rect",
-                        "map": "Spear_Waterfront",
+                        "map": "Waterfront",
                         "x": 150,
                         "y": 775
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Saint_Shoreline",
-                        "x": 175,
-                        "y": 380
-                    },
-                    {
-                        "size": 48,
-                        "shape": "rect",
-                        "map": "Inv_Shoreline",
-                        "x": 170,
-                        "y": 380
                     },
                     {
                         "size": 20,
@@ -567,49 +341,21 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "notarti,notspearmaster"
+                        ],
                         "x": 1434,
                         "y": 163
                     },
                     {
-                        "map": "MSC_Survivor_Garbage",
-                        "x": 1434,
-                        "y": 163
-                    },
-                    {
-                        "map": "MSC_Hunter_Garbage",
-                        "x": 1434,
-                        "y": 163
-                    },
-                    {
-                        "map": "Gourmand_Garbage",
-                        "x": 1434,
-                        "y": 163
-                    },
-                    {
-                        "map": "Arti_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "arti",
+                            "spearmaster"
+                        ],
                         "x": 1435,
                         "y": 178
-                    },
-                    {
-                        "map": "Riv_Garbage",
-                        "x": 1434,
-                        "y": 163
-                    },
-                    {
-                        "map": "Spear_Garbage",
-                        "x": 1435,
-                        "y": 178
-                    },
-                    {
-                        "map": "Saint_Garbage",
-                        "x": 1434,
-                        "y": 163
-                    },
-                    {
-                        "map": "Inv_Garbage",
-                        "x": 1434,
-                        "y": 163
                     }
                 ]
             },
@@ -627,59 +373,29 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 1326,
                         "y": 99
                     },
                     {
-                        "map": "MSC_Monk_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "MSC,notspearmaster,notarti"
+                        ],
                         "x": 1324,
                         "y": 108
                     },
                     {
-                        "map": "Vanilla_Survivor_Garbage",
-                        "x": 1326,
-                        "y": 99
-                    },
-                    {
-                        "map": "MSC_Survivor_Garbage",
-                        "x": 1324,
-                        "y": 108
-                    },
-                    {
-                        "map": "Vanilla_Hunter_Garbage",
-                        "x": 1326,
-                        "y": 99
-                    },
-                    {
-                        "map": "MSC_Hunter_Garbage",
-                        "x": 1324,
-                        "y": 108
-                    },
-                    {
-                        "map": "Gourmand_Garbage",
-                        "x": 1324,
-                        "y": 108
-                    },
-                    {
-                        "map": "Riv_Garbage",
-                        "x": 1324,
-                        "y": 108
-                    },
-                    {
-                        "map": "Spear_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "spearmaster",
+                            "arti"
+                        ],
                         "x": 1325,
                         "y": 125
-                    },
-                    {
-                        "map": "Saint_Garbage",
-                        "x": 1324,
-                        "y": 108
-                    },
-                    {
-                        "map": "Inv_Garbage",
-                        "x": 1324,
-                        "y": 108
                     }
                 ]
             },
@@ -693,64 +409,29 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 1088,
                         "y": 158
                     },
                     {
-                        "map": "MSC_Monk_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "MSC,notspearmaster,notarti"
+                        ],
                         "x": 1086,
                         "y": 167
                     },
                     {
-                        "map": "Vanilla_Survivor_Garbage",
-                        "x": 1088,
-                        "y": 158
-                    },
-                    {
-                        "map": "MSC_Survivor_Garbage",
-                        "x": 1086,
-                        "y": 167
-                    },
-                    {
-                        "map": "Vanilla_Hunter_Garbage",
-                        "x": 1088,
-                        "y": 158
-                    },
-                    {
-                        "map": "MSC_Hunter_Garbage",
-                        "x": 1086,
-                        "y": 167
-                    },
-                    {
-                        "map": "Gourmand_Garbage",
-                        "x": 1086,
-                        "y": 167
-                    },
-                    {
-                        "map": "Arti_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "spearmaster",
+                            "arti"
+                        ],
                         "x": 1085,
                         "y": 184
-                    },
-                    {
-                        "map": "Riv_Garbage",
-                        "x": 1086,
-                        "y": 167
-                    },
-                    {
-                        "map": "Spear_Garbage",
-                        "x": 1085,
-                        "y": 184
-                    },
-                    {
-                        "map": "Saint_Garbage",
-                        "x": 1086,
-                        "y": 167
-                    },
-                    {
-                        "map": "Inv_Garbage",
-                        "x": 1086,
-                        "y": 167
                     }
                 ]
             },
@@ -764,27 +445,27 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Hunter_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 720,
                         "y": 292
                     },
                     {
-                        "map": "MSC_Hunter_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "MSC,notspearmaster,notarti"
+                        ],
                         "x": 718,
                         "y": 301
                     },
                     {
-                        "map": "Arti_Garbage",
-                        "x": 753,
-                        "y": 286
-                    },
-                    {
-                        "map": "Saint_Garbage",
-                        "x": 718,
-                        "y": 301
-                    },
-                    {
-                        "map": "Spear_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "spearmaster",
+                            "arti"
+                        ],
                         "x": 753,
                         "y": 286
                     }
@@ -800,52 +481,18 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 489,
                         "y": 402
                     },
                     {
-                        "map": "MSC_Monk_Garbage",
-                        "x": 487,
-                        "y": 411
-                    },
-                    {
-                        "map": "Vanilla_Survivor_Garbage",
-                        "x": 489,
-                        "y": 402
-                    },
-                    {
-                        "map": "MSC_Survivor_Garbage",
-                        "x": 487,
-                        "y": 411
-                    },
-                    {
-                        "map": "Vanilla_Hunter_Garbage",
-                        "x": 489,
-                        "y": 402
-                    },
-                    {
-                        "map": "MSC_Hunter_Garbage",
-                        "x": 487,
-                        "y": 411
-                    },
-                    {
-                        "map": "Gourmand_Garbage",
-                        "x": 487,
-                        "y": 411
-                    },
-                    {
-                        "map": "Riv_Garbage",
-                        "x": 487,
-                        "y": 411
-                    },
-                    {
-                        "map": "Saint_Garbage",
-                        "x": 487,
-                        "y": 411
-                    },
-                    {
-                        "map": "Inv_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
                         "x": 487,
                         "y": 411
                     }
@@ -861,52 +508,18 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 588,
                         "y": 391
                     },
                     {
-                        "map": "MSC_Monk_Garbage",
-                        "x": 586,
-                        "y": 400
-                    },
-                    {
-                        "map": "Vanilla_Survivor_Garbage",
-                        "x": 588,
-                        "y": 391
-                    },
-                    {
-                        "map": "MSC_Survivor_Garbage",
-                        "x": 586,
-                        "y": 400
-                    },
-                    {
-                        "map": "Vanilla_Hunter_Garbage",
-                        "x": 588,
-                        "y": 391
-                    },
-                    {
-                        "map": "MSC_Hunter_Garbage",
-                        "x": 586,
-                        "y": 400
-                    },
-                    {
-                        "map": "Gourmand_Garbage",
-                        "x": 586,
-                        "y": 400
-                    },
-                    {
-                        "map": "Riv_Garbage",
-                        "x": 586,
-                        "y": 400
-                    },
-                    {
-                        "map": "Saint_Garbage",
-                        "x": 586,
-                        "y": 400
-                    },
-                    {
-                        "map": "Inv_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
                         "x": 586,
                         "y": 400
                     }
@@ -922,12 +535,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Arti_Garbage",
-                        "x": 1210,
-                        "y": 252
-                    },
-                    {
-                        "map": "Spear_Garbage",
+                        "map": "Garbage",
                         "x": 1210,
                         "y": 252
                     }
@@ -937,12 +545,12 @@
                 "name": "Brother Long Legs Token",
                 "access_rules": [
                     "notarti",
-                    "platform_mendium",
+                    "platform_medium",
                     "aquatic-perk"
                 ],
                 "visibility_rules": [
                     "notarti",
-                    "platform_mendium",
+                    "platform_medium",
                     "aquatic-perk-option"
                 ],
                 "sections": [
@@ -953,42 +561,27 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 966,
                         "y": 417
                     },
                     {
-                        "map": "MSC_Monk_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "MSC,notarti,notspearmaster"
+                        ],
                         "x": 964,
                         "y": 426
                     },
                     {
-                        "map": "Vanilla_Survivor_Garbage",
-                        "x": 966,
-                        "y": 417
-                    },
-                    {
-                        "map": "MSC_Survivor_Garbage",
-                        "x": 964,
-                        "y": 426
-                    },
-                    {
-                        "map": "Vanilla_Hunter_Garbage",
-                        "x": 966,
-                        "y": 417
-                    },
-                    {
-                        "map": "MSC_Hunter_Garbage",
-                        "x": 964,
-                        "y": 426
-                    },
-                    {
-                        "map": "Gourmand_Garbage",
-                        "x": 964,
-                        "y": 426
-                    },
-                    {
-                        "map": "Arti_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "arti",
+                            "spearmaster"
+                        ],
                         "x": 983,
                         "y": 529
                     }
@@ -1004,12 +597,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Spear_Garbage",
-                        "x": 430,
-                        "y": 294
-                    },
-                    {
-                        "map": "Arti_Garbage",
+                        "map": "Garbage",
                         "x": 430,
                         "y": 294
                     }
@@ -1025,59 +613,29 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 935,
                         "y": 370
                     },
                     {
-                        "map": "MSC_Monk_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "MSC,notarti,notspearmaster"
+                        ],
                         "x": 933,
                         "y": 379
                     },
                     {
-                        "map": "Vanilla_Survivor_Garbage",
-                        "x": 935,
-                        "y": 370
-                    },
-                    {
-                        "map": "MSC_Survivor_Garbage",
-                        "x": 933,
-                        "y": 379
-                    },
-                    {
-                        "map": "Vanilla_Hunter_Garbage",
-                        "x": 935,
-                        "y": 370
-                    },
-                    {
-                        "map": "MSC_Hunter_Garbage",
-                        "x": 933,
-                        "y": 379
-                    },
-                    {
-                        "map": "Gourmand_Garbage",
-                        "x": 933,
-                        "y": 379
-                    },
-                    {
-                        "map": "Arti_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "arti",
+                            "spearmaster"
+                        ],
                         "x": 952,
                         "y": 482
-                    },
-                    {
-                        "map": "Riv_Garbage",
-                        "x": 933,
-                        "y": 379
-                    },
-                    {
-                        "map": "Spear_Garbage",
-                        "x": 952,
-                        "y": 482
-                    },
-                    {
-                        "map": "Inv_Garbage",
-                        "x": 933,
-                        "y": 379
                     }
                 ]
             },
@@ -1095,7 +653,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Spear_Garbage",
+                        "map": "Garbage",
                         "x": 571,
                         "y": 309
                     }
@@ -1115,7 +673,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Spear_Garbage",
+                        "map": "Garbage",
                         "x": 776,
                         "y": 108
                     }
@@ -1135,7 +693,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Spear_Garbage",
+                        "map": "Garbage",
                         "x": 1410,
                         "y": 319
                     }
@@ -1167,12 +725,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Spear_Garbage",
-                        "x": 942,
-                        "y": 290
-                    },
-                    {
-                        "map": "Arti_Garbage",
+                        "map": "Garbage",
                         "x": 942,
                         "y": 290
                     }
@@ -1191,12 +744,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Spear_Garbage",
-                        "x": 175,
-                        "y": 335
-                    },
-                    {
-                        "map": "Arti_Garbage",
+                        "map": "Garbage",
                         "x": 175,
                         "y": 335
                     }
@@ -1214,7 +762,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Arti_Garbage",
+                        "map": "Garbage",
                         "x": 1055,
                         "y": 120
                     }
@@ -1232,7 +780,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Arti_Garbage",
+                        "map": "Garbage",
                         "x": 1256,
                         "y": 113
                     }
@@ -1251,12 +799,7 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Arti_Garbage",
-                        "x": 615,
-                        "y": 386
-                    },
-                    {
-                        "map": "Spear_Garbage",
+                        "map": "Garbage",
                         "x": 615,
                         "y": 386
                     }
@@ -1271,49 +814,21 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "notarti,notspearmaster"
+                        ],
                         "x": 1727,
                         "y": 106
                     },
                     {
-                        "map": "MSC_Survivor_Garbage",
-                        "x": 1727,
-                        "y": 106
-                    },
-                    {
-                        "map": "MSC_Hunter_Garbage",
-                        "x": 1727,
-                        "y": 106
-                    },
-                    {
-                        "map": "Gourmand_Garbage",
-                        "x": 1727,
-                        "y": 106
-                    },
-                    {
-                        "map": "Arti_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "arit",
+                            "spearmaster"
+                        ],
                         "x": 1728,
                         "y": 121
-                    },
-                    {
-                        "map": "Riv_Garbage",
-                        "x": 1727,
-                        "y": 106
-                    },
-                    {
-                        "map": "Spear_Garbage",
-                        "x": 1728,
-                        "y": 121
-                    },
-                    {
-                        "map": "Saint_Garbage",
-                        "x": 1727,
-                        "y": 106
-                    },
-                    {
-                        "map": "Inv_Garbage",
-                        "x": 1727,
-                        "y": 106
                     }
                 ]
             },
@@ -1326,49 +841,21 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "MSC_Monk_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "notarti,notspearmaster"
+                        ],
                         "x": 1498,
                         "y": 175
                     },
                     {
-                        "map": "MSC_Survivor_Garbage",
-                        "x": 1498,
-                        "y": 175
-                    },
-                    {
-                        "map": "MSC_Hunter_Garbage",
-                        "x": 1498,
-                        "y": 175
-                    },
-                    {
-                        "map": "Gourmand_Garbage",
-                        "x": 1498,
-                        "y": 175
-                    },
-                    {
-                        "map": "Arti_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "arti",
+                            "spearmaster"
+                        ],
                         "x": 1499,
                         "y": 190
-                    },
-                    {
-                        "map": "Riv_Garbage",
-                        "x": 1498,
-                        "y": 175
-                    },
-                    {
-                        "map": "Spear_Garbage",
-                        "x": 1499,
-                        "y": 190
-                    },
-                    {
-                        "map": "Saint_Garbage",
-                        "x": 1498,
-                        "y": 175
-                    },
-                    {
-                        "map": "Inv_Garbage",
-                        "x": 1498,
-                        "y": 175
                     }
                 ]
             }
@@ -1394,42 +881,18 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 396,
                         "y": 291
                     },
                     {
-                        "map": "Vanilla_Survivor_Garbage",
-                        "x": 396,
-                        "y": 291
-                    },
-                    {
-                        "map": "MSC_Monk_Garbage",
-                        "x": 394,
-                        "y": 300
-                    },
-                    {
-                        "map": "MSC_Survivor_Garbage",
-                        "x": 394,
-                        "y": 300
-                    },
-                    {
-                        "map": "Gourmand_Garbage",
-                        "x": 394,
-                        "y": 300
-                    },
-                    {
-                        "map": "Riv_Garbage",
-                        "x": 394,
-                        "y": 300
-                    },
-                    {
-                        "map": "Saint_Garbage",
-                        "x": 394,
-                        "y": 300
-                    },
-                    {
-                        "map": "Inv_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
                         "x": 394,
                         "y": 300
                     }
@@ -1444,42 +907,18 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Vanilla_Monk_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 759,
                         "y": 282
                     },
                     {
-                        "map": "Vanilla_Survivor_Garbage",
-                        "x": 759,
-                        "y": 282
-                    },
-                    {
-                        "map": "MSC_Monk_Garbage",
-                        "x": 757,
-                        "y": 291
-                    },
-                    {
-                        "map": "MSC_Survivor_Garbage",
-                        "x": 757,
-                        "y": 291
-                    },
-                    {
-                        "map": "Gourmand_Garbage",
-                        "x": 757,
-                        "y": 291
-                    },
-                    {
-                        "map": "Riv_Garbage",
-                        "x": 757,
-                        "y": 291
-                    },
-                    {
-                        "map": "Saint_Garbage",
-                        "x": 757,
-                        "y": 291
-                    },
-                    {
-                        "map": "Inv_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "MSC"
+                        ],
                         "x": 757,
                         "y": 291
                     }
@@ -1508,75 +947,31 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 385,
                         "y": 266
                     },
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "MSC,notarti,notspearmaster"
+                        ],
                         "x": 383,
                         "y": 274
                     },
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Survivor_Garbage",
-                        "x": 385,
-                        "y": 266
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Garbage",
-                        "x": 383,
-                        "y": 274
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Garbage",
-                        "x": 385,
-                        "y": 266
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Garbage",
-                        "x": 383,
-                        "y": 274
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Garbage",
-                        "x": 383,
-                        "y": 274
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "arti",
+                            "spearmaster"
+                        ],
                         "x": 391,
                         "y": 368
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Garbage",
-                        "x": 383,
-                        "y": 274
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Garbage",
-                        "x": 391,
-                        "y": 368
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Saint_Garbage",
-                        "x": 383,
-                        "y": 274
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Garbage",
-                        "x": 383,
-                        "y": 274
                     }
                 ]
             },
@@ -1590,75 +985,31 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 678,
                         "y": 138
                     },
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "MSC,notarti,notspearmaster"
+                        ],
                         "x": 676,
                         "y": 148
                     },
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Survivor_Garbage",
-                        "x": 678,
-                        "y": 138
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Garbage",
-                        "x": 676,
-                        "y": 148
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Garbage",
-                        "x": 678,
-                        "y": 138
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Garbage",
-                        "x": 676,
-                        "y": 148
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Garbage",
-                        "x": 676,
-                        "y": 148
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "arti",
+                            "spearmaster"
+                        ],
                         "x": 658,
                         "y": 162
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Garbage",
-                        "x": 676,
-                        "y": 148
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Garbage",
-                        "x": 658,
-                        "y": 162
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Saint_Garbage",
-                        "x": 676,
-                        "y": 148
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Garbage",
-                        "x": 676,
-                        "y": 148
                     }
                 ]
             },
@@ -1672,75 +1023,31 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 140,
                         "y": 192
                     },
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "MSC,notarti,notspearmaster"
+                        ],
                         "x": 140,
                         "y": 202
                     },
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Survivor_Garbage",
-                        "x": 140,
-                        "y": 192
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Garbage",
-                        "x": 140,
-                        "y": 202
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Garbage",
-                        "x": 140,
-                        "y": 192
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Garbage",
-                        "x": 140,
-                        "y": 202
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Garbage",
-                        "x": 140,
-                        "y": 202
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "arti",
+                            "spearmaster"
+                        ],
                         "x": 140,
                         "y": 300
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Garbage",
-                        "x": 140,
-                        "y": 202
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Garbage",
-                        "x": 140,
-                        "y": 300
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Saint_Garbage",
-                        "x": 140,
-                        "y": 202
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Garbage",
-                        "x": 140,
-                        "y": 202
                     }
                 ]
             },
@@ -1754,75 +1061,31 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 1496,
                         "y": 262
                     },
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "MSC,notarti,notspearmaster"
+                        ],
                         "x": 1480,
                         "y": 278
                     },
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Survivor_Garbage",
-                        "x": 1496,
-                        "y": 262
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Garbage",
-                        "x": 1480,
-                        "y": 278
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Garbage",
-                        "x": 1496,
-                        "y": 262
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Garbage",
-                        "x": 1480,
-                        "y": 278
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Garbage",
-                        "x": 1480,
-                        "y": 278
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "arti",
+                            "spearmaster"
+                        ],
                         "x": 1521,
                         "y": 344
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Garbage",
-                        "x": 1480,
-                        "y": 278
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Garbage",
-                        "x": 1521,
-                        "y": 344
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Saint_Garbage",
-                        "x": 1480,
-                        "y": 278
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Garbage",
-                        "x": 1480,
-                        "y": 278
                     }
                 ]
             },
@@ -1836,75 +1099,31 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 229,
                         "y": 366
                     },
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "MSC,notarti,notspearmaster"
+                        ],
                         "x": 227,
                         "y": 376
                     },
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Survivor_Garbage",
-                        "x": 229,
-                        "y": 366
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Garbage",
-                        "x": 227,
-                        "y": 376
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Garbage",
-                        "x": 229,
-                        "y": 366
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Garbage",
-                        "x": 227,
-                        "y": 376
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Garbage",
-                        "x": 227,
-                        "y": 376
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "arti",
+                            "spearmaster"
+                        ],
                         "x": 247,
                         "y": 476
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Garbage",
-                        "x": 227,
-                        "y": 376
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Garbage",
-                        "x": 247,
-                        "y": 476
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Saint_Garbage",
-                        "x": 227,
-                        "y": 376
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Garbage",
-                        "x": 227,
-                        "y": 376
                     }
                 ]
             },
@@ -1918,75 +1137,31 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 835,
                         "y": 276
                     },
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "MSC,notarti,notspearmaster"
+                        ],
                         "x": 833,
                         "y": 284
                     },
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Survivor_Garbage",
-                        "x": 835,
-                        "y": 276
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Garbage",
-                        "x": 833,
-                        "y": 284
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Garbage",
-                        "x": 835,
-                        "y": 276
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Garbage",
-                        "x": 833,
-                        "y": 284
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Garbage",
-                        "x": 833,
-                        "y": 284
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "arti",
+                            "spearmaster"
+                        ],
                         "x": 766,
                         "y": 426
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Garbage",
-                        "x": 833,
-                        "y": 284
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Garbage",
-                        "x": 766,
-                        "y": 426
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Saint_Garbage",
-                        "x": 833,
-                        "y": 284
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Garbage",
-                        "x": 833,
-                        "y": 284
                     }
                 ]
             },
@@ -2000,75 +1175,31 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 979,
                         "y": 162
                     },
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "MSC,notarti,notspearmaster"
+                        ],
                         "x": 977,
                         "y": 172
                     },
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Survivor_Garbage",
-                        "x": 979,
-                        "y": 162
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Garbage",
-                        "x": 977,
-                        "y": 172
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Garbage",
-                        "x": 979,
-                        "y": 162
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Garbage",
-                        "x": 977,
-                        "y": 172
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Garbage",
-                        "x": 977,
-                        "y": 172
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "arti",
+                            "spearmaster"
+                        ],
                         "x": 978,
                         "y": 186
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Garbage",
-                        "x": 977,
-                        "y": 172
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Garbage",
-                        "x": 978,
-                        "y": 186
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Saint_Garbage",
-                        "x": 977,
-                        "y": 172
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Garbage",
-                        "x": 977,
-                        "y": 172
                     }
                 ]
             },
@@ -2082,75 +1213,30 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Monk_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "vanilla"
+                        ],
                         "x": 971,
                         "y": 216
                     },
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "MSC,notarti,notspearmaster"
+                        ],
                         "x": 969,
                         "y": 226
                     },
                     {
                         "shape": "rect",
-                        "map": "Vanilla_Survivor_Garbage",
-                        "x": 971,
-                        "y": 216
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Survivor_Garbage",
-                        "x": 969,
-                        "y": 226
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Vanilla_Hunter_Garbage",
-                        "x": 971,
-                        "y": 216
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Garbage",
-                        "x": 969,
-                        "y": 226
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Garbage",
-                        "x": 969,
-                        "y": 226
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "arti,spearmaster"
+                        ],
                         "x": 976,
                         "y": 310
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Garbage",
-                        "x": 969,
-                        "y": 226
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Garbage",
-                        "x": 976,
-                        "y": 310
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Saint_Garbage",
-                        "x": 969,
-                        "y": 226
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Garbage",
-                        "x": 969,
-                        "y": 226
                     }
                 ]
             },
@@ -2165,57 +1251,22 @@
                 "map_locations": [
                     {
                         "shape": "rect",
-                        "map": "MSC_Monk_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "notarti,notspearmaster"
+                        ],
                         "x": 1738,
                         "y": 194
                     },
                     {
                         "shape": "rect",
-                        "map": "MSC_Survivor_Garbage",
-                        "x": 1738,
-                        "y": 194
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "MSC_Hunter_Garbage",
-                        "x": 1738,
-                        "y": 194
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Gourmand_Garbage",
-                        "x": 1738,
-                        "y": 194
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Arti_Garbage",
+                        "map": "Garbage",
+                        "restrict_visibility_rules": [
+                            "arti",
+                            "spearmaster"
+                        ],
                         "x": 1739,
                         "y": 208
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Riv_Garbage",
-                        "x": 1738,
-                        "y": 194
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Spear_Garbage",
-                        "x": 1739,
-                        "y": 208
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Saint_Garbage",
-                        "x": 1738,
-                        "y": 194
-                    },
-                    {
-                        "shape": "rect",
-                        "map": "Inv_Garbage",
-                        "x": 1738,
-                        "y": 194
                     }
                 ]
             }
